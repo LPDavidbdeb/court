@@ -1,6 +1,12 @@
 # Pièce — Courriels du 23 juillet 2012 : Susie Bazinet et le demandeur (« Bonne fête »)
 
-> **Source de vérité.** Extraction `email_analysis_2009_2015.txt`, lignes 7712 à 7900 environ : quatre courriels, objet « Bonne fête », puis « RE: Bonne fête ». Les identifiants `Email` et `EmailThread` de la base sont à confirmer ; la pièce est désignée par sa source (registre P201).
+> **Source de vérité.** `EmailThread` id=35 (`thread_id` 138b40cd57566be8), quatre courriels ; **identifiants confirmés dans la base le 2 décembre 2026** :
+> - 1. `Email` id=44 (`message_id` 138b40cd57566be8), 13:35:34 UTC, objet « Bonne fête » ;
+> - 2. `Email` id=128 (`message_id` 138b415ccde8cbd3), 13:45:24 UTC, objet « Re: Bonne fête » ;
+> - 3. `Email` id=43 (`message_id` 138b41f0517a900b), 13:55:27 UTC, objet « RE: Bonne fête » ;
+> - 4. `Email` id=127 (`message_id` 138b4259f3a405b3), 14:02:36 UTC, objet « Re: Bonne fête ».
+>
+> Première désignation : extraction `email_analysis_2009_2015.txt`, lignes 7712 à 7900 environ (registre P201).
 >
 > **Personnes.**
 > - Susie Bazinet (`Susie.Bazinet@servicesquebec.gouv.qc.ca`) : sœur de la mère du demandeur, Johanne Bazinet (selon le demandeur).

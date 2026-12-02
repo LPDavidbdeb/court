@@ -1,6 +1,6 @@
 # Pièce — Thread 6 / courriel du demandeur à Élise Ayoub, 16 septembre 2016, 14 h 52 HAE (« Re: Visite ») — « lorsqu'ils auront 14 ans »
 
-> **Source de vérité.** Gmail du demandeur, fil « Visite » (`threadId` 157333a8a5dffed1), message `1573457e8b099a16`, daté du 2016-09-16 à 18:52:39 UTC, soit 14 h 52 HAE. Ce fil correspond au Thread 6 de la base, dont plusieurs courriels sont déjà fichés (`piece_thread-6_email-*.md`). L'identifiant `Email` de la base est à confirmer.
+> **Source de vérité.** Gmail du demandeur, fil « Visite » (`threadId` 157333a8a5dffed1), message `1573457e8b099a16`, daté du 2016-09-16 à 18:52:39 UTC, soit 14 h 52 HAE. Ce fil correspond au Thread 6 de la base, dont plusieurs courriels sont déjà fichés (`piece_thread-6_email-*.md`). **Identifiants confirmés dans la base le 2 décembre 2026** : `Email` id=9, `EmailThread` id=6 (`thread_id` 157333a8a5dffed1), `message_id` 1573457e8b099a16, 2016-09-16 18:52:39 UTC. Le courriel d'Élise auquel il répond est l'`Email` id=10 (18:48:17 UTC ; [piece_thread-6_email-10.md](piece_thread-6_email-10.md)).
 >
 > **De :** Louis Philippe David · **À :** Élise Ayoub · **Objet :** « Re: Visite ».
 >

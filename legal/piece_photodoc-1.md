@@ -1,6 +1,8 @@
 # Pièce — PhotoDocument 1 : Hydro-Québec, Espace client et clavardage (historique des adresses du demandeur)
 
-> **Source de vérité.** `PhotoDocument` id=1, d'après `legal/allegation_62_separation_2011.md` (tableau, ligne 62.8 : « Hydro Québec — portail client, clavardage agent Andres »). L'identifiant est à confirmer dans la base.
+> **Source de vérité.** `PhotoDocument` id=1, **confirmé dans la base le 2 décembre 2026**. Titre en base : « Hydro Quebec page service à la clientele. ». Une seule image : `Photo` id=4524 (`Media/photos/hYdro_quebec_print_screen_customer_page.jpg`, fichier d'origine « hYdro quebec print screen customer page.png », 1600 × 999). L'image montre l'Espace client et le clavardage avec l'agent « Andres », avec les quatre adresses transcrites ci-dessous. La date de la fiche en base (`created_at` 2011-02-01 17:41:24 UTC) est une date de classement, pas celle de la capture. Première référence : `legal/allegation_62_separation_2011.md` (tableau, ligne 62.8 : « Hydro Québec — portail client, clavardage agent Andres »).
+>
+> **Transcription générée en base.** Le champ `ai_analysis` du PhotoDocument 1 lit « du 2012/08/01 au 2021/09/09 » pour le boulevard Desaulniers. L'image porte « 20212/09/09 », comme la transcription ci-dessous. Ne pas citer `ai_analysis`.
 >
 > Le demandeur a transmis la capture le 24 novembre 2026. Une copie de travail est enregistrée dans les fichiers de la session, sous le nom `b9d43f14-image.png`.
 >

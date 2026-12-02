@@ -1,6 +1,6 @@
 # Pièce — Courriel du 14 mai 2012 : le demandeur à Élise Ayoub (« je suis désoler »)
 
-> **Source de vérité.** Extraction `email_analysis_2009_2015.txt`, courriel daté du « 2012-05-14 13:41:00+00:00 ». Les identifiants `Email` et `EmailThread` de la base sont à confirmer ; la pièce est désignée par sa source (registre P201).
+> **Source de vérité.** `Email` id=348, `EmailThread` id=79 (`thread_id` 1374b949f3bc4a53, un seul courriel), `message_id` 1374b949f3bc4a53 ; **confirmés dans la base le 2 décembre 2026**. Date base : 2012-05-14 13:41:00 UTC. En base, le destinataire est « Elise Ayoub <elise.ayoub@gmail.com> ». Première désignation : extraction `email_analysis_2009_2015.txt`, courriel daté du « 2012-05-14 13:41:00+00:00 » (registre P201).
 >
 > **De :** Louis-Philippe David · **À :** Élise Marie Ayoub · **Objet :** « je suis désoler » · **Heure locale :** 9 h 41 HAE (13 h 41 UTC).
 
