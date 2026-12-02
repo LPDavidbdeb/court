@@ -20,7 +20,8 @@ Deux problèmes en ont découlé :
 - **Aucun numéro de paragraphe dans les fichiers.** Les paragraphes sont des items de liste ; leur numéro est attribué à l'assemblage, par la liste Word.
 - **Les renvois internes passent par des étiquettes**, jamais par des numéros.
 - **Le document est reconstitué par programme**, à partir d'un fichier d'ordre.
-- **GitHub est la source unique.** Une version = un commit ; pas de suffixes `_v1`, `_v2` dans ce répertoire. (Les copies du projet claude.ai, suffixées, ne font pas foi.)
+- **GitHub est la source unique.** On travaille toujours dans `blocs/`, sans suffixe `_v1`, `_v2`. (Les copies du projet claude.ai, suffixées, ne font pas foi.)
+- **Les versions de la réécriture sont des copies figées** dans `versions/vN/` (voir § 11). Une version n'est jamais modifiée après sa création.
 
 **Rattachement à la méthodologie post-dépôt.** La méthode applique deux règles déjà approuvées dans `legal/METHODOLOGIE_POST_DEPOT.md` : des identifiants internes stables, indépendants du numéro final (§ 3.5), et une numérotation procédurale continue générée seulement à l'assemblage de la version retenue (§ 3.5). Elle doit aussi produire la table de concordance entre la demande déposée et la version amendée qu'exige le § 3.4 ; l'assembleur pourra la générer à partir du champ `requete:` et d'un champ `depose:` (paragraphes de la demande déposée que le bloc remplace), à ajouter lorsque la concordance sera établie. Lire aussi `AGENTS.md` et `PROJECT_CONTEXT.md` avant tout travail.
 
@@ -159,7 +160,9 @@ Dans un bloc, `{annexe:ann07_role_de_pere}` donne « l'annexe 8 » dans l'ordre 
 - **Orthographe source** dans toute citation ; « […] » pour une coupure ; crochets pour un ajout éditorial.
 - **Annexes.** Les fichiers déclarés dans `blocs/annexes/ordre_annexes.txt` utilisent les titres `##` et `###`, les listes `- ` et les tableaux Markdown. Placer les étiquettes `{#ann07-mot-cle}` à la fin des titres `##`. `<!-- fin-du-texte -->` marque le début des notes exclues du rendu. Dans les blocs, renvoyer à l'identifiant YAML avec `{annexe:identifiant}`.
 
-## 9. État au 24 novembre 2026
+## 9. État au 2 décembre 2026
+
+**Version 1 de la réécriture figée le 2 décembre 2026** (`versions/v1/`, étiquette Git `v1`, P482). Elle comprend le bloc des §§ 4 à 6 (`par04_06_vie_commune.md`). La révision section par section se fait dans `blocs/` et mènera à la v2.
 
 **Découpage à un fait par paragraphe : terminé** (essai, lots 1 à 3 ; P477, P478). Toute la section, parties I à IV, est découpée ; les annexes ne le sont pas (pas de paragraphes numérotés). Objections à revoir à la révision d'ensemble : O1 à O31.
 
@@ -189,3 +192,24 @@ Hors champ par choix : §§ 22, 25 et 32 de la requête ; le volet financier (re
 2. **Emplacement des notes de rédaction** : dans le bloc (actuel) ou dans un fichier séparé.
 3. **Ordre d'assemblage** et place des annexes (liste distincte, numérotation propre).
 4. **Table des cotes** : à établir avec le bordereau.
+
+## 11. Les versions de la réécriture (règle adoptée le 2 décembre 2026, P482)
+
+**Le besoin du demandeur.** Pouvoir revenir à chaque version de la réécriture aussi facilement qu'on la consulte le jour où elle est arrêtée.
+
+**La règle.**
+1. On travaille toujours dans `blocs/` : c'est la version en cours. Les chemins cités dans le registre, le journal, les fiches et les consignes restent ainsi valides.
+2. Quand le demandeur arrête une version, on en fait une **copie figée** dans `versions/vN/` :
+   - `blocs/` : les sections, `ordre.txt`, et `annexes/` (annexes et `ordre_annexes.txt`) ;
+   - `conventions.md`, `METHODE.md`, `objections_en_attente.md`, tels qu'au jour de la version ;
+   - `demande_assemblee.md`, `demande_assemblee.docx` et `demande_assemblee.pdf`, le document tel que lu par le demandeur ;
+   - `README.md` (date, commit, contenu, ce qui est hors de la version) et `SHA256SUMS`.
+3. On n'écrit plus jamais dans `versions/vN/` une fois la version créée.
+4. Une étiquette Git `vN` est posée sur le commit de la version. Elle conserve l'état exact de tout le dépôt, fiches comprises : les fiches citées par la version peuvent évoluer ensuite (complétées, corrigées), et l'étiquette permet de retrouver leur état au jour de la version.
+5. La version suivante commence par une note de version, `versions/vN+1/NOTES.md`, qui liste les sections révisées et les décisions du registre.
+
+**Pour revenir à une version.**
+- *La consulter* : ouvrir `versions/vN/`.
+- *Rétablir une section dans son état d'une version* : copier le fichier de `versions/vN/blocs/` dans `blocs/`, puis enregistrer ce rétablissement comme un nouveau commit, inscrit au journal.
+
+Les copies manuelles antérieures (`blocs/archive/2026-11-23_avant_decoupage/`) restent en place ; elles ne sont plus nécessaires pour les versions suivantes.

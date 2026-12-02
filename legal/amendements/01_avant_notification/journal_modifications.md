@@ -4,6 +4,25 @@
 > 24 juillet 2026. Une inscription ne signifie pas que son contenu a été
 > intégré à une demande amendée, notifié ou signifié.
 
+## 2 décembre 2026 — Bloc des §§ 4 à 6 et version 1 de la réécriture (P482)
+
+- **Nouveau bloc `blocs/par04_06_vie_commune.md`** (37 paragraphes), placé en tête de la partie III, avant le § 7. Il est issu de l'argument consigné dans `analyses_experimentales/argument_par04_06_v1.md` et a été accepté par le demandeur pour la v1 (« oui je l'accepte pour la version 1 de la ré-écriture »). Il couvre :
+  - la fin du couple en 2012 ;
+  - la cohabitation de coparents (« pas chambre à part ») ;
+  - la décision de rester ;
+  - l'état de la coparentalité avant le départ ;
+  - la surprise du départ et l'« impasse » ;
+  - le dilemme et la conclusion.
+
+  L'objection O22 est réglée.
+- **Fiches.**
+  - Intégration de la branche `fiches/par04-06-completion` (agent local) : la séquence 8 et le fil du 27 février 2015 en texte intégral, la fiche de l'id=162, et les identifiants confirmés pour le PhotoDocument 1 et les courriels id=348, 44, 128, 43, 127 et 9.
+  - La fiche id=163 reçoit le passage omis : « Nous ne faisions pas chambre à part,mais nous ne nous sommes pas touché ou même embrassé depuis 3 ans. »
+- **Version 1.** La copie figée est créée dans `versions/v1/` et l'étiquette Git `v1` est posée. La règle des versions est inscrite à `METHODE.md` (§ 11).
+- **Hors de la v1.**
+  - La correction en attente de `legal/piece_pdf-5.md`, non enregistrée, faute de décision du demandeur.
+  - Les corrections proposées par l'agent à l'analyse de `piece_thread-18_27fev2015.md` (fausses citations, C3 abrégée).
+
 ## 24 novembre 2026 — Axe 1, §§ 52 et 53 (P481)
 
 Les textes ont été soumis au demandeur et acceptés (« oui parfait »).

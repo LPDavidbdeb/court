@@ -365,6 +365,24 @@ La coupure d'avec la famille paternelle concorde avec l'annexe 6 de la demande.
 | Bail signé au printemps 2012, **avant que les parties sachent que la défenderesse était enceinte** ; logement jamais occupé ; sous-loué en août | témoignage du demandeur (pas de bail ; précision du 24 novembre 2026) | la courte durée du compte (cinq semaines et demie) est compatible avec une sous-location, sans la prouver |
 | Départ du 23 février 2015 vers un appartement à proximité | `legal/piece_photodoc-1.md` (C3) : « 54 rue Reid 8, Saint-Lambert: 2015/02/24 to 2020/07/01 » | **établi** : compte ouvert le lendemain du départ |
 
+### 4.8 L'échange du 4 novembre 2014, en entier (fiche complétée par l'agent le 2 décembre 2026)
+
+La fiche `legal/piece_chatsequence-8.md` (pk=398 à 422) donne la séquence suivante :
+- **le matin, le demandeur :** « je capote pour vrais », « ca marche pas notre affaire », « je peuxn meme pas croire qu'on s'en vas en voyage », « c est tellmeent irresponsable » ;
+- **l'après-midi, la défenderesse :** « Moi je trouve dommage que ce soit toujours la première chose que tu trouves irresponsable...les voyages....le temps consacrés à nous 4.... » (pk=405), puis « je ne peux pas financièrement supporter toutes les dépenses d'opération sous prétexte que je te dois de l'argent […] là depuis août je paie tout ou presque » (pk=406) et « et tu ne me rembourses pas.... » (pk=407) ;
+- **le demandeur :** « je viens de poayer 2500$ » (pk=410), puis « j'aurais pu te le donner » (pk=411) ;
+- **la défenderesse :** « oui mais c'est 1200 pour moi et 1200 pour toi » (pk=412), puis « 2400... » (pk=413) ;
+- **le demandeur :** « je peux te donner 800 » (pk=414), « jeudi » (pk=415), « j'ai pas d'argent » (pk=416) ;
+- **la défenderesse :** « et c'est la première fois que tu investis dans un voyage ça me fait plaisir que tu le fasses » (pk=417).
+
+**Lecture retenue par le demandeur (10 h 22).** Il s'agit d'un constat, et non d'une tension. La défenderesse doit 9 000 $ au demandeur et lui demande davantage. Le demandeur cède néanmoins pour un voyage familial qu'il juge irresponsable vu les finances. L'été précédent, en août 2014, la famille était allée à Sandbanks, en Ontario (et non à Cape Cod). Le séjour est documenté par les événements 289 et 290, les 24 et 25 août 2014 : « LP est à Sandbanks, en Ontario, avec Alexia, Nicolas et Élise », avec 31 et 11 photographies (`legal/liste_evenements_2006-2023.md`, E-289 et E-290). Une première version de cette note l'attribuait à tort au seul témoignage du demandeur.
+
+**À noter pour un autre contexte (le demandeur, 10 h 29).** Le paiement du voyage par le demandeur constituait son remboursement des dépenses d'opération que la défenderesse dit assumer seule.
+
+*Ce que l'échange permet d'en dégager (Claude) :*
+- **Établi.** Le demandeur a payé environ 2 400 $ pour le voyage, dont 1 200 $ pour la part de la défenderesse. Il présente cette somme comme de l'argent qu'il aurait pu lui verser (« j'aurais pu te le donner »), en réponse directe à son reproche (« tu ne me rembourses pas.... »). La défenderesse reconnaît que la moitié la concerne (« 1200 pour moi »).
+- **Non établi.** Que la défenderesse ait accepté ce paiement comme un remboursement. Que les 1 200 $ correspondent au montant des dépenses réclamées, dont le montant n'est pas donné. Ce à quoi correspondent les 800 $ offerts ensuite (pk=414-415), que la fiche de la séquence 10 rattachait à l'emprunt de 1 000 $ : à préciser avec le demandeur.
+
 ## 5. À faire pour compléter la collecte
 
 1. **Hydro-Québec.** ~~Vérifier l'adresse du boulevard Desaulniers et créer la fiche.~~ **Fait le 24 novembre 2026** : `legal/piece_photodoc-1.md`, à partir de la capture transmise par le demandeur. Reste à confirmer l'identifiant dans la base. Le bloc sur la durée de 2011 pourra renvoyer à cette fiche, sur décision du demandeur.
