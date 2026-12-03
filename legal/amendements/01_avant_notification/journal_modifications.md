@@ -4,6 +4,20 @@
 > 24 juillet 2026. Une inscription ne signifie pas que son contenu a été
 > intégré à une demande amendée, notifié ou signifié.
 
+## 3 décembre 2026 — Partie I de la version 2 (P483, P484)
+
+Texte rédigé par le demandeur, ouverture proposée par Claude ; l'ensemble a été soumis et accepté (« oui procède »).
+
+- **`blocs/p1_these_requete.md`** : 37 paragraphes remplacés par 10.
+  - § 1 (`p1-ouverture`) : l'échange du 11 janvier 2016, les deux messages cités en entier.
+  - § 2 (`p1-declarations`) : les neuf paragraphes de la requête, inchangés (sous-paragraphes a à j).
+  - §§ 3 à 7 : la thèse commune, les §§ 4 à 6, le § 7, les §§ 14 à 17, le « donc » du § 18.
+  - §§ 8 à 10 : contestation, connaissance, quatre axes (étiquettes `p1-axes`, `p1-connaissance`, `p1-quatre-axes` conservées).
+- **Renvois entrants** : `p1-declarations` (axe 4) inchangé ; `p1-connecteurs` (bloc des §§ 4 à 6) porté par le nouveau § 4, qui décrit les deux « En effet ».
+- **Conventions** : exception à la règle d'un fait par paragraphe pour les paragraphes descriptifs (P484).
+- **Vérifications** : citations conformes aux fiches ; assemblage sans erreur (751 paragraphes).
+- **Ouvert** : place du témoignage du 14 janvier 2016 (§ 9 recommandé) ; l'axe 2 renverra à l'ouverture au lieu de répéter l'échange.
+
 ## 2 décembre 2026 — Bloc des §§ 4 à 6 et version 1 de la réécriture (P482)
 
 - **Nouveau bloc `blocs/par04_06_vie_commune.md`** (37 paragraphes), placé en tête de la partie III, avant le § 7. Il est issu de l'argument consigné dans `analyses_experimentales/argument_par04_06_v1.md` et a été accepté par le demandeur pour la v1 (« oui je l'accepte pour la version 1 de la ré-écriture »). Il couvre :
