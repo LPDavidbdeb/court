@@ -17,7 +17,7 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 1. Au paragraphe 6, la défenderesse affirme : « En effet, le défendeur ne s'impliquait que minimalement dans les soins d'Alexia, laissant toute la responsabilité à la demanderesse, ce qui causait de grandes frictions dans le couple. » {#par04-allegation-6}
 
-1. Les paragraphes 4 à 6 présentent le désengagement du père comme la cause de frictions qui auraient rendu la vie commune impossible ({§p1-connecteurs}). {#par04-chaine}
+1. Les paragraphes 4 à 6 présentent le désengagement du père comme la cause de frictions qui auraient rendu la vie commune impossible ({§p1-connecteurs..p1-enchainement}). {#par04-chaine}
 
 1. Le demandeur ne conteste pas que la relation conjugale ait été difficile. Il conteste la cause que la requête donne à la fin de la vie commune, et l'état de la relation que la requête décrit au moment de la séparation. {#par04-these}
 

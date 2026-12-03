@@ -4,6 +4,20 @@
 > 24 juillet 2026. Une inscription ne signifie pas que son contenu a été
 > intégré à une demande amendée, notifié ou signifié.
 
+## 3 décembre 2026 — Partie I de la v2 : un fait par paragraphe (P485)
+
+Le demandeur maintient la règle d'un fait par paragraphe. Le texte en 15 paragraphes a été soumis et accepté (« procède »), après évaluation d'une proposition externe (transition et fusions écartées, répétitions retirées).
+
+- **`blocs/p1_these_requete.md`** : 10 paragraphes remplacés par 15.
+  - §§ 1 et 2 : les deux messages du 11 janvier 2016, chacun avec son heure (17 h 39, 18 h 02) ; « […] » marque la coupure du message du demandeur.
+  - § 3 : les neuf paragraphes de la requête ; § 4 : la thèse commune.
+  - §§ 5 et 6 : chaque « En effet » ; § 7 : l'enchaînement (inférence, avec renvoi).
+  - § 8 : le paragraphe 7 de la requête lu à la suite du paragraphe 6 ; §§ 9 et 10 : la reprise et l'extension aux deux enfants ; § 11 : l'admission du paragraphe 14 ; § 12 : le « donc ».
+  - §§ 13 à 15 : contestation, connaissance, quatre axes en sous-paragraphes.
+- **Renvoi entrant** : `par04-chaine` renvoie désormais aux §§ 5 à 7 (`p1-connecteurs..p1-enchainement`), qui portent le contenu de l'ancien paragraphe sur les « En effet ».
+- **Conventions** : l'exception pour les paragraphes descriptifs (P484), ajoutée sans l'accord du demandeur, est retirée.
+- **Vérifications** : citations conformes ; assemblage sans erreur (756 paragraphes).
+
 ## 3 décembre 2026 — Partie I de la version 2 (P483, P484)
 
 Texte rédigé par le demandeur, ouverture proposée par Claude ; l'ensemble a été soumis et accepté (« oui procède »).
@@ -14,7 +28,7 @@ Texte rédigé par le demandeur, ouverture proposée par Claude ; l'ensemble a �
   - §§ 3 à 7 : la thèse commune, les §§ 4 à 6, le § 7, les §§ 14 à 17, le « donc » du § 18.
   - §§ 8 à 10 : contestation, connaissance, quatre axes (étiquettes `p1-axes`, `p1-connaissance`, `p1-quatre-axes` conservées).
 - **Renvois entrants** : `p1-declarations` (axe 4) inchangé ; `p1-connecteurs` (bloc des §§ 4 à 6) porté par le nouveau § 4, qui décrit les deux « En effet ».
-- **Conventions** : exception à la règle d'un fait par paragraphe pour les paragraphes descriptifs (P484).
+- **Conventions** : exception à la règle d'un fait par paragraphe pour les paragraphes descriptifs (P484 ; retirée le même jour, P485).
 - **Vérifications** : citations conformes aux fiches ; assemblage sans erreur (751 paragraphes).
 - **Ouvert** : place du témoignage du 14 janvier 2016 (§ 9 recommandé) ; l'axe 2 renverra à l'ouverture au lieu de répéter l'échange.
 
