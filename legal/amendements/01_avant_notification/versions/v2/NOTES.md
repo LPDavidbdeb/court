@@ -13,6 +13,9 @@ Version en cours (travail dans `blocs/`, METHODE § 11). Ce fichier liste les se
 
 - Axe 2 : argument en quatre temps (distanciation, confirmation, causes, conclusion sur le choix) — P486 ; deux substitutions, l'axe 2 traitant la seconde — P487.
 
+- Bloc des §§ 4 à 6 : la relation coparentale « fonctionnelle » jusqu'au départ, à préciser : tant que le demandeur acceptait les restrictions imposées à ses accès (30 juin 2013) — P489.
+- Viabilité de la co-parentalité et régime adapté aux enfants : coopération conditionnelle, « Nous non », dilemme des raisons, épreuve de septembre 2015, endogénéité du conflit — P489.
+
 ## Questions ouvertes
 
 - Témoignage du 14 janvier 2016 : au paragraphe sur la connaissance (recommandé) ?
