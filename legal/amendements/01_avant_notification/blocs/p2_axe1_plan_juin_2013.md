@@ -7,7 +7,7 @@ registre: []
 remplace: "§§ 16 à 56 du document de travail du 19 novembre 2026 (commit d27ef4c)"
 ---
 
-# Axe 1 — Le plan et les événements des 11 et 30 juin 2013
+# Axe 2 — Le plan et les événements des 11 et 30 juin 2013
 
 #### L’objectif antérieur à la séparation
 

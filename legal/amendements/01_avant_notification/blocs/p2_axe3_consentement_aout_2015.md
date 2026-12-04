@@ -120,7 +120,7 @@ remplace: "§§ 81 à 99 du document de travail du 19 novembre 2026 (commit d27e
 
 1. La comparaison révèle un déplacement du fondement de la majoration, d'une conséquence financière conditionnelle associée au non-exercice volontaire des accès proposés vers une demande fondée sur les circonstances et les agissements imputés au père, dans le contexte d'un portrait où la mère assumerait l'ensemble des responsabilités ({§ax3-fondement-majoration..ax3-motif-novembre}). {#ax3-deplacement}
 
-1. Le déplacement du fondement de la majoration doit être apprécié avec la transformation du grief et du portrait parental examinée dans l'axe précédent ({§ax2-reformulation}). {#ax3-lien-grief}
+1. Le déplacement du fondement de la majoration doit être apprécié avec la transformation du grief et du portrait parental examinée à l'axe 1 ({§ax2-reformulation}). {#ax3-lien-grief}
 
 1. Le 3 septembre 2015, Me Marie-Josée Ayoub considère néanmoins, au nom de sa cliente, qu'il est « prématuré à ce stade-ci d'entrevoir l'aménagement d'une garde partagée dès février 2016 » (`legal/piece_pdf-7.md`). {#ax3-refus-septembre}
 

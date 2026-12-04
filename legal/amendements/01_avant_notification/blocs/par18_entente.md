@@ -154,4 +154,4 @@ remplace: "§§ 146 à 161 du document de travail du 19 novembre 2026 (commit d2
 4. **Information juridique (`par18-effet`).** La fonction de l'entente au regard du critère de stabilité est exposée par Éducaloi (« La garde des enfants au moment de la rupture »). Elle est formulée ici sans citation ; à faire valider par un avocat.
 5. **Secret professionnel.** Le courriel du demandeur à Me Poirier du 8 mai 2015 (`legal/piece_thread-100_email-401.md`), qui contient « malgré l'entente déjà intervenue entre les parties », n'est pas utilisé. Une renonciation au secret pour ce fil est à évaluer par un avocat.
 6. **Retirés de l'ancienne section (numéros du document de travail).** §§ 148 c (excuses de 2016) et 150 (courriel du 23 février 2016), sans rapport avec l'entente ; § 158 (inexact). Le § 141 de l'ancien bloc C est intégré au § 160.
-7. **Renvois.** Bloc C (offre du 20 avril, refus du 27 avril, proposition du 2 septembre) ; axe 1 (plan du 11 juin 2013) ; axe 3 (projet du 13 août 2015).
+7. **Renvois.** Bloc C (offre du 20 avril, refus du 27 avril, proposition du 2 septembre) ; axe 2 (plan du 11 juin 2013) ; axe 3 (projet du 13 août 2015).

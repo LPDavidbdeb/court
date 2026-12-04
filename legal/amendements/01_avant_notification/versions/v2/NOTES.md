@@ -8,6 +8,7 @@ Version en cours (travail dans `blocs/`, METHODE § 11). Ce fichier liste les se
 |---|---|---|---|
 | 3 déc. 2026 | Partie I (`p1_these_requete.md`) | 37 paragraphes remplacés par 10 ; ouverture sur l'échange du 11 janvier 2016 | P483, P484 |
 | 3 déc. 2026 | Partie I (`p1_these_requete.md`) | Un fait par paragraphe : 15 paragraphes ; exception descriptive retirée des conventions | P485 |
+| 4 déc. 2026 | Axe de la distanciation (`p2_axe2_grief.md`), devenu l'axe 1 | 81 paragraphes remplacés par 68 (quatre temps) ; ordre des axes modifié ; mentions d'axes corrigées | P490 |
 
 ## Décisions sur les sections à venir
 

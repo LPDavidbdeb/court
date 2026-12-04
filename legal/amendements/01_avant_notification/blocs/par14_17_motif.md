@@ -52,7 +52,7 @@ remplace: "§§ 136 à 145 du document de travail du 19 novembre 2026 (commit d2
 
 1. Le motif du refus est donc conjoncturel : il tient à une situation de deux mois, issue de la séparation ({§par14-refus-routine..par14-soins-anterieurs}). {#par14-motif-conjoncturel}
 
-1. Le 11 juin 2013, la défenderesse Me Ayoub exposait à sa sœur un plan dont la procédure d'urgence était le moyen, et la routine, le résultat recherché (`legal/piece_pdf-1.md` ; axe 1, {§ax1-routine-judiciaire..ax1-etapes-plan} et {§ax1-precedent..ax1-routine-posterieure}) : {#par14-plan-2013}
+1. Le 11 juin 2013, la défenderesse Me Ayoub exposait à sa sœur un plan dont la procédure d'urgence était le moyen, et la routine, le résultat recherché (`legal/piece_pdf-1.md` ; axe 2, {§ax1-routine-judiciaire..ax1-etapes-plan} et {§ax1-precedent..ax1-routine-posterieure}) : {#par14-plan-2013}
    a) « Dans cette requête d'urgence on plaide le jeune âge des enfants, la disponibilité des parents, le fait que tu sois en congé de maternité et un plus car plus disponible »
    b) « Lors de cette procédure d'urgence le juge en question n'entend pas de témoin c'est seulement les avocats qui plaident. C'est rapide et urgent et c'est un jugement temporaire. »
    c) « Pendant toute cette procédure les enfants sont avec toi. Donc, cela créé un précédant, c'est à dire une routine s'instaure entre toi et les enfants et souvent ce qui fonctionne bien les juges hésitent à les changer. »
@@ -73,7 +73,7 @@ remplace: "§§ 136 à 145 du document de travail du 19 novembre 2026 (commit d2
 
 1. La défenderesse Élise Ayoub connaissait le plan du 11 juin 2013 : il lui était adressé. {#par14-connaissance-objectif}
 
-1. Le 16 septembre 2016, la défenderesse Élise Ayoub écrit elle-même ce qu'elle voulait, dans les termes que sa sœur lui prêtait trois ans plus tôt (`legal/piece_thread-6_email-267.md` ; axe 1, {§ax1-accusations-passees..ax1-motifs-successifs}) : {#par14-objectif-septembre}
+1. Le 16 septembre 2016, la défenderesse Élise Ayoub écrit elle-même ce qu'elle voulait, dans les termes que sa sœur lui prêtait trois ans plus tôt (`legal/piece_thread-6_email-267.md` ; axe 2, {§ax1-accusations-passees..ax1-motifs-successifs}) : {#par14-objectif-septembre}
    a) « Je sais que c'est ce que tu m'as demandé et moi je t'ai demandé autre chose. Aujourd'hui tu n'as pas de garde partagée et je n'ai pas ce que je t'ai demandé non plus, une garde avec visites multiples par semaine. »
 
 1. Le 16 septembre 2016, la défenderesse Élise Ayoub traite ses accusations comme un obstacle auquel le demandeur aurait pu passer outre (`legal/piece_thread-6_email-8.md`) : {#par14-accusations-septembre}
@@ -106,7 +106,7 @@ remplace: "§§ 136 à 145 du document de travail du 19 novembre 2026 (commit d2
 
 1. Le refus ne porte pas sur la manière de modifier la routine, puisque la progression, nuitées comprises, vient de la partie adverse elle-même. Il porte sur l'aboutissement à la garde partagée ({§par14-premiere-phase}, {§par14-refus-septembre}). {#par14-objet-refus}
 
-1. La lettre du 27 avril 2015 offrait déjà un élargissement des accès qui modifiait la routine (axe 1, {§ax1-offre-avril..ax1-offre-dans-bornes}). {#par14-offre-elargissement}
+1. La lettre du 27 avril 2015 offrait déjà un élargissement des accès qui modifiait la routine (axe 2, {§ax1-offre-avril..ax1-offre-dans-bornes}). {#par14-offre-elargissement}
 
 1. Le jeune âge des enfants et la stabilité de leur routine, auxquels une transition graduelle répond, n'expliquent pas le refus de l'aboutissement à la garde partagée ({§par14-refus-routine}, {§par14-amenagement..par14-refus-septembre}). {#par14-limite-motifs}
 
@@ -179,6 +179,6 @@ remplace: "§§ 136 à 145 du document de travail du 19 novembre 2026 (commit d2
 3. **Paragraphe 20 de la requête (`par14-routine-conjoncture`).** Il porte « À la demande du défendeur ». La citation est donnée en entier : retrancher ces mots serait relevé. La démonstration n'en dépend pas : elle porte sur l'usage de la routine comme motif, non sur son auteur.
 4. **Facultatif.** Le paragraphe 24 de la requête décrit des visites « sporadiques » au printemps 2015, ce qui se concilie mal avec une routine « établie depuis plus deux mois » au 27 avril. Non retenu dans la section pour ne pas en disperser l'objet ; peut figurer à l'axe 1.
 5. **Lettre du 3 septembre (`par14-refus-septembre`).** La phrase qui suit la citation (« il refuse de voir les enfants plus de quatre [?] par semaine ») n'est pas citée ; elle relève des paragraphes 19 à 23 de la requête. Le mot qui suit « quatre » est incertain à la transcription.
-6. **Connaissance et intention de la défenderesse (registre P266), désormais dans le texte (`par14-connaissance-objectif`).** Elles sont établies par ses propres écrits, non présumées : destinataire du plan du 11 juin 2013 (`piece_pdf-1.md`), elle en connaissait le moyen (la procédure) et la fonction de la routine (« les juges hésitent à les changer ») ; le 16 septembre 2016, elle formule elle-même l'objectif du plan (« une garde avec visites multiples par semaine », `piece_thread-6_email-267.md` ; plan, ¶ 5 : « Tu veux avoir la garde et lui puisse voir les enfants plusieurs fois par semaine ») et traite ses accusations comme un facteur que le père aurait pu ignorer (« Peu importe mes accusations du passé […] tu aurais pu decide de te foutre de moi », `piece_thread-6_email-8.md`). Ces éléments sont démontrés à l'axe 1 (§§ 42 à 44) ; la section peut y renvoyer. Seule la qualification juridique de cette conduite est à faire valider par un avocat.
+6. **Connaissance et intention de la défenderesse (registre P266), désormais dans le texte (`par14-connaissance-objectif`).** Elles sont établies par ses propres écrits, non présumées : destinataire du plan du 11 juin 2013 (`piece_pdf-1.md`), elle en connaissait le moyen (la procédure) et la fonction de la routine (« les juges hésitent à les changer ») ; le 16 septembre 2016, elle formule elle-même l'objectif du plan (« une garde avec visites multiples par semaine », `piece_thread-6_email-267.md` ; plan, ¶ 5 : « Tu veux avoir la garde et lui puisse voir les enfants plusieurs fois par semaine ») et traite ses accusations comme un facteur que le père aurait pu ignorer (« Peu importe mes accusations du passé […] tu aurais pu decide de te foutre de moi », `piece_thread-6_email-8.md`). Ces éléments sont démontrés à l'axe 2 (§§ 42 à 44) ; la section peut y renvoyer. Seule la qualification juridique de cette conduite est à faire valider par un avocat.
 7. **Secret professionnel.** Le courriel du demandeur à Me Poirier du 8 mai 2015 (`piece_thread-100_email-401.md`) n'est pas utilisé.
 8. **Retiré de l'ancienne section.** Le § 141 du document de travail (entente alléguée du 13 février), qui relève du paragraphe 18 de la requête.

@@ -4,6 +4,16 @@
 > 24 juillet 2026. Une inscription ne signifie pas que son contenu a été
 > intégré à une demande amendée, notifié ou signifié.
 
+## 4 décembre 2026 — Axe de la distanciation (ancien axe 2, devenu l'axe 1) (P490)
+
+Texte révisé soumis après évaluation d'un avis externe, accepté (« j'accepte toutes tes conclusions » ; « parfait […] terminée »).
+
+- **`blocs/p2_axe2_grief.md`** : 81 paragraphes remplacés par 68, en quatre temps : la distanciation du 11 janvier 2016 (renvoi à la partie I, §§ 1 et 2) ; la persistance du grief le 16 septembre 2016 ; la période et les accusations auxquelles la défenderesse rattache l'écart ; le grief écarté au profit du portrait (avec la fonction argumentative du portrait, reprise de la v1). Conclusions du demandeur en italique (règle 7).
+- **Ordre des axes** : l'axe devient l'axe 1 ; le plan de juin 2013 devient l'axe 2 (`ordre.txt`, titres). Partie I, § 15 : énumération réordonnée.
+- **Mentions d'axes corrigées** : `par14_17_motif.md` (quatre), `par18_entente.md` (note), `ann09_ete_2013.md` (deux), `p2_axe3_consentement_aout_2015.md` (« l'axe précédent » devient « l'axe 1 »). Les mentions des fichiers de méthode et d'objections sont historiques et restent inchangées.
+- **Renvois entrants** : `ax2-reformulation` et `ax2-portee-cumulative` (axe 3) conservés.
+- **Vérifications** : citations conformes ; assemblage sans erreur (743 paragraphes).
+
 ## 3 décembre 2026 — Partie I de la v2 : un fait par paragraphe (P485)
 
 Le demandeur maintient la règle d'un fait par paragraphe. Le texte en 15 paragraphes a été soumis et accepté (« procède »), après évaluation d'une proposition externe (transition et fusions écartées, répétitions retirées).

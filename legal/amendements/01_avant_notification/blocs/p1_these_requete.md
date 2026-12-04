@@ -48,8 +48,8 @@ remplace: "partie I de la v1 (versions/v1/blocs/p1_these_requete.md, 37 paragrap
 1. Le demandeur soutient qu'Élise Ayoub connaissait l'inexactitude du portrait historique de son implication auprès de ses enfants lorsqu'elle a affirmé solennellement sa requête le 19 novembre 2015. {#p1-connaissance}
 
 1. Le demandeur conteste le portrait historique de son implication auprès de ses enfants suivant quatre axes : {#p1-quatre-axes}
-   a) les événements des 11 et 30 juin 2013 ;
-   b) les communications des 11 janvier et 16 septembre 2016 relatives à la transformation du grief exprimé par Élise Ayoub en un portrait de désengagement paternel ;
+   a) les communications des 11 janvier et 16 septembre 2016 relatives à la transformation du grief exprimé par Élise Ayoub en un portrait de désengagement paternel ;
+   b) les événements des 11 et 30 juin 2013 ;
    c) le projet de consentement du 13 août 2015 ;
    d) les éléments documentaires relatifs à la participation effective du demandeur aux soins de ses enfants.
 
