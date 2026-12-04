@@ -1,0 +1,108 @@
+---
+bloc: par04_06_vie_commune
+requete: [4, 5, 6, 8]
+statut: accepté pour la v1 (2 décembre 2026)
+depend_de: [p1_these_requete, p2_axe4_participation, par19_35_acces_autorite]
+registre: [P226, P234, P479, P480, P482]
+remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_experimentales/argument_par04_06_v1.md"
+---
+
+# Les paragraphes 4 à 6 — La fin de la vie commune
+
+#### Ce que la requête affirme
+
+1. Au paragraphe 4 de la requête, la défenderesse Élise Ayoub affirme solennellement : « La continuation de la vie commune étant devenue impossible, le défendeur a quitté la résidence commune le 23 février 2015 pour se loger dans un appartement à proximité. » {#par04-allegation-4}
+
+1. Au paragraphe 5, la défenderesse affirme : « En effet, depuis la naissance d'Alexia, la relation entre les parties était très difficile. » {#par04-allegation-5}
+
+1. Au paragraphe 6, la défenderesse affirme : « En effet, le défendeur ne s'impliquait que minimalement dans les soins d'Alexia, laissant toute la responsabilité à la demanderesse, ce qui causait de grandes frictions dans le couple. » {#par04-allegation-6}
+
+1. Les paragraphes 4 à 6 présentent le désengagement du père comme la cause de frictions qui auraient rendu la vie commune impossible ({§p1-connecteurs..p1-enchainement}). {#par04-chaine}
+
+1. Le demandeur ne conteste pas que la relation conjugale ait été difficile. Il conteste la cause que la requête donne à la fin de la vie commune, et l'état de la relation que la requête décrit au moment de la séparation. {#par04-these}
+
+#### La relation de couple avait pris fin en 2012
+
+1. Au paragraphe 8 de la requête, la défenderesse Élise Ayoub affirme : « Les parties ont repris la vie commune mais ont constaté rapidement que leur relation n'allait pas vraiment s'améliorer et devaient se quitter définitivement lorsque la demanderesse est devenue enceinte de leur fils. » {#par04-allegation-8}
+
+1. Le 14 mai 2012, le demandeur écrit à la défenderesse Élise Ayoub : « Je suis vraiment désoler que tu trouves que le temps ne passe pas vite », et « je penses qu'Alexia va vivre mon depart comme nous le lui présenterons » (`legal/piece_email_lp-elise_2012-05-14.md`). {#par04-depart-prevu}
+
+1. Le 23 juillet 2012, une tante du demandeur lui écrit : « j'ai ouie dire que tu n'étais plus avec Elise... ». Le demandeur lui répond : « Ben finalment, on est toujours ensemble, nous allons avoir un autre bebe au mois de janvier. » (`legal/piece_email_susie-bazinet_2012-07-23.md`). {#par04-tante}
+
+1. Du 1er août au 9 septembre 2012, le demandeur est responsable du compte d'électricité d'un logement distinct : « 680 boul Désaulniers 5, Saint-Lambert: 2012/08/01 to 20212/09/09 » (`legal/piece_photodoc-1.md`). {#par04-logement}
+
+1. *Au printemps 2012, la séparation des parties était décidée, et la grossesse l'a interrompue* ({§par04-allegation-8..par04-logement}). {#par04-separation-2012}
+
+1. Le 27 février 2015, le demandeur écrit à la défenderesse Élise Ayoub : « Nous vivions chacun de notre côté, les seules activités que nous avions en commun étaient des activités pour les enfants. » (`legal/piece_thread-18_email-163.md`). {#par04-activites-enfants}
+
+1. Dans le même message, le demandeur écrit : « Nous ne faisions pas chambre à part,mais nous ne nous sommes pas touché ou même embrassé depuis 3 ans. » (`legal/piece_thread-18_email-163.md`). {#par04-chambre}
+
+1. Le même jour, la défenderesse Élise Ayoub écrit : « nous ne faisions pas chambre à part et nous avions des activités communes » (`legal/piece_thread-18_27fev2015.md`). {#par04-chambre-defenderesse}
+
+1. En réponse au message du demandeur, la défenderesse conteste seulement l'absence de baisers : « pour moi tu étais mon chum et je ai a quelque reprise embrasse » (`legal/piece_thread-18_27fev2015.md`). {#par04-reponse}
+
+1. *De 2012 à février 2015, les parties partageaient la même chambre et un milieu de vie, sans relation de couple ; le seul lien qui subsistait entre elles était la coparentalité* ({§par04-activites-enfants..par04-reponse}). {#par04-coparents}
+
+#### La décision de rester
+
+1. *En 2012, les parties ont renoncé ensemble à une séparation décidée pour élever un deuxième enfant sous le même toit* ({§par04-allegation-8}, {§par04-tante}). {#par04-decision-commune}
+
+1. *La décision de maintenir la cohabitation ne reposait pas sur le lien conjugal, que les parties jugeaient terminé ; elle ne pouvait reposer que sur l'expérience de la coparentalité depuis la naissance d'Alexia* ({§par04-separation-2012}, {§par04-coparents}). {#par04-fondement-decision}
+
+1. *Ni la défenderesse ni le demandeur n'auraient maintenu, pour élever un deuxième enfant, une cohabitation avec le père que décrit le paragraphe 6 de la requête* ({§par04-allegation-6}, {§par04-fondement-decision}). {#par04-incompatibilite-decision}
+
+#### L'état de la relation coparentale avant le départ
+
+1. Entre le 28 novembre et le 16 décembre 2014, les parties coordonnent les soins de Nicolas : « as tu acheté lhabit de neige a nico » ; « ma mere va me faire un lift elle part a 12h », pour un rendez-vous d'urgence ; « je vais y aller sa fievre a baisser et il est en feu », au sujet de ses antibiotiques (`legal/piece_chatsequence-3.md`). {#par04-coordination}
+
+1. Le 3 novembre 2014, la défenderesse Élise Ayoub demande au demandeur : « est ce que je peux t'emprunter 1000$ et te le donner en 4 paiements de 250$? » (`legal/piece_chatsequence-10.md`). {#par04-emprunt}
+
+1. Le 4 novembre 2014, le demandeur répond à cette demande : « je peux te donner 800 », puis « jeudi » (`legal/piece_chatsequence-8.md`). {#par04-reponse-emprunt}
+
+1. Le 4 novembre 2014, la défenderesse écrit au demandeur : « je ne peux pas financièrement supporter toutes les dépenses d'opération sous prétexte que je te dois de l'argent », et rappelle les modalités du prêt de 9 000 $ qu'il lui a consenti : « le 9000 était du loyer » (`legal/piece_chatsequence-8.md`). {#par04-pret}
+
+1. Le 3 février 2015, les parties calculent le solde de ce prêt sur le seul capital : « 750*7=5250 », « 9000-5250 », « 3750 » (`legal/piece_chatsequence-5.md`). {#par04-solde}
+
+1. Le 3 février 2015, la défenderesse Élise Ayoub indique au demandeur les taux de ses autres emprunts : « j'ai 400k$ de pret » ; « et j'ai des taux à 10% » (`legal/piece_chatsequence-6.md`). {#par04-taux}
+
+1. *La défenderesse emprunte au demandeur sans intérêt, alors que ses autres prêteurs lui consentent des prêts à intérêt ; ces prêts supposent l'absence de conflit important entre les parties* ({§par04-emprunt..par04-taux}). {#par04-confiance-financiere}
+
+1. Le 4 novembre 2014, en réponse au demandeur, qui juge le voyage familial « tellmeent irresponsable », la défenderesse Élise Ayoub écrit : « Moi je trouve dommage que ce soit toujours la première chose que tu trouves irresponsable...les voyages....le temps consacrés à nous 4....car c'est assez important c'est vraiment dommage.... », puis : « et c'est la première fois que tu investis dans un voyage ça me fait plaisir que tu le fasses » (`legal/piece_chatsequence-8.md`). {#par04-voyage}
+
+1. Le 14 janvier 2015, la défenderesse confie au demandeur : « Ma mère a plusieurs métastases dans son foie… ». Il répond : « Je suis désolé Elise » (`legal/piece_chatsequence-3.md`). {#par04-confidence}
+
+1. Le 3 février 2015, la défenderesse écrit : « je vais être seule la nuit avec eux si ils sont malades ». Le demandeur répond : « tu m'apple, j'airai chez vous, je vais etre a coté » (`legal/piece_chatsequence-3.md`). {#par04-solitude}
+
+1. Le 13 février 2015, après avoir accepté la journée familiale mensuelle proposée par le demandeur ({§par19-journee-famille}), la défenderesse ajoute : « on ira à la cabane à sucre en mars » (`legal/piece_chatsequence-11.md`). {#par04-cabane}
+
+1. *Jusqu'au départ, la relation coparentale des parties était fonctionnelle : elles coordonnaient les soins des enfants, se prêtaient de l'argent sans intérêt, se confiaient et projetaient des activités familiales* ({§par04-coordination..par04-cabane}, {§par19-credit}). {#par04-coparentalite-fonctionnelle}
+
+#### La surprise du départ
+
+1. Le 3 février 2015, après l'annonce du départ, la défenderesse Élise Ayoub écrit au demandeur : « tu ne m'en as même pas parlé », « si j'avais pu prendre le temps de prévoir » et « mais tu as décidé de partir vite » (`legal/piece_chatsequence-4.md`). {#par04-surprise}
+
+1. Le 27 février 2015, quatre jours après le départ, la défenderesse écrit au demandeur : « j'espérais quon revienne de cette impasse » (`legal/piece_thread-18_27fev2015.md`). {#par04-impasse}
+
+1. *En février 2015, la défenderesse ne décrit pas une vie commune devenue impossible : le départ la surprend, et elle espère revenir de l'impasse* ({§par04-surprise}, {§par04-impasse}). {#par04-pas-impossible}
+
+1. *Les écrits de la défenderesse du 27 février 2015 et les paragraphes 4 et 5 de sa requête ne peuvent être exacts ensemble. Si le demandeur était encore son « chum » et qu'elle espérait « quon revienne de cette impasse », la vie commune n'était pas devenue impossible ; si elle l'était devenue, ces écrits ne décrivaient pas la relation* ({§par04-reponse}, {§par04-impasse}). {#par04-dilemme}
+
+#### Conclusion
+
+1. *La cause que la requête donne à la fin de la vie commune, le désengagement du père, est contredite par la participation du demandeur pendant toute la vie commune* ({§ax4-participation}, {§ax4-fin-vie-commune}). {#par04-cause-contredite}
+
+1. *La séparation du 23 février 2015 met fin à une cohabitation de coparents, maintenue depuis 2012 en raison de la naissance de Nicolas, et non à un couple que des frictions liées aux soins d'Alexia auraient rendu invivable* ({§par04-separation-2012}, {§par04-coparents}, {§par04-coparentalite-fonctionnelle}). {#par04-conclusion}
+
+1. *La défenderesse Élise Ayoub connaissait chacun de ces faits, qu'elle a vécus et dont elle a écrit plusieurs ; la requête les omet* ({§par04-allegation-8}, {§par04-chambre-defenderesse}, {§par04-surprise}, {§par04-impasse}). {#par04-connaissance}
+
+<!-- fin-du-texte -->
+
+## Notes de rédaction
+
+1. **Sources.** L'argument et son évaluation sont consignés dans `analyses_experimentales/argument_par04_06_v1.md` (P479, P480). Le présent bloc en reprend la substance à un fait par paragraphe.
+2. **Concession (P226).** Le bloc ne conteste pas que la relation conjugale ait été difficile (`par04-these`) : la défense retournerait le § 8 contre une telle affirmation.
+3. **« Chambre » et « lit ».** Les deux parties écrivent « pas chambre à part ». Le bloc emploie ce terme ; le partage du lit relève du témoignage du demandeur.
+4. **Fiches à compléter par l'agent local** (consigne du 2 décembre 2026) :
+   - fait le 2 décembre 2026 (branche `fiches/par04-06-completion`, intégrée) : séquence 8 en texte intégral, fil du 27 février 2015 en texte intégral, fiche de l'id=162.
+   - les 800 $ (« je peux te donner 800 », « jeudi ») répondaient à la demande d'emprunt de 1 000 $ (précision du demandeur, 2 décembre 2026).
+5. **Écarté :** le modèle à deux dimensions (non nommé dans la demande) ; l'art. 2315 C.c.Q. (à vérifier) ; le moment du départ et les deux ans de Nicolas (témoignage ; ce n'était pas une échéance) ; le mot « cadeau ».

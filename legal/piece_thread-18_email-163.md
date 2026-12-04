@@ -27,3 +27,15 @@
 ## Calibration
 - **Sujet littéral** du courriel = statut de **conjoints de fait** (question patrimoniale distincte, non tranchée ici). Ne pas le présenter comme portant sur la négociation de garde.
 - **Fait d'ossature** = la **référence** (présence continue du plan). Les qualifications « fourbe / défection » et l'extension co-parentale sont de l'**analyse** (thèse), non du fait.
+
+## Complément du 2 décembre 2026 — le passage omis par « […] » dans la transcription
+
+Source : extraction `email_analysis_2009_2015.txt`, courriel du 2015-02-27 21:06:51 UTC (lignes 12478 à 12498). Passage verbatim, ponctuation comprise :
+
+> *« Ça fait 4 ans que tu ne viens plus du tout dans ma famille et 3 ans que je ne vais plus dans la tienne. Nous ne faisions pas chambre à part,mais nous ne nous sommes pas touché ou même embrassé depuis 3 ans. »*
+
+### C4 — « pas chambre à part » ; aucun contact physique depuis 3 ans
+> *« Nous ne faisions pas chambre à part,mais nous ne nous sommes pas touché ou même embrassé depuis 3 ans. »*
+
+Contexte d'usage : `legal/amendements/01_avant_notification/blocs/par04_06_vie_commune.md` (nature de la relation de 2012 à 2015) ; `analyses_experimentales/argument_par04_06_v1.md`, 4.6.
+
