@@ -13,7 +13,7 @@ Version en cours (travail dans `blocs/`, METHODE § 11). Ce fichier liste les se
 
 - Axe 2 : argument en quatre temps (distanciation, confirmation, causes, conclusion sur le choix) — P486 ; deux substitutions, l'axe 2 traitant la seconde — P487.
 
-- Bloc des §§ 4 à 6 : la relation coparentale « fonctionnelle » jusqu'au départ, à préciser : tant que le demandeur acceptait les restrictions imposées à ses accès (30 juin 2013) — P489.
+- Bloc des §§ 4 à 6 : remplacer la thèse « Jusqu'au départ, la relation coparentale des parties était fonctionnelle » par deux paragraphes : « Jusqu'au départ, la relation coparentale des parties était fonctionnelle. » ; « Cette coopération reposait sur l'acceptation, par le demandeur, de restrictions de ses accès aux enfants qu'Élise Ayoub ne s'appliquait pas à elle-même ou qu'aucun raisonnement fondé sur l'intérêt des enfants ne justifiait » (renvoi au 30 juin 2013 et à l'annexe 9) — P489. Critère de la soumission : la règle s'applique-t-elle aux deux parents ? un raisonnement commun y mène-t-il ?
 - Viabilité de la co-parentalité et régime adapté aux enfants : coopération conditionnelle, « Nous non », dilemme des raisons, épreuve de septembre 2015, endogénéité du conflit — P489.
 
 ## Questions ouvertes
