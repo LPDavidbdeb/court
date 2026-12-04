@@ -17,6 +17,8 @@ Version en cours (travail dans `blocs/`, METHODE § 11). Ce fichier liste les se
 - Bloc des §§ 4 à 6 : remplacer la thèse « Jusqu'au départ, la relation coparentale des parties était fonctionnelle » par deux paragraphes : « Jusqu'au départ, la relation coparentale des parties était fonctionnelle. » ; « Cette coopération reposait sur l'acceptation, par le demandeur, de restrictions de ses accès aux enfants qu'Élise Ayoub ne s'appliquait pas à elle-même ou qu'aucun raisonnement fondé sur l'intérêt des enfants ne justifiait » (renvoi au 30 juin 2013 et à l'annexe 9) — P489. Critère de la soumission : la règle s'applique-t-elle aux deux parents ? un raisonnement commun y mène-t-il ?
 - Viabilité de la co-parentalité et régime adapté aux enfants : coopération conditionnelle, « Nous non », dilemme des raisons, épreuve de septembre 2015, endogénéité du conflit — P489.
 
+- Axe 2 (plan de juin 2013) : deux branches (P491) ; remplacer la réserve `ax1-portee-precedent` par les trois paragraphes de P491 ; relire `ax1-difference-residence` dans le même sens.
+
 ## Questions ouvertes
 
 - Témoignage du 14 janvier 2016 : au paragraphe sur la connaissance (recommandé) ?
