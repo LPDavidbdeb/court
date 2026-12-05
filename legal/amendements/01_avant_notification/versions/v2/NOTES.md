@@ -19,6 +19,8 @@ Version en cours (travail dans `blocs/`, METHODE § 11). Ce fichier liste les se
 
 - Axe 2 (plan de juin 2013) : deux branches (P491) ; remplacer la réserve `ax1-portee-precedent` par les trois paragraphes de P491 ; relire `ax1-difference-residence` dans le même sens.
 
+- Règle 7 reformulée (P492) : ajouter une annonce en tête de l'axe 1 (distanciation) ; prévoir celle de l'axe 2 (plan) à sa rédaction.
+
 ## Questions ouvertes
 
 - Témoignage du 14 janvier 2016 : au paragraphe sur la connaissance (recommandé) ?
