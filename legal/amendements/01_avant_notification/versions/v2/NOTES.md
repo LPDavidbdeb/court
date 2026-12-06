@@ -21,6 +21,10 @@ Version en cours (travail dans `blocs/`, METHODE § 11). Ce fichier liste les se
 
 - Règle 7 reformulée (P492) : ajouter une annonce en tête de l'axe 1 (distanciation) ; prévoir celle de l'axe 2 (plan) à sa rédaction.
 
+## Mis de côté pour l'analyse de l'affidavit de 2019
+
+- **La saisine du tribunal et le pouvoir arbitraire** (lecture des §§ 70 à 80 de la v1, 6 décembre 2026). Les offres d'avril et d'août 2015 modifient la routine réellement vécue (sept nuits sur sept chez la mère, accès du dimanche de 16 h à 20 h, paragraphe 20 de la requête) sans explication tirée de l'intérêt des enfants ; elles ne se distinguent pas de l'exercice d'un pouvoir arbitraire, celui d'avoir établi le statu quo et d'avoir la garde par présomption. Cette difficulté à concilier la raison du refus avec les offres de la même partie devrait figurer là où se pose la question de savoir pourquoi la saisine du tribunal a été nécessaire. En 2019, Me Ayoub et sa sœur expliquent la saisine par le refus du demandeur de régler à l'amiable ; or « régler à l'amiable » ne signifie pas tenter d'imposer par la force sa version préférée du règlement.
+
 ## Questions ouvertes
 
 - Témoignage du 14 janvier 2016 : au paragraphe sur la connaissance (recommandé) ?
