@@ -15,6 +15,22 @@ Règle de travail (demandeur, 7 déc., 13 h 17) : noter chaque question et la co
 - **Conclusion (demandeur).** L'axe conteste la thèse générale de la requête : le courriel y sert à montrer l'absence de cette thèse et la présence d'une thèse différente, incompatible avec l'objectif du plan ; que la discussion soit formelle ou informelle ne change rien à cette observation. La qualification d'avis juridique est pertinente pour la contestation du § 3 de l'affidavit de 2019 (la saisine du tribunal planifiée dès 2013 par celle qui sera l'avocate au dossier), non pour l'axe 2.
 - **Modification à soumettre.** § 4 réduit à l'introduction : « Le 11 juin 2013, la défenderesse Me Marie-Josée Ayoub adresse un courriel à sa sœur, la défenderesse Élise Ayoub (`legal/piece_pdf-1.md`). » La citation est reportée à l'analyse de 2019 (notes v2).
 
+### Récit validé — l'origine du différend de juin 2013 (7 déc., 17 h 48 à 17 h 51)
+
+Validé par le demandeur sans correction ni précision (« je te donne la note de 100 % »). Sources : registre P344, P396 à P399, P488, P489 ; annexe 9.
+
+1. Élise s'oppose à ce qu'Alexia accompagne le demandeur à Cape Cod (« trop jeune ») ; deuxième été consécutif (courriel de la mère du demandeur du 13 janvier 2012).
+2. Le motif d'âge ne s'applique pas aux voyages d'Élise : projet de Cuba « avec la petite » pour février 2011 (16 mois) ; Cuba en septembre 2011 ; Cuba en juin 2013 avec les deux enfants (Nicolas, quatre mois et demi).
+3. Le demandeur refuse de signer les papiers de voyage pour Cuba : exigence que la règle de l'âge s'applique aux deux parents, non empêchement.
+4. Le 11 juin, le refus tient toujours ; d'où le ¶ 2 du plan (« tu vas l'utiliser contre lui dans une future procédure »).
+5. Le demandeur signe sans contrepartie ; il va à Cape Cod sans Alexia (16 au 23 juin) ; Élise part à Cuba avec les deux enfants.
+6. Le 27 juin, courriel à Karl Grimmel : « processus de separation », « 2 semaines ».
+7. À la suite du différend, le demandeur dort environ un mois chez ses parents, à partir de la fin de juin.
+8. Le 30 juin, la demande de fins de semaine au chalet avec Alexia se heurte à la « façon d'agir » et à la « chicane » : troisième refus, seule accusation documentée pendant la vie commune.
+9. Thérapie de couple demandée le 2 juillet ; intention de retour le 19 juillet ; vie familiale tout l'été.
+
+Lecture : l'asymétrie vient d'Élise ; la tentative de la corriger est ce que le plan propose de retourner contre le demandeur ; il abandonne son seul levier sans contrepartie. Preuve : témoignage pour le refus et la signature (corroboré par le ¶ 2 et le courriel du 27 juin) et pour Cuba 2013 (deux indices) ; annotation des Events 242 et 243 et courriel du 13 janvier 2012 pour le motif d'âge. À reprendre lors de la révision de l'annexe 9.
+
 ### Q2 — § 6 : quel est son objectif ? (7 déc., 13 h 23 à 13 h 30)
 
 - **Question.** Objectif du § 6 (« Il veut avoir une coupure avec toi et avoir les enfants une semaine sur deux »).
