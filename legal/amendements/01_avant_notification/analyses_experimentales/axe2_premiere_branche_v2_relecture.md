@@ -22,10 +22,11 @@ Règle de travail (demandeur, 7 déc., 13 h 17) : noter chaque question et la co
 - **Conclusion (demandeur).**
   1. Le § 6 n'est pas la préférence du père : c'est ce que Me Ayoub lui prête. Elle n'a jamais discuté avec lui du régime qu'il souhaitait, et le régime qu'il a mis en place diffère de celui qu'elle anticipait. Il en va de même pour « une coupure avec toi ».
   2. Le § 6 n'a pas sa place dans l'ouverture. Le régime recherché y est défini par ses deux bornes (§ 5) ; cette définition suffit à déduire ce qui est exclu, et ce qui est exclu dépasse ce que le père souhaiterait (par exemple une fin de semaine sur deux).
+  3. (13 h 36) La section fait comprendre au lecteur que, selon la trame de la partie adverse, le demandeur était en juin 2013 désengagé et s'était rarement occupé de ses enfants depuis la naissance d'Alexia ; or le plan de l'époque, plutôt que de mobiliser la base probatoire que cette absence de soins aurait constituée, propose une thèse différente, difficilement conciliable avec l'objectif de la mère. Ce que le père aurait fait, souhaité ou non, n'a pas de rôle dans cette démonstration, qui repose sur les seuls documents de la partie adverse.
 - **Modifications à soumettre.**
-  - Retirer le § 6 de l'ouverture.
-  - Au § 53, remplacer « Le plan rapporte que le demandeur veut » par une attribution : la volonté d'« avoir les enfants une semaine sur deux » est prêtée au demandeur par l'auteure du plan ; scinder en deux paragraphes (l'attribution ; l'absence d'un désengagement historique opposé à cette volonté prêtée). Ne pas citer « une coupure avec toi ».
-  - Question ouverte : faut-il énoncer, dans la demande, que le régime mis en place par le demandeur diffère de celui que le plan anticipait (et lequel) ?
+  - Retirer le § 6.
+  - Retirer le § 53 : le § 52 (le plan ne mentionne pas d'implication historiquement minimale) et le § 54 portent seuls l'argument.
+- **Point à examiner au fil de la relecture.** Les §§ 29 (présence quotidienne du demandeur pendant la vie commune) et 37 (« Tout ce que je veux… ») reposent aussi sur la conduite ou les souhaits du père ; à évaluer selon le même critère lorsqu'on y arrivera.
 
 ## Notes en attente pour la seconde branche (discutées le 7 décembre, non rédigées)
 
