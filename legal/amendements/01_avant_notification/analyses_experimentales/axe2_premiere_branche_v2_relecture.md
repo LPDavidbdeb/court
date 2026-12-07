@@ -8,6 +8,13 @@ Règle de travail (demandeur, 7 déc., 13 h 17) : noter chaque question et la co
 
 *(à remplir au fil de la relecture ; numérotation des paragraphes : celle du brouillon)*
 
+### Q1 — § 4 : quelle est son utilité ? (7 déc., 13 h 18 à 13 h 21)
+
+- **Question.** Utilité du § 4 (« Je t'écris comme si tu étais une cliente à laquelle je donnais conseil »).
+- **Discussion.** Le § 4 introduit le document (date, auteure, destinataire, lien de parenté) et sert d'antécédent aux mentions suivantes (« le courriel », « le plan ») ; la citation qualifie le courriel d'avis juridique.
+- **Conclusion (demandeur).** L'axe conteste la thèse générale de la requête : le courriel y sert à montrer l'absence de cette thèse et la présence d'une thèse différente, incompatible avec l'objectif du plan ; que la discussion soit formelle ou informelle ne change rien à cette observation. La qualification d'avis juridique est pertinente pour la contestation du § 3 de l'affidavit de 2019 (la saisine du tribunal planifiée dès 2013 par celle qui sera l'avocate au dossier), non pour l'axe 2.
+- **Modification à soumettre.** § 4 réduit à l'introduction : « Le 11 juin 2013, la défenderesse Me Marie-Josée Ayoub adresse un courriel à sa sœur, la défenderesse Élise Ayoub (`legal/piece_pdf-1.md`). » La citation est reportée à l'analyse de 2019 (notes v2).
+
 ## Notes en attente pour la seconde branche (discutées le 7 décembre, non rédigées)
 
 - Deux échelles de stabilité : la requête invoque l'histoire depuis la naissance d'Alexia ; le plan et la lettre du 27 avril 2015 invoquent la stabilité d'une situation nouvellement créée (« routine établie depuis plus deux mois »). Si l'histoire avait existé, la lettre d'avril l'aurait invoquée plutôt qu'une routine de deux mois.

@@ -25,6 +25,8 @@ Version en cours (travail dans `blocs/`, METHODE § 11). Ce fichier liste les se
 
 - **La saisine du tribunal et le pouvoir arbitraire** (lecture des §§ 70 à 80 de la v1, 6 décembre 2026). Les offres d'avril et d'août 2015 modifient la routine réellement vécue (sept nuits sur sept chez la mère, accès du dimanche de 16 h à 20 h, paragraphe 20 de la requête) sans explication tirée de l'intérêt des enfants ; elles ne se distinguent pas de l'exercice d'un pouvoir arbitraire, celui d'avoir établi le statu quo et d'avoir la garde par présomption. Cette difficulté à concilier la raison du refus avec les offres de la même partie devrait figurer là où se pose la question de savoir pourquoi la saisine du tribunal a été nécessaire. En 2019, Me Ayoub et sa sœur expliquent la saisine par le refus du demandeur de régler à l'amiable ; or « régler à l'amiable » ne signifie pas tenter d'imposer par la force sa version préférée du règlement.
 
+- **La qualification du courriel du 11 juin 2013** (relecture de l'axe 2, Q1, 7 décembre 2026). « Je t'écris comme si tu étais une cliente à laquelle je donnais conseil » (`legal/piece_pdf-1.md`, ¶ 1) fait du plan un avis juridique de celle qui sera l'avocate au dossier de 2013 à 2020. Pertinent pour contester le § 3 de l'affidavit de 2019 (« Puisque le défendeur refusait de régler le litige à l'amiable, j'ai été obligée de saisir le Tribunal […] ») : la saisine était planifiée dès juin 2013, indépendamment d'un refus de régler.
+
 ## Questions ouvertes
 
 - Témoignage du 14 janvier 2016 : au paragraphe sur la connaissance (recommandé) ?
