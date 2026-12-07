@@ -15,6 +15,18 @@ Règle de travail (demandeur, 7 déc., 13 h 17) : noter chaque question et la co
 - **Conclusion (demandeur).** L'axe conteste la thèse générale de la requête : le courriel y sert à montrer l'absence de cette thèse et la présence d'une thèse différente, incompatible avec l'objectif du plan ; que la discussion soit formelle ou informelle ne change rien à cette observation. La qualification d'avis juridique est pertinente pour la contestation du § 3 de l'affidavit de 2019 (la saisine du tribunal planifiée dès 2013 par celle qui sera l'avocate au dossier), non pour l'axe 2.
 - **Modification à soumettre.** § 4 réduit à l'introduction : « Le 11 juin 2013, la défenderesse Me Marie-Josée Ayoub adresse un courriel à sa sœur, la défenderesse Élise Ayoub (`legal/piece_pdf-1.md`). » La citation est reportée à l'analyse de 2019 (notes v2).
 
+### Q2 — § 6 : quel est son objectif ? (7 déc., 13 h 23 à 13 h 30)
+
+- **Question.** Objectif du § 6 (« Il veut avoir une coupure avec toi et avoir les enfants une semaine sur deux »).
+- **Réponse proposée (écartée).** Le § 6 donnerait la préférence du père, contre laquelle le plan est dirigé ; le garder dans l'ouverture avec un renvoi au § 11. Erreur : la phrase a été traitée comme la position du père.
+- **Conclusion (demandeur).**
+  1. Le § 6 n'est pas la préférence du père : c'est ce que Me Ayoub lui prête. Elle n'a jamais discuté avec lui du régime qu'il souhaitait, et le régime qu'il a mis en place diffère de celui qu'elle anticipait. Il en va de même pour « une coupure avec toi ».
+  2. Le § 6 n'a pas sa place dans l'ouverture. Le régime recherché y est défini par ses deux bornes (§ 5) ; cette définition suffit à déduire ce qui est exclu, et ce qui est exclu dépasse ce que le père souhaiterait (par exemple une fin de semaine sur deux).
+- **Modifications à soumettre.**
+  - Retirer le § 6 de l'ouverture.
+  - Au § 53, remplacer « Le plan rapporte que le demandeur veut » par une attribution : la volonté d'« avoir les enfants une semaine sur deux » est prêtée au demandeur par l'auteure du plan ; scinder en deux paragraphes (l'attribution ; l'absence d'un désengagement historique opposé à cette volonté prêtée). Ne pas citer « une coupure avec toi ».
+  - Question ouverte : faut-il énoncer, dans la demande, que le régime mis en place par le demandeur diffère de celui que le plan anticipait (et lequel) ?
+
 ## Notes en attente pour la seconde branche (discutées le 7 décembre, non rédigées)
 
 - Deux échelles de stabilité : la requête invoque l'histoire depuis la naissance d'Alexia ; le plan et la lettre du 27 avril 2015 invoquent la stabilité d'une situation nouvellement créée (« routine établie depuis plus deux mois »). Si l'histoire avait existé, la lettre d'avril l'aurait invoquée plutôt qu'une routine de deux mois.
