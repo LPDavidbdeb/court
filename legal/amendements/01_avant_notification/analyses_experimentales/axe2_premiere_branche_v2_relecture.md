@@ -15,6 +15,14 @@ Règle de travail (demandeur, 7 déc., 13 h 17) : noter chaque question et la co
 - **Conclusion (demandeur).** L'axe conteste la thèse générale de la requête : le courriel y sert à montrer l'absence de cette thèse et la présence d'une thèse différente, incompatible avec l'objectif du plan ; que la discussion soit formelle ou informelle ne change rien à cette observation. La qualification d'avis juridique est pertinente pour la contestation du § 3 de l'affidavit de 2019 (la saisine du tribunal planifiée dès 2013 par celle qui sera l'avocate au dossier), non pour l'axe 2.
 - **Modification à soumettre.** § 4 réduit à l'introduction : « Le 11 juin 2013, la défenderesse Me Marie-Josée Ayoub adresse un courriel à sa sœur, la défenderesse Élise Ayoub (`legal/piece_pdf-1.md`). » La citation est reportée à l'analyse de 2019 (notes v2).
 
+### Correction de l'interprétation de la première branche (8 déc., 11 h 06 à 11 h 40 ; P493, E97)
+
+- **Point principal.** L'absence d'articulation entre les allégations et le régime de garde, entre les moyens et la fin. Ce détournement est le symptôme que d'autres motifs au service de l'objectif n'étaient pas disponibles, dont le désengagement que, selon la requête, les enfants vivaient le 11 juin 2013 et depuis la naissance d'Alexia.
+- **Le silence.** Le plan ne dit rien du ou des changements dans la situation des enfants qui permettraient de passer de la phase protectrice au régime visé. C'est par rapport à ce silence que le désengagement était mieux adapté à la conclusion recherchée.
+- **L'urgence, un détour.** Une séparation ne nécessite pas de procédure d'urgence ; un historique de désengagement justifie parfois la garde exclusive à la mère (janvier 2016). L'urgence rendait certains la relocalisation et les accès sans coucher, mais incertaine l'atteinte du régime souhaité, faute des faits qui auraient permis la transition.
+- **Conséquences pour le brouillon (à soumettre en fin de relecture).** § 55 : « écarte » suppose que la raison était disponible. § 56 : présente l'urgence comme nécessaire. Ordre de la branche à revoir autour de l'argument principal (§§ 24 à 27 et 51 à 57).
+- **Conséquences pour la Q3.** Évaluation des suggestions à refaire selon cette lecture.
+
 ### Récit validé — l'origine du différend de juin 2013 (7 déc., 17 h 48 à 17 h 51)
 
 Validé par le demandeur sans correction ni précision (« je te donne la note de 100 % »). Sources : registre P344, P396 à P399, P488, P489 ; annexe 9.
