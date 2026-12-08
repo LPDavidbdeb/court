@@ -27,6 +27,12 @@ Règle de travail (demandeur, 7 déc., 13 h 17) : noter chaque question et la co
 - **Avis de Claude.** D'accord : il relève du grief de l'axe 1, non de la disjonction des moyens et de la fin que l'ouverture de l'axe 2 doit poser.
 - **Modification à soumettre.** Retirer le § 10 ; ajuster le renvoi du § 11 (« §§ 5 à 10 »), qui inclut aussi les §§ 6 et 8 retirés.
 
+### Q5 — La place du plancher (« une fin de semaine sur deux ») (8 déc., 18 h 32 à 18 h 38 ; P497)
+
+- **Constat du demandeur.** L'observation du plancher est en lien avec la croyance ou l'absence de croyance dans les allégations de violence et de compromission. De plus, la lettre du 27 avril 2015 invoque une entente inventée (bloc du paragraphe 18 : `par18-contestation` à `par18-existence`) selon laquelle des accès d'une fin de semaine sur deux auraient été convenus peu avant le départ du père ; entente jamais réalisée, comme la lettre l'établit elle-même (« votre client a refusé et refuse toujours de les recevoir à son nouvel appartement »). Il existe donc une continuité entre les propos de juin 2013 et ceux d'avril 2015, et « une fin de semaine sur deux » se comprend au sens usuel, du vendredi au dimanche ou au lundi, c'est-à-dire avec des nuitées non supervisées.
+- **Lecture de Claude.** Que l'entente ait existé ou non (le bloc du paragraphe 18 établit qu'elle n'a pas existé), la partie adverse présente elle-même, le 27 avril 2015, comme régime convenu des nuitées non supervisées chez le père, une fin de semaine sur deux. On ne présente pas comme convenu un régime qui exposerait les enfants au danger qu'on croit réel.
+- **Décision.** Le plancher n'entre pas dans l'ouverture (§ 9) ; il va à la section sur la connaissance de la fausseté (§§ 68 à 74), avec l'entente alléguée du 27 avril 2015 comme source concordante, par renvoi au bloc du paragraphe 18.
+
 ### Objections à la force probatoire de la première branche (8 déc., à partir de 11 h 51)
 
 Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vraie faiblesse, ou mauvaise communication ou imprécision.
