@@ -15,6 +15,16 @@ Règle de travail (demandeur, 7 déc., 13 h 17) : noter chaque question et la co
 - **Conclusion (demandeur).** L'axe conteste la thèse générale de la requête : le courriel y sert à montrer l'absence de cette thèse et la présence d'une thèse différente, incompatible avec l'objectif du plan ; que la discussion soit formelle ou informelle ne change rien à cette observation. La qualification d'avis juridique est pertinente pour la contestation du § 3 de l'affidavit de 2019 (la saisine du tribunal planifiée dès 2013 par celle qui sera l'avocate au dossier), non pour l'axe 2.
 - **Modification à soumettre.** § 4 réduit à l'introduction : « Le 11 juin 2013, la défenderesse Me Marie-Josée Ayoub adresse un courriel à sa sœur, la défenderesse Élise Ayoub (`legal/piece_pdf-1.md`). » La citation est reportée à l'analyse de 2019 (notes v2).
 
+### Objections à la force probatoire de la première branche (8 déc., à partir de 11 h 51)
+
+Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vraie faiblesse, ou mauvaise communication ou imprécision.
+
+#### B — « Un courriel de 1 h 31 n'est pas un acte de procédure complet ; l'omission du désengagement ne serait pas significative » (12 h 05)
+
+- **Argument du demandeur.** L'objection est juste si la violence conjugale et la compromission sont réelles. Si elles ne le sont pas, sur quelle base le régime souhaité par la mère s'appuie-t-il ? Le courriel reconnaît un souhait, qui, normativement, devrait trouver son origine dans l'intérêt des enfants ; sans violence ni compromission, ce souhait ne repose sur rien de nommé. S'y ajoute qu'un objectif de garde sans effet protecteur ne peut être né d'une préoccupation pour la sécurité. Il ne s'agit donc pas d'une omission dans une liste de justifications, mais d'une absence complète de justification.
+- **Verdict.** Imprécision de Claude : l'objection traitait l'argument comme un argument du silence dans une énumération. L'argument est un dilemme fermé des deux côtés ; la brièveté du courriel n'y touche pas.
+- **Précision proposée (à confirmer).** Le ¶ 4 nomme des motifs (« le jeune âge des enfants, la disponibilité des parents, le fait que tu sois en congé de maternité et un plus car plus disponible »), mais pour la requête d'urgence ; ils sont neutres (l'âge ne milite pour aucun parent ; « des parents », au pluriel) ou temporaires (le congé). Formulation exacte : le courriel ne nomme aucune justification du régime visé qui survive à l'urgence.
+
 ### Correction de l'interprétation de la première branche (8 déc., 11 h 06 à 11 h 40 ; P493, E97)
 
 - **Point principal.** L'absence d'articulation entre les allégations et le régime de garde, entre les moyens et la fin. Ce détournement est le symptôme que d'autres motifs au service de l'objectif n'étaient pas disponibles, dont le désengagement que, selon la requête, les enfants vivaient le 11 juin 2013 et depuis la naissance d'Alexia.
