@@ -59,6 +59,14 @@ Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vrai
 - **Variante b), la violence sans fondement.** La partie adverse ne sauve le désengagement qu'en admettant une allégation suggérée sans fondement.
 - **Verdict.** Pas une vraie faiblesse : chaque forme cohérente ramène à la disjonction ou à l'aveu.
 
+#### E — « Prise seule, la branche ne fournit qu'une présomption » (16 h 39 à 16 h 48)
+
+- **Évaluation de Claude.** Imprécision : la branche tire le fait inconnu (les allégations n'étaient pas tenues pour vraies) de plusieurs faits connus distincts, graves, précis et concordants (art. 2846 et 2849 C.c.Q.). Deux autres formes tiennent en partie : (1) quatre des faits connus viennent du seul courriel du 11 juin, et tomberaient ensemble s'il était écarté ; présenter la concordance d'abord entre les sources (février 2013, 30 juin, nuitées de 2015, « visites multiples » de 2016) ; (2) l'écart entre « fin étrangère » et « tenues pour fausses ».
+- **Précision du demandeur (16 h 48).** Sur la phrase « une personne peut croire sincèrement à une allégation tout en poursuivant un régime incohérent avec elle » : le régime initial n'est pas incohérent avec les allégations ; ce qui est incohérent ou inexpliqué est la levée de ce régime. Ce qui appartient au plan de Me Ayoub est cohérent ; c'est le plan qui ne répond pas parfaitement aux objectifs de la mère.
+- **Conséquences.** L'incohérence se situe entre les allégations et l'objectif d'Élise (§ 5), non à l'intérieur du plan. Forme 2 relocalisée : une personne peut croire à une allégation tout en *souhaitant* un régime incohérent avec elle ; c'est la croyance d'Élise qui est en cause, et sa conduite y répond (février 2013, 30 juin). Pour Me Ayoub, la question est la levée : un plan écrit pour servir l'objectif d'Élise ne dit pas comment on passe des protections à cet objectif (P493).
+- **Paragraphes du brouillon touchés (à soumettre).** § 25 (« Le même courriel affirme un danger […] et vise un régime sans protection ») : distinguer la phase d'urgence du plan, cohérente avec les allégations, de l'objectif d'Élise. § 71 (« Le plan n'est cohérent que si son autrice tenait pour inexistante la violence qu'elle affirmait ») : contredit la précision du demandeur ; à reformuler sur la levée et l'objectif.
+- **Verdict.** E, telle que formulée : pas une vraie faiblesse. Forme 1 : faiblesse partielle, réglée par l'ordre des sources. Forme 2 : pas inférentiel principal, franchi par la conduite d'Élise.
+
 ### Conclusion transversale — aucune justification ancrée et sincère (15 h 58 à 16 h 06)
 
 - **Question du demandeur.** Pendant toute la période où il fallut justifier le régime de garde, la partie adverse a-t-elle fourni une explication ancrée dans l'intérêt des enfants et sincèrement tenue, le test de sincérité étant que le critère ne soit pas enfreint simultanément par la partie adverse ?
