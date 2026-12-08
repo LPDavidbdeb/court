@@ -34,6 +34,9 @@ Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vrai
   3. D'accord sur le plancher : en langage courant, une fin de semaine sur deux s'entend du vendredi au dimanche ou au lundi, un régime qui comporte des nuitées.
   4. On peut craindre un danger et vouloir préserver le lien, et des mesures existent en ce sens (visites supervisées), mais la sécurité prime le lien : avec la mort d'un enfant disparaissent tous les liens.
 - **Conséquences.** L'objection A (la violence conjugale concerne le couple ; la séparation y met fin) est répondue de deux façons : par le 30 juin 2013, qui situe le danger dans le père, et, subsidiairement, par l'absence de neutralité de la garde exclusive. Verdict sur A à confirmer : pas une vraie faiblesse. Le plancher montre en outre que le régime visé dépasse un régime avec nuitées, alors que la phase d'urgence prévoit des accès sans coucher : les protections de l'urgence sont, selon le plan lui-même, insuffisantes comme régime final.
+- **Corrections du demandeur (12 h 29).**
+  1. Le 30 juin 2013, Élise situe le danger dans la « façon d'agir » du demandeur **et** propose une sortie familiale : l'inverse du moyen de mitigation que commanderait l'interprétation selon laquelle la dynamique du couple compromettrait la sécurité et le développement des enfants.
+  2. Sur le plancher, Claude a écrit que les protections de l'urgence seraient « insuffisantes comme régime final » : formulation retirée. La transition n'est pas impossible ; le régime de garde dépend de la situation de l'enfant. Or le courriel ne suggère qu'une situation, celle qui justifie la protection ; il est muet sur la seconde situation et sur le changement qui y mène, qui expliquerait le changement au niveau de la protection.
 
 ### Correction de l'interprétation de la première branche (8 déc., 11 h 06 à 11 h 40 ; P493, E97)
 
