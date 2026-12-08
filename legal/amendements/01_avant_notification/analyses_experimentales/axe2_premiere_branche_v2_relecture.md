@@ -38,6 +38,12 @@ Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vrai
   1. Le 30 juin 2013, Élise situe le danger dans la « façon d'agir » du demandeur **et** propose une sortie familiale : l'inverse du moyen de mitigation que commanderait l'interprétation selon laquelle la dynamique du couple compromettrait la sécurité et le développement des enfants.
   2. Sur le plancher, Claude a écrit que les protections de l'urgence seraient « insuffisantes comme régime final » : formulation retirée. La transition n'est pas impossible ; le régime de garde dépend de la situation de l'enfant. Or le courriel ne suggère qu'une situation, celle qui justifie la protection ; il est muet sur la seconde situation et sur le changement qui y mène, qui expliquerait le changement au niveau de la protection.
 
+#### La prévisibilité du changement (12 h 34)
+
+- **Réflexion du demandeur.** Comment est-il possible de prévoir une amélioration ? La situation est présentée comme présente depuis la naissance d'Alexia : quel changement soudain et prévisible est anticipé, et comment Me Ayoub arrive-t-elle à le prévoir ? C'est face à ces questions que l'observation « un objectif de garde qui n'a pas d'effet protecteur pour les enfants ne peut être né d'une telle préoccupation » prend son sens.
+- **Lecture de Claude.** Le plan fixe le régime final au moment même où il allègue le danger ; ce régime ne dépend donc pas de l'évolution du danger. Un danger présenté comme constant depuis près de quatre ans ne fournit aucune base pour prévoir sa fin. Le régime visé n'est pas déduit du danger allégué : il est décidé avant et indépendamment de lui. L'observation sur l'objectif sans effet protecteur est la conclusion de ce raisonnement.
+- **Piste signalée (non rédigée).** Le seul accompagnement que le plan prescrit est pour Élise (« aller consulter un psychologue afin qu'il t'accompagne dans ta démarche », ¶ 1) ; aucune mesure ne vise la conduite du père, qui serait la source du danger selon le 30 juin.
+
 ### Correction de l'interprétation de la première branche (8 déc., 11 h 06 à 11 h 40 ; P493, E97)
 
 - **Point principal.** L'absence d'articulation entre les allégations et le régime de garde, entre les moyens et la fin. Ce détournement est le symptôme que d'autres motifs au service de l'objectif n'étaient pas disponibles, dont le désengagement que, selon la requête, les enfants vivaient le 11 juin 2013 et depuis la naissance d'Alexia.
