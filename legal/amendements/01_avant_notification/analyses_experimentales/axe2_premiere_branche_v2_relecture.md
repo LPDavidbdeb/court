@@ -15,9 +15,20 @@ Règle de travail (demandeur, 7 déc., 13 h 17) : noter chaque question et la co
 - **Conclusion (demandeur).** L'axe conteste la thèse générale de la requête : le courriel y sert à montrer l'absence de cette thèse et la présence d'une thèse différente, incompatible avec l'objectif du plan ; que la discussion soit formelle ou informelle ne change rien à cette observation. La qualification d'avis juridique est pertinente pour la contestation du § 3 de l'affidavit de 2019 (la saisine du tribunal planifiée dès 2013 par celle qui sera l'avocate au dossier), non pour l'axe 2.
 - **Modification à soumettre.** § 4 réduit à l'introduction : « Le 11 juin 2013, la défenderesse Me Marie-Josée Ayoub adresse un courriel à sa sœur, la défenderesse Élise Ayoub (`legal/piece_pdf-1.md`). » La citation est reportée à l'analyse de 2019 (notes v2).
 
+### Q3 — § 8 : ce que le courriel prête à Élise (7 déc., 13 h 53, au 8 déc., 17 h 44)
+
+- **Question.** Relation entre les §§ 5 et 8 ; le courriel prête aussi à Élise une inquiétude financière (¶ 1) et une peur (¶ 5).
+- **Discussion.** Trois suggestions de Claude (recenser ce que le courriel prête à Élise ; rappeler l'origine du différend ; tirer des ¶¶ 2 et 5 la nature du problème), réévaluées après la correction de la première branche (P493) : aucune n'aide à comprendre l'argument.
+- **Conclusion (demandeur, 8 déc., 17 h 44).** Le § 8 est accessoire ; la question est abandonnée.
+
 ### Objections à la force probatoire de la première branche (8 déc., à partir de 11 h 51)
 
 Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vraie faiblesse, ou mauvaise communication ou imprécision.
+
+#### A — « La violence conjugale concerne le couple ; la séparation y met fin » (verdict, 8 déc., 17 h 44)
+
+- **Conclusion du demandeur.** Le courriel du 30 juin 2013 règle la question. De plus, à admettre que la relation des parents soit à l'origine de la compromission, cela n'explique pas pourquoi ce serait au père d'être relocalisé, pourquoi les accès seraient sans coucher, ni pourquoi la garde irait à la mère. À supposer que ce soit le père qui soit violent envers la mère, ces objections tombent, mais le 30 juin demeure problématique : la suggestion d'une activité à quatre est contraire à ce que cette interprétation exigerait comme mesure ; ce sont les activités entre les enfants et chaque parent individuellement qui devraient être encouragées, non des activités qui réunissent les deux parents au même moment.
+- **Verdict.** Pas une vraie faiblesse.
 
 #### B — « Un courriel de 1 h 31 n'est pas un acte de procédure complet ; l'omission du désengagement ne serait pas significative » (12 h 05)
 
@@ -33,7 +44,7 @@ Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vrai
   2. Même si la dynamique entre les parents était à l'origine de la compromission, la garde exclusive à la mère n'est pas neutre : elle décide lequel des parents est la source du conflit. La garde partagée met fin à l'exposition des enfants à la violence conjugale sans les priver du temps avec l'un ou l'autre parent ; la soustraction du temps avec leur père doit être compensée par un bénéfice, qui n'est pas nommé.
   3. D'accord sur le plancher : en langage courant, une fin de semaine sur deux s'entend du vendredi au dimanche ou au lundi, un régime qui comporte des nuitées.
   4. On peut craindre un danger et vouloir préserver le lien, et des mesures existent en ce sens (visites supervisées), mais la sécurité prime le lien : avec la mort d'un enfant disparaissent tous les liens.
-- **Conséquences.** L'objection A (la violence conjugale concerne le couple ; la séparation y met fin) est répondue de deux façons : par le 30 juin 2013, qui situe le danger dans le père, et, subsidiairement, par l'absence de neutralité de la garde exclusive. Verdict sur A à confirmer : pas une vraie faiblesse. Le plancher montre en outre que le régime visé dépasse un régime avec nuitées, alors que la phase d'urgence prévoit des accès sans coucher : les protections de l'urgence sont, selon le plan lui-même, insuffisantes comme régime final.
+- **Conséquences.** L'objection A (la violence conjugale concerne le couple ; la séparation y met fin) est répondue de deux façons : par le 30 juin 2013, qui situe le danger dans le père, et, subsidiairement, par l'absence de neutralité de la garde exclusive. Verdict sur A : voir « A » ci-dessous. Le plancher montre en outre que le régime visé dépasse un régime avec nuitées, alors que la phase d'urgence prévoit des accès sans coucher : les protections de l'urgence sont, selon le plan lui-même, insuffisantes comme régime final.
 - **Corrections du demandeur (12 h 29).**
   1. Le 30 juin 2013, Élise situe le danger dans la « façon d'agir » du demandeur **et** propose une sortie familiale : l'inverse du moyen de mitigation que commanderait l'interprétation selon laquelle la dynamique du couple compromettrait la sécurité et le développement des enfants.
   2. Sur le plancher, Claude a écrit que les protections de l'urgence seraient « insuffisantes comme régime final » : formulation retirée. La transition n'est pas impossible ; le régime de garde dépend de la situation de l'enfant. Or le courriel ne suggère qu'une situation, celle qui justifie la protection ; il est muet sur la seconde situation et sur le changement qui y mène, qui expliquerait le changement au niveau de la protection.
