@@ -25,6 +25,16 @@ Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vrai
 - **Verdict.** Imprécision de Claude : l'objection traitait l'argument comme un argument du silence dans une énumération. L'argument est un dilemme fermé des deux côtés ; la brièveté du courriel n'y touche pas.
 - **Précision proposée (à confirmer).** Le ¶ 4 nomme des motifs (« le jeune âge des enfants, la disponibilité des parents, le fait que tu sois en congé de maternité et un plus car plus disponible »), mais pour la requête d'urgence ; ils sont neutres (l'âge ne milite pour aucun parent ; « des parents », au pluriel) ou temporaires (le congé). Formulation exacte : le courriel ne nomme aucune justification du régime visé qui survive à l'urgence.
 
+#### Raisonnement associé : « un objectif de garde sans effet protecteur ne peut être né d'un souci de sécurité » (12 h 10 à 12 h 23)
+
+- **Avis de Claude (12 h 10).** Raisonnement fort, sous trois précisions : (1) préciser contre quel danger ; (2) le plancher (« une fin de semaine sur deux » écarté comme insuffisant) est la preuve la plus forte ; (3) préférer une incompatibilité vérifiable (« ne s'explique pas par ») à un énoncé absolu sur l'origine d'un état d'esprit. Prémisse corroborée par Élise (« une garde avec visites multiples par semaine », 2016 ; nuitées offertes en 2015).
+- **Précisions du demandeur (12 h 23).**
+  1. La source de la compromission est fixée le 30 juin 2013 : Élise situe le danger dans la « façon d'agir » du demandeur (`legal/piece_thread-109.md`).
+  2. Même si la dynamique entre les parents était à l'origine de la compromission, la garde exclusive à la mère n'est pas neutre : elle décide lequel des parents est la source du conflit. La garde partagée met fin à l'exposition des enfants à la violence conjugale sans les priver du temps avec l'un ou l'autre parent ; la soustraction du temps avec leur père doit être compensée par un bénéfice, qui n'est pas nommé.
+  3. D'accord sur le plancher : en langage courant, une fin de semaine sur deux s'entend du vendredi au dimanche ou au lundi, un régime qui comporte des nuitées.
+  4. On peut craindre un danger et vouloir préserver le lien, et des mesures existent en ce sens (visites supervisées), mais la sécurité prime le lien : avec la mort d'un enfant disparaissent tous les liens.
+- **Conséquences.** L'objection A (la violence conjugale concerne le couple ; la séparation y met fin) est répondue de deux façons : par le 30 juin 2013, qui situe le danger dans le père, et, subsidiairement, par l'absence de neutralité de la garde exclusive. Verdict sur A à confirmer : pas une vraie faiblesse. Le plancher montre en outre que le régime visé dépasse un régime avec nuitées, alors que la phase d'urgence prévoit des accès sans coucher : les protections de l'urgence sont, selon le plan lui-même, insuffisantes comme régime final.
+
 ### Correction de l'interprétation de la première branche (8 déc., 11 h 06 à 11 h 40 ; P493, E97)
 
 - **Point principal.** L'absence d'articulation entre les allégations et le régime de garde, entre les moyens et la fin. Ce détournement est le symptôme que d'autres motifs au service de l'objectif n'étaient pas disponibles, dont le désengagement que, selon la requête, les enfants vivaient le 11 juin 2013 et depuis la naissance d'Alexia.
