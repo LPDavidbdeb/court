@@ -92,6 +92,17 @@ Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vrai
 - **Rappel du demandeur (17 h 35).** C'est la partie adverse, dans sa lettre du 27 avril 2015, qui associe le maintien des accès exercés à l'intérêt des enfants, vu leurs circonstances, au détriment d'une garde partagée : « Compte tenu des circonstances, nous considérons qu'il y a contre-indication à l'établissement de la garde partagée des deux (2) enfants mineurs vu leur jeune âge et qu'il n'est pas dans leur intérêt de modifier une routine établie depuis plus deux mois. » (`legal/piece_pdf-3.md`, C2). L'origine de l'horaire (« À la demande du défendeur », req. § 20) est donc sans portée : la partie adverse a fait sien ce cadre au nom de l'intérêt des enfants. La même lettre offre des nuitées sans supervision (C3) : elle enfreint le critère qu'elle vient d'invoquer.
 - **Lecture de Claude.** La pénalité incite le père à exercer davantage d'accès, nuitées comprises : c'est l'inverse de ce que ferait une partie qui craint la violence ou l'escalade. La partie adverse elle-même pousse à passer d'accès exercés en présence des grands-parents à des nuitées seul, à l'appartement du père, et reproche au père de ne pas le faire (requête, § 23).
 
+#### F — « Le courriel est de Me Ayoub, non d'Élise » (17 h 44 à 17 h 47)
+
+- **Évaluation de Claude.** La forme initiale ne tient plus : l'objectif d'Élise est confirmé par elle en 2016 ; le plan est exécuté point par point en 2015 ; sa conduite est incompatible avec le danger. Reste : la lettre du 27 avril engage Élise comme mandante ; la réception du courriel du 11 juin rejoint G.
+- **Conclusion du demandeur.** Les accès poursuivis par la mère, confirmés en 2016, établissent qu'elle savait les allégations fausses ; les actes d'avril et d'août 2015 et l'exécution du plan confirment son adhésion.
+- **Verdict.** Pas une vraie faiblesse.
+
+#### G — La recevabilité (secret professionnel)
+
+- **Analyse existante, que Claude aurait dû consulter avant de soulever l'objection :** `legal/these_recevabilite_p1.md` (quatre voies : A, absence de relation professionnelle, subsidiaire ; B, exception crime-fraude, la plus forte, sur preuve prima facie indépendante ; C, glaive et bouclier par le § 3 de l'affidavit de 2019 ; D, connaissance indépendante du demandeur). Architecture : la cause survit sans le courriel, qui est un amplificateur et le pivot pour atteindre Me Ayoub.
+- **Lien avec la relecture (Claude).** Les faits connus classés par source (objection E, forme 1) sont aussi la preuve prima facie indépendante qu'exige la voie B. L'ordre recommandé pour la branche (sources indépendantes d'abord, puis le courriel) sert les deux fins.
+
 ### Conclusion transversale — aucune justification ancrée et sincère (15 h 58 à 16 h 06)
 
 - **Question du demandeur.** Pendant toute la période où il fallut justifier le régime de garde, la partie adverse a-t-elle fourni une explication ancrée dans l'intérêt des enfants et sincèrement tenue, le test de sincérité étant que le critère ne soit pas enfreint simultanément par la partie adverse ?
