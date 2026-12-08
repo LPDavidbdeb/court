@@ -51,6 +51,22 @@ Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vrai
 - **Verdict.** Pas une vraie faiblesse. Les moyens du plan détruisent la condition sur laquelle reposerait la transition qu'il évoque : une procédure qui relocalise le père, l'accuse de violence et est calée pour « gâcher ses vacances » (¶ 7) ne mène pas à l'amitié des parents (¶ 5).
 - **Pour la rédaction (à soumettre).** Le § 24 cite le ¶ 6 seulement ; s'il invoque « le temps », citer la phrase du ¶ 5 et la juxtaposer au ¶ 7. Énoncer l'incompatibilité entre les moyens et la condition, sans qualifier les accusations (thèse de la branche, non prémisse) ni la compréhension de l'autrice.
 
+#### D — « D'autres explications : Me Ayoub ignorait le désengagement ; elle jugeait la violence plus efficace » (15 h 39 à 15 h 58)
+
+- **Forme cohérente de l'objection (reformulée par le demandeur).** Le désengagement était réel et connu d'Élise ; Élise communique à sa sœur son objectif sans la raison ; Me Ayoub suggère une raison efficace.
+- **Réponses tirées du texte.** Me Ayoub connaît et utilise le quotidien du père sans en tirer de reproche sur les soins (« voit ses enfants quand il veut », ¶ 5) ; la source du conseil est Élise ; le ¶ 4 cumule déjà des motifs, et le désengagement n'y est pas ; la preuve de 2009 à 2013 est la même en 2013 et en 2015 (raisonnement de Claude, à vérifier).
+- **Variante a), la violence réelle.** Question du demandeur : en quoi le régime visé répond-il alors au besoin de protection ? Il n'y répond pas : si le danger vient du père, les visites fréquentes sans protection l'aggravent ; s'il vient du couple, la séparation protège quel que soit le régime, et la garde exclusive retire du temps avec le père sans bénéfice de sécurité. Claude a eu tort de présenter a) comme une forme de l'objection : elle ramène au point 1.
+- **Variante b), la violence sans fondement.** La partie adverse ne sauve le désengagement qu'en admettant une allégation suggérée sans fondement.
+- **Verdict.** Pas une vraie faiblesse : chaque forme cohérente ramène à la disjonction ou à l'aveu.
+
+### Conclusion transversale — aucune justification ancrée et sincère (15 h 58 à 16 h 06)
+
+- **Question du demandeur.** Pendant toute la période où il fallut justifier le régime de garde, la partie adverse a-t-elle fourni une explication ancrée dans l'intérêt des enfants et sincèrement tenue, le test de sincérité étant que le critère ne soit pas enfreint simultanément par la partie adverse ?
+- **Inventaire (Claude).** Violence et compromission (2013) : enfreintes par le régime visé, les deux nuits de février 2013 et la sortie familiale du 30 juin. « Façon d'agir » (30 juin) : mêmes infractions, puis nuitées offertes en 2015. Âge (Cape Cod) : non appliqué à Cuba. Âge, disponibilité, congé (¶ 4) : neutres ou temporaires. Routine (2015) : enfreinte par les élargissements offerts. « Compte tenu des circonstances » : rien de nommé. « Prématuré » : ne commande pas la décision. Désengagement (requête) : distanciation du 11 janvier 2016. « Pas 50 % » : ne mène pas à l'exclusion de la garde partagée. « Nous non » : produit par la condition de soumission. Piste non vérifiée : des visites plusieurs fois par semaine exigent plus de coordination qu'une alternance.
+- **Conclusion.** Aucune justification n'est à la fois ancrée dans l'intérêt des enfants et sincèrement tenue ; la seule constante est le régime.
+- **Observation générale du demandeur (16 h 06).** Le constat appuie l'observation que la partie adverse a poursuivi un objectif qu'elle savait étranger à l'intérêt des enfants et que, pour y arriver, elle a instrumentalisé l'intérêt des enfants afin de dissimuler ses préférences sous son couvert.
+- **Placement.** Dépasse l'axe 2 ; à décider (conclusion générale, ou pont vers le § 3 de l'affidavit de 2019).
+
 ### Correction de l'interprétation de la première branche (8 déc., 11 h 06 à 11 h 40 ; P493, E97)
 
 - **Point principal.** L'absence d'articulation entre les allégations et le régime de garde, entre les moyens et la fin. Ce détournement est le symptôme que d'autres motifs au service de l'objectif n'étaient pas disponibles, dont le désengagement que, selon la requête, les enfants vivaient le 11 juin 2013 et depuis la naissance d'Alexia.
