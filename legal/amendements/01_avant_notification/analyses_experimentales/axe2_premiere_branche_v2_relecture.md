@@ -21,6 +21,12 @@ Règle de travail (demandeur, 7 déc., 13 h 17) : noter chaque question et la co
 - **Discussion.** Trois suggestions de Claude (recenser ce que le courriel prête à Élise ; rappeler l'origine du différend ; tirer des ¶¶ 2 et 5 la nature du problème), réévaluées après la correction de la première branche (P493) : aucune n'aide à comprendre l'argument.
 - **Conclusion (demandeur, 8 déc., 17 h 44).** Le § 8 est accessoire ; la question est abandonnée.
 
+### Q4 — § 10 : la garde exclusive aggrave l'inégalité des soins (8 déc., 18 h 31)
+
+- **Constat du demandeur.** Le § 10 (« *La garde exclusive de la mère aggrave l'inégalité de la répartition des soins au lieu de la corriger (§ 5 ; axe 1).* ») n'a pas d'objet dans ce contexte.
+- **Avis de Claude.** D'accord : il relève du grief de l'axe 1, non de la disjonction des moyens et de la fin que l'ouverture de l'axe 2 doit poser.
+- **Modification à soumettre.** Retirer le § 10 ; ajuster le renvoi du § 11 (« §§ 5 à 10 »), qui inclut aussi les §§ 6 et 8 retirés.
+
 ### Objections à la force probatoire de la première branche (8 déc., à partir de 11 h 51)
 
 Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vraie faiblesse, ou mauvaise communication ou imprécision.
