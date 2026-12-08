@@ -96,6 +96,7 @@ Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vrai
 
 - **Évaluation de Claude.** La forme initiale ne tient plus : l'objectif d'Élise est confirmé par elle en 2016 ; le plan est exécuté point par point en 2015 ; sa conduite est incompatible avec le danger. Reste : la lettre du 27 avril engage Élise comme mandante ; la réception du courriel du 11 juin rejoint G.
 - **Conclusion du demandeur.** Les accès poursuivis par la mère, confirmés en 2016, établissent qu'elle savait les allégations fausses ; les actes d'avril et d'août 2015 et l'exécution du plan confirment son adhésion.
+- **Précision du demandeur (17 h 53).** Les actes d'avril et d'août 2015 *sont* l'exécution du plan, non une preuve distincte. Le courriel de juin 2013 énumère une succession d'étapes et un résultat (le régime de garde de transition) ; ces étapes sont toutes présentes en avril 2015 ; la différence provient de l'abandon du recours d'urgence, rendu caduc par le départ volontaire du père (correspondance terme à terme : P416).
 - **Verdict.** Pas une vraie faiblesse.
 
 #### G — La recevabilité (secret professionnel)
