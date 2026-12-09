@@ -23,6 +23,11 @@ La requête de 2015 allègue une situation qui justifie la garde exclusive et qu
 
 Ensemble, elles appuient l'idée que ni le désengagement ni la compromission n'existaient.
 
+**Les deux branches formulées en questions (demandeur, 9 déc., 10 h 13) :**
+- **Branche 1.** Pourquoi mobiliser un motif dont les conséquences ne correspondent pas au régime recherché, alors qu'un motif directement adapté aurait existé ?
+- **Branche 2.** Pourquoi recourir à des mesures protectrices pour créer une situation dont la stabilité devra ensuite justifier le régime recherché, alors que la stabilité historique des enfants aurait déjà fourni cette justification ?
+- **Dans les deux cas**, l'hypothèse du désengagement historique rend difficilement explicable la nécessité du plan proposé.
+
 ---
 
 ## L'ouverture : la fin et les moyens
