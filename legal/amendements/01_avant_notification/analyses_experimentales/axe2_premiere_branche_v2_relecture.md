@@ -8,6 +8,11 @@ Règle de travail (demandeur, 7 déc., 13 h 17) : noter chaque question et la co
 
 > **9 déc., 10 h 50 : brouillon v3 produit** (`axe2_v3_brouillon.md`, numéroté dans `axe2_v3_brouillon_numerote.md`), dans l'ordre de l'argument, intégrant les décisions consignées ci-dessous. Non appliqué aux blocs.
 
+### Relecture du v3 (9 déc., à partir de 11 h 13)
+
+- **§ 59 du v3 (`ax1-dilemme-onze-ans`), 11 h 13 à 11 h 26.** Dilemme expliqué. Défaut relevé par Claude : « si ce n'était pas vrai, l'accusation n'était pas sincère » ne suit pas (une accusation peut être fausse et sincère). Proposition : « si elle croyait ce qu'elle décrit, le régime qu'elle souhaite est inconciliable avec sa croyance ; si elle n'y croyait pas, l'accusation n'était pas sincère ». Candidat à la fusion avec `ax1-separation-sans-remede`. Accepté (« très bien »).
+- **§§ 66 et 67 du v3 (`ax1-reproches-vagues`, `ax1-proportionnalite`), 11 h 26.** Objection du demandeur : une personne pourrait connaître un danger réel, ne pas le décrire dans un courriel et préconiser des mesures adaptées ; ce n'était pas l'objet de sa remarque. Contexte retrouvé : P498 (07 h 45 : la proportionnalité sert « à déterminer la gravité de ce qui est implicitement reproché au père ») et P440 (22 nov. : l'insinuation par proportionnalité ; une restriction sévère fondée sur des circonstances non nommées implique des circonstances graves ; le silence devient une accusation implicite, grave par sa conséquence, jamais énoncée, impossible à réfuter ou à rétracter ; ne pas suppléer la nature des circonstances, P438). Erreur de Claude : le § 67 inversait l'argument (« un danger jamais décrit ne peut justifier des mesures aussi précises »). Proposition : garder le § 66 ; remplacer le § 67 par deux thèses : la gravité que les mesures attribuent au demandeur, demeurée accusation implicite ; cette gravité inconciliable avec le régime recherché et les nuitées offertes en 2015.
+
 *(à remplir au fil de la relecture ; numérotation des paragraphes : celle du brouillon)*
 
 ### Q1 — § 4 : quelle est son utilité ? (7 déc., 13 h 18 à 13 h 21)
