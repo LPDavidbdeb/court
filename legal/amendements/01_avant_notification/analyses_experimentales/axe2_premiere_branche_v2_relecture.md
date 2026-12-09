@@ -33,6 +33,13 @@ Règle de travail (demandeur, 7 déc., 13 h 17) : noter chaque question et la co
 - **Lecture de Claude.** Que l'entente ait existé ou non (le bloc du paragraphe 18 établit qu'elle n'a pas existé), la partie adverse présente elle-même, le 27 avril 2015, comme régime convenu des nuitées non supervisées chez le père, une fin de semaine sur deux. On ne présente pas comme convenu un régime qui exposerait les enfants au danger qu'on croit réel.
 - **Décision.** Le plancher n'entre pas dans l'ouverture (§ 9) ; il va à la section sur la connaissance de la fausseté (§§ 68 à 74), avec l'entente alléguée du 27 avril 2015 comme source concordante, par renvoi au bloc du paragraphe 18.
 
+### Q6 — § 12 : l'annonce de la sous-section (9 déc., 07 h 13 à 07 h 16)
+
+- **Note de Claude.** Le § 12 annonce encore la lecture corrigée par P493 ; « leur autrice » pourrait viser les deux défenderesses (objections E et F).
+- **Correction du demandeur.** C'est le plan qui propose que les allégations de violence conjugale et de compromission servent à ouvrir la procédure d'urgence et à créer le précédent ; le demandeur soutient que leur autrice les tenait pour inexistantes.
+- **Modification à soumettre.** Scinder le § 12 : le rôle des allégations, énoncé comme ce que propose le plan (fait, avec renvoi aux §§ 13 à 20) ; puis la thèse du demandeur, en italique, limitée à la connaissance (renvoi à la section sur la connaissance de la fausseté).
+- **Point en suspens.** « leur autrice » (Me Ayoub) seule, ou aussi Élise Ayoub, dont la connaissance est établie par sa conduite (F) ?
+
 ### Objections à la force probatoire de la première branche (8 déc., à partir de 11 h 51)
 
 Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vraie faiblesse, ou mauvaise communication ou imprécision.
