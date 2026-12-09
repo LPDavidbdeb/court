@@ -4,6 +4,14 @@
 > 24 juillet 2026. Une inscription ne signifie pas que son contenu a été
 > intégré à une demande amendée, notifié ou signifié.
 
+## 9 décembre 2026 — Conventions : deux bornes, art. 2858.1, « supervision » (P504 à P506)
+
+Inscription demandée par le demandeur (« l'inscription des deux règles dans `conventions.md` »).
+
+- **`blocs/conventions.md`, § 2** : la proposition « en présence de tiers » (P428) est remplacée par la décision de maintenir « supervision » (P506) ; ajout de la règle sur la conduite attendue d'une victime (art. 2858.1 C.c.Q., P505).
+- **`blocs/conventions.md`, § 5** : ajout de la règle des deux bornes (P504).
+- Aucun bloc de texte modifié.
+
 ## 4 décembre 2026 — Axe de la distanciation (ancien axe 2, devenu l'axe 1) (P490)
 
 Texte révisé soumis après évaluation d'un avis externe, accepté (« j'accepte toutes tes conclusions » ; « parfait […] terminée »).
