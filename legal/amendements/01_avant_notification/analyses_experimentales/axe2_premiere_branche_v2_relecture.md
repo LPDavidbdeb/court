@@ -6,6 +6,8 @@ Règle de travail (demandeur, 7 déc., 13 h 17) : noter chaque question et la co
 
 ## Questions et conclusions
 
+> **9 déc., 10 h 50 : brouillon v3 produit** (`axe2_v3_brouillon.md`, numéroté dans `axe2_v3_brouillon_numerote.md`), dans l'ordre de l'argument, intégrant les décisions consignées ci-dessous. Non appliqué aux blocs.
+
 *(à remplir au fil de la relecture ; numérotation des paragraphes : celle du brouillon)*
 
 ### Q1 — § 4 : quelle est son utilité ? (7 déc., 13 h 18 à 13 h 21)
