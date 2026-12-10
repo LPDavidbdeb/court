@@ -2,6 +2,9 @@
 
 > **Source de vérité** ([CLAUDE.md](CLAUDE.md)). `Email` id=365, `EmailThread` pk=89 (thread_id=13f80d9a2734bcb2). Date base : 2013-06-26 14:18:34 UTC. De : Louis-Philippe David → Me Suzanne H. Pringle (avocate). Courriel unique du fil.
 
+
+> **Secret professionnel : renonciation du demandeur** (10 décembre 2026, P511) : « Je renonce au secret professionnel dans le cadre de cette communication dans tous les contextes ». Portée : ce courriel seulement.
+
 ---
 
 ## C1 — Connaissance contemporaine, en juin 2013, de la stratégie dirigée contre lui

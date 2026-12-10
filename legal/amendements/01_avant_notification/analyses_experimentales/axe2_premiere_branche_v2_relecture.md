@@ -111,6 +111,16 @@ Recommandations jugées fondées par Claude, en attente de la décision du deman
 - **En conflit avec des décisions du demandeur** : §§ 12, 13, 57 et 58 retirent la thèse de la reprise par Élise (P498) au profit de faits ; § 60 réintroduit le domicile rassurant lors de l'hospitalisation (les nuits de février 2013, retirées le 8 décembre).
 - **Pièce nouvelle invoquée** : courriel du demandeur à Me Suzanne Pringle, 26 juin 2013 (`legal/piece_thread-89_email-365.md`) : Élise lui aurait écrit « qu'elle trouvait que j'étais agressif et qu'elle avait peur de moi » ; le demandeur y écrit que la sœur de sa conjointe « la guide de façon à me piéger ». Courriel à son avocate : secret professionnel (conventions, § 4), usage à la décision du demandeur. Sur le fond, la chronologie (plan le 11 juin, peur exprimée avant le 26 juin, conduite envers Alexia le 30 juin, motif d'âge auparavant) est compatible avec la thèse de la reprise.
 
+### Décisions du demandeur sur le comparatif (10 déc., 12 h 10)
+
+- **§ 28.** L'allégation est celle de Me Ayoub ; les deux lectures sont possibles. La proposition de l'évaluateur est retenue ; la question de fait posée au demandeur n'a pas d'objet.
+- **§ 59, les transitions.** L'observation répondait à l'objection selon laquelle l'exposition à la violence conjugale peut persister après la séparation, notamment lors des remises. Sans contact lors de la remise, il n'y a pas d'occasion de violence conjugale : ce sont les remises qui mettent les parents en présence l'un de l'autre qu'il faut compter (P510). Textes des §§ 59 et 100 à soumettre.
+- **§ 53.** D'accord : le motif d'âge est attribué au témoignage du demandeur ; le récit de 2012 et 2013 reste à l'annexe 9.
+- **§§ 12, 13, 57 et 58.** Les deux niveaux sont gardés : les faits de l'évaluateur comme base, la thèse de la reprise (P498) comme inférence tirée de la chronologie.
+- **§ 60.** Le domicile rassurant est une précision inutile : il n'est pas retenu.
+- **Secret professionnel.** Renonciation pour le courriel du 26 juin 2013 à Me Pringle, dans tous les contextes (P511).
+- **Correction de Claude.** La chronologie donnée à 11 h 39 plaçait le motif d'âge « avant juin 2013 ». Le refus de juin 2013 n'est pas daté ; il précède le séjour des 16 et 17 juin (annexe 9). Le motif est anticipé dès le 13 janvier 2012 par la mère du demandeur. La thèse de la reprise n'exige que son antériorité au 26 juin.
+
 ### Objections à la force probatoire de la première branche (8 déc., à partir de 11 h 51)
 
 Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vraie faiblesse, ou mauvaise communication ou imprécision.
