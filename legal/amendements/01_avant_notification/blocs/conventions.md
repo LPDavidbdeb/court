@@ -31,7 +31,7 @@
 - **Orthographe source**, sans correction ni « [sic] ». « […] » pour une coupure ; crochets pour un ajout éditorial.
 - Toute citation doit se retrouver dans une fiche `piece_*.md` (`outils/verif_citations.py`). Une source hors corpus (courriel Gmail non versé, par exemple) est signalée en note.
 - Pièces désignées par le chemin de leur fiche, entre accents graves : (`legal/piece_pdf-3.md`). Les cotes seront substituées à l'assemblage. Ne jamais recycler une cote.
-- **Secret professionnel.** Les courriels du demandeur à ses avocats (Me Poirier, Me Pringle) ne sont pas cités sans sa décision de renoncer au secret.
+- **Secret professionnel.** Les courriels du demandeur à ses avocats (Me Poirier, Me Pringle) ne sont pas cités sans sa décision de renoncer au secret. Renonciation décidée : courriel du 26 juin 2013 à Me Pringle (`legal/piece_thread-89_email-365.md`), dans tous les contextes (P511, 10 décembre 2026).
 - **Négociation.** Les lettres « Sous toutes réserves » peuvent être citées dans les blocs, mais leur production reste à valider par un avocat (note dans le bloc).
 
 ## 5. Forme
