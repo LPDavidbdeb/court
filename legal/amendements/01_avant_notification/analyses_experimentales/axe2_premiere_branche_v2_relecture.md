@@ -121,6 +121,12 @@ Recommandations jugées fondées par Claude, en attente de la décision du deman
 - **Secret professionnel.** Renonciation pour le courriel du 26 juin 2013 à Me Pringle, dans tous les contextes (P511).
 - **Correction de Claude.** La chronologie donnée à 11 h 39 plaçait le motif d'âge « avant juin 2013 ». Le refus de juin 2013 n'est pas daté ; il précède le séjour des 16 et 17 juin (annexe 9). Le motif est anticipé dès le 13 janvier 2012 par la mère du demandeur. La thèse de la reprise n'exige que son antériorité au 26 juin.
 
+### Évaluation sceptique des textes soumis pour le v3.6 (10 déc., 12 h 20), évaluée par Claude
+
+- **Retenu.** § 53a : « ce matin » se rattache à la coupure des communications, non au message d'Élise, qui n'est pas daté ; le 26 juin ne situe donc pas la peur exprimée après le plan (correction d'une affirmation de Claude, 11 h 39 et 12 h 10). § 100 : « Du mercredi après la garderie » est un repère horaire, non un lieu de remise ; seuls les retours du jeudi se font à la garderie. 2-2-3 : comparaison conditionnelle (« pourrait ») ; jours des blocs précisés par la proposition de septembre (`legal/piece_pdf-6.md`, d), « Sous toutes réserves »). § 30 : « purement procédurale » ajoute une exclusivité ; « expressément assignée ».
+- **Juste, mais la conclusion n'est pas retenue.** § 30 : les trois indices portent sur l'usage des allégations, non sur leur provenance. Plutôt que de retirer la thèse (décision du demandeur, deux niveaux), Claude propose de l'ancrer sur des indices de provenance : le fait désigné comme preuve n'est pas un fait de violence, et aucun incident n'est décrit.
+- **Non retenu.** § 57 : retirer « et non dans la relation des parents ». La sortie familiale réunit les deux parents en présence des enfants, soit la situation même d'exposition à la violence conjugale ; verdict du demandeur sur A. § 58 réduit aux faits : sa version sert de base (§ 58a), la thèse est gardée sans la datation du 26 juin. § 59 : la comparaison avec la garde partagée est retirée, alors qu'elle est l'objet de P509 et P510 ; Claude la garde, au conditionnel.
+
 ### Objections à la force probatoire de la première branche (8 déc., à partir de 11 h 51)
 
 Objections formulées par Claude à 11 h 45 (A à G), reprises une à une : vraie faiblesse, ou mauvaise communication ou imprécision.
