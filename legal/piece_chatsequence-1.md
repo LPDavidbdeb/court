@@ -2,6 +2,9 @@
 
 > **Source de vérité** ([CLAUDE.md](CLAUDE.md)). `googlechat_manager.ChatSequence` pk=1, « Première discussion pension », **13-16 février 2015** — au moment de la séparation (23 fév. 2015). Échange Élise ↔ LP.
 
+
+> **Démonstration détaillée** (ajout du 11 décembre 2026) : `legal/analyse/Responsabilité civile/pension/demonstration_probatoire_pension_fevrier_2015.md`, verbatims horodatés selon l'orthographe originale, avec identifiants (M….). Les citations de la présente fiche sont normalisées ; pour un acte de procédure, citer la démonstration. Utilisée dans `inventaire_dissidence_refusee.md`, cas 3.
+
 ---
 
 ## C1 — Élise impose son revenu 2014 (année de congé maladie) contre le revenu prévisible
