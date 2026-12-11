@@ -41,3 +41,13 @@
 | 3 | Le revenu prévisible plutôt que le revenu fiscal de 2014 (février 2015) | Le règlement (art. 9, revenu de l'année courante) | « c'est faux » ; « si tu veux une belle entente avec moi tu n'auras pas le choix d'essayer de collaborer » ; pas d'entente « si tu ne donnes pas les bons chiffres » | Accepter 74 914,39 $ comme revenu de la mère |
 
 **Lecture.** Les dissidences du demandeur reposent sur une raison nommée (un précédent, le lien avec l'enfant, un règlement). Les positions de la partie adverse n'en donnent aucune de précise. C'est pourtant la dissidence qui est qualifiée (munition procédurale, chicane, refus de collaborer), et la « bonne entente » exige d'y renoncer. Application de la règle de P531 : les raisons de la partie adverse ne la lient pas ; ses décisions lient l'autre parent.
+
+## Conclusion du demandeur (11 déc., 17 h 25, P535)
+
+« aucune raison n'est donnée et la dissidence n'est pas tolérée, ce qui fait que les conclusions ne peuvent être qu'encaissées »
+
+- **Le mécanisme.** Une décision prise entre titulaires conjoints de l'autorité parentale (art. 600 C.c.Q.) suppose deux conditions : des raisons, qui peuvent être discutées ; une dissidence possible, qui peut être exprimée sans sanction. Ici, l'absence de raisons ne laisse rien à discuter sur le fond, et la dissidence est qualifiée (munition procédurale, chicane, refus de collaborer) ou rend l'entente impossible. Il ne reste qu'à encaisser.
+- **Ce que le demandeur a encaissé.** Il signe les papiers pour Cuba et va à Cape Cod sans Alexia ; il se retire au sujet du chalet (« je vais te laisser tranquille ») ; en février 2015, il renvoie la pension aux avocats.
+- **La double contrainte complète.** La dissidence n'est pas tolérée ; la conformité est ensuite reprochée (2016 : « tu aurais pu decide de te foutre de moi et ce que je te disais ») ; et le refus d'entériner est présenté comme un refus de régler (2019, § 3). Une « entente à l'amiable » où la dissidence n'est pas tolérée ne peut signifier que l'acceptation.
+- **Limite.** « Pas tolérée » décrit la qualification et ses effets, non une contrainte physique ; une voie restait ouverte par les avocats (février 2015 : « ok louis donnes mon adresse a ton avocat »).
+
