@@ -557,6 +557,7 @@
   - Précisions des 20 novembre (P304 à P308) : les « circonstances » du 27 avril et le cadre coût/bénéfice ; le jeune âge, neutre, calibre le 2-2-3 (pdf-2) ; la situation de 2013 est la seule au dossier capable de justifier le coût de la routine, et Élise l'a invoquée pour refuser des activités père-enfant (thread-109, 30 juin 2013). Un seul refus de 2013 est documenté ; la continuité pour 2014 et le printemps 2015 reste à étayer.
 
 ## Journal
+- **14 décembre 2026, 14 h 30 :** annexes A-1 à A-7 et inventaire relus ; axe de la participation, version 1 (35 paragraphes), construit sur « pas 50% » (P149, P563, P565).
 - **14 décembre 2026, 13 h 50 :** ajout de P565 (ordre confirmé ; pourcentage ; connaissance de Me Ayoub).
 - **14 décembre 2026, 13 h 40 :** ajout de P564 (les offres d'août attestent la connaissance du portrait réel).
 - **14 décembre 2026, 13 h 35 :** ajout de P563 (ordre des axes ; participation construite sur « pas 50 % »).
