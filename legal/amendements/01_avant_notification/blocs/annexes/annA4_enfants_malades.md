@@ -4,7 +4,8 @@ titre: "Les enfants malades et les imprévus"
 requete: [6, 15, 17]
 rattachee_a: p2_axe4_participation
 statut: à valider
-registre: [P201, P202, P227]
+registre: [P201, P202, P227, P573]
+modifiee: "14 décembre 2026, section sur le relais entre les parents (P573) ; version précédente : blocs/archive/2026-12-14_annexe_A-4_relais/"
 source: "annexes_axe4/A-4_enfants_malades.md (version 1, 18 novembre 2026)"
 ---
 
@@ -67,7 +68,14 @@ Le demandeur ne se borne pas à rester à la maison :
 
 ### Le relais entre les parents
 
-Le 19 décembre 2014, le demandeur écrit que la défenderesse « va prendre la relève si la situation perdure ». Ce jour-là, c'est lui qui a la charge des enfants ; elle prendra le relais au besoin.
+Les pièces montrent une coopération dans les deux sens, selon les circonstances :
+- le 2 mai 2011, le demandeur conduit Alexia chez le médecin ; le lendemain, la défenderesse consulte un second médecin (`legal/piece_thread-50_emails-64-118.md`) ;
+- le 3 juin 2013, le demandeur reste à la maison pour aider la défenderesse, souffrante, avec le bébé, la belle-mère n'étant pas disponible (`legal/piece_thread-32_email-40.md`) ;
+- le 3 décembre 2014, la défenderesse lui transmet l'heure du rendez-vous d'urgence de Nicolas et l'heure à laquelle il doit arriver ; il organise son déplacement (`legal/piece_chatsequence-3.md`, C3) ;
+- le 16 décembre 2014, il s'occupe de Nicolas ; la défenderesse lui demande s'il est allé chercher les antibiotiques (`legal/piece_chatsequence-3.md`, C4) ;
+- le 19 décembre 2014, il a la charge des enfants et écrit que la défenderesse « va prendre la relève si la situation perdure » (`legal/piece_thread-21_email-27.md`).
+
+Selon les circonstances, chacun des parents pouvait assumer la prise en charge initiale d'un enfant et l'autre poursuivre les soins ou prendre la relève. Une seule pièce, celle du 19 décembre 2014, nomme expressément la relève.
 
 ### La nature des sources
 
