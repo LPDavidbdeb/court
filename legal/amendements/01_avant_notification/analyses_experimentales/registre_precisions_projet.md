@@ -551,6 +551,7 @@
   - Précisions des 20 novembre (P304 à P308) : les « circonstances » du 27 avril et le cadre coût/bénéfice ; le jeune âge, neutre, calibre le 2-2-3 (pdf-2) ; la situation de 2013 est la seule au dossier capable de justifier le coût de la routine, et Élise l'a invoquée pour refuser des activités père-enfant (thread-109, 30 juin 2013). Un seul refus de 2013 est documenté ; la continuité pour 2014 et le printemps 2015 reste à étayer.
 
 ## Journal
+- **14 décembre 2026, 11 h 15 :** axe 3 v3 (imputation, P559) ; section 6 de la note sur la fin et les moyens complétée (P546 à P549, P559).
 - **14 décembre 2026, 11 h 10 :** ajout de P559 (imputation à Me Ayoub ; cause de la saisine).
 - **14 décembre 2026, 11 h :** ajout de P558 ; axe 3 v2.
 - **14 décembre 2026, 9 h :** ajout de P557 (avant jugement, l'intérêt des enfants gouverne, non l'état légal).

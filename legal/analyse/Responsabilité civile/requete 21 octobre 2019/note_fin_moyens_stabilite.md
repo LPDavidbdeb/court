@@ -154,6 +154,20 @@ La règle dit que le moyen doit suivre la fin, et que l'inverse est le signe qu'
   - Les offres d'élargissement du 20 avril et du 2 septembre 2015 ne pouvaient donc pas tenir lieu de fin du danger allégué ; il n'appartenait pas non plus au demandeur de décider seul qu'il avait cessé d'être un danger (P542). Seule une déclaration explicite (rétractation, évaluation, thérapie) le pouvait, et aucun écrit n'en contient (P533).
   - Régler à l'amiable sur les termes offerts supposait de tirer la fin du danger des offres d'Élise Ayoub, ou d'en décider seul. Le refus n'était donc pas un refus de régler : il manquait la seule chose qui pouvait mettre fin à un régime fondé sur le danger, une déclaration explicite. On ne pouvait abandonner le moyen (les restrictions) sans revoir la fin (le danger) de façon expresse.
   - Dans un écrit de procédure : fonder la phrase sur la règle (« la conduite d'une victime alléguée ne permet pas d'inférer la fin du danger »), non sur une affirmation psychologique. Garde-fou : la même règle interdit de tirer la fausseté de la conduite d'Élise Ayoub comme victime ; les arguments de fausseté reposent sur la contradiction entre justifications et décisions demandées au nom des enfants (P505). Les écrits de Me Ayoub, qui n'est pas la victime alléguée, ne relèvent pas de la règle.
+- **Pourquoi le projet d'août ne pouvait pas être accepté (P546 à P549).**
+  - Un accord sur la garde est une décision concernant les enfants : il doit être pris dans leur intérêt (art. 33 C.c.Q.). Y consentir suppose de savoir en quoi le régime proposé sert cet intérêt.
+  - Le projet du 13 août 2015 ne le dit pas.
+    - Il abandonne la routine que la partie adverse invoquait comme nécessaire en avril, alors qu'elle durait depuis plus longtemps.
+    - Il maintient pendant trois ans des restrictions aux accès des enfants à leur père. Elles se lèvent au rythme du calendrier, sans expliquer les changements anticipés dans la situation des enfants, ni les bases qui rendent possibles des prévisions à long terme.
+    - Les accès qu'il offre suivent le régime prévu dès le plan de 2013.
+  - Faute de raison rattachée à l'intérêt des enfants, l'accord était impossible, quelle que soit la volonté de régler : on ne décide pas de la marche à suivre sans connaître l'objectif.
+  - Pour la réflexion et la plaidoirie, l'analogie de la chimiothérapie (P532) : on ne consent pas à un traitement pour un enfant sans savoir ce qu'il traite.
+- **Ce qui a mené à la saisine du tribunal (P559).** Le § 3 de l'affidavit l'attribue au refus du défendeur de régler à l'amiable. Les écrits montrent une autre suite :
+  - le refus de la garde partagée, sans motif concret ;
+  - des offres sans motif concret, incohérentes avec la raison invoquée pour ce refus ;
+  - un enchaînement d'actes conforme au plan du 11 juin 2013.
+
+  Un accord était impossible faute de raison rattachée à l'intérêt des enfants (P547). Ce n'est pas le refus de régler qui a mené au tribunal, mais l'absence de toute proposition à laquelle on pouvait consentir.
 - **L'incitatif déjà consigné** (`versions/v2/NOTES.md`, « Mis de côté pour l'analyse de l'affidavit de 2019 »). Quand le débat porte sur la routine plutôt que sur la situation des enfants, plus il s'éternise, plus la routine prend de poids. La partie qui détient la routine profite donc de l'absence de règlement. La distinction de la section 4 et l'analyse du délai (section 5.5) en donnent le fondement : cette routine cherche à acquérir le poids d'une présomption qu'aucune détermination ne fonde, et ce poids croît avec le temps.
 - **La saisine planifiée.** Le plan prévoyait la saisine dès juin 2013, indépendamment de tout refus de régler (même note).
 
