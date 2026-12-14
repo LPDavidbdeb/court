@@ -554,6 +554,7 @@
   - Précisions des 20 novembre (P304 à P308) : les « circonstances » du 27 avril et le cadre coût/bénéfice ; le jeune âge, neutre, calibre le 2-2-3 (pdf-2) ; la situation de 2013 est la seule au dossier capable de justifier le coût de la routine, et Élise l'a invoquée pour refuser des activités père-enfant (thread-109, 30 juin 2013). Un seul refus de 2013 est documenté ; la continuité pour 2014 et le printemps 2015 reste à étayer.
 
 ## Journal
+- **14 décembre 2026, 12 h 20 :** axe 3 v4 (32 paragraphes) : retrait de la majoration (P562) et de la citation du 16 sept. 2016 ; thèse de la reconnaissance réunie.
 - **14 décembre 2026, 12 h 15 :** ajout de P562 (la majoration se lit aussi comme un gain financier).
 - **14 décembre 2026, 11 h 30 :** ajout de P561 (les raisons changent, l'objectif demeure).
 - **14 décembre 2026, 11 h 25 :** ajout de P560 (faire compenser l'incommunicabilité par les enfants).
