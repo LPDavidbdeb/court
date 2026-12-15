@@ -4,8 +4,8 @@ titre: "La famille paternelle"
 requete: [6, 15, 17]
 rattachee_a: p2_axe4_participation
 statut: à valider
-registre: [P169, P173, P174, P196, P197, P198, P199, P201, P227, P575, P576]
-modifiee: "15 décembre 2026, export des courriels et inventaire, version 3 (P576) ; version précédente : blocs/archive/2026-12-15_inventaire_export/"
+registre: [P169, P173, P174, P196, P197, P198, P199, P201, P227, P575, P576, P577]
+modifiee: "15 décembre 2026, vérification des fils directs par le correcteur (P577) ; version précédente : blocs/archive/2026-12-15_verification_72_fils/"
 source: "annexes_axe4/A-6_famille_paternelle.md (version 3, 18 novembre 2026)"
 ---
 
@@ -58,12 +58,12 @@ Paragraphe de la demande auquel la présente annexe se rattache :
 | 9 juillet 2013 | `legal/piece_event-249.md` | Le demandeur chez sa sœur, à Griffintown, avec Alexia, pour l'anniversaire de sa sœur |
 | 13 juillet 2013 | `legal/piece_event-254.md` | Le demandeur avec Alexia au voilier de ses parents, à Georgeville ; Alexia aide son grand-père à piloter |
 | 9 août 2013 | courriel « Clim » (sans fiche ; extraction `email_analysis_2009_2015.txt`) | Johanne Bazinet : « On pourrait peut être souper ensemble dimanche prochain avec Alexia pour la fête de Raymond. Avise tout de suite Élise de cette possibilité. » |
-| 3 septembre 2013 | export F219 (Gmail `140e549f3e9e2b43`, sans fiche) | Souper du samedi 5 octobre, veille de l'anniversaire d'Alexia. Johanne Bazinet : « c'est à L.P. de fixer l'heure » ; le demandeur : « puisque nous seront dimanche le lendemain et qu'il ni aura pas de Garderie nous pourront quitter vers 10h 10h30 » |
-| 23 novembre 2013 | export F223 (Gmail `14278128c9366d3b`, sans fiche) | Le demandeur invite ses parents au spectacle de danse d'Alexia : « Voulez vous allez au spectacle de danse de noel d Alexia le 15 dec 14h à Edouard Monpetit. » |
+| 3 septembre 2013 | export F219 (Gmail `140e549f3e9e2b43`, sans fiche) | Souper vraisemblablement du samedi 5 octobre, veille de l'anniversaire d'Alexia (date inférée). Johanne Bazinet : « c'est à L.P. de fixer l'heure » ; le demandeur : « puisque nous seront dimanche le lendemain et qu'il ni aura pas de Garderie nous pourront quitter vers 10h 10h30 » |
+| 23 novembre 2013 | export F223 (Gmail `14278128c9366d3b`, sans fiche) | Le demandeur invite sa mère, au pluriel, au spectacle de danse d'Alexia : « Voulez vous allez au spectacle de danse de noel d Alexia le 15 dec 14h à Edouard Monpetit. » |
 | 4 janvier 2014 | `legal/piece_thread-94_email-377.md` | Johanne Bazinet propose au demandeur un souper « jeudi sans les enfants ou dimanche avec les enfants » |
 | 5 mars 2014 | export F231 (Gmail `1448f6da063df44d`, sans fiche) | Le demandeur : « vu l'heure de souper des enfants, (17h) je viendrai seul » |
 | 1er avril 2014 | courriel « Pâques » (sans fiche ; Gmail `1451f8e258a8b8c3`) | Johanne Bazinet : « Peux tu vérifier avec Élise si on fait le souper de Pâques le 19 oule 20, samedi ou dimanche » |
-| 29 avril et 1er mai 2014 | courriels « fete des meres » et « souper » (sans fiche ; Gmail `145aedb58be56191`, `145b7b1bfee872e4`) | Le demandeur : « Le 11 c est sur qu'Élise va avoir les enfants » ; « a la fête des pères, c est le spectacle de danse a Alexia » |
+| 29 avril et 1er mai 2014 | courriels « fete des meres » et « souper » (sans fiche ; Gmail `145af106cfa8c83d`, courriel du demandeur à sa sœur, et `145b7b1bfee872e4`) | Le demandeur : « Le 11 c est sur qu'Élise va avoir les enfants » ; « a la fête des pères, c est le spectacle de danse a Alexia » |
 | 23 mai 2014 | courriel « chien » (sans fiche ; Gmail `146252de01839011`) | Johanne Bazinet : « Tu devais demander à élise et me revenir. » |
 | dimanche 25 mai 2014 | `legal/piece_event-284.md` | Le demandeur chez ses parents avec Alexia et Nicolas |
 | 26 mai 2014 | courriel « hier » (sans fiche ; Gmail `14639800b97f4ae0`) | Johanne Bazinet : « Moi j'ai trouvé le souper BEN le fun. Merci d'êtres venus avec les ! » |
@@ -74,7 +74,7 @@ Paragraphe de la demande auquel la présente annexe se rattache :
 | samedi 27 septembre 2014 | `legal/piece_event-291.md` | Le demandeur chez ses parents avec Alexia et Nicolas, au repas de famille |
 | 8 et 9 octobre 2014 | courriel « voiture » (sans fiche ; Gmail `148f03ee813ca1df`) | Le demandeur : « Dimanche voulez vous venir souper ici ou que moi et les enfants venions?? » ; Johanne Bazinet : « Avec plaisir, les enfants vont pouvoir se coucher. » |
 | 27 novembre 2014 | courriel « les fêtes » (sans fiche ; Gmail `149f1f1fe74ae1ff`) | Johanne Bazinet : une fille sera là, « donc une amie pour Alexia » ; le demandeur propose d'aller chez Michel à midi et de « faire faire les siestes » |
-| 9 décembre 2014 | courriel « Veille de noel » (sans fiche ; Gmail `14a2c417f65702e5`) | Le demandeur : « Elise a fait des plans pour la veille de Noel avec les enfants » ; « Elise veux que je prennes les enfants jusqu a 8h » |
+| 9 décembre 2014 | courriel « Veille de noel » (export F262 ; et Gmail `14a3140a48036857`, courriel du demandeur à sa sœur, sans fiche) | Le demandeur : « Elise a fait des plans pour la veille de Noel avec les enfants » ; « Elise veux que je prennes les enfants jusqu a 8h » |
 | 21 décembre 2014 | Event 303 (sans fiche) | Le demandeur chez sa sœur, à Griffintown, avec Alexia et Nicolas, pour l'anniversaire de son neveu |
 | 22 et 23 décembre 2014 | courriel « 24 déc. » (sans fiche ; Gmail `14a74e639903e099`) | Johanne Bazinet propose un souper le 24 « pour qu'on puisse donner les cadeaux comme on fait habituellement […] Gardons la tradition vivante » ; le demandeur : « à pars qu elise va venir les chercher à 8h chez annie, chez Johanne ou chez nous » |
 
@@ -86,13 +86,13 @@ Est retenu tout fil, écrit par le demandeur ou adressé à lui, dans lequel la 
 
 | De décembre 2010 à février 2015 | Fils |
 |---|---:|
-| La présence des enfants ou leur garde se règle dans l'échange (fils directs) | 72 |
-| Le fil complète une coordination réglée ailleurs, ou mentionne les enfants | 26 |
+| La présence des enfants ou leur garde se règle dans l'échange (fils directs) | 68 |
+| Le fil complète une coordination réglée ailleurs, ou mentionne les enfants | 29 |
 | Le demandeur associe sa famille à la vie des enfants | 6 |
-| La famille, sans les enfants | 8 |
+| La famille, sans les enfants | 9 |
 | Autres volets (soirs de danse, santé, logistique, cadeaux) | 19 |
 
-Le demandeur écrit dans au moins cinquante-trois des soixante-douze fils directs ; dans les autres, sa réponse n'est pas conservée. Les fils directs s'étendent sur chaque année, de décembre 2010 à février 2015.
+Le demandeur écrit dans au moins cinquante des soixante-huit fils directs ; dans les autres, sa réponse n'est pas conservée. Les fils directs s'étendent sur chaque année, de décembre 2010 à février 2015. La vérification de la disponibilité des enfants auprès de leur mère en fait partie (« Peux tu vérifier avec Élise » ; « je lui ai demander et c est ok »). Les fils des soirs de danse qui organisent aussi une visite de Johanne Bazinet restent comptés aux soirs de danse (annexe A-1), dont ils marquent le soir récurrent.
 
 ## La lecture des pièces {#aA6-lecture}
 
@@ -122,7 +122,7 @@ Nicolas y paraît à neuf jours, chez ses grands-parents (10 février 2013).
 
 ### L'organisation est elle-même la prise en charge
 
-Chaque courriel de coordination est un acte de prise en charge : il fixe la présence d'un enfant, son heure, son transport, son souper, son coucher. Il l'est, que la rencontre ait eu lieu ou non. Johanne Bazinet ouvre la plupart des fils : c'est à son fils qu'elle s'adresse pour voir les enfants, et c'est lui qui répond, fixe, vérifie et les emmène.
+Chaque échange de coordination auquel le demandeur prend part est un acte de prise en charge : il fixe la présence d'un enfant, son heure, son transport, son souper, son coucher. Il l'est, que la rencontre ait eu lieu ou non. Les demandes qui lui sont adressées établissent, elles, que la coordination passait par lui : Johanne Bazinet ouvre la plupart des fils, c'est à son fils qu'elle s'adresse pour voir les enfants, et c'est lui qui répond, fixe, vérifie et les emmène.
 
 C'est au demandeur que revient la décision. Pour Pâques 2012, sa mère lui écrit : « c'est à toi de décider » ; pour le souper du 5 octobre 2013 : « c'est à L.P. de fixer l'heure » (export F219). Il fixe les disponibilités d'Alexia (« pour Alexia, Samedi ou lundi », avril 2011 ; « Alexia n est pas libre le 7, elle a une fete d'ami », juin 2012). Il propose lui-même la présence des enfants : « Je pourrais venir sopuper avec A » (septembre 2011, export F188) ; « C'est bon pour le souper de fete a A le 8 » (septembre 2012, export F209) ; « je suis avec les 2 enfants serra tu a la maison aujourd hui? » (février 2014, export F229) ; « Jenpeux venir te porter les enfants? » (juin 2014, export F249) ; « les enfants peuvent ils venir souper aussi? » (septembre 2014, export F254) ; « Veux tu en profiter pour fêter Alexia » (septembre 2014) ; « que moi et les enfants venions?? » (octobre 2014).
 
@@ -131,7 +131,7 @@ L'organisation porte sur les soins autant que sur la fête :
 - en juin 2012, le demandeur : « il faut souper tot, 18h » (export F203) ; le 28 juin 2012 : « Je pourrait etre a la maison vers 18h30 avec la petite, mais elle aurra souper » (export F207) ;
 - pour Pâques 2012, le souper du 9 avril est prévu à 18 h, avec « bain à 7H15 et dodo à 8heures » ;
 - en octobre 2014, Johanne Bazinet accepte que les enfants viennent, car ils « vont pouvoir se coucher » ;
-- pour le souper du 5 octobre 2013, le demandeur fixe le départ en tenant compte du lendemain sans garderie et de l'anniversaire d'Alexia (export F219) ;
+- pour le souper vraisemblablement du 5 octobre 2013, le demandeur envisage l'heure de départ en tenant compte du lendemain sans garderie et de l'anniversaire d'Alexia ; sa mère en suggère une autre (export F219) ;
 - en mars 2014 : « vu l'heure de souper des enfants, (17h) je viendrai seul » (export F231) ;
 - en juin 2014, sa mère propose de venir chez lui « pour pouvoir les coucher à 8 heures? » (export F249) ;
 - en novembre 2014, le demandeur prévoit l'heure du dîner de Noël pour « faire faire les siestes ».
@@ -151,7 +151,7 @@ La garde des enfants par leur grand-mère se poursuit et passe par le demandeur 
 Le demandeur associait également sa famille à la vie des enfants, en l'informant de leurs activités, de leurs goûts et de leurs intérêts, et en l'invitant à prendre part aux événements qui les concernaient :
 - en mai 2010, il donne à sa mère l'horaire du cours de natation d'Alexia ; elle prévoit d'y aller (export F75) ;
 - en octobre 2012, il lui décrit les goûts d'Alexia, dont ses cours de danse (export F210) ;
-- le 23 novembre 2013, il invite ses parents au spectacle de danse de Noël d'Alexia du 15 décembre (export F223) ;
+- le 23 novembre 2013, il invite sa mère, au pluriel (« Voulez vous »), au spectacle de danse de Noël d'Alexia du 15 décembre ; l'invitation vise vraisemblablement ses deux parents (export F223) ;
 - le 18 septembre 2014, il lui écrit que Nicolas voulait aller la voir (export F23) ;
 - en novembre 2014, ses parents lui demandent la date du spectacle ; il répond : « C est le 14 déc » (exports F258, F259) ;
 - le 29 janvier 2015, il lui écrit que Nicolas « va préférer le dragon » et qu'il « a une cape de chevalier » (export F272).
@@ -216,7 +216,7 @@ De la fin de 2010 au départ du demandeur, le 23 février 2015, le lien des enfa
 
 **Version 3.** Les cotes de la v2 (P-57, P-72, P-89, P-107, P-108) sont retirées ; chaque pièce est désignée par sa fiche (P201). La v2 ajoutait au tableau les courriels rattachés aux photographies ou représentatifs, les sections 2.2, 3.1 et 3.4, et complétait 3.5.
 
-**Pièces du tableau sans fiche, à signaler (création à la décision du demandeur).** Events 226, 288 et 303. Courriels de l'extraction : 27 janvier 2011 (« souper dimanche ») et 9 août 2013 (« Clim »). Courriels Gmail : quinze fils, désignés dans le tableau par leur identifiant ; ils ne sont pas importés dans la base.
+**Pièces du tableau sans fiche, à signaler (création à la décision du demandeur).** Events 226, 288 et 303. Courriels de l'extraction : 27 janvier 2011 (« souper dimanche ») et 9 août 2013 (« Clim »). Courriels : les fils entre le demandeur et sa mère sont maintenant dans la base et transcrits dans l'export (`rapports_audit/export_courriels_LP_Johanne_2026-12-15.md`), sans fiche ; restent à importer les fils qui n'existent que dans Gmail, la réponse de la sœur du demandeur au fil F219 et les deux courriels du demandeur à sa sœur (29 avril et 9 décembre 2014), voir l'inventaire, section 5 (P577).
 
 **Fiche du dépôt.** `legal/piece_thread-143_emails-584-587.md` laisse ouverte la présence des enfants au souper d'octobre 2014 ; le fil Gmail `148f03ee813ca1df` (8 et 9 octobre 2014) la prévoit.
 

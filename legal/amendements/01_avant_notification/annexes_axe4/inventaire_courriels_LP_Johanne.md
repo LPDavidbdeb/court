@@ -4,8 +4,8 @@
 
 - **Dossier :** 505-17-016235-261
 - **Axe :** participation effective du père — volet de la famille paternelle (annexe A-6), avec renvois aux autres volets
-- **Version :** 3, 15 décembre 2026
-- **Registre :** P197, P201, P576
+- **Version :** 3, 15 décembre 2026 ; révisée le même jour après la vérification des fils directs par le correcteur (P577 ; version précédente : `blocs/archive/2026-12-15_verification_72_fils/`)
+- **Registre :** P197, P201, P576, P577
 
 ---
 
@@ -19,7 +19,7 @@ Recenser, de novembre 2009 au départ du demandeur, le 23 février 2015, chaque 
 
 | Niveau | Définition | Traitement |
 |---|---|---|
-| **direct** | Le fil règle la présence des enfants à une rencontre familiale, ou leur garde par leur grand-mère. | Compté au § 22 de l'axe (à compter de décembre 2010) |
+| **direct** | Le fil règle la présence des enfants à une rencontre familiale, ou leur garde par leur grand-mère. La vérification de leur disponibilité auprès de leur mère en fait partie. | Compté au § 22 de l'axe (à compter de décembre 2010) |
 | **complémentaire** | Le fil complète une coordination réglée dans un autre fil (renvoi →), ou mentionne les enfants sans que leur présence s'y règle. | Décompte distinct |
 | **famille associée** | Le demandeur informe sa famille de la vie des enfants (goûts, activités, spectacles) ou l'invite à y prendre part. | Annexe A-6, section propre |
 | **contextuel** | Le fil concerne la famille sans que les enfants y soient en cause. | Inventorié, non compté |
@@ -31,15 +31,15 @@ Les fils de la colonne « Photo » : **R**, rencontre annoncée dont la date con
 
 | Niveau | Novembre 2009 à novembre 2010 | Décembre 2010 à février 2015 |
 |---|---:|---:|
-| direct | 11 | **72** |
-| complémentaire | 1 | 26 |
+| direct | 11 | **68** |
+| complémentaire | 1 | 29 |
 | famille associée | 1 | 6 |
-| contextuel | 2 | 8 |
+| contextuel | 2 | 9 |
 | autres volets | 1 | 19 |
 | **Total** | **16** | **131** |
 
 - **Base et Gmail.** 142 fils sont dans la base et transcrits dans l'export ; cinq n'existent que dans Gmail (L48, L52, L70, L73, L146).
-- **Participation écrite du demandeur.** Il écrit dans au moins cinquante-trois des soixante-douze fils directs de la seconde période ; dans les autres, sa réponse n'est pas conservée (elle a pu être donnée par téléphone ou par texto).
+- **Participation écrite du demandeur.** Il écrit dans au moins cinquante des soixante-huit fils directs de la seconde période ; dans les autres, sa réponse n'est pas conservée (elle a pu être donnée par téléphone ou par texto).
 - **Rapprochements photographiques.** Quinze fils se rapportent à treize des vingt-trois dates de rencontres familiales photographiées (annexe A-6) : treize les annoncent, deux remercient après coup.
 
 ## 4. Inventaire chronologique
@@ -63,8 +63,8 @@ Les fils de la colonne « Photo » : **R**, rencontre annoncée dont la date con
 | 14 oct. 2010 | F71 | Famille paternelle (A-6) | direct | LP demande une arrivée avancée pour prendre son train. Johanne confirme 7 h le lendemain. | — | [`piece_emails_petite_enfance_2010.md`](../../../piece_emails_petite_enfance_2010.md) ; export F71 |
 | 8 nov. 2010 | F153 | Famille paternelle (A-6) | direct | Johanne vérifie les jours travaillés en novembre. LP rectifie les dates et indique qu’il prend le mercredi. | — | [`piece_emails_petite_enfance_2010.md`](../../../piece_emails_petite_enfance_2010.md) ; export F153 |
 | 1er déc. 2010 | F67 | Famille paternelle (A-6) | direct | Johanne veut maintenir le lien avec Alexia et propose hébergement, transport et garde du vendredi. Elle ne fixe ni le 24 ni le 27 décembre. | — | [`piece_thread-67_email-82.md`](../../../piece_thread-67_email-82.md) ; export F67 |
-| 7 déc. 2010 | F66 | Soirs de danse (A-1) | — | Johanne propose une visite le lendemain soir si Élise est à la danse et demande une réponse. | — | [`piece_thread-66_email-81.md`](../../../piece_thread-66_email-81.md) ; export F66 |
-| 9 déc. 2010 | F65 | Soirs de danse (A-1) | — | Johanne dit avoir apprécié sa visite de la veille. LP lui indique les mardis et mercredis de danse. | — | [`piece_thread-65_emails-80-100.md`](../../../piece_thread-65_emails-80-100.md) ; export F65 |
+| 7 déc. 2010 | F66 | Soirs de danse (A-1) | — | Johanne propose une visite le lendemain soir si Élise est à la danse et demande une réponse. Marque le soir de danse récurrent de la session ; organise aussi une visite de Johanne Bazinet (double fonction ; classé aux soirs de danse, non compté au § 22, P577). | — | [`piece_thread-66_email-81.md`](../../../piece_thread-66_email-81.md) ; export F66 |
+| 9 déc. 2010 | F65 | Soirs de danse (A-1) | — | Johanne dit avoir apprécié sa visite de la veille. LP lui indique les mardis et mercredis de danse. Marque le soir de danse récurrent de la session ; organise aussi une visite de Johanne Bazinet (double fonction ; classé aux soirs de danse, non compté au § 22, P577). | — | [`piece_thread-65_emails-80-100.md`](../../../piece_thread-65_emails-80-100.md) ; export F65 |
 | 14 déc. 2010 | F63 | Décision liée à la séparation | — | LP interroge Johanne sur le projet d’Élise de partir à Cuba avec la petite en février. Aucune réservation établie. | — | export F63 ; Gmail `12ce6e515d6e07ae` |
 | 19 déc. 2010 | F154 | Famille paternelle (A-6) | direct | Johanne demande si LP travaille le 27 décembre et si Alexia peut venir au brunch des cousins. Elle attend avant de confirmer. | R · Event 37 | export F154 ; Gmail `12cff53a46a33f20` |
 | 24 déc. 2010 | F178 | Famille paternelle (A-6) | complémentaire (→ F154) | Johanne annule le brunch du 27. Le fil F180 contient la proposition ultérieure. | — | export F178 ; Gmail `12d189759a1bc864` |
@@ -74,11 +74,11 @@ Les fils de la colonne « Photo » : **R**, rencontre annoncée dont la date con
 | 31 janv. 2011 | F60 | Affaires du demandeur | — | Johanne offre de passer prendre LP pour récupérer une clé. LP accepte et demande l’heure. | — | export F60 ; Gmail `12ddc428e2ea89ce` |
 | 25 févr. 2011 | F57 | Santé (A-4) | — | Johanne transmet un avis sur le sommeil et une routine de coucher possible. Aucun rendez-vous fixé. | — | [`piece_thread-57_email-72.md`](../../../piece_thread-57_email-72.md) ; export F57 |
 | 3 mars 2011 | F55 | Affaires du demandeur | — | Johanne et LP discutent de l’éclairage de la cuisine. Aucun projet concernant les enfants dans les messages conservés. | — | export F55 ; Gmail `12e7c586e69e9d6d` |
-| 7 mars 2011 | F53 | Soirs de danse (A-1) | — | Johanne renonce à s’arrêter en voyant la voiture d’Élise. LP précise que la danse est prévue de 19 h à 22 h. | — | [`piece_thread-53_email-114.md`](../../../piece_thread-53_email-114.md) ; export F53 |
-| 15 mars 2011 | F52 | Soirs de danse (A-1) | — | Johanne souhaite passer au moment du bain. LP signale un changement d’horaire de danse et propose le lendemain. Johanne accepte le report. | — | [`piece_thread-52_emails-66-115-116.md`](../../../piece_thread-52_emails-66-115-116.md) ; export F52 |
+| 7 mars 2011 | F53 | Soirs de danse (A-1) | — | Johanne renonce à s’arrêter en voyant la voiture d’Élise. LP précise que la danse est prévue de 19 h à 22 h. Marque le soir de danse récurrent de la session ; organise aussi une visite de Johanne Bazinet (double fonction ; classé aux soirs de danse, non compté au § 22, P577). | — | [`piece_thread-53_email-114.md`](../../../piece_thread-53_email-114.md) ; export F53 |
+| 15 mars 2011 | F52 | Soirs de danse (A-1) | — | Johanne souhaite passer au moment du bain. LP signale un changement d’horaire de danse et propose le lendemain. Johanne accepte le report. Marque le soir de danse récurrent de la session ; organise aussi une visite de Johanne Bazinet (double fonction ; classé aux soirs de danse, non compté au § 22, P577). | — | [`piece_thread-52_emails-66-115-116.md`](../../../piece_thread-52_emails-66-115-116.md) ; export F52 |
 | 12 avr. 2011 | F99 | Famille paternelle (A-6) | direct | Johanne consulte LP pour Pâques. Il précise les disponibilités d’Alexia. Johanne retient le lundi et évoque un souper tôt, sous réserve de la venue de l’enfant. | — | [`piece_thread-99_emails-396-398.md`](../../../piece_thread-99_emails-396-398.md) ; export F99 |
 | 20 avr. 2011 | F181 | Famille paternelle (A-6) | complémentaire (→ F99) | Johanne rappelle le souper du lundi et LP acquiesce. Aucune précision sur les enfants. | — | export F181 ; Gmail `12f739e0e93c8247` |
-| 9 mai 2011 | F49 | Famille paternelle (A-6) | direct | Johanne remercie LP de lui avoir laissé Alexia. Hugo répond au groupe. Le texte rapporte un moment passé sans dater la rencontre. | P · Event 64 | [`piece_thread-49_email-62.md`](../../../piece_thread-49_email-62.md) ; export F49 |
+| 9 mai 2011 | F49 | Famille paternelle (A-6) | complémentaire | Johanne remercie LP de lui avoir laissé Alexia. Hugo répond au groupe. Le texte rapporte un moment passé sans dater la rencontre. Remerciement après la prise en charge ; la présence ne se règle pas dans l'échange (P577). | P · Event 64 | [`piece_thread-49_email-62.md`](../../../piece_thread-49_email-62.md) ; export F49 |
 | 10 juin 2011 | F182 | Famille paternelle (A-6) | direct | Johanne propose le souper du dimanche, en laissant à LP le choix d’amener Alexia. Il répond favorablement sans préciser ce choix. | — | export F182 ; Gmail `1307bb4604f4b176` |
 | 11 juin 2011 | F183 | Famille paternelle (A-6) | direct | Johanne propose une visite d’une heure après le souper d’Alexia. LP décline et prévoit de prendre la voiture en après-midi. | — | export F183 ; Gmail `1307fda0efdd067d` |
 | 13 juin 2011 | F184 | Famille paternelle (A-6) | direct | Johanne propose deux soupers, une arrivée vers 17 h, le repas de la petite puis son retour pour le bain. Elle demande à LP de confirmer. | R · Events 77, 87 | export F184 ; Gmail `1308b7b0c0df31df` |
@@ -87,9 +87,9 @@ Les fils de la colonne « Photo » : **R**, rencontre annoncée dont la date con
 | 4 août 2011 | F185 | Famille paternelle (A-6) | direct | Johanne suggère de dormir au chalet vendredi, de se coucher avec Alexia et de partir vers 3 ou 4 h avant le déjeuner. Aucun choix confirmé. | — | export F185 ; Gmail `131964ef509bb803` |
 | 16 août 2011 | F186 | Famille paternelle (A-6) | direct | Johanne demande à LP de préciser s’il vient au souper du mercredi avec ou sans Alexia. | — | export F186 ; Gmail `131d32d6eb202d1c` |
 | 20 août 2011 | L70 (v2) | Famille paternelle (A-6) | famille associée | Journée au zoo de LP et Alexia; LP : « elle est encore petite pour realiser ». | — | Sans fiche ; Gmail `131e710277dd43a8` (Gmail seulement, non importé) |
-| 1er sept. 2011 | F187 | Famille paternelle (A-6) | direct | Johanne rapporte la marche, le parc, le souper et le bain de la veille avec Alexia. Elle souhaite recommencer. | — | export F187 ; Gmail `1322517cc497cbb1` |
+| 1er sept. 2011 | F187 | Famille paternelle (A-6) | complémentaire | Johanne rapporte la marche, le parc, le souper et le bain de la veille avec Alexia. Elle souhaite recommencer. Récit de la veille (P577). | — | export F187 ; Gmail `1322517cc497cbb1` |
 | 13 sept. 2011 | F188 | Famille paternelle (A-6) | direct | LP propose le souper du samedi avec A. Johanne pense être disponible et prévoit de lui reparler. | — | export F188 ; Gmail `13263d70f3011120` |
-| 23 oct. 2011 | L73 (v2) | Famille paternelle (A-6) | direct | Lunettes oubliées « depuis le soiper de fete a Alexia ». | — | Sans fiche ; Gmail `1333135b34008c4f` (Gmail seulement, non importé) |
+| 23 oct. 2011 | L73 (v2) | Famille paternelle (A-6) | contextuel | Lunettes oubliées « depuis le soiper de fete a Alexia ». Le courriel original est adressé à la sœur du demandeur (vérification du correcteur, P577). | — | Sans fiche ; Gmail `1333135b34008c4f` (Gmail seulement, non importé) |
 | 30 nov. 2011 | F189 | Famille paternelle (A-6) | direct | Johanne confirme la veille de Noël avec les deux filles et demande à LP de la noter. La plage de 16 h à 21 h est la lecture retenue dans l’inventaire. | R · Event 140 | export F189 ; Gmail `133f47a9dd1e776d` |
 | 30 nov. 2011 | F190 | Cadeaux, effets | — | Johanne demande ses préférences à LP et propose une liste de cadeaux pour Alexia à transmettre à Élise. | — | export F190 ; Gmail `133f48cdf177ad6c` |
 | 20 déc. 2011 | F191 | Famille paternelle (A-6) | contextuel | Johanne a proposé le brunch du 8 janvier à 11 h et attend les réponses. Enfants non précisés. | — | export F191 ; Gmail `1345dadc618a5983` |
@@ -103,10 +103,10 @@ Les fils de la colonne « Photo » : **R**, rencontre annoncée dont la date con
 | 10 mars 2012 | F198 | Famille paternelle (A-6) | direct | Johanne propose le souper du lendemain avec Alexia. LP accepte et propose une arrivée vers 17 h et un repas vers 18 h. | — | export F198 ; Gmail `135fd91cb5f18d30` |
 | 30 mars 2012 | F199 | Famille paternelle (A-6) | direct | Johanne laisse le choix à LP, qui signale les plans d’Élise le 8. Elle propose le 9 à 18 h, le bain à 19 h 15 et le coucher à 20 h. LP accepte. | — | export F199 ; Gmail `13663f4176fb2266` |
 | 5 mai 2012 | F200 | Famille paternelle (A-6) | direct | Johanne propose le repas du dimanche en évoquant Alexia. LP confirme 17 h sans préciser qui vient. | — | export F200 ; Gmail `1371cf2702ce4ac0` |
-| 12 mai 2012 | F201 | Famille paternelle (A-6) | direct | Johanne demande les plans du midi. LP annonce un départ dans les 30 à 60 minutes. Le corps du message ne précise pas qui part. | R · Events 178-179 | export F201 ; Gmail `137410e322002f27` |
+| 12 mai 2012 | F201 | Famille paternelle (A-6) | complémentaire | Johanne demande les plans du midi. LP annonce un départ dans les 30 à 60 minutes. Le corps du message ne précise pas qui part. Les enfants ne sont pas nommés ; la photographie situe Alexia au chalet ce jour-là (P577). | R · Events 178-179 | export F201 ; Gmail `137410e322002f27` |
 | 16 mai 2012 | F202 | Famille paternelle (A-6) | complémentaire | Johanne envisage une visite de cinq minutes pour saluer Alexia lors d’un prochain passage. Aucune date arrêtée. | — | export F202 ; Gmail `13756a6f76813709` |
 | 9 juin 2012 | F203 | Famille paternelle (A-6) | direct | Johanne invite LP et Alexia. LP propose 17 h et un repas à 18 h. Johanne annonce le report et propose une visite en semaine. LP acquiesce. | — | export F203 ; Gmail `137d27c445842ead` |
-| 15 juin 2012 | F204 | Famille paternelle (A-6) | direct | Johanne vérifie le projet de chalet du lendemain et LP le confirme. Le fil ne nomme pas les enfants. | R · Event 188 | export F204 ; Gmail `137f02cc07cbf098` |
+| 15 juin 2012 | F204 | Famille paternelle (A-6) | complémentaire (→ F205) | Johanne vérifie le projet de chalet du lendemain et LP le confirme. Le fil ne nomme pas les enfants. (P577) | R · Event 188 | export F204 ; Gmail `137f02cc07cbf098` |
 | 16 juin 2012 | F205 | Famille paternelle (A-6) | direct | LP prévoit de s’asseoir à l’arrière auprès d’Alexia. Le message ne précise ni destination ni date du trajet. | — | export F205 ; Gmail `137f54901578f82e` |
 | 23 juin 2012 | F206 | Famille paternelle (A-6) | direct | Johanne propose le souper du 7 juillet et souhaite la présence d’Alexia. LP répond que cela devrait être possible. | R · Event 190 | export F206 ; Gmail `1381917500bf1de5` |
 | 27 juin 2012 | F207 | Famille paternelle (A-6) | direct | Johanne relance LP pour le 7. Après avoir signalé une fête d’amie, LP propose 18 h 30 avec la petite, qui aura déjà mangé. Johanne maintient le souper. | R · Event 190 | export F207 ; Gmail `1382e87b63615f73` |
@@ -119,7 +119,7 @@ Les fils de la colonne « Photo » : **R**, rencontre annoncée dont la date con
 | 6 mars 2013 | F91 | Logistique | — | LP prévoit de récupérer des impressions après avoir conduit Alexia. Johanne indique où elle les a déposées. | — | [`piece_thread-91_emails-369-370.md`](../../../piece_thread-91_emails-369-370.md) ; export F91 |
 | 15 mars 2013 | F213 | Famille paternelle (A-6) | direct | LP annonce l’entente avec Annie pour le dimanche de Pâques sans enfants. Johanne confirme. | — | export F213 ; Gmail `13d700ef2dd30bd2` |
 | 26 mars 2013 | F214 | Famille paternelle (A-6) | complémentaire (→ F213) | Johanne demande confirmation pour le dimanche de Pâques à 18 h. LP accepte. Enfants non précisés dans ce fil. | — | export F214 ; Gmail `13da7d7ca4dbec8f` |
-| 7 mai 2013 | F115 | Soirs de danse (A-1) | — | LP confirme qu’il attend Johanne. Sa réponse ne nomme pas la danse. Le rattachement au volet provient de la question citée et de l’inventaire. | — | [`piece_thread-115_email-474.md`](../../../piece_thread-115_email-474.md) ; export F115 |
+| 7 mai 2013 | F115 | Soirs de danse (A-1) | — | LP confirme qu’il attend Johanne. Sa réponse ne nomme pas la danse. Le rattachement au volet provient de la question citée et de l’inventaire. Marque le soir de danse récurrent de la session ; organise aussi une visite de Johanne Bazinet (double fonction ; classé aux soirs de danse, non compté au § 22, P577). | — | [`piece_thread-115_email-474.md`](../../../piece_thread-115_email-474.md) ; export F115 |
 | 11 juin 2013 | F215 | Famille paternelle (A-6) | contextuel | LP annonce la garde du lendemain par les sœurs d’Élise. Johanne l’invite à souper et il accepte. | — | export F215 ; Gmail `13f358a721498edc` |
 | 12 juin 2013 | F216 | Famille paternelle (A-6) | direct | Johanne demande si Alexia aura mangé et à quelle heure prévoir le repas. LP précise ensuite que les enfants ne viendront pas et annonce son départ imminent. | — | export F216 ; Gmail `13f39f31ce1df33c` |
 | 23 juin 2013 | F90 | Famille paternelle (A-6) | contextuel | LP décrit son arrivée, le souper et un besoin de charbon. Aucun enfant mentionné. | — | export F90 ; Gmail `13f70b51ba91ffa7` |
@@ -143,21 +143,21 @@ Les fils de la colonne « Photo » : **R**, rencontre annoncée dont la date con
 | 17 janv. 2014 | F25 | Famille paternelle (A-6) | direct | LP se dit seul avec les enfants samedi puis signale une gastro. Johanne renonce à inviter Annie à souper en raison du risque de contagion. | — | export F25 ; Gmail `143a0f83f085d48d` |
 | 19 janv. 2014 | F226 | Famille paternelle (A-6) | direct | Johanne propose le 1er février puis le 31 janvier. LP propose deux soupers distincts. Elle envisage un report au 8 février et LP doit vérifier les plans d’Élise. | — | export F226 ; Gmail `143ab24d14f5daa1` |
 | 23 janv. 2014 | F227 | Famille paternelle (A-6) | complémentaire (→ F226) | Johanne consulte les destinataires pour le vendredi 31. LP confirme et offre 17 h ou 19 h. Les enfants ne sont pas mentionnés. | — | export F227 ; Gmail `143c1aa29b0bba40` |
-| 26 janv. 2014 | F228 | Famille paternelle (A-6) | complémentaire | Johanne demande de l’aide informatique et suggère à LP de venir avec Alexia. Visite non confirmée. | — | export F228 ; Gmail `143cebdb1208fe02` |
+| 26 janv. 2014 | F228 | Famille paternelle (A-6) | direct | Johanne demande de l’aide informatique et suggère à LP de venir avec Alexia. Visite non confirmée. Proposition de visite avec Alexia (P577). | — | export F228 ; Gmail `143cebdb1208fe02` |
 | 12 févr. 2014 | F229 | Famille paternelle (A-6) | direct | LP, avec les deux enfants, vérifie si Johanne est chez elle. Elle est disponible en après-midi et demande un appel. Aucune garde expressément convenue. | — | export F229 ; Gmail `14425f64d05a1d29` |
 | 18 févr. 2014 | F230 | Famille paternelle (A-6) | direct | Johanne propose un accueil à 7 h et un retour à 16 h 30. LP annonce qu’Élise prendra finalement congé. | — | export F230 ; Gmail `14446ab1a64c054a` |
 | 4 mars 2014 | F231 | Famille paternelle (A-6) | direct | Johanne propose un souper le samedi. LP prévoit de venir seul en raison du souper des enfants à 17 h. | — | export F231 ; Gmail `1448f6da063df44d` |
 | 5 mars 2014 | F232 | Famille paternelle (A-6) | complémentaire (→ F231) | Johanne confirme un barbecue. Le message ne précise ni date ni participants. | — | export F232 ; Gmail `1449371d6f8aed89` |
-| 9 mars 2014 | F233 | Soirs de danse (A-1) | — | Johanne demande si Élise danse le lendemain. Après confirmation de LP, elle annonce son arrivée à 6 h 30, sans précision matin ou soir dans le message. | — | export F233 ; Gmail `144a94ae40829800` |
-| 1er avr. 2014 | F234 | Famille paternelle (A-6) | direct | Johanne demande à LP de vérifier auprès d’Élise les disponibilités pour le souper de Pâques du 19 ou du 20. | — | export F234 ; Gmail `1451f8e258a8b8c3` |
+| 9 mars 2014 | F233 | Soirs de danse (A-1) | — | Johanne demande si Élise danse le lendemain. Après confirmation de LP, elle annonce son arrivée à 6 h 30, sans précision matin ou soir dans le message. Marque le soir de danse récurrent de la session ; organise aussi une visite de Johanne Bazinet (double fonction ; classé aux soirs de danse, non compté au § 22, P577). | — | export F233 ; Gmail `144a94ae40829800` |
+| 1er avr. 2014 | F234 | Famille paternelle (A-6) | direct | Johanne demande à LP de vérifier auprès d’Élise les disponibilités pour le souper de Pâques du 19 ou du 20. Élise n'entretenant plus de lien avec la famille paternelle, la vérification auprès d'elle porte sur la disponibilité des enfants (P577). | — | export F234 ; Gmail `1451f8e258a8b8c3` |
 | 2 avr. 2014 | F235 | Famille paternelle (A-6) | complémentaire (→ F234) | Johanne relance LP sur le choix du samedi ou du dimanche pour pouvoir inviter Maïka et sa mère. | — | export F235 ; Gmail `14522c64807464bb` |
 | 3 avr. 2014 | F236 | Famille paternelle (A-6) | direct | Johanne fixe le dimanche de Pâques. LP indique que les enfants seront absents. Un autre souper dépend de l’état de santé de Raymond. | — | export F236 ; Gmail `145286dd30bde142` |
-| 6 avr. 2014 | F237 | Famille paternelle (A-6) | complémentaire | Johanne commente le repas et se rend disponible pour Nicolas si LP en a besoin. Aucun horaire de garde convenu. | — | export F237 ; Gmail `14536fe5bcbcc231` |
+| 6 avr. 2014 | F237 | Famille paternelle (A-6) | direct | Johanne commente le repas et se rend disponible pour Nicolas si LP en a besoin. Aucun horaire de garde convenu. Offre de garde de Nicolas (P577). | — | export F237 ; Gmail `14536fe5bcbcc231` |
 | 29 avr. 2014 | F238 | Famille paternelle (A-6) | direct | Johanne propose le samedi 3 mai avec tous les enfants et attend l’accord de la famille. | — | export F238 ; Gmail `145aedb58be56191` |
 | 29 avr. 2014 | F239 | Famille paternelle (A-6) | direct | Johanne vérifie la disponibilité des enfants le 11 et suggère le dîner pour limiter leur fatigue. | — | export F239 ; Gmail `145af6eec45dcc3c` |
 | 1er mai 2014 | F240 | Famille paternelle (A-6) | direct | LP explique la disponibilité des enfants pour la fête des Mères. Johanne propose de reporter à la fête des Pères. LP signale le spectacle de danse d’Alexia. | — | export F240 ; Gmail `145b7b1bfee872e4` |
 | 12 mai 2014 | F241 | Famille paternelle (A-6) | complémentaire (→ F240) | Johanne remercie LP pour un souper, des fleurs et un cadeau. Elle ne précise pas si les enfants étaient présents. | — | export F241 ; Gmail `145f0961a75f9e93` |
-| 23 mai 2014 | F242 | Famille paternelle (A-6) | direct | LP relance Johanne pour le dimanche et rapporte avoir vérifié avec Élise. Johanne doit encore consulter sa fille. | R · Event 284 | export F242 ; Gmail `146252de01839011` |
+| 23 mai 2014 | F242 | Famille paternelle (A-6) | direct | LP relance Johanne pour le dimanche et rapporte avoir vérifié avec Élise. Johanne doit encore consulter sa fille. Même lecture que F234 : la disponibilité des enfants se vérifie par le demandeur, auprès de leur mère (P577). | R · Event 284 | export F242 ; Gmail `146252de01839011` |
 | 23 mai 2014 | F243 | Famille paternelle (A-6) | complémentaire (→ F242) | Johanne écrit « 5H30 » pour le barbecue et LP accepte. Le jour et la présence des enfants ne sont pas précisés ici. | — | export F243 ; Gmail `1462a4595c983bdd` |
 | 26 mai 2014 | F244 | Famille paternelle (A-6) | complémentaire (→ F242) | Johanne remercie le groupe pour le souper de la veille. Sa phrase sur les accompagnateurs reste inachevée. | P · Event 284 | export F244 ; Gmail `14639800b97f4ae0` |
 | 11 juin 2014 | F245 | Famille paternelle (A-6) | direct | Johanne propose samedi, offre d’emmener les enfants au parc et demande leur heure d’arrivée. LP vérifie puis indique que le samedi ne convient pas. | — | export F245 ; Gmail `1468aa43c311541f` |
@@ -173,7 +173,7 @@ Les fils de la colonne « Photo » : **R**, rencontre annoncée dont la date con
 | 3 sept. 2014 | F255 | Famille paternelle (A-6) | complémentaire | LP décline le souper car il doit être chez lui avec les enfants entre 20 h et 21 h. Il distingue ce créneau de son propre hébergement. | — | export F255 ; Gmail `1483cba95bc3abea` |
 | 16 sept. 2014 | F23 | Famille paternelle (A-6) | direct ; famille associée | Johanne réserve le 27 sous condition. LP propose de fêter Alexia et Johanne approuve l’idée. LP rapporte aussi le souhait de Nicolas de la voir. | R · Event 291 | [`piece_thread-23_email-29.md`](../../../piece_thread-23_email-29.md) ; export F23 |
 | 8 oct. 2014 | F256 | Famille paternelle (A-6) | direct | LP propose deux lieux pour le souper du dimanche avec les enfants. Johanne propose de se déplacer pour faciliter leur coucher. Le rapprochement avec F143 est inféré. | — | export F256 ; Gmail `148f03ee813ca1df` |
-| 10 oct. 2014 | F143 | Famille paternelle (A-6) | direct | LP annonce qu’ils iront finalement souper chez Johanne et confirme deux autres invités. Il ne nomme pas ici les enfants. | — | [`piece_thread-143_emails-584-587.md`](../../../piece_thread-143_emails-584-587.md) ; export F143 |
+| 10 oct. 2014 | F143 | Famille paternelle (A-6) | complémentaire (→ F256) | LP annonce qu’ils iront finalement souper chez Johanne et confirme deux autres invités. Il ne nomme pas ici les enfants. Changement de lieu d'un souper organisé avec les enfants en F256 (P577). | — | [`piece_thread-143_emails-584-587.md`](../../../piece_thread-143_emails-584-587.md) ; export F143 |
 | 20 nov. 2014 | F257 | Cadeaux, effets | — | Johanne indique son achat pour Nicolas et demande à LP de consulter Élise au sujet du cadeau d’Alexia. | — | export F257 ; Gmail `149cf2c360c295f8` |
 | 23 nov. 2014 | F258 | Famille paternelle (A-6) | famille associée | Johanne transmet la demande du père de LP concernant la date du spectacle. Aucune date donnée dans ce fil. | — | export F258 ; Gmail `149dfa18cff95e51` |
 | 24 nov. 2014 | F259 | Famille paternelle (A-6) | famille associée | Johanne demande deux fois la date du spectacle. LP répond le 14 décembre. Aucune confirmation de présence. | D · Event 302 | export F259 ; Gmail `149e23a4931cbd3b` |
@@ -196,7 +196,11 @@ Les fils de la colonne « Photo » : **R**, rencontre annoncée dont la date con
 
 ## 5. Pièces
 
-Les fils retenus devront figurer parmi les pièces produites avec la demande. Les fiches existantes sont indiquées ; pour les autres, la transcription de l'export fait foi en attendant leur fiche. Les cinq fils qui n'existent que dans Gmail, et la réponse de la sœur du demandeur au fil F219 (absente de la base), sont à importer.
+Les fils retenus devront figurer parmi les pièces produites avec la demande. Les fiches existantes sont indiquées ; pour les autres, la transcription de l'export fait foi en attendant leur fiche. Sont à importer : les cinq fils qui n'existent que dans Gmail ; la réponse de la sœur du demandeur au fil F219 ; les courriels du demandeur à sa sœur du 29 avril 2014 (Gmail `145af106cfa8c83d`) et du 9 décembre 2014 (Gmail `14a3140a48036857`), cités à l'annexe A-6.
+
+Les fils des soirs de danse qui organisent aussi une visite de Johanne Bazinet restent classés aux soirs de danse (annexe A-1) : leur fonction propre est de marquer le soir de semaine récurrent de la session (P577).
+
+**Piste.** L'export ne couvre que les échanges entre le demandeur et sa mère ; les fils à plusieurs destinataires, avec sa sœur notamment, peuvent contenir d'autres échanges de coordination.
 
 ## 6. Limites
 
