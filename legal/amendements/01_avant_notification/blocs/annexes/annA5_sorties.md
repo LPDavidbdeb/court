@@ -4,7 +4,8 @@ titre: "Les sorties et le contrôle des accès"
 requete: [6, 16, 17, 20, 21]
 rattachee_a: p2_axe4_participation
 statut: à valider
-registre: [P144, P166, P171, P190, P201, P203, P204, P205, P206, P207, P209, P210, P211, P215, P216, P217, P227]
+registre: [P144, P166, P171, P190, P201, P203, P204, P205, P206, P207, P209, P210, P211, P215, P216, P217, P227, P575]
+modifiee: "15 décembre 2026, rapport du correcteur et précisions du demandeur (P575) ; version précédente : blocs/archive/2026-12-15_rapport_correcteur/"
 source: "annexes_axe4/A-5_sorties.md (version 7, 19 novembre 2026)"
 ---
 
@@ -14,7 +15,7 @@ source: "annexes_axe4/A-5_sorties.md (version 7, 19 novembre 2026)"
 
 Paragraphe de la demande auquel la présente annexe se rattache :
 
-Pendant la vie commune, le demandeur était impliqué et investi dans le développement de ses enfants : de son propre mouvement, il les emmenait régulièrement en sortie, tel qu'il appert de l'annexe A-5.
+Pendant la vie commune, le demandeur était impliqué et investi dans le développement de ses enfants : il les emmenait régulièrement en sortie, le plus souvent à son initiative, tel qu'il appert de l'annexe A-5.
 
 ## Les pièces du volet {#aA5-pieces}
 
@@ -42,6 +43,7 @@ Pendant la vie commune, le demandeur était impliqué et investi dans le dévelo
 | dimanche 5 mai 2013 | Event 234 (sans fiche) | Archipel (île Sainte-Hélène), randonnée à vélo avec Alexia, une amie et ses parents ; la défenderesse reste à la maison avec Nicolas |
 | 17, 18 et 31 mai 2013 | `legal/piece_event-235.md`, `legal/piece_event-237.md`, `legal/piece_event-240.md` | Au parc Alexandra et au parc Lespérance avec Alexia et ses amies |
 | mercredi 21 août 2013 | Event 261 (sans fiche) | Au Village du Père Noël avec Alexia |
+| vendredi 23 août 2013 | Event 262 (sans fiche) | Dans une ferme avec Alexia, Nicolas et la défenderesse |
 | samedi 28 septembre 2013 | Event 266 (sans fiche) | Archipel (île Notre-Dame), avec Nicolas, huit mois, après une course ; ils attendent l'ouverture des écluses du pont Victoria |
 | samedi 2 août 2014 | `legal/piece_event-287.md` | Marche et jeux au parc Alexandra avec Alexia et Nicolas |
 
@@ -96,13 +98,14 @@ En mars 2012, la défenderesse décrit à une amie un père qui veut passer la f
 
 ## Ce qui en résulte {#aA5-resultat}
 
-Pendant la vie commune, le demandeur emmenait ses enfants en sortie de son propre mouvement, de façon répétée, dès le jeune âge d'Alexia. Ces sorties sont toutes des journées. Lorsqu'il a voulu passer une nuit ou une fin de semaine avec Alexia, au chalet ou à Cape Cod, la défenderesse s'y est opposée, pour un motif qui a changé d'une année à l'autre.
+Pendant la vie commune, le demandeur emmenait ses enfants en sortie, le plus souvent à son initiative, de façon répétée, dès le jeune âge d'Alexia. Ces sorties sont toutes des journées. Lorsqu'il a voulu passer une nuit ou une fin de semaine avec Alexia, au chalet ou à Cape Cod, la défenderesse s'y est opposée, pour un motif qui a changé d'une année à l'autre.
 
 ## Portée et limites {#aA5-portee-et-limites}
 
 - Les photographies montrent l'enfant et le lieu ; la présence du demandeur vient de l'explication enregistrée dans chaque événement et de son témoignage. Les photographies ont été prises par le demandeur.
-- Les vingt-six dates du tableau 2.1 sont un plancher : elles se limitent aux parcs, à Dunham, à l'archipel des îles Sainte-Hélène et Notre-Dame, à la cabane à sucre et au Village du Père Noël, et ne comptent ni le chalet (annexe A-6), ni l'escalade, ni les autres sorties.
-- La défenderesse est présente à trois de ces sorties (4 janvier 2011, 21 janvier 2012, 14 avril 2013) ; elles établissent la participation du demandeur aux sorties, non sa charge seule (P171).
+- Les vingt-sept dates du tableau 2.1 sont un plancher : elles se limitent aux parcs, à Dunham, à l'archipel des îles Sainte-Hélène et Notre-Dame, à la cabane à sucre, au Village du Père Noël et à une ferme, et ne comptent ni le chalet (annexe A-6), ni l'escalade, ni les autres sorties.
+- Certaines de ces sorties étaient des initiatives de la défenderesse : la cabane à sucre (15 avril 2012 et 14 avril 2013), le Village du Père Noël (21 août 2013) et la ferme (23 août 2013). Pour la ferme, elle écrit le 30 juin 2013 : « j'ai toujours les billets pour la ferme! » (`legal/piece_thread-109.md`). L'initiative des autres sorties repose sur le témoignage du demandeur. Le zoo de Granby et la cueillette de pommes, hors du tableau, venaient aussi de la défenderesse.
+- La défenderesse est présente à quatre de ces sorties (4 janvier 2011, 21 janvier 2012, 14 avril 2013, 23 août 2013) ; elles établissent la participation du demandeur aux sorties, non sa charge seule (P171).
 - Plusieurs sorties d'avril à juillet 2011 se situent pendant la séparation de 2011.
 - Le refus de mars 2012 invoque un motif de santé concret, que l'amie de la défenderesse approuve ; l'état d'Alexia ce jour-là n'est pas tranché.
 - Le motif de l'âge opposé en juillet 2012 et au printemps 2013 repose sur le témoignage du demandeur, appuyé par le courriel de janvier 2012.

@@ -4,7 +4,8 @@ titre: "La garderie"
 requete: [15, 17]
 rattachee_a: p2_axe4_participation
 statut: à valider
-registre: [P188, P190, P227]
+registre: [P188, P190, P227, P575]
+modifiee: "15 décembre 2026, rapport du correcteur et précisions du demandeur (P575) ; version précédente : blocs/archive/2026-12-15_rapport_correcteur/"
 source: "annexes_axe4/A-2_garderie.md (version 3, 18 novembre 2026)"
 ---
 
@@ -21,7 +22,7 @@ Pendant la vie commune, lorsque les enfants fréquentaient la garderie ou la mat
 | Date | Pièce | Ce que la pièce montre |
 |---|---|---|
 | jeudi 24 novembre 2011, 15 h 54 | `legal/piece_thread-42_email-54.md` | Le demandeur à la défenderesse, au sujet d'Alexia, deux ans : « vas tu la chercher ou j'y vais? » |
-| mardi 6 mars 2012, 7 h 54 | `legal/piece_thread-78_email-347.md` | Le demandeur part tôt pour être à la maison tôt et s'occuper d'Alexia, afin que la défenderesse puisse partir de la maison et du travail plus tard |
+| mardi 6 mars 2012, 7 h 54 | `legal/piece_thread-78_email-347.md` | Le demandeur part tôt parce qu'il doit être à la maison de bonne heure le soir, la défenderesse ayant son cours de danse ; il lui rappelle lui avoir offert de s'occuper d'Alexia pour qu'elle parte plus tard de la maison et du travail (offre ; son acceptation n'est pas établie) |
 | jeudi 18 octobre 2012, 9 h 06 à 9 h 21 | `legal/piece_event-213.md` | Alexia, trois ans, dehors le matin, habillée pour sortir, sur un trottoir résidentiel |
 | vendredi 19 octobre 2012, 8 h 20 à 8 h 36 | `legal/piece_event-214.md` | Même scène le lendemain matin |
 | mercredi 6 mars 2013, 0 h 02 | `legal/piece_thread-91_emails-369-370.md` | Le demandeur à sa mère : « Je passerai les chercher demain matin apres etre aller porter Alexia. » |
@@ -50,9 +51,9 @@ Le 6 mars 2012 à 7 h 54, le demandeur écrit à la défenderesse (`legal/piece_
 
 « je t'ai offert, avec beinveillance et bonne volonté, de m'occuper d'alexia pour que tu puisse partir du travail plus tard pour que tu puisse egalement partir de la maison plus tard »
 
-Ce jour-là, le demandeur part travailler tôt pour rentrer tôt et s'occuper d'Alexia ; la défenderesse peut quitter la maison plus tard le matin et le travail plus tard en fin de journée. Chacun des parents tient une extrémité de la journée, selon son horaire.
+Ce jour-là, le demandeur part travailler tôt parce qu'il doit être à la maison de bonne heure le soir, la défenderesse ayant son cours de danse. Il lui rappelle lui avoir offert de s'occuper d'Alexia afin qu'elle puisse partir plus tard de la maison et du travail. Le courriel ne dit pas si l'offre a été acceptée.
 
-Le courriel montre surtout la coordination entre les parents qu'exigeait la pratique d'une activité récurrente : le cours de danse de la défenderesse revenait chaque semaine, pendant des sessions totalisant de l'ordre de trente semaines par année (annexe A-1). Chaque semaine de la session, il fallait organiser la journée des deux parents pour que l'un d'eux soit à la maison avec l'enfant ce soir-là ; « je sais que je dois etre a la maison de bonne heure ce soir parceque tu danses » dit que cette organisation était connue d'avance. Le courriel ne nomme pas la garderie ; il montre le mécanisme de répartition à l'œuvre, non un trajet particulier.
+Le courriel montre surtout la coordination entre les parents qu'exigeait la pratique d'une activité récurrente : le cours de danse de la défenderesse revenait chaque semaine, pendant des sessions totalisant de l'ordre de trente semaines par année (annexe A-1). Chaque semaine de la session, il fallait organiser la journée des deux parents pour que l'un d'eux soit à la maison avec l'enfant ce soir-là ; « je sais que je dois etre a la maison de bonne heure ce soir parceque tu danses » dit que cette organisation était connue d'avance. Le courriel ne nomme pas la garderie ; il montre le mécanisme de répartition, non un trajet particulier.
 
 ### Les trajets, de 2011 à 2015
 
@@ -77,7 +78,7 @@ Pendant la vie commune, les trajets de la garderie, puis de la maternelle, faisa
 ## Portée et limites {#aA2-portee-et-limites}
 
 - L'annexe établit que les trajets faisaient partie des responsabilités ordinaires du demandeur ; elle ne compte pas chaque trajet et ne prétend pas à une alternance égale.
-- La règle de répartition selon les horaires de travail, et son but de réduire le temps passé par les enfants en garde, reposent sur le témoignage du demandeur ; le courriel du 6 mars 2012 en montre une application.
+- La règle de répartition selon les horaires de travail, et son but de réduire le temps passé par les enfants en garde, reposent sur le témoignage du demandeur ; le courriel du 6 mars 2012 en montre le principe, dans une offre du demandeur.
 - Les courriels du 24 novembre 2011 et du 6 mars 2013 ne nomment pas la garderie (« la chercher », « porter Alexia ») ; seuls ceux de septembre 2014 et de février 2015 portent le mot.
 - Les photographies des 18 et 19 octobre 2012 montrent Alexia dehors le matin ; elles ne montrent ni le demandeur ni l'école. Sa présence et la destination viennent de l'explication enregistrée et de son témoignage.
 - Le courriel du 6 mars 2013 est envoyé à 0 h 02 ; « demain matin » peut viser le 6 ou le 7 mars.

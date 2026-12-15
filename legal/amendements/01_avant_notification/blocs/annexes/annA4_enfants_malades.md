@@ -4,8 +4,8 @@ titre: "Les enfants malades et les imprévus"
 requete: [6, 15, 17]
 rattachee_a: p2_axe4_participation
 statut: à valider
-registre: [P201, P202, P227, P573]
-modifiee: "14 décembre 2026, section sur le relais entre les parents (P573) ; version précédente : blocs/archive/2026-12-14_annexe_A-4_relais/"
+registre: [P201, P202, P227, P573, P575]
+modifiee: "15 décembre 2026, rapport du correcteur et précisions du demandeur (P575) ; version précédente : blocs/archive/2026-12-15_rapport_correcteur/"
 source: "annexes_axe4/A-4_enfants_malades.md (version 1, 18 novembre 2026)"
 ---
 
@@ -19,7 +19,7 @@ Lorsqu'un enfant était malade, devait voir le médecin, ou que la personne qui 
 
 ## Les pièces du volet, par ordre chronologique {#aA4-pieces}
 
-Seize courriels du demandeur à ses supérieurs, à la Banque Nationale, écrits le jour même, et un échange Google Chat avec la défenderesse.
+Les courriels du demandeur à ses supérieurs, à la Banque Nationale, documentent seize épisodes où il s'absente ou adapte sa journée de travail pour les enfants ; un échange Google Chat avec la défenderesse s'y ajoute.
 
 | Date | Pièce | Ce que la pièce montre |
 |---|---|---|
@@ -37,7 +37,7 @@ Seize courriels du demandeur à ses supérieurs, à la Banque Nationale, écrits
 | 8 février 2013 | `legal/piece_thread-33_email-41.md` | Sept jours après la naissance de Nicolas : « nous ne dormons qje quelqjes heures par nuit depuis une semaine et je suis épuisé » ; il sera de retour le lundi |
 | 3 juin 2013 | `legal/piece_thread-32_email-40.md` | « je vais rester a la maison aujourd hui pour aider ma conjointe avec le bebe, elle ne se sent pas tres bien et ma belle mere n' est pas dsiponible » |
 | 5 mai 2014 | `legal/piece_thread-24_email-30.md` | « je vais à la clinique ce matin avec mon gars » |
-| 3 décembre 2014 | `legal/piece_chatsequence-3.md` (C3) | La défenderesse : « urgence — 13h30 — nicolas david » ; le demandeur : « ma mere va me faire un lift elle part a 12h » ; la défenderesse : « il faut vraiment juste que tu arrives avant 12h30 car ils commencent le processus dodo » |
+| 3 décembre 2014 | `legal/piece_chatsequence-3.md` (C3) | La défenderesse : « il faut aller chercher nicolas », puis « urgence » et « 13h30 » ; le demandeur : « bon ma mere va me faire un lift elle part a 12h » ; la défenderesse : « ok j'ai averti que je ne savais pas à quelle heure tu allais arrivé mais que tu t'en venais », puis « il faut vraiment juste que tu arrives avant 12h30 » et « car ils commencent le processus dodo » |
 | 16 décembre 2014 | `legal/piece_thread-22_email-28.md` | « je suis malade et en plus je dois m occuper de mon gars » |
 | 16 décembre 2014 | `legal/piece_chatsequence-3.md` (C4) | La défenderesse : « as tu été cherché ses antibio » ; le demandeur : « je vais y aller sa fievre a baisser et il est en feu » |
 | 19 décembre 2014 | `legal/piece_thread-21_email-27.md` | « Aucun des enfants ni moi avons dormis la nuit dernière » ; « Élise ma conjointe va prendre la relève si la situation perdure. » |
@@ -55,7 +55,7 @@ L'unité retenue est l'épisode, non le courriel : les deux courriels de mai 201
 - **La maladie d'un enfant** : 2 mai, 6 septembre et 12 décembre 2011 ; 4 juillet et 10 septembre 2012 ; 16 et 19 décembre 2014.
 - **Le médecin, le pédiatre, la clinique** : 2 mai 2011 (médecin), 25 mai 2011 (vaccins), 5 mai 2014 (clinique), 3 décembre 2014 (urgence).
 - **La garde qui fait défaut** : 7 mars 2011 (gardienne), 16 décembre 2011 (belle-mère), 3 juin 2013 (belle-mère, et la défenderesse souffrante, avec le bébé).
-- **Les nuits sans sommeil** : 8 février 2013, après la naissance de Nicolas ; 19 décembre 2014.
+- **Les nuits sans sommeil** : 8 février 2013, après la naissance de Nicolas (le demandeur reste à la maison, un nouveau-né demandant beaucoup de soins, selon son témoignage) ; 19 décembre 2014.
 - **Un besoin non précisé** : 6 juillet et 29 août 2011, 22 mai 2012.
 
 ### Plus qu'une présence : le suivi des soins
@@ -63,15 +63,15 @@ L'unité retenue est l'épisode, non le courriel : les deux courriels de mai 201
 Le demandeur ne se borne pas à rester à la maison :
 - le 2 mai 2011, il conduit Alexia chez le médecin ; le lendemain, il écrit qu'il jugeait le traitement prescrit inadéquat et que la seconde consultation, faite par la défenderesse, lui a donné raison ;
 - le 5 mai 2014, il conduit Nicolas à la clinique ;
-- le 3 décembre 2014, il s'organise, avec l'aide de sa mère, pour arriver avant 12 h 30 en vue du rendez-vous de Nicolas à l'urgence, à 13 h 30 ;
-- le 16 décembre 2014, malade lui-même, il s'occupe de Nicolas, suit sa fièvre et va chercher ses antibiotiques.
+- le 3 décembre 2014, à la demande de la défenderesse, il quitte son travail, se fait conduire par sa mère, va chercher Nicolas à la garderie avant la sieste et le conduit seul au rendez-vous à l'urgence, à 13 h 30 (le déroulement repose sur le témoignage du demandeur) ;
+- le 16 décembre 2014, malade lui-même, il s'occupe seul de Nicolas et suit sa fièvre ; dans l'après-midi, il écrit à la défenderesse que la fièvre a baissé, que l'enfant a retrouvé son énergie (« il est en feu ») et qu'il va chercher ses antibiotiques, ce qu'il fait (témoignage du demandeur).
 
 ### Le relais entre les parents
 
 Les pièces montrent une coopération dans les deux sens, selon les circonstances :
 - le 2 mai 2011, le demandeur conduit Alexia chez le médecin ; le lendemain, la défenderesse consulte un second médecin (`legal/piece_thread-50_emails-64-118.md`) ;
 - le 3 juin 2013, le demandeur reste à la maison pour aider la défenderesse, souffrante, avec le bébé, la belle-mère n'étant pas disponible (`legal/piece_thread-32_email-40.md`) ;
-- le 3 décembre 2014, la défenderesse lui transmet l'heure du rendez-vous d'urgence de Nicolas et l'heure à laquelle il doit arriver ; il organise son déplacement (`legal/piece_chatsequence-3.md`, C3) ;
+- le 3 décembre 2014, la défenderesse lui demande d'aller chercher Nicolas pour un rendez-vous à l'urgence, avise la garderie de sa venue et lui indique l'heure à laquelle il doit arriver ; il organise son déplacement (`legal/piece_chatsequence-3.md`, C3) ;
 - le 16 décembre 2014, il s'occupe de Nicolas ; la défenderesse lui demande s'il est allé chercher les antibiotiques (`legal/piece_chatsequence-3.md`, C4) ;
 - le 19 décembre 2014, il a la charge des enfants et écrit que la défenderesse « va prendre la relève si la situation perdure » (`legal/piece_thread-21_email-27.md`).
 
@@ -90,7 +90,9 @@ De mars 2011 à décembre 2014, lorsque la vie ordinaire était interrompue par 
 - Les pièces ne recensent pas tous les épisodes vécus par la famille ; seize est un plancher.
 - Elles ne mesurent pas la part assumée par la défenderesse.
 - Certaines journées tiennent à un rendez-vous ou à une garde défaillante, non à la maladie d'un enfant ; trois ne précisent pas le besoin.
-- Le courriel du 8 février 2013 établit l'absence et les nuits perturbées, non la répartition des soins de nuit.
+- Le courriel du 8 février 2013 établit l'absence et les nuits perturbées, non la répartition des soins de nuit. Il ne figurait pas dans la liasse préparée sous P-43 ; il est à ajouter aux pièces produites avec la demande.
+- Le 3 décembre 2014, la défenderesse ne nomme pas la personne qu'elle a avertie ; il s'agit de la garderie selon le demandeur.
+- L'avis à l'employeur n'est pas toujours donné le jour même : le 25 mai 2011, il annonce un rendez-vous du lendemain. Le moment de l'avis ne change pas le fait de l'absence.
 - Le passage du 3 mai 2011 rapporte l'appréciation du demandeur ; le Tribunal n'a pas à juger du traitement médical.
 
 <!-- fin-du-texte -->

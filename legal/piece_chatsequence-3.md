@@ -15,14 +15,44 @@
 > Élise : *« as tu acheté lhabit de neige a nico »* — LP : *« as tu l lien je vais l'achetr la »*
 
 ## C3 — Urgence médicale de Nicolas — le défendeur s'organise (3 déc. 2014)
-> Élise : *« urgence — 13h30 — nicolas david »* — LP : *« ma mere va me faire un lift elle part a 12h »* — Élise : *« il faut vraiment juste que tu arrives avant 12h30 car ils commencent le processus dodo »*
 
-→ le défendeur organise son déplacement (lift de sa mère) pour arriver au RV médical avant le dodo.
+Messages 24 à 39 de la séquence, reproduits séparément, tels qu'ils figurent dans P-62, p. 3 et 4 ; heures locales calculées à partir des horodatages UTC de la p. 9 (transcription du correcteur, rapport du 14 décembre 2026 ; registre P575).
+
+| Nº | Heure | Auteur | Texte |
+|---:|---|---|---|
+| 24 | 10:21:01 | Élise | « il faut aller chercher nicolas » |
+| 25 | 10:34:07 | LP | « c est avec qui » |
+| 26 | 10:34:23 | LP | « le RV » |
+| 27 | 10:34:40 | Élise | « urgence » |
+| 28 | 10:34:46 | Élise | « 13h30 » |
+| 29 | 10:34:47 | LP | « pas besoins » |
+| 30 | 10:34:51 | Élise | « nicolas david » |
+| 31 | 10:34:54 | Élise | « pas besoin ok » |
+| 32 | 10:35:07 | Élise | « de toute facon je t'ai tout envoyé les infos sur ton cell » |
+| 33 | 11:00:22 | LP | « bon ma mere va me faire un lift elle part a 12h » |
+| 34 | 11:00:55 | Élise | « ok j'ai averti que je ne savais pas à quelle heure tu allais arrivé mais que tu t'en venais » |
+| 35 | 11:01:13 | Élise | « il faut vraiment juste que tu arrives avant 12h30 » |
+| 36 | 11:01:44 | Élise | « car ils commencent le processus dodo » |
+| 37 | 11:20:33 | LP | « ca va etre juste » |
+| 38 | 11:20:47 | LP | « mais peut importe comment jy etait aller (sauf en taxi) » |
+| 39 | 11:20:53 | LP | « ca aurrait pris le memem tempos » |
+
+→ Élise demande au défendeur d'aller chercher Nicolas pour un rendez-vous à l'urgence à 13 h 30 et avise de sa venue une personne qu'elle ne nomme pas ; selon le demandeur, il s'agit de la garderie, et l'heure de 12 h 30 précède la sieste. Selon son témoignage, le demandeur part du travail, se fait conduire par sa mère, va chercher Nicolas à la garderie et le conduit seul à l'urgence.
+
+*(Correction, 15 décembre 2026 : la version antérieure réunissait les messages 27, 28 et 30 par des tirets, alors que le message 29 du demandeur s'intercale, omettait le mot « bon » du message 33 et réunissait les messages 35 et 36 en une citation.)*
 
 ## C4 — Gestion des antibiotiques et de la fièvre de Nicolas (16 déc. 2014)
-> Élise : *« as tu été cherché ses antibio »* — LP : *« je vais y aller sa fievre a baisser et il est en feu »*
 
-→ Malgré un désaccord sur le moment des doses, les parties coordonnent concrètement les soins et le défendeur va chercher la médication.
+Messages reproduits séparément, P-62, p. 4, horodatages p. 9 et 10 (transcription du correcteur ; registre P575) :
+
+| Nº | Heure | Auteur | Texte |
+|---:|---|---|---|
+| 41 | 14:47:37 | Élise | « as tu été cherché ses antibio » |
+| 42 | 14:48:07 | LP | « non » |
+| 55 | 15:02:59 | LP | « je vais y aller sa fievre a baisser et il est en feu » |
+| 56 | 15:03:52 | Élise | « ok » |
+
+→ Le défendeur est seul auprès de Nicolas ; il constate que la fièvre a baissé et que l'enfant a retrouvé son énergie (« en feu » : plein d'énergie, selon le demandeur), et annonce qu'il va chercher la médication. Qu'il soit allé la chercher repose sur son témoignage.
 
 ## C5 — Confidence personnelle et soutien (métastases de la mère d'Élise, 14 janv. 2015)
 > Élise : *« Ma mère a plusieurs métastases dans son foie… »* — LP : *« Je suis désolé Elise »*

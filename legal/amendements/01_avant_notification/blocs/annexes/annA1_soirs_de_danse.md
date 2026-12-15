@@ -4,7 +4,8 @@ titre: "Les soirs de danse"
 requete: [17]
 rattachee_a: p2_axe4_participation
 statut: à valider
-registre: [P157, P158, P172, P179, P180, P184, P185, P186, P188, P190, P227]
+registre: [P157, P158, P172, P179, P180, P184, P185, P186, P188, P190, P227, P575]
+modifiee: "15 décembre 2026, rapport du correcteur et précisions du demandeur (P575) ; version précédente : blocs/archive/2026-12-15_rapport_correcteur/"
 source: "annexes_axe4/A-1_soirs_de_danse.md (version 7, 18 novembre 2026)"
 ---
 
@@ -75,7 +76,7 @@ Lorsqu'une visite est reliée à la danse en toutes lettres — le 7 décembre 2
 Les soirs de cours, le demandeur était le parent responsable des enfants et en accomplissait les soins du soir : la défenderesse partait normalement après le souper ; le demandeur assurait ensuite le bain et le coucher. Les venues de sa mère, certains de ces soirs, étaient des visites aux enfants, non une aide au demandeur. Les pièces le montrent à l'œuvre :
 
 - pendant la séparation de 2011, le demandeur, qui résidait ailleurs, venait à la résidence pour la routine du soir d'Alexia, âgée de seize mois : bain puis pyjama le mercredi 9 février, repas puis bain le mercredi 16 février (`legal/piece_event-46.md`, `legal/piece_event-52.md`) ; le 15 mars, sa mère veut être appelée au moment du bain (`legal/piece_thread-52_emails-66-115-116.md`) ;
-- le 6 mars 2012, le demandeur part travailler tôt pour être à la maison à temps, « parceque tu danses » (`legal/piece_thread-78_email-347.md`) : un cours qui revient chaque semaine de la session exige, chaque semaine, que les parents coordonnent leur journée pour que l'un d'eux soit à la maison ce soir-là ;
+- le 6 mars 2012, le demandeur part travailler tôt pour être à la maison à temps, « parceque tu danses » (`legal/piece_thread-78_email-347.md`) ; il rappelle à la défenderesse lui avoir offert de s'occuper d'Alexia pour qu'elle parte plus tard de la maison et du travail, et le courriel ne dit pas si l'offre a été acceptée : un cours qui revient chaque semaine de la session exige, chaque semaine, que les parents coordonnent leur journée pour que l'un d'eux soit à la maison ce soir-là ;
 - le 7 mai 2013, il attend sa mère le lendemain soir, pendant le cours ; Nicolas a trois mois (`legal/piece_thread-115_email-474.md`) ;
 - les lundis 27 janvier et 3 mars 2014, il est à la maison avec les deux enfants pendant le cours ; sa mère est venue voir les enfants ces deux soirs (`legal/piece_event-274.md`, `legal/piece_event-278.md`).
 

@@ -4,7 +4,8 @@ titre: "Le rôle de père, de la naissance d'Alexia à la fin de la thérapie de
 requete: [7]
 rattachee_a: par07_role_de_pere
 statut: à valider
-registre: [P142, P166, P201, P213, P214, P215, P237, P238, P239, P451]
+registre: [P142, P166, P201, P213, P214, P215, P237, P238, P239, P451, P575]
+modifiee: "15 décembre 2026, rapport du correcteur et précisions du demandeur (P575) ; version précédente : blocs/archive/2026-12-15_rapport_correcteur/"
 source: "analyses_experimentales/annexe_par7_role_de_pere.md (version 2, 19 novembre 2026)"
 ---
 
@@ -60,9 +61,9 @@ Ces faits ne portent pas sur la cause de la séparation, que la requête nomme e
   - au cours de natation du dimanche, en mai 2010, au YMCA de la rue Stanley, dont il était le seul membre de la famille (témoignage du demandeur) ;
   - aux photographies de 2009 (20 octobre et 21 novembre) ;
   - au voyage de mars 2010, auquel il participe (registre P166).
-- **Dès la fin des prestations, en octobre 2010, le demandeur prend un jour de semaine.** Le 23 août 2010, sa mère écrit : « Je sais que je dois garder le vendredi - tu dois également rester à la maison une journée de la semaine » (C2). Le 8 novembre 2010, il écrit : « je moi je prends le mercredi !!! » (C3). Il coordonne aussi les jours de garde avec la famille maternelle (C4, 12 octobre 2010).
+- **Dès la fin des prestations, en octobre 2010, le demandeur organise la garde d'Alexia.** Pendant que les parents travaillent, ses deux grands-mères la gardent : la mère de la défenderesse quatre jours par semaine, Johanne Bazinet le vendredi (témoignage du demandeur ; C4 : « comme à l'habitude chez vous à 7H30 »). Le demandeur coordonne ce calendrier avec sa mère et en avise la mère de la défenderesse (C4, 12 octobre 2010) ; il l'ajuste aux disponibilités des grands-mères et à ses propres obligations (C5, C6). Lorsque la garde doit être réorganisée, le demandeur ou la défenderesse prend une journée : « elise reste à la maison et je moi je prends le mercredi !!! » (C3, 8 novembre 2010).
 
-**Lecture.** Une répartition inégale pendant un congé parental que les parents ont attribué à la mère, n'est pas une « difficulté à assumer son rôle de père et s'investir ». Dès que le congé prend fin, le demandeur assume lui-même une journée de garde par semaine.
+**Lecture.** Une répartition inégale pendant un congé parental que les parents ont attribué à la mère, n'est pas une « difficulté à assumer son rôle de père et s'investir ». Dès que le congé prend fin, le demandeur organise la garde d'Alexia entre ses deux grands-mères et prend une journée lorsqu'il faut la réorganiser.
 
 **Limite.** La documentation de cette période est mince : 2 journées photographiées en 2009 et 10 en 2010, presque aucune de janvier à juillet 2010 hors du voyage. Les pièces ne permettent pas d'établir l'ampleur exacte de la participation du père pendant les premiers mois. C'est la part du req. § 7 que l'annexe contredit le moins.
 
@@ -75,7 +76,7 @@ Ces faits ne portent pas sur la cause de la séparation, que la requête nomme e
 | Responsabilité | 26 janvier 2010 | `legal/piece_emails_petite_enfance_2010.md` (C1) | Le demandeur reste à la maison avec Alexia, trois mois et demi, malade | — |
 | Engagement | mars 2010 | Events 12 à 18 (sans fiche) | Voyage avec Alexia et la défenderesse (P166) | — |
 | Engagement | 15 et 16 mai 2010 | `legal/piece_thread-75_email-90.md` à `legal/piece_thread-75_email-92.md` | Cours de natation du dimanche d'Alexia, sept mois. Sa mère : « dis moi si tu y vas […] je vais y aller aussi » | A-3 |
-| Responsabilité | 23 août, 12 octobre et 8 novembre 2010 | `legal/piece_emails_petite_enfance_2010.md` (C2 à C4) | Garde organisée à trois : la grand-mère le vendredi, le demandeur un jour de semaine (le mercredi) ; le demandeur coordonne | A-6 |
+| Responsabilité | 23 août, 12 octobre et 8 novembre 2010 | `legal/piece_emails_petite_enfance_2010.md` (C2 à C4) | Garde par les deux grands-mères (la mère de la défenderesse quatre jours, Johanne Bazinet le vendredi, selon le témoignage du demandeur), coordonnée par le demandeur ; le demandeur ou la défenderesse prend une journée lorsqu'il faut la réorganiser | A-6 |
 | Engagement | 29 et 30 août 2010 | `legal/piece_event-20.md`, `legal/piece_event-21.md` | Alexia joue dans la cour | A-7 |
 | Engagement | 8 et 9 novembre 2010 | `legal/piece_event-22.md`, `legal/piece_event-23.md` | Deux fins de journée complètes : jeu, repas, bain, coucher | A-7 |
 | Engagement | 13 novembre 2010 | `legal/piece_event-28.md` | Photographie prise par la défenderesse : le demandeur embrasse Alexia à la table familiale | A-7 |

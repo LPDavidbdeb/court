@@ -4,7 +4,8 @@ titre: "La famille paternelle"
 requete: [6, 15, 17]
 rattachee_a: p2_axe4_participation
 statut: à valider
-registre: [P169, P173, P174, P196, P197, P198, P199, P201, P227]
+registre: [P169, P173, P174, P196, P197, P198, P199, P201, P227, P575]
+modifiee: "15 décembre 2026, rapport du correcteur et précisions du demandeur (P575) ; version précédente : blocs/archive/2026-12-15_rapport_correcteur/"
 source: "annexes_axe4/A-6_famille_paternelle.md (version 3, 18 novembre 2026)"
 ---
 
@@ -22,7 +23,8 @@ Paragraphe de la demande auquel la présente annexe se rattache :
 
 | Date | Pièce | Ce que la pièce montre |
 |---|---|---|
-| 23 août 2010 | `legal/piece_emails_petite_enfance_2010.md` (C2) | Johanne Bazinet garde Alexia le vendredi ; elle écrit au demandeur : « tu dois également rester à la maison une journée de la semaine » |
+| 23 août 2010 | `legal/piece_emails_petite_enfance_2010.md` (C2) | Johanne Bazinet : « Je sais que je dois garder le vendredi - tu dois également rester à la maison une journée de la semaine » ; elle envisage d'échanger sa journée du 1er octobre |
+| 12 octobre 2010 | `legal/piece_emails_petite_enfance_2010.md` (C4) | Le demandeur : « confirme moi pour que j'avertisse la mere à elise !! » ; Johanne Bazinet : « je serai comme à l'habitude chez vous à 7H30 » |
 | 8 novembre 2010 | `legal/piece_emails_petite_enfance_2010.md` (C3) | Le demandeur : « elise reste à la maison et je moi je prends le mercredi !!! » |
 | 1er décembre 2010 | `legal/piece_thread-67_email-82.md` | Johanne Bazinet : « je veux juste m'assurer que je vais garder mon lien avec Alexia » |
 | 7 décembre 2010 | `legal/piece_thread-66_email-81.md` | Johanne Bazinet demande à voir Alexia « lorsque Élise sera à la danse » |
@@ -83,13 +85,21 @@ Soixante-dix-huit de ces fils relèvent directement du présent volet :
 - Garde d'Alexia par Johanne Bazinet, surtout en 2010 : 12.
 - Chalet, sorties et voyages : 9.
 
+De décembre 2010 à février 2015, soixante-huit de ces fils portent sur la coordination des rencontres familiales et de la garde des enfants par Johanne Bazinet : cinquante-cinq sur les soupers, les fêtes et les traditions, neuf sur le chalet, les sorties et les voyages, quatre sur la garde. Treize d'entre eux se rattachent à une rencontre photographiée. Les dix autres fils de ces trois catégories datent de 2009 et 2010.
+
 Les 27 autres fils relèvent surtout d'autres volets : soirs de danse (7, annexe A-1), logistique, objets des enfants, santé, activités.
 
 ## La lecture des pièces {#aA6-lecture}
 
 ### Avant la coupure
 
-En 2010, la famille paternelle participe déjà aux soins d'Alexia, par l'intermédiaire du demandeur. Johanne Bazinet garde Alexia le vendredi et le demandeur reste lui-même à la maison une journée de la semaine (`legal/piece_emails_petite_enfance_2010.md`, C2 ; « je moi je prends le mercredi », C3). C'est le demandeur qui confirme les journées, ajuste le calendrier et en avise la famille de la défenderesse (même fiche, C4 à C6).
+À la fin du congé parental de la défenderesse, en 2010, les deux grands-mères gardaient Alexia pendant que ses parents travaillaient : la mère de la défenderesse quatre jours par semaine, Johanne Bazinet le vendredi (témoignage du demandeur ; `legal/piece_emails_petite_enfance_2010.md`, C4 : « comme à l'habitude chez vous à 7H30 »).
+
+Le demandeur coordonnait ce calendrier avec sa mère, en avisait la mère de la défenderesse et l'ajustait aux disponibilités des grands-mères et à ses propres obligations professionnelles (même fiche, C4 à C6).
+
+Lorsque la garde devait être réorganisée, le demandeur ou la défenderesse prenait une journée. Le 8 novembre 2010, le demandeur écrit à sa mère : « elise reste à la maison et je moi je prends le mercredi !!! » (même fiche, C3).
+
+Ces échanges documentent l'organisation de la garde et ses ajustements ; ils ne recensent pas les journées assurées par chacun. La journée du demandeur que mentionne le courriel du 23 août 2010 tient, selon son témoignage, à une réorganisation ponctuelle, non à une journée fixe.
 
 ### La coupure et la règle qui en découle
 
