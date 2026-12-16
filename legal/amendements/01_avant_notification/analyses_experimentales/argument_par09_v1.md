@@ -74,3 +74,15 @@ Une partie du tableau est sans fiche : Events 242 à 262, 266, 267, 316 à 320 ;
 1. Les bornes de « l'été » pour le décompte (1er juin au 30 septembre, comme le calendrier du correcteur ; ou 21 juin au 22 septembre).
 2. Le retrait de l'inférence sur la conduite de la défenderesse (4.3, 1).
 3. La séparation des deux arguments (4.3, 2).
+
+## 7. Décisions du demandeur (13 h 08)
+
+1. **Bornes de l'été.** « choission l'interval le plus long » : du 1er juin au 30 septembre 2013 (calendrier du correcteur).
+2. **Inférence sur la conduite de la défenderesse** : retirée (« d'accord »). Ses gestes restent, comme événements où elle est présente avec le demandeur.
+3. **Deux arguments séparés** (« d'accord »), avec un ajout du demandeur : « Me Ayoub le 11 juin 2013 suggère a sa soeur d'utiliser les evenement de l'été contre moi, finalement Elise est allé en vacance, mais cela ne semble pas l'avoir empeché de suivre le conseil de sa soeur ».
+   - Pièce (`legal/piece_pdf-1.md`, ¶ 2) : « c'est une bonne chose que tu ne partes pas en voyage car tu vas l'utiliser contre lui dans une future procédure » ; ¶ 3 : « Tu dois le faire sortir de la maison avant de penser partir en voyage. cela peut attendre! » ; ¶ 3 : « De ton côté tu pourras mettre en preuve que lorsqu'il lp est partie pendant une semaine […] ».
+   - Lecture de Claude : le conseil liait l'usage futur de l'été à ce que la défenderesse reste à la maison. Si la défenderesse est partie en voyage avec les enfants (point 4), une partie des deux semaines sans les enfants tient à son propre départ, et la requête impute pourtant au demandeur un départ « tout l'été ». **Dépendance** : cet argument repose sur l'établissement du voyage à Cuba ; tant qu'il repose sur le témoignage et des indices, il se présente comme tel.
+4. **Le voyage à Cuba de juin 2013.** Position du demandeur : « la qualification complète repose effectivement sur mon témoignage, mais le courriel de juin 2013 conseille a Élise de ne pas partir en voyage, donc confirme un projet de voyage et mon courriel a Karl Grimmel confirme que je n'ai pas vu mes enfants pendant deux semaine suite a ma semaine a Cape Cod, ce qui souleve la question ou sont mes enfants, ils son a Cuba ».
+   - Pièces : `legal/piece_pdf-1.md` (¶ 2 et ¶ 3, projet de voyage de la défenderesse) ; `legal/piece_email-39_grimmel_2013-06-27.md` (27 juin, 6 h 06 : « Ca va faire 2  semaines que je n ai pas vu mes enfants »).
+   - Analyse de Claude : deux indices écrits, convergents, et le témoignage qui les complète. Limite : l'absence de contact pendant les jours qui suivent le retour du demandeur (23 juin) admet une autre explication (enfants à la maison, contact refusé) ; la défense pourra la soutenir. D'où la priorité 3 du correcteur : une confirmation indépendante des dates du voyage. Le texte présente le voyage comme le témoignage du demandeur, appuyé par ces deux indices. À contrôler : l'annexe écrit que, le 23 juin, le demandeur « soupe à la maison » ; à concilier avec l'absence des enfants à cette date.
+
