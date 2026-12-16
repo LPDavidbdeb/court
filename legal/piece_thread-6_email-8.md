@@ -1,6 +1,6 @@
 # Pièce — Thread 6 / email-8 (Élise → LP, 16 sept. 2016, 20:07 UTC) — réf. déonto **B-9b**
 
-> **Source de vérité** (règle `feedback-piece-extraction-workflow`). `Email` id=8, `EmailThread` id=6. Date base : 2016-09-16 20:07:12 UTC (≈ 16:07 EDT). Expéditeur : Élise Ayoub.
+> **Source de vérité** (règle `feedback-piece-extraction-workflow`). `Email` id=8, `EmailThread` id=6. Date base : 2016-09-16 20:07:12 UTC (16:07:12 HAE, UTC−4). Expéditeur : Élise Ayoub.
 > Autres courriels du même fil : `ls legal/piece_thread-6_*`. Désigné **B-9b** dans l'analyse déontologique. Voir aussi [piece_thread-6_email-308.md](piece_thread-6_email-308.md) (B-8, ouverture du fil) pour la couche préjudice (« agités quand ils ne te voient pas souvent »).
 
 ---
@@ -13,6 +13,16 @@ LP, 15:59 (cité dans le fil de email-8) :
 — Ton sarcastique/amer de LP reprenant à son compte les accusations. C'est à ce message qu'Élise répond ci-dessous. À garder en tête pour le ton, sans en faire un aveu littéral.
 
 ---
+
+## C1 — Message intégral d’Élise du 16 septembre 2016
+
+`Email` id=8, `message_id=157349c3430832f8`, `EmailThread` id=6, `thread_id=157333a8a5dffed1`. Objet « Re: Visite ». Corps du message jusqu’à la signature incluse, avant la citation des messages antérieurs (`body_plain_text`).
+
+« Et ce n'est pas moi qui n'a pas d'empathie envers toi et qui ne t'a jamais aimé.
+Tu m'as blessé énormément et Jen souffre encore les conséquences et c'est moi qui essaie d'améliorer les choses donc je ne comprends pas trop ton dernier message car jamais je n'aurais aucune empathie envers toi ni même envers personne, je n'en suis pas capable et c'est ça que tu ne comprends pas. Peu importe mes accusations du passé tu as decide de ne pas t'en occupe 50% du temps, tu aurais pu decide de te foutre de moi et ce que je te disais et le faire tu as decide que non. Et de toute façon qu'est
+Ce qui te fais croire que tu en serais capable? Tu sais tout ce que ça implique? Apres un cours de 10 semaines de natation tu étais tanné....
+
+Élise »
 
 ## C2 — Admission : l'obstacle était « ce qu'elle disait »
 
