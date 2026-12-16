@@ -564,7 +564,7 @@ La fiche `legal/piece_chatsequence-8.md` (pk=398 à 422) donne la séquence suiv
 
 ## 8. Rapport du vérificateur sur la v4 (16 décembre 2026, 11 h 41)
 
-*Rapport reçu du demandeur (commit examiné `f484fcb`). Méthode fixée par le demandeur : pour chaque constat, décider d'abord si le vérificateur a raison ou s'il a mal compris ; s'il a mal compris, en chercher la cause. Codes : **R** = il a raison (le texte est fautif sur le fond) ; **M-a** = mal compris, analyse insuffisante (une étape du raisonnement manque au texte) ; **M-e** = mal compris, expression défaillante (formulation ambiguë ou trop forte) ; **M-g** = mal compris, agencement (ordre, renvoi) ; **L** = lecture fautive (le texte est clair, rien à changer) ; **D** = déjà tranché au débat (7.x). Chaque constat documentaire a été vérifié par Claude sur les fiches et sur `piece_thread-6_reconstruction.md`.*
+*Rapport : `analyses_experimentales/evaluation_par04_06_v4_2026-12-16.md` (poussé par le vérificateur au commit `e58f6a7` ; commit examiné `f484fcb`). Méthode fixée par le demandeur : pour chaque constat, décider d'abord si le vérificateur a raison ou s'il a mal compris ; s'il a mal compris, en chercher la cause. Codes : **R** = il a raison (le texte est fautif sur le fond) ; **M-a** = mal compris, analyse insuffisante (une étape du raisonnement manque au texte) ; **M-e** = mal compris, expression défaillante (formulation ambiguë ou trop forte) ; **M-g** = mal compris, agencement (ordre, renvoi) ; **L** = lecture fautive (le texte est clair, rien à changer) ; **D** = déjà tranché au débat (7.x). Chaque constat documentaire a été vérifié par Claude sur les fiches et sur `piece_thread-6_reconstruction.md`.*
 
 ### 8.1 Vérifications faites par Claude
 
