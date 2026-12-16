@@ -1,9 +1,9 @@
 ---
 bloc: par04_06_vie_commune
 requete: [4, 5, 6, 8]
-statut: accepté pour la v1 (2 décembre 2026) ; mis à jour le 16 décembre 2026 (P582)
-depend_de: [p1_these_requete, p2_axe2_grief, p2_axe4_participation, par19_35_acces_autorite]
-registre: [P226, P234, P479, P480, P482, P582]
+statut: accepté pour la v1 (2 décembre 2026) ; mis à jour le 16 décembre 2026 (P582, P584)
+depend_de: [p1_these_requete, p2_axe1_plan_juin_2013, p2_axe2_grief, p2_axe3_consentement_aout_2015, p2_axe4_participation, par07_duree_2011, par07_role_de_pere, par19_35_acces_autorite]
+registre: [P226, P234, P479, P480, P482, P582, P583, P584]
 remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_experimentales/argument_par04_06_v1.md"
 ---
 
@@ -19,7 +19,7 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 1. Les paragraphes 4 à 6 présentent le désengagement du père comme la cause de frictions qui auraient rendu la vie commune impossible ({§p1-connecteurs..p1-enchainement}). {#par04-chaine}
 
-1. *Le demandeur soutient, dans la présente section, que la fin de la vie commune n'a pas la cause que lui donnent les paragraphes 4 à 6 de la requête. La relation de couple avait pris fin en 2012, avant la grossesse ; la vie commune a été reprise pour élever l'enfant à naître, et la seule relation qui subsistait entre les parties, la coparentalité, était fonctionnelle jusqu'au départ. Le départ a surpris Élise Ayoub, qui espérait encore, quatre jours plus tard, revenir de l'impasse. Elle connaissait chacun de ces faits ; la requête les omet.* {#par04-annonce}
+1. *Le demandeur soutient, dans la présente section, que la fin de la vie commune n'a pas la cause que lui donnent les paragraphes 4 à 6 de la requête. La relation de couple avait pris fin en 2012, avant la grossesse ; la vie commune a été reprise pour élever l'enfant à naître, et la seule relation qui subsistait entre les parties, la coparentalité, était fonctionnelle jusqu'au départ. Le départ, décidé sans discussion avec Élise Ayoub, l'a surprise ; quatre jours plus tard, elle espérait encore revenir de l'impasse. Dans le récit même de la requête, comme dans les écrits d'Élise Ayoub, la relation se rattache à l'infidélité de 2011 et à l'amour qu'elle disait ne pas obtenir, non aux soins des enfants. La cause affirmée sous serment ne repose sur aucune connaissance de sa part ; elle connaissait les faits que la requête omet.* {#par04-annonce}
 
 1. Le demandeur conteste la cause que la requête donne à la fin de la vie commune, et la relation entre les parties que la requête décrit au moment de la séparation. {#par04-these}
 
@@ -61,7 +61,7 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 1. *La vie commune reprise en 2012 ne reposait pas sur une relation de couple, mais sur la coparentalité : les parties sont restées ensemble pour élever l'enfant à naître* ({§par04-allegation-8}, {§par04-tante}, {§par04-separation-2012}). {#par04-fondement-decision}
 
-1. *En 2012, la défenderesse a choisi de reprendre la vie commune avec le demandeur pour élever l'enfant à naître ; elle connaissait alors la participation du demandeur aux soins d'Alexia depuis sa naissance* ({§par04-separation-2012}, {§par04-fondement-decision} ; axe 2, {§ax4-participation}). {#par04-incompatibilite-decision}
+1. *Les paragraphes 6 et 8 de la requête ne se concilient pas : une cohabitation que l'implication minimale du père aurait rendue conflictuelle n'offrait aucun avantage pour élever un deuxième enfant ; les parties ont pourtant renoncé à se séparer pour l'élever ensemble* ({§par04-allegation-6}, {§par04-allegation-8}, {§par04-lecture-8}). {#par04-incompatibilite-decision}
 
 #### L'état de la relation coparentale avant le départ
 
@@ -85,6 +85,10 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 1. Le 3 février 2015, la défenderesse écrit : « je vais être seule la nuit avec eux si ils sont malades ». Le demandeur répond : « tu m'apple, j'airai chez vous, je vais etre a coté » (`legal/piece_chatsequence-3.md` ; {§par19-maladie}). {#par04-solitude}
 
+1. La défenderesse répond : « tu dis ça maintenant » et « attends d'avoir une cocotte ». Le demandeur répond : « hahahaha ». La défenderesse écrit ensuite : « si tu ne l,as pas déjà... », « c'est pas drole ca aussi ca me stresse » et « ta blonde et tout ». Le demandeur demande : « pquoi? » (`legal/piece_chatsequence-3.md`, fiche à compléter). {#par04-stress}
+
+1. À 14 h 14, la défenderesse répond : « parce que pendant 11 ans j'ai voulu que tu m,aimes et je vais etre obligée de te regarder en aimer une autre » (`legal/piece_chatsequence-3.md`, fiche à compléter). {#par04-onze-ans}
+
 1. Le 13 février 2015, après avoir accepté la journée familiale mensuelle proposée par le demandeur ({§par19-journee-famille}), la défenderesse ajoute : « on ira à la cabane à sucre en mars » (`legal/piece_chatsequence-11.md`). {#par04-cabane}
 
 1. *Jusqu'au départ, la relation coparentale des parties était fonctionnelle : elles coordonnaient les soins des enfants, se prêtaient de l'argent sans intérêt, se confiaient et projetaient des activités familiales* ({§par04-coordination..par04-cabane}, {§par19-credit}). {#par04-coparentalite-fonctionnelle}
@@ -92,6 +96,10 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 1. *Le paragraphe 5 de la requête vise « la relation entre les parties ». De 2012 au départ, cette relation n'était pas conjugale ; la seule qui subsistait, la coparentalité, était fonctionnelle* ({§par04-coparents}, {§par04-coparentalite-fonctionnelle}). {#par04-relation-visee}
 
 #### La surprise du départ
+
+1. Selon la requête, Nicolas est « né le 1 février 2013 » (`legal/piece_document-1.md`). {#par04-naissance-nicolas}
+
+1. Le 2 février 2015, le lendemain du deuxième anniversaire de Nicolas, le départ du demandeur est annoncé : la défenderesse lui demande « Tu prévois quitter quand? » (`legal/piece_chatsequence-4.md`). {#par04-annonce-depart}
 
 1. Le 3 février 2015, après l'annonce du départ, la défenderesse Élise Ayoub écrit au demandeur : « tu ne m'en as même pas parlé », « si j'avais pu prendre le temps de prévoir » et « mais tu as décidé de partir vite » (`legal/piece_chatsequence-4.md`). {#par04-surprise}
 
@@ -101,13 +109,37 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 1. *Les écrits de la défenderesse du 27 février 2015 et les paragraphes 4 et 5 de sa requête ne peuvent être exacts ensemble. Si le demandeur était encore son « chum » et qu'elle espérait « quon revienne de cette impasse », la vie commune n'était pas devenue impossible ; si elle l'était devenue, ces écrits ne décrivaient pas la relation* ({§par04-reponse}, {§par04-impasse}). {#par04-dilemme}
 
+#### La cause de la rupture, dans le récit de la requête et dans les écrits de la défenderesse
+
+1. Le demandeur reconnaît l'infidélité de 2011 et la thérapie qui a suivi ({§par07-these}). {#par04-infidelite}
+
+1. *Dans le récit de la requête, l'infidélité de 2011 mène à la séparation et à la thérapie ; la thérapie fait ressortir la « difficulté à assumer son rôle de père » ; la vie commune reprise ensuite « n'allait pas vraiment s'améliorer »* ({§par07-allegation}, {§par07r-allegation}, {§par04-allegation-8}). {#par04-recit-7-8}
+
+1. *La difficulté à assumer le rôle de père est contredite* (axes 1 et 2 ; {§par07r-conclusion}). {#par04-role-contredit}
+
+1. *Il ne reste, dans le récit de la requête, que l'infidélité de 2011 pour expliquer le constat du paragraphe 8 ; la conclusion en découle par élimination* ({§par04-recit-7-8}, {§par04-role-contredit}). {#par04-elimination}
+
+1. Le 16 septembre 2016, la défenderesse écrit au demandeur : « Louis Philippe ta participation n'a jamais été de 50%. Même quand Alexia était bébé pendant les 13 mois de sa vie avant que tu me trompes et tout devienne encore pire. » (`legal/piece_thread-6_email-295.md`). {#par04-pire}
+
+1. Le même jour, la défenderesse écrit : « Et ce n'est pas moi qui n'a pas d'empathie envers toi et qui ne t'a jamais aimé. Tu m'as blessé énormément et Jen souffre encore les conséquences » (`legal/piece_thread-6_email-8.md`, fiche à compléter). {#par04-blessure}
+
+1. *Les écrits de la défenderesse concordent avec cette conclusion : en 2015, elle décrit onze années passées à vouloir être aimée du demandeur ; en 2016, elle situe à l'infidélité le moment où « tout devienne encore pire » et écrit en souffrir encore* ({§par04-onze-ans}, {§par04-pire..par04-blessure}). {#par04-concordance}
+
+1. *Sous serment, la défenderesse attribue pourtant les frictions du couple à la répartition des soins d'Alexia* ({§par04-allegation-6}, {§par04-elimination..par04-concordance}). {#par04-cause-percue}
+
+1. *L'existence de tensions dans la vie familiale n'en désigne pas la cause, et leur intensité ne la révèle pas. Les écrits de la défenderesse en évoquent plusieurs ; le grief d'une participation inférieure à la moitié, qu'elle y exprime aussi, n'établit pas le père du paragraphe 6 (axe 1)* ({§par04-onze-ans}, {§par04-pire..par04-blessure}, {§ax2-grief-reel..ax2-limite-seuil}). {#par04-tension-cause}
+
+1. *La défenderesse ignorait que le demandeur planifiait son départ, et il ne lui en a donné aucune raison. La cause que les paragraphes 4 à 6 affirment sous serment ne repose sur aucune connaissance de sa part ; ses propres écrits de février 2015 en donnent une autre* ({§par04-surprise}, {§par04-annonce-depart}, {§par04-onze-ans}, {§par04-impasse}). {#par04-cause-sans-connaissance}
+
+1. *Cette cause sert la thèse de la requête, un désengagement si profond qu'il aurait rendu la vie commune impossible, et le régime recherché depuis le plan du 11 juin 2013* (partie I, {§p1-connecteurs..p1-enchainement} ; axe 4). {#par04-cause-fonction}
+
 #### Conclusion
 
 1. *La cause que la requête donne à la fin de la vie commune, le désengagement du père, est contredite par la participation du demandeur pendant toute la vie commune* (axe 1 ; axe 2, {§ax4-participation}, {§ax4-frictions}). {#par04-cause-contredite}
 
 1. *La séparation du 23 février 2015 met fin à une cohabitation de coparents, maintenue depuis 2012 en raison de la naissance de Nicolas, et non à un couple que des frictions liées aux soins d'Alexia auraient rendu invivable* ({§par04-separation-2012}, {§par04-coparents}, {§par04-coparentalite-fonctionnelle}). {#par04-conclusion}
 
-1. *La défenderesse Élise Ayoub connaissait chacun de ces faits, qu'elle a vécus et dont elle a écrit plusieurs ; la requête les omet* ({§par04-allegation-8}, {§par04-chambre-defenderesse}, {§par04-surprise}, {§par04-impasse}). {#par04-connaissance}
+1. *Au 19 novembre 2015, la défenderesse Élise Ayoub connaissait chacun de ces faits, qu'elle a vécus et dont elle a écrit plusieurs, ainsi que la participation réelle du demandeur (axes 1 à 4) ; la requête les omet* ({§par04-allegation-8}, {§par04-chambre-defenderesse}, {§par04-surprise}, {§par04-impasse}, {§par04-onze-ans}). {#par04-connaissance}
 
 <!-- fin-du-texte -->
 
@@ -121,3 +153,6 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
    - les 800 $ (« je peux te donner 800 », « jeudi ») répondaient à la demande d'emprunt de 1 000 $ (précision du demandeur, 2 décembre 2026).
 5. **Écarté :** le modèle à deux dimensions (non nommé dans la demande) ; l'art. 2315 C.c.Q. (à vérifier) ; le moment du départ et les deux ans de Nicolas (témoignage ; ce n'était pas une échéance) ; le mot « cadeau ».
 6. **Mise à jour du 16 décembre 2026 (P582).** Ajouts : l'annonce (`par04-annonce`, règle 7) ; la lecture du § 8 avec le § 4 (`par04-lecture-8`, `par04-lecture-confirmee`, `par04-chum-requete`, formulation du demandeur : la mention de la grossesse explique l'abandon de la séparation) ; le contexte fiscal du 27 février 2015, déclaré comme cadre de l'échange, distinct de la nature de la relation qui y est décrite (`par04-contexte-fiscal`) ; `par04-quelques-reprises` ; `par04-relation-visee`. Reformulés : `par04-these` (sans concession), `par04-fondement-decision` (« ne pouvait reposer que sur » retiré), `par04-incompatibilite-decision` (connaissance, au lieu d'une hypothèse sur la conduite de la défenderesse, P505). Mises à jour mécaniques : renvois de la conclusion à l'axe 1 et à l'axe 2 (`ax4-fin-vie-commune` n'existe pas dans la v12) ; renvoi à l'annexe A-4 et au bloc des §§ 19 à 35 pour les faits qui y figurent aussi. Le dilemme (`par04-dilemme`) est inchangé. Version antérieure : `archive/2026-12-16_par04_06_premisse_coparentale/`.
+7. **Mise à jour du 16 décembre 2026 (P583, P584).** Débat consigné dans `analyses_experimentales/argument_par04_06_v2.md`, section 7 (7.6 à 7.19). Ajouts : l'échange Google Chat du 3 février 2015, cité en entier après `par04-solitude` (`par04-stress`, `par04-onze-ans`) ; la naissance de Nicolas et l'annonce du départ (`par04-naissance-nicolas`, `par04-annonce-depart`) ; la section sur la cause de la rupture (chaîne par élimination dans le récit des §§ 7 et 8, écrits du 16 septembre 2016 gardés dans le texte comme expression de la conception de la défenderesse, P358 ; `par04-tension-cause` ; `par04-cause-sans-connaissance` ; `par04-cause-fonction`). `par04-incompatibilite-decision` rétabli comme l'incompatibilité des §§ 6 et 8 (P505 ne vise pas cette situation : la requête n'allègue aucune violence, 7.17) ; la connaissance est placée au 19 novembre 2015 (`par04-connaissance`, axes 1 à 4). Annonce mise à jour. Le mot « inventer » n'est pas écrit (7.15). Version antérieure : `archive/2026-12-16_par04_06_cause_et_ecrits/`.
+8. **Témoignage.** « il ne lui en a donné aucune raison » (`par04-cause-sans-connaissance`) repose sur le témoignage du demandeur ; l'absence de discussion préalable est dans les écrits de la défenderesse (`par04-surprise`). Le motif du demandeur (« avec ses 2 ans, la continuation n'était plus nécessaire ») n'est pas écrit : il n'a pas été communiqué à la défenderesse (7.14).
+9. **Fiches à compléter (correcteur).** `piece_chatsequence-3.md` : l'échange du 3 février 2015 de « tu dis ça maintenant » jusqu'au « ... » de 14 h 14, avec les identifiants des messages et l'heure de « je vais être seule la nuit » (capture d'écran du demandeur, 16 décembre 2026, en corroboration). `piece_thread-6_email-8.md` : la phrase « Et ce n'est pas moi qui n'a pas d'empathie envers toi et qui ne t'a jamais aimé. Tu m'as blessé énormément et Jen souffre encore les conséquences », présente dans `piece_thread-6_reconstruction.md` (l. 627 à 628).
