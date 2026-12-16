@@ -573,7 +573,7 @@
   - Précisions des 20 novembre (P304 à P308) : les « circonstances » du 27 avril et le cadre coût/bénéfice ; le jeune âge, neutre, calibre le 2-2-3 (pdf-2) ; la situation de 2013 est la seule au dossier capable de justifier le coût de la routine, et Élise l'a invoquée pour refuser des activités père-enfant (thread-109, 30 juin 2013). Un seul refus de 2013 est documenté ; la continuité pour 2014 et le printemps 2015 reste à étayer.
 
 ## Journal
-- 15 déc. 2026, 20 h 30 : P581, bloc `par14_17_motif` mis à jour (objectif du demandeur, annonce, maintien, omission, calibrage, renumérotation des axes).
+- **15 décembre 2026, 20 h 30 :** ajout de P581 ; partie III, bloc des §§ 14 à 17 mis à jour.
 - **15 décembre 2026, 18 h 55 :** ajout de P580 ; axe 3 (le projet d'août 2015), v5.
 - **15 décembre 2026, 18 h 40 :** ajout de P579 ; axe 1 (le désaveu), v4.
 - **15 décembre 2026, 13 h 55 :** ajout de P578 ; axe 1 (le désaveu), v3.
