@@ -1,9 +1,9 @@
 ---
 bloc: par04_06_vie_commune
 requete: [4, 5, 6, 8]
-statut: accepté pour la v1 (2 décembre 2026)
-depend_de: [p1_these_requete, p2_axe4_participation, par19_35_acces_autorite]
-registre: [P226, P234, P479, P480, P482]
+statut: accepté pour la v1 (2 décembre 2026) ; mis à jour le 16 décembre 2026 (P582)
+depend_de: [p1_these_requete, p2_axe2_grief, p2_axe4_participation, par19_35_acces_autorite]
+registre: [P226, P234, P479, P480, P482, P582]
 remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_experimentales/argument_par04_06_v1.md"
 ---
 
@@ -19,7 +19,9 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 1. Les paragraphes 4 à 6 présentent le désengagement du père comme la cause de frictions qui auraient rendu la vie commune impossible ({§p1-connecteurs..p1-enchainement}). {#par04-chaine}
 
-1. Le demandeur ne conteste pas que la relation conjugale ait été difficile. Il conteste la cause que la requête donne à la fin de la vie commune, et l'état de la relation que la requête décrit au moment de la séparation. {#par04-these}
+1. *Le demandeur soutient, dans la présente section, que la fin de la vie commune n'a pas la cause que lui donnent les paragraphes 4 à 6 de la requête. La relation de couple avait pris fin en 2012, avant la grossesse ; la vie commune a été reprise pour élever l'enfant à naître, et la seule relation qui subsistait entre les parties, la coparentalité, était fonctionnelle jusqu'au départ. Le départ a surpris Élise Ayoub, qui espérait encore, quatre jours plus tard, revenir de l'impasse. Elle connaissait chacun de ces faits ; la requête les omet.* {#par04-annonce}
+
+1. Le demandeur conteste la cause que la requête donne à la fin de la vie commune, et la relation entre les parties que la requête décrit au moment de la séparation. {#par04-these}
 
 #### La relation de couple avait pris fin en 2012
 
@@ -31,7 +33,15 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 1. Du 1er août au 9 septembre 2012, le demandeur est responsable du compte d'électricité d'un logement distinct : « 680 boul Désaulniers 5, Saint-Lambert: 2012/08/01 to 20212/09/09 » (`legal/piece_photodoc-1.md`). {#par04-logement}
 
+1. *Lu avec le paragraphe 4, le paragraphe 8 de la requête établit que la séparation décidée en 2012 a été abandonnée, la cohabitation s'étant poursuivie jusqu'au 23 février 2015 ; la mention de la grossesse a pour seule fonction d'expliquer cet abandon* ({§par04-allegation-4}, {§par04-allegation-8}). {#par04-lecture-8}
+
+1. *Le courriel du demandeur à sa tante, le 23 juillet 2012, confirme cette lecture : « on est toujours ensemble, nous allons avoir un autre bebe au mois de janvier »* ({§par04-tante}). {#par04-lecture-confirmee}
+
+1. *Le récit de la requête n'allègue aucune reprise du couple après 2012 : la vie commune s'est poursuivie en raison de la grossesse. Le mot « chum » du 27 février 2015 ne se concilie pas avec ce récit* ({§par04-lecture-8}, {§par04-reponse}). {#par04-chum-requete}
+
 1. *Au printemps 2012, la séparation des parties était décidée, et la grossesse l'a interrompue* ({§par04-allegation-8..par04-logement}). {#par04-separation-2012}
+
+1. L'échange du 27 février 2015 s'inscrit dans une discussion plus large sur la manière de déclarer la situation des parties au fisc, comme conjoints de fait ou comme colocataires (`legal/piece_thread-18_27fev2015.md`). {#par04-contexte-fiscal}
 
 1. Le 27 février 2015, le demandeur écrit à la défenderesse Élise Ayoub : « Nous vivions chacun de notre côté, les seules activités que nous avions en commun étaient des activités pour les enfants. » (`legal/piece_thread-18_email-163.md`). {#par04-activites-enfants}
 
@@ -39,21 +49,23 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 1. Le même jour, la défenderesse Élise Ayoub écrit : « nous ne faisions pas chambre à part et nous avions des activités communes » (`legal/piece_thread-18_27fev2015.md`). {#par04-chambre-defenderesse}
 
-1. En réponse au message du demandeur, la défenderesse conteste seulement l'absence de baisers : « pour moi tu étais mon chum et je ai a quelque reprise embrasse » (`legal/piece_thread-18_27fev2015.md`). {#par04-reponse}
+1. En réponse au message du demandeur, la défenderesse écrit : « pour moi tu étais mon chum et je ai a quelque reprise embrasse » (`legal/piece_thread-18_27fev2015.md`). {#par04-reponse}
 
-1. *De 2012 à février 2015, les parties partageaient la même chambre et un milieu de vie, sans relation de couple ; le seul lien qui subsistait entre elles était la coparentalité* ({§par04-activites-enfants..par04-reponse}). {#par04-coparents}
+1. Pour les trois années visées par le message du demandeur, le seul fait que la défenderesse oppose est d'avoir embrassé le demandeur « a quelque reprise » ({§par04-chambre}, {§par04-reponse}). {#par04-quelques-reprises}
+
+1. *De 2012 à février 2015, les parties partageaient la même chambre et un milieu de vie, sans relation de couple ; le seul lien qui subsistait entre elles était la coparentalité* ({§par04-activites-enfants..par04-quelques-reprises}). {#par04-coparents}
 
 #### La décision de rester
 
 1. *En 2012, les parties ont renoncé ensemble à une séparation décidée pour élever un deuxième enfant sous le même toit* ({§par04-allegation-8}, {§par04-tante}). {#par04-decision-commune}
 
-1. *La décision de maintenir la cohabitation ne reposait pas sur le lien conjugal, que les parties jugeaient terminé ; elle ne pouvait reposer que sur l'expérience de la coparentalité depuis la naissance d'Alexia* ({§par04-separation-2012}, {§par04-coparents}). {#par04-fondement-decision}
+1. *La vie commune reprise en 2012 ne reposait pas sur une relation de couple, mais sur la coparentalité : les parties sont restées ensemble pour élever l'enfant à naître* ({§par04-allegation-8}, {§par04-tante}, {§par04-separation-2012}). {#par04-fondement-decision}
 
-1. *Ni la défenderesse ni le demandeur n'auraient maintenu, pour élever un deuxième enfant, une cohabitation avec le père que décrit le paragraphe 6 de la requête* ({§par04-allegation-6}, {§par04-fondement-decision}). {#par04-incompatibilite-decision}
+1. *En 2012, la défenderesse a choisi de reprendre la vie commune avec le demandeur pour élever l'enfant à naître ; elle connaissait alors la participation du demandeur aux soins d'Alexia depuis sa naissance* ({§par04-separation-2012}, {§par04-fondement-decision} ; axe 2, {§ax4-participation}). {#par04-incompatibilite-decision}
 
 #### L'état de la relation coparentale avant le départ
 
-1. Entre le 28 novembre et le 16 décembre 2014, les parties coordonnent les soins de Nicolas : « as tu acheté lhabit de neige a nico » ; « ma mere va me faire un lift elle part a 12h », pour un rendez-vous d'urgence ; « je vais y aller sa fievre a baisser et il est en feu », au sujet de ses antibiotiques (`legal/piece_chatsequence-3.md`). {#par04-coordination}
+1. Entre le 28 novembre et le 16 décembre 2014, les parties coordonnent les soins de Nicolas : « as tu acheté lhabit de neige a nico » ; « ma mere va me faire un lift elle part a 12h », pour un rendez-vous d'urgence ; « je vais y aller sa fievre a baisser et il est en feu », au sujet de ses antibiotiques (`legal/piece_chatsequence-3.md` ; {annexe:annA4_enfants_malades}). {#par04-coordination}
 
 1. Le 3 novembre 2014, la défenderesse Élise Ayoub demande au demandeur : « est ce que je peux t'emprunter 1000$ et te le donner en 4 paiements de 250$? » (`legal/piece_chatsequence-10.md`). {#par04-emprunt}
 
@@ -71,11 +83,13 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 1. Le 14 janvier 2015, la défenderesse confie au demandeur : « Ma mère a plusieurs métastases dans son foie… ». Il répond : « Je suis désolé Elise » (`legal/piece_chatsequence-3.md`). {#par04-confidence}
 
-1. Le 3 février 2015, la défenderesse écrit : « je vais être seule la nuit avec eux si ils sont malades ». Le demandeur répond : « tu m'apple, j'airai chez vous, je vais etre a coté » (`legal/piece_chatsequence-3.md`). {#par04-solitude}
+1. Le 3 février 2015, la défenderesse écrit : « je vais être seule la nuit avec eux si ils sont malades ». Le demandeur répond : « tu m'apple, j'airai chez vous, je vais etre a coté » (`legal/piece_chatsequence-3.md` ; {§par19-maladie}). {#par04-solitude}
 
 1. Le 13 février 2015, après avoir accepté la journée familiale mensuelle proposée par le demandeur ({§par19-journee-famille}), la défenderesse ajoute : « on ira à la cabane à sucre en mars » (`legal/piece_chatsequence-11.md`). {#par04-cabane}
 
 1. *Jusqu'au départ, la relation coparentale des parties était fonctionnelle : elles coordonnaient les soins des enfants, se prêtaient de l'argent sans intérêt, se confiaient et projetaient des activités familiales* ({§par04-coordination..par04-cabane}, {§par19-credit}). {#par04-coparentalite-fonctionnelle}
+
+1. *Le paragraphe 5 de la requête vise « la relation entre les parties ». De 2012 au départ, cette relation n'était pas conjugale ; la seule qui subsistait, la coparentalité, était fonctionnelle* ({§par04-coparents}, {§par04-coparentalite-fonctionnelle}). {#par04-relation-visee}
 
 #### La surprise du départ
 
@@ -89,7 +103,7 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 #### Conclusion
 
-1. *La cause que la requête donne à la fin de la vie commune, le désengagement du père, est contredite par la participation du demandeur pendant toute la vie commune* ({§ax4-participation}, {§ax4-fin-vie-commune}). {#par04-cause-contredite}
+1. *La cause que la requête donne à la fin de la vie commune, le désengagement du père, est contredite par la participation du demandeur pendant toute la vie commune* (axe 1 ; axe 2, {§ax4-participation}, {§ax4-frictions}). {#par04-cause-contredite}
 
 1. *La séparation du 23 février 2015 met fin à une cohabitation de coparents, maintenue depuis 2012 en raison de la naissance de Nicolas, et non à un couple que des frictions liées aux soins d'Alexia auraient rendu invivable* ({§par04-separation-2012}, {§par04-coparents}, {§par04-coparentalite-fonctionnelle}). {#par04-conclusion}
 
@@ -100,9 +114,10 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 ## Notes de rédaction
 
 1. **Sources.** L'argument et son évaluation sont consignés dans `analyses_experimentales/argument_par04_06_v1.md` (P479, P480). Le présent bloc en reprend la substance à un fait par paragraphe.
-2. **Concession (P226).** Le bloc ne conteste pas que la relation conjugale ait été difficile (`par04-these`) : la défense retournerait le § 8 contre une telle affirmation.
+2. **Pas de concession (décision du demandeur, P582, 16 décembre 2026).** La concession de la v1 (« Le demandeur ne conteste pas que la relation conjugale ait été difficile ») est retirée : « la prémisse du retour a la vie commune n,en etait pas une de vie de couple, mais de co-parent, la relation conjugale ne pouvait pas etre difficile, elle n'existait pas, nous sommes revenus ensemble pour s'occuper de Nicolas à venir ». Le bloc ne dit rien de la période de 2009 à 2012 : il ne la concède pas et ne l'affirme pas paisible (P226) ; la séparation de 2011 relève du bloc du § 7. Le texte ne raisonne pas sur la preuve que la défense apportera ou non.
 3. **« Chambre » et « lit ».** Les deux parties écrivent « pas chambre à part ». Le bloc emploie ce terme ; le partage du lit relève du témoignage du demandeur.
 4. **Fiches à compléter par l'agent local** (consigne du 2 décembre 2026) :
    - fait le 2 décembre 2026 (branche `fiches/par04-06-completion`, intégrée) : séquence 8 en texte intégral, fil du 27 février 2015 en texte intégral, fiche de l'id=162.
    - les 800 $ (« je peux te donner 800 », « jeudi ») répondaient à la demande d'emprunt de 1 000 $ (précision du demandeur, 2 décembre 2026).
 5. **Écarté :** le modèle à deux dimensions (non nommé dans la demande) ; l'art. 2315 C.c.Q. (à vérifier) ; le moment du départ et les deux ans de Nicolas (témoignage ; ce n'était pas une échéance) ; le mot « cadeau ».
+6. **Mise à jour du 16 décembre 2026 (P582).** Ajouts : l'annonce (`par04-annonce`, règle 7) ; la lecture du § 8 avec le § 4 (`par04-lecture-8`, `par04-lecture-confirmee`, `par04-chum-requete`, formulation du demandeur : la mention de la grossesse explique l'abandon de la séparation) ; le contexte fiscal du 27 février 2015, déclaré comme cadre de l'échange, distinct de la nature de la relation qui y est décrite (`par04-contexte-fiscal`) ; `par04-quelques-reprises` ; `par04-relation-visee`. Reformulés : `par04-these` (sans concession), `par04-fondement-decision` (« ne pouvait reposer que sur » retiré), `par04-incompatibilite-decision` (connaissance, au lieu d'une hypothèse sur la conduite de la défenderesse, P505). Mises à jour mécaniques : renvois de la conclusion à l'axe 1 et à l'axe 2 (`ax4-fin-vie-commune` n'existe pas dans la v12) ; renvoi à l'annexe A-4 et au bloc des §§ 19 à 35 pour les faits qui y figurent aussi. Le dilemme (`par04-dilemme`) est inchangé. Version antérieure : `archive/2026-12-16_par04_06_premisse_coparentale/`.
