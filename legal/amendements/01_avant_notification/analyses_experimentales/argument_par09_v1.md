@@ -1,0 +1,76 @@
+---
+objet: "Paragraphe 9 de la requête — l'été 2013 : débat et consignation des arguments"
+statut: en développement — audit d'intégrité et d'exhaustivité proposé par le correcteur ; rédaction en attente
+version: 1
+date: 2026-12-16
+registre: [P147, P148, P160, P161, P284, P448, P460, P461]
+blocs: [par09_ete_2013, ann09_ete_2013]
+---
+
+# Paragraphe 9 — L'été 2013 : débat consigné
+
+*Méthode (décision du demandeur, 16 décembre 2026, reprise des §§ 4 à 6) : consigner les arguments et contre-arguments avant la rédaction ; soumettre la version rédigée au vérificateur ; répondre dans son rapport, tour par tour, jusqu'au consensus ; modifier ensuite le bloc. « Je crois que la méthodologie du fichier de discussion / débat est approprié pour ce nouveau paragraphe. »*
+
+## 1. L'allégation
+
+> « 9. En 2013, le défendeur est parti tout l'été et a laissé la demanderesse seule avec les deux (2) enfants. » (`legal/piece_document-1.md`)
+
+Trois éléments : un acte (« est parti »), une durée (« tout l'été »), une conséquence (« seule avec les deux (2) enfants »).
+
+## 2. Le fondement de la contradiction, selon le demandeur (16 décembre, 12 h 54)
+
+> « cette contradiction ne se base que sur la quantité des évènements à travers la saison qui viennent contre-dire n'importe quelle interpretation de est partis tout l'été et à laisser seul la demanderesse avec les enfants »
+
+Conséquence de méthode : l'intégrité et l'exhaustivité des pièces de l'été 2013 deviennent le fondement même de l'argument. Le demandeur a demandé au correcteur de les vérifier.
+
+## 3. L'état actuel (bloc et annexe)
+
+- **Bloc `par09_ete_2013`** (17 paragraphes, accepté le 23 novembre 2026, P461) : présence tout l'été ; concession des nuits chez les parents (environ un mois) et de la semaine de vacances de juin ; gestes de la défenderesse (soccer, fête surprise, Cape Cod en août, voyage « pour nous 4 ») ; « une semaine devenue un été » (courriel du 11 juin 2013) ; connaissance de la défenderesse.
+- **Annexe `ann09_ete_2013`** : les deux semaines de juin ; 34 dates documentées du 27 juin au 29 septembre ; nuits chez les parents ; portée et limites.
+
+## 4. Analyse de Claude (12 h 56)
+
+### 4.1 Répartition par semaine des dates de l'annexe
+
+| Semaine (lundi au dimanche) | Dates documentées |
+|---|---|
+| 24 au 30 juin | 27, 30 |
+| 1er au 7 juillet | 1, 2, 4, 7 |
+| 8 au 14 juillet | 8, 9, 10, 11, 12, 13, 14 |
+| 15 au 21 juillet | 19 (la fête) |
+| 22 au 28 juillet | 22, 27 |
+| 29 juillet au 4 août | 29, 30, 1er |
+| 5 au 11 août | 11 seulement (départ pour Cape Cod, un dimanche) |
+| 12 au 18 août | 12 à 16 (Cape Cod), 18 |
+| 19 au 25 août | 21, 23, 24 |
+| 26 août au 1er septembre | 26, 27, 31 |
+| 2 au 8 septembre | 8 |
+| 9 au 15 septembre | 10, 15 |
+| 16 au 22 septembre | aucune |
+| 23 au 29 septembre | 28, 29 |
+
+Points faibles pour un argument quantitatif : la semaine du 16 septembre (aucune date), celle du 5 août (seulement le dimanche 11), celle du 15 juillet (seulement la fête), et le mois des nuits chez les parents en général. « Tout l'été » reste contredit ; mais ces intervalles sont ceux que la défense désignera.
+
+### 4.2 Intégrité
+
+Une partie du tableau est sans fiche : Events 242 à 262, 266, 267, 316 à 320 ; courriels 39, 78, 350 à 352, 359, 366 à 368 ; courriels du 2 juillet (thérapeute) et du 19 juillet (Ève Brunet).
+
+### 4.3 Points à revoir
+
+1. **Inférence sur la conduite de la défenderesse** (annexe, section « Ce que fait la défenderesse ») : « Une mère "seule avec les deux (2) enfants", abandonnée "tout l'été", n'organise pas de fête pour le père, ne part pas en vacances avec lui et ne lui propose pas un voyage à quatre. » Même forme que l'argument de 2012 retiré par le demandeur (argumentaire des §§ 4 à 6, 8.7, U4). Dans l'approche quantitative, ces gestes sont des événements du décompte où la défenderesse est présente avec le demandeur ; ils contredisent « seule » directement, sans hypothèse sur ce qu'elle aurait fait.
+2. **Deux arguments distincts.** La contradiction quantitative (présence répartie sur la saison) et « une semaine devenue un été » (origine de l'allégation dans le courriel du 11 juin 2013, rattachée au plan de 2013, axe 4). Le second ne repose pas sur la quantité ; à garder, séparé.
+3. **Forme.** Annonce absente (règle 7) ; thèses non italiques (`par09-silence`, `par09-avant-les-faits`, `par09-requalification`, `par09-connaissance`, `par09-conclusion`) ; âges de Nicolas différents entre bloc et annexe ; `rattachee_a` de l'annexe périmé.
+
+## 5. L'audit proposé par le correcteur (12 h 59)
+
+**Constats préliminaires du correcteur** : inventaires existants (`legal/journal_ete2013.md`, `legal/redaction_v2/18_inventaire_ete2013.md` — 57 faits, dont 51 documentaires —, `legal/implication_parentale_recurrence/03a_soccer_alexia_ete_2013.md`, `legal/piece_vacances_2013_cape_cod_cuba_chalet.md`) ; 20 Events sans fiche ; identifiant en base du courriel à Ève Brunet à vérifier ; échange du 30 juin rattaché au Thread 80 dans un document et au Thread 109 (reconstruit) dans un autre ; citations à l'orthographe corrigée dans le journal ; voyage à Cuba présenté comme établi par le courriel du 11 juin dans le journal, alors que l'annexe le rattache au témoignage ; date du retour pour dormir à la résidence indéterminée.
+
+**Plan** : quatre questions (où dormait le demandeur ; quand était-il présent ; quelles responsabilités ; que savait Élise) ; phase A, inventaire indépendant de la base (1er mai au 31 octobre 2013 ; Email, PhotoDocument, Event, Photo, PDFDocument) ; phase B, réconciliation avec Gmail en trois passes (correspondants, thèmes, comparaison technique), avec la réserve d'iCloud ; phase C, intégrité de chaque pièce retenue ; phase D, calendrier probatoire de 122 journées (1er juin au 30 septembre), « une journée sans pièce ne serait jamais comptabilisée comme une journée d'absence ». Priorités : date du retour pour dormir ; écrit d'Élise confiant les enfants pendant la séparation nocturne ; dates du voyage à Cuba ; échanges avec la mère du demandeur ; fréquence des soins à Nicolas pendant les activités d'Alexia ; intervalles les moins documentés. Livrables : inventaire maître, rapport d'intégrité, rapport d'exhaustivité, calendrier probatoire. Lecture seule, sans importation de Gmail, sans modification de fiches, sans cotes. Recommandation : reconstruire l'inventaire à partir des sources primaires, puis le comparer à l'existant.
+
+**Avis de Claude.** Le plan répond exactement au fondement retenu par le demandeur (section 2). Compléments proposés : (1) cibler d'abord les intervalles de 4.1 (16 au 22 septembre, 5 au 10 août, 15 au 21 juillet) ; (2) fixer avec le demandeur les bornes de « l'été » retenues pour le décompte ; (3) définir à l'avance ce qu'est une « journée documentée » (pièce datée qui situe le demandeur avec les enfants ; déclaration de récurrence ; présence d'Élise), pour que le décompte soit reproductible ; (4) garder les pièces défavorables ou ambiguës, comme le propose le correcteur ; (5) signaler pour chaque photographie que l'auteur et l'annotateur est le demandeur, et que la date vient des métadonnées.
+
+## 6. Questions ouvertes pour le demandeur
+
+1. Les bornes de « l'été » pour le décompte (1er juin au 30 septembre, comme le calendrier du correcteur ; ou 21 juin au 22 septembre).
+2. Le retrait de l'inférence sur la conduite de la défenderesse (4.3, 1).
+3. La séparation des deux arguments (4.3, 2).
