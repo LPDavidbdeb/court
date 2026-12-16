@@ -553,3 +553,9 @@ La fiche `legal/piece_chatsequence-8.md` (pk=398 à 422) donne la séquence suiv
 - **Analyse de Claude : l'argument tient.** (1) Anticiper la perte d'une coopération suppose qu'elle existait (même logique que `ax4-activites-these` et `ax4-cooperation-these`, axe 2 v12). (2) Le doute d'Élise sur la poursuite de l'aide repose, dans l'échange, sur un événement à venir (« attends d'avoir une cocotte »), non sur la conduite passée du demandeur. (3) Sous la thèse de la requête (§ 6 : « toute la responsabilité »), le départ ne changeait rien à sa charge, et un doute sur l'aide future aurait reposé sur le passé. Le contraste porte.
 - **Contre-argument prévisible et réponse.** « tu dis ça maintenant » pourrait être lu comme une méfiance fondée sur le passé. Réponse : la phrase suivante précise la condition (« attends d'avoir une cocotte ») ; « oui c'est ça.... » et « tu dis ça maintenant » n'invoquent aucun fait passé.
 - **Forme.** Deux thèses distinctes (règle d'un fait ou d'une thèse par paragraphe) ; lecture de ses mots, non de sa conduite.
+
+### 7.21 « tu dis ça maintenant » : quel passé ? (11 h 25)
+
+- **Question du demandeur.** « "tu dis ça maintenant" comme une méfiance fondée sur le passé, le passé illustré a l'axe 2? »
+- **Réponse.** La lecture adverse suppose un passé de défaillance du demandeur dans les soins aux enfants malades. Le seul passé documenté est l'inverse : l'axe 2 et l'annexe A-4 (seize épisodes ; 3 décembre 2014 ; antibiotiques du 16 décembre 2014) montrent la coopération ; le message 952 (« que j'ai besoin d'aller a la clinique ») la suppose. La lecture adverse n'a donc pas d'appui dans la preuve ; elle tombe.
+- **Conséquence pour le texte.** `par04-doute-avenir` ajoute que le passé documenté est celui d'une coopération (renvoi à l'axe 2 et à l'annexe A-4).
