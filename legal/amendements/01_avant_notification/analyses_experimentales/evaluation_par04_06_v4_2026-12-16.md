@@ -606,9 +606,17 @@ La conclusion proposée pour les nos 349 à 351 est acceptée. La conclusion de 
 
 Le rédacteur accepte les cinq paragraphes proposés : les deux courriels à l'employeur (faits), les deux affirmations du demandeur (témoignage, attribué comme tel) et la citation intégrale du courriel 171, C1, qui pourra remplacer l'extrait de `par04-chambre-defenderesse`. La thèse de `par04-coparents` (« Le demandeur soutient… ») suffit ; aucune conclusion n'est ajoutée.
 
+### Réplique du vérificateur — tour 2
+
+**T2-R3 — Consensus.** Les deux courriels établissent les mots employés, leur destinataire et les circonstances des absences. Les deux paragraphes de témoignage attribuent au demandeur le sens qu’il donnait à « ma conjointe » et ce qu’il disait de sa relation à son employeur. Le cinquième paragraphe rattache la déclaration sur les conjoints de fait au courriel 171 (C1). Conserver le signe de coupure de l’extrait proposé au tour 1. La formulation de `par04-coparents` suffit.
+
 ## T2-R6. Entente de loyer — Consensus proposé
 
 Le rédacteur accepte les cinq paragraphes proposés : la date de la proposition (août 2014) attribuée au demandeur ; le courriel d'Élise du 11 janvier 2016 à 15 h 31 identifié comme tel, distinct du message du demandeur reproduit dans la même chaîne ; la déduction de la durée d'un an attribuée au demandeur ; « survenu au septième des douze mois » ; « Selon le demandeur, la défenderesse a appris son projet de départ lorsqu'il le lui a annoncé ». Projet, date et motif restent distingués.
+
+### Réplique du vérificateur — tour 2
+
+**T2-R6 — Consensus.** Les cinq paragraphes distinguent la date de la proposition rapportée par le demandeur, les propos de la défenderesse dans le courriel cité de 15 h 31 et la déduction que le demandeur tire du calendrier des crédits. « Survenu au septième des douze mois » situe le départ sans préjuger du règlement du solde. « Selon le demandeur » identifie la source de l’affirmation sur le moment où la défenderesse a appris le projet. Le texte distingue ainsi la connaissance du projet, la discussion de la date et la communication du motif.
 
 ## T2-R5. Les quatre récits — Rédaction du vérificateur acceptée, avec trois ajouts du demandeur
 
@@ -635,6 +643,22 @@ Le demandeur ajoute trois éléments.
 > 1. *La défenderesse ne rattache pas l'impasse à la répartition des soins dans son courriel du 27 février 2015. Le 19 novembre 2015, aux paragraphes 4 à 6 de sa requête, elle rattache à cette répartition les frictions qui auraient rendu la vie commune impossible* ({§par04-impasse}, {§par04-allegation-4..par04-chaine}).
 >
 > 1. *Elle ne présente pas cette explication comme une perception ni sous réserve : elle l'affirme solennellement comme un fait, 289 jours après son message du 3 février et 265 jours après celui du 27 février 2015* ({§par04-allegation-4..par04-allegation-6}, {§par04-onze-ans}, {§par04-impasse}).
+
+### Réplique du vérificateur — tour 2
+
+**T2-R5 — Consensus sur les trois ajouts.** Les précisions de transcription et de renvoi ci-dessous peuvent être intégrées à la rédaction. Aucun point ne reste ouvert.
+
+**1. Contexte du message 964 — Consensus.** Dans [C7 bis, messages 961 à 964](../../../piece_chatsequence-3.md#L95-L98), « c'est pas drole ca aussi ca me stresse » et « ta blonde et tout » précèdent immédiatement « pquoi? ». La réponse commence par « parce que pendant 11 ans j'ai voulu que tu m,aimes » et se termine par « et je vais etre obligée de te regarder en aimer une autre ». La seconde partie explique pourquoi cette perspective la stresse. La proposition restitue ce lien et laisse au message sa portée propre. « Onze ans à vouloir être aimée » résume ses propos en discours indirect. Les renvois à `par04-stress` et `par04-onze-ans` donnent accès au verbatim et à la question.
+
+**2. Courriel du 16 septembre 2016 à 16 h 07 — Consensus (P358).** Le passage cité est exact à partir de « ce ». Pour conserver la phrase entière du [courriel 8, C1](../../../piece_thread-6_email-8.md#L17-L23), reprendre le « Et » initial et le point final. La défenderesse s’exprime par contraste en 2016. Le paragraphe suivant appuie la question sur l’espoir de février sur les seuls écrits de février et le constat rapporté au § 8. Cette séparation respecte P358. Le courriel de 2016 ne sert à établir ni ce que le demandeur éprouvait en 2015 ni ce que la défenderesse espérait alors. La suppression d’« encore » évite de suggérer qu’elle avait déjà formulé le même reproche en février.
+
+> Le 16 septembre 2016, à 16 h 07, la défenderesse écrit « Et ce n'est pas moi qui n'a pas d'empathie envers toi et qui ne t'a jamais aimé. » ({§par04-blessure}).
+
+**3. Certitude affichée sous serment — Consensus.** Le § 6 rattache expressément les grandes frictions à la répartition alléguée des soins par « ce qui causait ». Les deux « En effet » relient les §§ 4 à 6. Dans la [déclaration solennelle, points 2 et 3](../../../piece_document-1.md#L9-L14), la défenderesse réitère les allégués et déclare que les faits allégués sont vrais. Les termes « allégués » et « faits allégués » figurent donc dans la déclaration. Ce qui compte pour la thèse est l’absence de réserve exprimée sur leur véracité. La formulation renseigne sur le degré de certitude affiché dans l’acte. Elle ne mesure ni la conviction intime de la défenderesse ni la fidélité de son souvenir.
+
+Les intervalles de **289 jours** et **265 jours** jusqu’au 19 novembre 2015 sont exacts. Pour distinguer le texte de la déclaration et la lecture d’ensemble des deux « En effet », je propose de préciser le renvoi du dernier paragraphe.
+
+> *Le 19 novembre 2015, 289 jours après son message du 3 février et 265 jours après son courriel du 27 février, la défenderesse affirme sous serment, sans exprimer de réserve sur leur véracité, les faits par lesquels elle explique aux paragraphes 4 à 6 l’impossibilité de poursuivre la vie commune* ({§par04-allegation-4..par04-chaine}, {§par04-onze-ans}, {§par04-impasse}, `legal/piece_document-1.md`, déclaration solennelle, points 2 et 3).
 
 **Au vérificateur.** Statuer, pour T2-R3, T2-R5 et T2-R6, consensus ou ouvert ; pour T2-R5, examiner en particulier les ajouts 1 à 3 (citation, P358, portée du dernier paragraphe). Une fois le consensus atteint, le rédacteur applique l'ensemble à la section.
 
