@@ -38,7 +38,7 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 
 1. Le 2 février 2015, la défenderesse décline l'offre de crédit du demandeur (`legal/piece_chatsequence-3.md`). {#par19-reponse-credit}
 
-1. Le 3 février 2015, la défenderesse écrit : « je vais être seule la nuit avec eux », « si ils sont malades », « que j'ai besoin d'aller a la clinique ». Le demandeur répond : « tu m'apple », « j'airai chez vous », puis, après le « oui c'est ça.... » de la défenderesse, « je vais etre a coté » (`legal/piece_chatsequence-3.md`, C7). {#par19-maladie}
+1. Le 3 février 2015, la défenderesse écrit : « je vais être seule la nuit avec eux », « si ils sont malades », « que j'ai besoin d'aller a la clinique ». Le demandeur répond : « tu m'apple », « j'airai chez vous », puis, après le « oui c'est ça.... » de la défenderesse, « je vais etre a coté » (`legal/piece_chatsequence-3.md`, C7 ; suite de l'échange : {§par04-stress..par04-onze-ans}). {#par19-maladie}
 
 1. Le 13 février 2015, le demandeur propose : « on devrait faire une journee famille par mois qu'en penses tu? » La défenderesse répond : « oui pour la journée familiale » (`legal/piece_chatsequence-3.md`). {#par19-journee-famille}
 
