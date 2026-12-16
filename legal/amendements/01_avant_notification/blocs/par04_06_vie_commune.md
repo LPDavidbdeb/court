@@ -1,9 +1,9 @@
 ---
 bloc: par04_06_vie_commune
 requete: [4, 5, 6, 8]
-statut: accepté pour la v1 (2 décembre 2026) ; mis à jour le 16 décembre 2026 (P582, P584)
+statut: accepté pour la v1 (2 décembre 2026) ; mis à jour le 16 décembre 2026 (P582, P584, P585)
 depend_de: [p1_these_requete, p2_axe1_plan_juin_2013, p2_axe2_grief, p2_axe3_consentement_aout_2015, p2_axe4_participation, par07_duree_2011, par07_role_de_pere, par19_35_acces_autorite]
-registre: [P226, P234, P479, P480, P482, P582, P583, P584]
+registre: [P226, P234, P479, P480, P482, P582, P583, P584, P585]
 remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_experimentales/argument_par04_06_v1.md"
 ---
 
@@ -83,11 +83,15 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 1. Le 14 janvier 2015, la défenderesse confie au demandeur : « Ma mère a plusieurs métastases dans son foie… ». Il répond : « Je suis désolé Elise » (`legal/piece_chatsequence-3.md`). {#par04-confidence}
 
-1. Le 3 février 2015, la défenderesse écrit : « je vais être seule la nuit avec eux si ils sont malades ». Le demandeur répond : « tu m'apple, j'airai chez vous, je vais etre a coté » (`legal/piece_chatsequence-3.md` ; {§par19-maladie}). {#par04-solitude}
+1. Le 3 février 2015, à 14 h 11, la défenderesse écrit : « je vais être seule la nuit avec eux », « si ils sont malades », « que j'ai besoin d'aller a la clinique ». Le demandeur répond : « tu m'apple », « j'airai chez vous » ; la défenderesse écrit : « oui c'est ça.... » ; le demandeur ajoute : « je vais etre a coté » (`legal/piece_chatsequence-3.md`, C7 ; {§par19-maladie}). {#par04-solitude}
 
-1. La défenderesse répond : « tu dis ça maintenant » et « attends d'avoir une cocotte ». Le demandeur répond : « hahahaha ». La défenderesse écrit ensuite : « si tu ne l,as pas déjà... », « c'est pas drole ca aussi ca me stresse » et « ta blonde et tout ». Le demandeur demande : « pquoi? » (`legal/piece_chatsequence-3.md`, fiche à compléter). {#par04-stress}
+1. La défenderesse répond : « tu dis ça maintenant » et « attends d'avoir une cocotte ». Le demandeur répond : « hahahaha ». La défenderesse écrit ensuite : « si tu ne l,as pas déjà... », « c'est pas drole ca aussi ca me stresse » et « ta blonde et tout ». Le demandeur demande : « pquoi? » (`legal/piece_chatsequence-3.md`, C7 et C7 bis). {#par04-stress}
 
-1. À 14 h 14, la défenderesse répond : « parce que pendant 11 ans j'ai voulu que tu m,aimes et je vais etre obligée de te regarder en aimer une autre » (`legal/piece_chatsequence-3.md`, fiche à compléter). {#par04-onze-ans}
+1. À 14 h 14, la défenderesse répond : « parce que pendant 11 ans j'ai voulu que tu m,aimes et je vais etre obligée de te regarder en aimer une autre » (`legal/piece_chatsequence-3.md`, C7 bis). {#par04-onze-ans}
+
+1. *Le 3 février 2015, la défenderesse anticipe la perte, avec le départ du demandeur, de sa coopération dans les soins de nuit aux enfants malades ; cette anticipation suppose que la coopération existait* ({§par04-solitude} ; axe 2). {#par04-cooperation-anticipee}
+
+1. *La seule raison que la défenderesse donne de douter que cette aide se poursuive est une conjointe à venir. Elle n'invoque aucun fait passé, et le passé documenté est celui d'une coopération ; sous la thèse de la requête, le départ du père ne changeait rien à sa charge* ({§par04-stress}, {§par04-allegation-6} ; axe 2 ; {annexe:annA4_enfants_malades}). {#par04-doute-avenir}
 
 1. Le 13 février 2015, après avoir accepté la journée familiale mensuelle proposée par le demandeur ({§par19-journee-famille}), la défenderesse ajoute : « on ira à la cabane à sucre en mars » (`legal/piece_chatsequence-11.md`). {#par04-cabane}
 
@@ -99,7 +103,7 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 1. Selon la requête, Nicolas est « né le 1 février 2013 » (`legal/piece_document-1.md`). {#par04-naissance-nicolas}
 
-1. Le 2 février 2015, le lendemain du deuxième anniversaire de Nicolas, le départ du demandeur est annoncé : la défenderesse lui demande « Tu prévois quitter quand? » (`legal/piece_chatsequence-4.md`). {#par04-annonce-depart}
+1. Le 2 février 2015, le lendemain du deuxième anniversaire de Nicolas, le départ du demandeur est déjà annoncé : à 12 h 42, la défenderesse lui demande « Tu prévois quitter quand? » (`legal/piece_chatsequence-4.md`). {#par04-annonce-depart}
 
 1. Le 3 février 2015, après l'annonce du départ, la défenderesse Élise Ayoub écrit au demandeur : « tu ne m'en as même pas parlé », « si j'avais pu prendre le temps de prévoir » et « mais tu as décidé de partir vite » (`legal/piece_chatsequence-4.md`). {#par04-surprise}
 
@@ -121,7 +125,7 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 1. Le 16 septembre 2016, la défenderesse écrit au demandeur : « Louis Philippe ta participation n'a jamais été de 50%. Même quand Alexia était bébé pendant les 13 mois de sa vie avant que tu me trompes et tout devienne encore pire. » (`legal/piece_thread-6_email-295.md`). {#par04-pire}
 
-1. Le même jour, la défenderesse écrit : « Et ce n'est pas moi qui n'a pas d'empathie envers toi et qui ne t'a jamais aimé. Tu m'as blessé énormément et Jen souffre encore les conséquences » (`legal/piece_thread-6_email-8.md`, fiche à compléter). {#par04-blessure}
+1. Le même jour, la défenderesse écrit : « Et ce n'est pas moi qui n'a pas d'empathie envers toi et qui ne t'a jamais aimé. Tu m'as blessé énormément et Jen souffre encore les conséquences » (`legal/piece_thread-6_email-8.md`). {#par04-blessure}
 
 1. *Les écrits de la défenderesse concordent avec cette conclusion : en 2015, elle décrit onze années passées à vouloir être aimée du demandeur ; en 2016, elle situe à l'infidélité le moment où « tout devienne encore pire » et écrit en souffrir encore* ({§par04-onze-ans}, {§par04-pire..par04-blessure}). {#par04-concordance}
 
@@ -155,4 +159,5 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 6. **Mise à jour du 16 décembre 2026 (P582).** Ajouts : l'annonce (`par04-annonce`, règle 7) ; la lecture du § 8 avec le § 4 (`par04-lecture-8`, `par04-lecture-confirmee`, `par04-chum-requete`, formulation du demandeur : la mention de la grossesse explique l'abandon de la séparation) ; le contexte fiscal du 27 février 2015, déclaré comme cadre de l'échange, distinct de la nature de la relation qui y est décrite (`par04-contexte-fiscal`) ; `par04-quelques-reprises` ; `par04-relation-visee`. Reformulés : `par04-these` (sans concession), `par04-fondement-decision` (« ne pouvait reposer que sur » retiré), `par04-incompatibilite-decision` (connaissance, au lieu d'une hypothèse sur la conduite de la défenderesse, P505). Mises à jour mécaniques : renvois de la conclusion à l'axe 1 et à l'axe 2 (`ax4-fin-vie-commune` n'existe pas dans la v12) ; renvoi à l'annexe A-4 et au bloc des §§ 19 à 35 pour les faits qui y figurent aussi. Le dilemme (`par04-dilemme`) est inchangé. Version antérieure : `archive/2026-12-16_par04_06_premisse_coparentale/`.
 7. **Mise à jour du 16 décembre 2026 (P583, P584).** Débat consigné dans `analyses_experimentales/argument_par04_06_v2.md`, section 7 (7.6 à 7.19). Ajouts : l'échange Google Chat du 3 février 2015, cité en entier après `par04-solitude` (`par04-stress`, `par04-onze-ans`) ; la naissance de Nicolas et l'annonce du départ (`par04-naissance-nicolas`, `par04-annonce-depart`) ; la section sur la cause de la rupture (chaîne par élimination dans le récit des §§ 7 et 8, écrits du 16 septembre 2016 gardés dans le texte comme expression de la conception de la défenderesse, P358 ; `par04-tension-cause` ; `par04-cause-sans-connaissance` ; `par04-cause-fonction`). `par04-incompatibilite-decision` rétabli comme l'incompatibilité des §§ 6 et 8 (P505 ne vise pas cette situation : la requête n'allègue aucune violence, 7.17) ; la connaissance est placée au 19 novembre 2015 (`par04-connaissance`, axes 1 à 4). Annonce mise à jour. Le mot « inventer » n'est pas écrit (7.15). Version antérieure : `archive/2026-12-16_par04_06_cause_et_ecrits/`.
 8. **Témoignage.** « il ne lui en a donné aucune raison » (`par04-cause-sans-connaissance`) repose sur le témoignage du demandeur ; l'absence de discussion préalable est dans les écrits de la défenderesse (`par04-surprise`). Le motif du demandeur (« avec ses 2 ans, la continuation n'était plus nécessaire ») n'est pas écrit : il n'a pas été communiqué à la défenderesse (7.14).
-9. **Fiches à compléter (correcteur).** `piece_chatsequence-3.md` : l'échange du 3 février 2015 de « tu dis ça maintenant » jusqu'au « ... » de 14 h 14, avec les identifiants des messages et l'heure de « je vais être seule la nuit » (capture d'écran du demandeur, 16 décembre 2026, en corroboration). `piece_thread-6_email-8.md` : la phrase « Et ce n'est pas moi qui n'a pas d'empathie envers toi et qui ne t'a jamais aimé. Tu m'as blessé énormément et Jen souffre encore les conséquences », présente dans `piece_thread-6_reconstruction.md` (l. 627 à 628).
+9. **Fiches complétées par le correcteur (commits `59ee6ae` et `9ac6387`, P585).** Consigne d'origine : `piece_chatsequence-3.md` : l'échange du 3 février 2015 de « tu dis ça maintenant » jusqu'au « ... » de 14 h 14, avec les identifiants des messages et l'heure de « je vais être seule la nuit » (capture d'écran du demandeur, 16 décembre 2026, en corroboration). `piece_thread-6_email-8.md` : la phrase « Et ce n'est pas moi qui n'a pas d'empathie envers toi et qui ne t'a jamais aimé. Tu m'as blessé énormément et Jen souffre encore les conséquences », présente dans `piece_thread-6_reconstruction.md` (l. 627 à 628).
+10. **Mise à jour du 16 décembre 2026, 11 h 26 (P585).** Rapport du correcteur intégré : citations de `par04-solitude` rétablies message par message, avec les messages 952 (« que j'ai besoin d'aller a la clinique ») et 955 (« oui c'est ça.... »), absents de l'ancienne transcription ; `par04-annonce-depart` : « déjà annoncé », 12 h 42 (aucune mention écrite du départ dans les 670 messages antérieurs). Ajouts : `par04-cooperation-anticipee` et `par04-doute-avenir` (argumentaire, 7.20 et 7.21). Le renvoi à l'axe 2 de ces deux thèses vise `ax4-activites-these` et `ax4-cooperation-these` (v12), à rattacher à l'intégration. Version antérieure : `archive/2026-12-16_par04_06_rapport_correcteur/`.

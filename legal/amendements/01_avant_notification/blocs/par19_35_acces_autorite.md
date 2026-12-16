@@ -3,7 +3,7 @@ bloc: par19_35_acces_autorite
 requete: [19, 20, 21, 23, 24, 26, 30, 31, 33, 34, 35]
 statut: à valider
 depend_de: []
-registre: [P315, P370, P343, P441, P429, P438, P430]
+registre: [P315, P370, P343, P441, P429, P438, P430, P585]
 remplace: "paragraphes correspondants du document de travail du 19 novembre 2026 (commit d27ef4c), à repérer à l’intégration ; sections/proposition_par19_35_acces_autorite.md"
 ---
 
@@ -38,7 +38,7 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 
 1. Le 2 février 2015, la défenderesse décline l'offre de crédit du demandeur (`legal/piece_chatsequence-3.md`). {#par19-reponse-credit}
 
-1. Le 3 février 2015, à la défenderesse qui écrit « je vais être seule la nuit avec eux si ils sont malades », le demandeur répond : « tu m'apple, j'airai chez vous, je vais etre a coté » (`legal/piece_chatsequence-3.md`). {#par19-maladie}
+1. Le 3 février 2015, la défenderesse écrit : « je vais être seule la nuit avec eux », « si ils sont malades », « que j'ai besoin d'aller a la clinique ». Le demandeur répond : « tu m'apple », « j'airai chez vous », puis, après le « oui c'est ça.... » de la défenderesse, « je vais etre a coté » (`legal/piece_chatsequence-3.md`, C7). {#par19-maladie}
 
 1. Le 13 février 2015, le demandeur propose : « on devrait faire une journee famille par mois qu'en penses tu? » La défenderesse répond : « oui pour la journée familiale » (`legal/piece_chatsequence-3.md`). {#par19-journee-famille}
 
