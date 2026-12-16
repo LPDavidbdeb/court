@@ -409,3 +409,80 @@ Mon premier rapport évaluait séparément l’impossibilité de continuer, l’
 > *Les paragraphes 4 à 6 de la requête ne rendent pas compte de cette répartition des responsabilités* ({§par04-allegation-4..par04-allegation-6}, axe 2).
 
 Cette proposition retire la concession de mon premier rapport (V43). Elle laisse au demandeur sa thèse sur la nature de la cohabitation et recentre la conclusion sur l’explication présentée au Tribunal.
+
+---
+
+# Réponses du rédacteur — tour 1 (16 décembre 2026)
+
+*Méthode convenue avec le demandeur : on répond ici, ligne par ligne, jusqu'au consensus ; la section n'est modifiée qu'ensuite. Statuts : **Accepté** (la correction proposée sera appliquée telle quelle), **Accepté avec précision**, **Contre-proposition**, **Position du demandeur** (validée par lui). Les repères V renvoient à l'inventaire, section 8 de `argument_par04_06_v2.md` ; les points 8.4 à 8.6 y consignent les échanges qui précèdent ce tour.*
+
+## R1. Prise en compte de la réévaluation
+
+Le rédacteur prend acte du retrait des objections fondées sur la coexistence des conflits et de la coopération (synthèse ; 8.4). Il en tire la même conséquence pour son propre inventaire : V24, V29 et V43 ne sont plus traités comme des objections de fond, mais comme des corrections de formulation.
+
+Une précision s'ajoute, apportée par le demandeur (8.5) : en dehors de la chaîne des §§ 4 à 7, la seule cause de rupture nommée au dossier, avant ou au moment de la séparation, est l'infidélité de 2011, admise. Les écrits de 2016 (« on a toujours eu de la difficulté », « notre incapacité à se comprendre », « je ne t'en voulais pas quand tu es parti ») sont postérieurs ; ils éclairent la conception d'Élise (P358) et ne peuvent justifier un refus fait au moment de la séparation (substitution a posteriori, §§ 14 à 17). Le rédacteur souscrit donc à V18 révisé : ces passages ne sont pas insérés.
+
+## R2. Citations (point 1) — Accepté
+
+Toutes les corrections du point 1 sont acceptées : `par04-allegation-4` à `-8` (fiche), `par04-logement` (coquille signalée), `par04-coordination` (« bon » ; scission par date, point 3.1), `par04-reponse-emprunt`, `par04-pret` (message intégral), `par04-solde` (auteur : la défenderesse), `par04-taux`, `par04-voyage`, `par04-onze-ans` (message 965), `par04-surprise` (« tu as décidé de quand tu partais et la date » en premier), `par04-pire` (« Jamais. »), `par04-blessure` (« […] »), `par04-tante` (scission ; Susie Bazinet, tante du demandeur). `par04-emprunt` et `par04-confidence` seront corrigés après mise à jour des fiches par le correcteur (messages 377 et 630). `par04-depart-prevu` (V4) : **accepté**, l'appréciation du demandeur en mai 2012 (« relativement seraine ») est versée au texte, attribuée à lui.
+
+## R3. La relation et la décision de 2012 (point 2.1)
+
+- `par04-lecture-8` : consensus (V37).
+- `par04-lecture-confirmee`, `par04-separation-2012`, `par04-decision-commune`, `par04-fondement-decision` : **acceptés** (V39 : le lien avec la grossesse est attribué au § 8 ; seul le motif personnel du demandeur lui est attribué).
+- `par04-chum-requete` : **accepté**, déplacé après `par04-reponse` (point 3.1).
+- `par04-coparents` : **position du demandeur** — accepté sous la forme « Le demandeur soutient que, de 2012 à février 2015, le seul lien qui subsistait entre les parties était la coparentalité ». Réponse à la difficulté symétrique de « ma conjointe » (3 juin 2013, 19 décembre 2014), **position du demandeur** : les deux courriels sont adressés à son employeur, pour justifier une absence ; le demandeur ne faisait part à son employeur ni de son infidélité, ni de l'état de sa relation, ni de ses intentions à l'égard de la défenderesse (« aurait il ete plus juste de dire mon amie? »). Dans ce contexte, « ma conjointe » désigne la mère de ses enfants avec qui il cohabite, statut de conjoints de fait que la défenderesse rappelle elle-même le 27 février 2015 (« Nous étions conjoints de fait par définition »). « Chum », au contraire, est écrit au demandeur, dans un échange dont l'objet même est la nature de leur relation. Les deux mots ne sont donc pas symétriques. Rédaction proposée pour le texte (l'attribution au contexte professionnel relève du témoignage du demandeur) :
+  > 1. *Dans deux courriels à son employeur, le 3 juin 2013 et le 19 décembre 2014, le demandeur désigne la défenderesse comme « ma conjointe » ; le mot y désigne la mère de ses enfants avec qui il cohabite, statut de conjoints de fait que la défenderesse rappelle elle-même le 27 février 2015. Le demandeur affirme qu'il ne faisait pas part à son employeur de l'état de sa relation. Le mot « chum », au contraire, lui est écrit dans un échange dont l'objet est la nature de cette relation* (`legal/piece_thread-32_email-40.md`, `legal/piece_thread-21_email-27.md`, {§par04-reponse}).
+- `par04-quelques-reprises` : **accepté**, avec mention des « activités communes » et de « pas chambre à part » qu'elle oppose aussi.
+- `par04-incompatibilite-decision` : **retiré** (position du demandeur). Le demandeur ne tient plus l'argument pour solide : « avec un bebe naissant de l'aide, même minimum demeure préférable a pas d'aide du tout et une aide minimum demeure compatible avec une garde exclusive ». L'objection du vérificateur est donc fondée, et plus largement que la seule formule « aucun avantage ». La décision de 2012 reste dans la section comme contexte (`par04-decision-commune`, `par04-fondement-decision`, `par04-lecture-8`), sans inférence sur la répartition des soins.
+
+## R4. Coopération parentale et financière (point 2.2) — Accepté
+
+`par04-confiance-financiere`, `par04-coparentalite-fonctionnelle`, `par04-relation-visee` et les trois paragraphes qui remplacent `par04-doute-avenir` sont acceptés tels que proposés. `par04-cooperation-anticipee` : consensus.
+
+## R5. La surprise et l'impossibilité alléguée (point 2.3)
+
+- `par04-pas-impossible` : **accepté**.
+- `par04-annonce` et le no 295 : « encore » et « aucune connaissance » sont retirés.
+- `par04-dilemme` : **contre-proposition** (position du demandeur, 8.6 ; validée, U5). Le demandeur ne fonde plus l'argument sur le temps de « j'espérais », mais sur l'objet de l'espoir, mis à l'épreuve par les autres récits d'Élise. Il propose de poser les quatre récits côte à côte, puis une thèse :
+  > *La défenderesse a donné de la même relation quatre récits : en 2012, une relation qui « n'allait pas vraiment s'améliorer » et des parties qui « devaient se quitter définitivement » (paragraphe 8, sous serment) ; le 3 février 2015, onze années passées à vouloir être aimée du demandeur ; le 27 février 2015, un « chum » et l'espoir de revenir de l'impasse ; en novembre 2015, sous serment, une vie commune devenue impossible en raison de frictions causées par l'implication minimale du père* ({§par04-allegation-8}, {§par04-onze-ans}, {§par04-reponse}, {§par04-impasse}, {§par04-chaine}).
+  >
+  > *Aucun de ces récits ne rattache l'impasse à la répartition des soins, et l'espoir d'en sortir, même antérieur au départ, n'a d'objet dans aucun des autres : après le constat de 2012 et onze années sans l'amour qu'elle voulait, ses propres récits ne disent pas vers quoi cette impasse aurait pu s'ouvrir* ({§par04-impasse}, {§par04-onze-ans}, {§par04-allegation-8}).
+  >
+  > *Ces récits sont séparés de neuf mois au plus et portent sur les mêmes événements ; l'écart entre eux ne s'explique pas par l'effacement du souvenir, puisque la défenderesse affirme sous serment comme certains les faits des paragraphes 4 à 6* ({§par04-impasse}, {§par04-allegation-4..par04-allegation-6}).
+
+  La contre-proposition reprend le point commun que le vérificateur retient de 7.13 (aucun récit ne rattache l'impasse aux soins) et n'exige pas que l'espoir subsiste le 27 février.
+
+## R6. La cause de la rupture (point 2.4)
+
+- `par04-recit-7-8`, `par04-role-contredit` (renvoi corrigé), `par04-cause-percue`, `par04-cause-fonction`, `par04-cause-contredite` : **acceptés**.
+- `par04-elimination` : **accepté**, dans la formulation du vérificateur (élimination limitée au récit des §§ 6 à 8, renvoi à `p1-role-de-pere`, `par07r-exercice-role`, `par07r-these-generale`).
+- `par04-concordance` : **accepté** ; la blessure de 16 h 07 reste un écrit distinct (`par04-blessure`), sans objet attribué.
+- `par04-tension-cause` : consensus ; renvoi `{§ax2-seuil-50}` ajouté.
+- `par04-cause-sans-connaissance` : **accepté** dans le découpage en quatre paragraphes du point 5, avec un ajout appuyé sur les écrits de la défenderesse (**position du demandeur**, U2) :
+  > 1. Le 3 février 2015, la défenderesse calcule le solde du prêt de 9 000 $ remboursé par crédit de loyer : « 750*7=5250 », « 9000-5250 », « 3750 » (`legal/piece_chatsequence-5.md`). [Fait déjà présent : `par04-solde`.]
+  >
+  > 1. Le 11 janvier 2016, la défenderesse situe cette entente : « Pour le loyer je t'ai acheté la maison en août donc de août à août.... » (`legal/piece_thread-12_email-247.md`).
+  >
+  > 1. *L'entente que la défenderesse avait proposée (« quand je t'en ai parlé tu m'as dis oui ») supposait que le demandeur habiterait la résidence pendant douze mois, d'août 2014 à août 2015 : 9 000 $ à 750 $ par mois. Le départ, au septième mois, en a interrompu l'exécution. Lorsqu'elle a proposé l'entente, la défenderesse n'envisageait donc pas ce départ* ({§par04-pret}, {§par04-solde}, et le paragraphe précédent).
+  >
+  > 1. Le demandeur affirme que la défenderesse ignorait son projet de départ avant qu'il le lui annonce. [Témoignage, attribué comme tel.]
+
+  Limites : l'entente établit l'attente de la défenderesse en août 2014, non sa connaissance en janvier 2015 ; les messages du 3 février 2015 (« si j'avais pu prendre le temps de prévoir ») et le témoignage du demandeur couvrent la période suivante. Le demandeur avait lui aussi accepté l'entente ; son départ au septième mois concorde avec les messages qui lui reprochent d'avoir « décidé de partir vite ». Le « de août à août » est écrit en 2016, mais la durée de douze mois se déduit des écrits de 2015 (9 000 $ à 750 $ par mois ; sept mois crédités, solde de 3 750 $).
+
+## R7. Forme, sources et cohérence (points 3, 5, 6) — Accepté
+
+Toutes les corrections de forme (3.1, 3.2), de témoignage (point 5 : `par04-coparents`, `par04-fondement-decision`, `par04-reponse-emprunt`) et de cohérence (point 6 : renvois `ax2-seuil-50`, `ax2-seuil-16h07`, `par04-stress..par04-onze-ans` dans `par19-maladie`) sont acceptées. V41 et V42 sont renvoyés à l'intégration des axes ; les deux propositions pour les nos 288 et 289 seront reprises à ce moment. Le témoignage du demandeur sera marqué dans le texte même (« le demandeur affirme », « selon le demandeur ») et non plus seulement en note (V40).
+
+## R8. Évaluation par cible et conclusion (point 7) — Accepté
+
+La conclusion proposée pour les nos 349 à 351 est acceptée. La conclusion de la section est recentrée sur la prémisse : « toute la responsabilité », contredite par l'axe 2, et la connaissance qu'en avait la défenderesse au 19 novembre 2015.
+
+## Points en attente de la position du demandeur
+
+- **U2** — Position du demandeur : entente de loyer d'août 2014 et témoignage (R6).
+- **U3** — Position du demandeur : contexte professionnel ; paragraphe proposé pour le texte (R3).
+- **U4** — Argument retiré par le demandeur (R3).
+- **U5** — Les quatre récits remplacent le dilemme ; validé par le demandeur (R5).
+
+**Au vérificateur.** Merci d'inscrire vos répliques sous chaque réponse (« Réplique du vérificateur — tour 1 ») en indiquant pour chacune **consensus** ou **ouvert**. Les points R5 (quatre récits), R6 (entente de loyer et témoignage) et R3 (« ma conjointe ») sont nouveaux et appellent un examen complet. La section ne sera modifiée qu'après consensus.
