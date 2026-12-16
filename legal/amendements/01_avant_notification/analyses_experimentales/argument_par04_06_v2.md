@@ -559,3 +559,74 @@ La fiche `legal/piece_chatsequence-8.md` (pk=398 à 422) donne la séquence suiv
 - **Question du demandeur.** « "tu dis ça maintenant" comme une méfiance fondée sur le passé, le passé illustré a l'axe 2? »
 - **Réponse.** La lecture adverse suppose un passé de défaillance du demandeur dans les soins aux enfants malades. Le seul passé documenté est l'inverse : l'axe 2 et l'annexe A-4 (seize épisodes ; 3 décembre 2014 ; antibiotiques du 16 décembre 2014) montrent la coopération ; le message 952 (« que j'ai besoin d'aller a la clinique ») la suppose. La lecture adverse n'a donc pas d'appui dans la preuve ; elle tombe.
 - **Conséquence pour le texte.** `par04-doute-avenir` ajoute que le passé documenté est celui d'une coopération (renvoi à l'axe 2 et à l'annexe A-4).
+
+---
+
+## 8. Rapport du vérificateur sur la v4 (16 décembre 2026, 11 h 41)
+
+*Rapport reçu du demandeur (commit examiné `f484fcb`). Méthode fixée par le demandeur : pour chaque constat, décider d'abord si le vérificateur a raison ou s'il a mal compris ; s'il a mal compris, en chercher la cause. Codes : **R** = il a raison (le texte est fautif sur le fond) ; **M-a** = mal compris, analyse insuffisante (une étape du raisonnement manque au texte) ; **M-e** = mal compris, expression défaillante (formulation ambiguë ou trop forte) ; **M-g** = mal compris, agencement (ordre, renvoi) ; **L** = lecture fautive (le texte est clair, rien à changer) ; **D** = déjà tranché au débat (7.x). Chaque constat documentaire a été vérifié par Claude sur les fiches et sur `piece_thread-6_reconstruction.md`.*
+
+### 8.1 Vérifications faites par Claude
+
+- **Courriel du 16 septembre 2016, 12 h 07** (`piece_thread-6_reconstruction.md`, l. 214 à 246) : contient bien « On ne se comprend pas, on a toujours eu de la difficulté […] Nous non... » et « Moi je ne t'en voulais pas quand tu es parti, malgré ce que tu penses et crois encore aujourd'hui. Je suis passée à autre chose […] ». La phrase « avant que tu me trompes et tout devienne encore pire. » est suivie de « Jamais. ». Le même jour, à 16 h 07 : « Tu m'as blessé énormément et Jen souffre encore les conséquences », sans objet précisé, en réponse au message du demandeur (« tu as décider d'avoir tes enfants avec moi... tu dois assumer aussi »).
+- **« ma conjointe »** : `piece_thread-32_email-40.md` (3 juin 2013) et `piece_thread-21_email-27.md` (19 décembre 2014) le contiennent.
+- **Préavis** : `piece_chatsequence-4.md`, C1 : « tu as décidé de quand tu partais et la date » · « tu ne m'en as même pas parlé ». Le « en » renvoie à la date. `par04-surprise` cite « tu ne m'en as même pas parlé » sans son antécédent.
+- **27 février 2015** : la réponse d'Élise (`piece_thread-18_27fev2015.md`, C1 et C2) oppose aussi « nous ne faisions pas chambre à part » et « nous avions des activités communes », et non seulement les baisers.
+- **`par07r-conclusion`** porte sur l'auteur non nommé du constat ; les étiquettes `par07r-exercice-role` et `par07r-these-generale` existent. Les étiquettes `ax2-seuil-50`, `ax2-seuil-16h07`, `ax2-treize-mois` existent dans `p2_axe2_grief.md`.
+- **Coquille du logement** et **« bon ma mere »** : confirmés dans les fiches.
+
+### 8.2 Inventaire
+
+| N° | Paragraphe | Constat du vérificateur | Diagnostic | Suite proposée |
+|---|---|---|---|---|
+| V1 | `par04-allegation-4` à `-8` | Fiche de la requête non indiquée | R | Ajouter `legal/piece_document-1.md` (lot mécanique) |
+| V2 | `par04-tante` | Deux auteurs ; lien de parenté | R (suggestion) | Scinder ; « Susie Bazinet, tante du demandeur » (lot) |
+| V3 | `par04-logement` | Coquille « 20212/09/09 » à signaler | R | Signaler la coquille, comme le demande la fiche (lot) |
+| V4 | `par04-depart-prevu` | Ajouter « relativement seraine » | Proposition d'ajout | À décider (hors lot) |
+| V5 | `par04-coordination` | « bon » omis ; trois dates en un paragraphe | R | Rétablir « bon » ; scinder par date (lot) |
+| V6 | `par04-emprunt` | La suite immédiate (« Je n'Ai pas d'Autres options en ce moment.... ») est omise | R, fiche à compléter | Correcteur, puis lot |
+| V7 | `par04-reponse-emprunt` | Une réponse du matin existe | R (suggestion) | « Selon le demandeur, cette offre répond… » (lot) |
+| V8 | `par04-pret` | La coupure retire la contestation de l'entente | R | Citer le message entier (lot) ; conséquence sur V24 |
+| V9 | `par04-solde` | Les calculs sont d'Élise, non « des parties » | R | Corriger l'auteur (lot) |
+| V10 | `par04-taux` | Plusieurs taux | R (suggestion) | « notamment » (lot) |
+| V11 | `par04-voyage` | Onze messages entre les deux | R (suggestion) | « et, trois minutes plus tard, » (lot) |
+| V12 | `par04-confidence` | Ellipse de la fiche | R, fiche à compléter | Correcteur, puis lot |
+| V13 | `par04-onze-ans` | Message 965 omis | R | Ajouter « Le demandeur répond : “...” » (lot) |
+| V14 | `par04-pire` | « Jamais. » omis | R | Ajouter (lot) |
+| V15 | `par04-blessure` | La phrase continue | R | « […] » (lot) |
+| V16 | renvois | `par04-role-contredit` renvoie à `par07r-conclusion` (auteur du constat) | R | `par07r-exercice-role`, `par07r-these-generale` (lot) |
+| V17 | renvois | `ax2-seuil-50`, `ax2-seuil-16h07` ; suite de `par19-maladie` | R (suggestion) | Ajouter les renvois (lot) |
+| V18 | courriel 12 h 07 | « Moi je ne t'en voulais pas quand tu es parti » et « on a toujours eu de la difficulté » ne sont pas traités | **R** — lacune du débat : le courriel n'avait pas été lu en entier | **À discuter (1)** |
+| V19 | `par04-elimination` | L'énumération n'est pas exhaustive (§§ 5 et 6) ; une difficulté particulière liée aux soins n'est pas exclue ; tension avec `par04-tension-cause` et l'axe 1 | Mixte : **M-e** pour les §§ 5 et 6 (leur cause est la même, le désengagement, contredit par les axes, mais le texte ne le dit pas) ; **R** pour la cohérence interne (nous admettons que le grief des 50 % a pu nourrir des désaccords) et pour V18 | **À discuter (1)** |
+| V20 | `par04-concordance` | « en souffrir encore » rattache la blessure à l'infidélité, ce que le courriel ne dit pas | R | Reformuler (lié à 1) |
+| V21 | `par04-surprise`, `par04-cause-sans-connaissance` | « tu ne m'en as même pas parlé » vise la date (préavis) ; l'ignorance du projet de départ repose sur le témoignage | **R** — la citation coupée de son antécédent change le sens de « en » | **À discuter (2)** |
+| V22 | `par04-cause-sans-connaissance` | « aucune connaissance » : elle connaissait les circonstances, pas le motif personnel ; quatre propositions en un paragraphe | R (portée) ; la distinction rejoint l'objection consignée en 7.15 | **À discuter (2)** |
+| V23 | `par04-connaissance` | « chacun de ces faits […] la requête les omet » : le § 8 en rapporte | R | Scinder : connaissance / omission dans les §§ 4 à 6 (lié à 2) |
+| V24 | `par04-confiance-financiere` | « supposent l'absence de conflit important » : les messages 406 à 408 montrent un désaccord financier | R | Reformulation du vérificateur (« malgré leurs désaccords financiers ») — **à discuter (3)** |
+| V25 | `par04-chum-requete` | Un couple peut être maintenu pour une grossesse tout en jugeant qu'il ne s'améliorera pas : « ne se concilie pas » est trop fort | R (logique) | **À discuter (4)** |
+| V26 | « ma conjointe » (2013, 2014) | Écrits du demandeur, symétriques de « chum » | R — nouveau | **À discuter (4)** |
+| V27 | `par04-coparents`, `par04-relation-visee` | « seule relation qui subsistait » présenté comme un fait, contre la perception écrite d'Élise | R | **À discuter (4)** : la présenter comme la position du demandeur, corroborée par sa description du 27 février et par les quelques baisers qu'elle oppose |
+| V28 | `par04-quelques-reprises` | « le seul fait » : elle oppose aussi « pas chambre à part » et « activités communes » | R | Reformuler (lié à 4) |
+| V29 | `par04-incompatibilite-decision` | « aucun avantage » ne découle pas des §§ 6 et 8 | R (formulation absolue) | **À discuter (3)** |
+| V30 | `par04-dilemme`, `par04-pas-impossible`, `par04-annonce` | « j'espérais » est à l'imparfait : l'espoir peut être antérieur au départ ; « encore, quatre jours plus tard » n'est pas établi | **R** — erreur de temps reprise depuis l'évaluation de novembre | **À discuter (5)** |
+| V31 | `par04-doute-avenir` | « ne changeait rien à sa charge » confond aide minimale et absence d'aide ; trois conclusions | **M-e** : le § 6 dit « toute la responsabilité », mais le texte ne le cite pas ; R pour la scission | Citer « toute la responsabilité » ; scinder |
+| V32 | `par04-cooperation-anticipee` | Le message seul n'établit pas une routine ; corroboration par A-4 et décembre ; le § 6 vise Alexia, les messages les deux enfants | **M-a** (la corroboration et le pont vers les §§ 15 à 17 manquent au texte) | Reformulation du vérificateur, avec renvoi aux §§ 15 à 17 |
+| V33 | `par04-coparentalite-fonctionnelle` | « se prêtaient », « se confiaient » : réciprocité non démontrée | R | Reformuler |
+| V34 | `par04-recit-7-8` | Le § 7 ne nomme pas l'auteur du constat | R (précision) | « il est ressorti » |
+| V35 | `par04-cause-percue` | « pourtant » suppose l'exclusion | R (partiel) | Reformuler (lié à 1) |
+| V36 | `par04-cause-fonction` | Renvoi ; bornes du régime absentes (P504) | R | Ajouter les bornes ; renvoi |
+| V37 | `par04-lecture-8` | « seule fonction » attribue une intention exclusive | **D (7.4)** : le vérificateur accepte la lecture causale et n'apporte pas d'argument nouveau sur la fonction | Maintenir, sauf avis contraire du demandeur |
+| V38 | `par04-lecture-confirmee` | Le courriel réunit les deux faits sans nommer le motif | R (verbe) | « corrobore […] en réunissant dans la même phrase » |
+| V39 | `par04-separation-2012`, `par04-decision-commune`, `par04-fondement-decision` | Présenter les motifs comme la position du demandeur | **M-e** : le lien avec la grossesse vient du § 8 assermenté par Élise, non du seul demandeur ; le texte doit l'attribuer à cette source plutôt qu'au demandeur. Seul le motif personnel du demandeur relève du témoignage | Attribution explicite au § 8 ; « selon le demandeur » pour son seul motif |
+| V40 | note 8 | Le témoignage n'est signalé qu'en note, invisible dans le texte assemblé | R | Marquer le témoignage dans le texte (« le demandeur affirme ») |
+| V41 | numérotation des axes | Dans l'assemblage actuel, la participation est l'axe 4 et le plan l'axe 2 ; les renvois « axe 2 » des §§ 4 à 6 et 14 à 17 sont inexacts | **M-g** : la renumérotation anticipe l'intégration des axes (P563), non encore faite | Décision : intégrer les quatre axes avant la version finale |
+| V42 | n° 288 de l'actuel axe 4 | « n'a pas pu causer les frictions » contre `par04-tension-cause` | R (cohérence) | À reprendre à l'intégration (vérifier `ax4-frictions` de la v12) |
+| V43 | conclusion du vérificateur | « Le demandeur ne conteste pas que des tensions aient existé » | À décider : ce n'est pas la concession retirée en 7.1 (relation conjugale difficile), mais elle s'en rapproche | **À discuter (6)** |
+| V44 | § 5, période 2009 à 2012 | Le silence ne réfute pas la qualification pour cette période | R (limite connue, P582) | Consigné ; rien à changer |
+
+### 8.3 Ordre de traitement proposé
+
+1. Lot mécanique (V1 à V3, V5, V7 à V11, V13 à V17), soumis en une fois ; V6 et V12 après le correcteur.
+2. Points de fond, un à un, chacun consigné avant rédaction : (1) le courriel de 12 h 07 et l'élimination (V18, V19, V20, V35) ; (2) ce qu'Élise savait du départ (V21 à V23) ; (3) les affirmations absolues sur les finances et la décision de 2012 (V24, V29) ; (4) le statut de la relation de 2012 à 2015 (V25 à V28) ; (5) le temps de « j'espérais » (V30) ; (6) la concession des tensions (V43).
+3. Corrections qui découlent des points de fond (V31 à V34, V36, V38 à V40).
+4. Intégration des axes (V41, V42).
