@@ -67,9 +67,36 @@ Messages reproduits séparément, P-62, p. 4, horodatages p. 9 et 10 (transcript
 *(Correction : version antérieure de C5 n'avait extrait que la fin — l'offre Accord D — omettant la question d'Élise et la réponse « je veux pas changer trop la maiso ». Complété depuis ChatSequence pk=3, base.)*
 
 ## C7 — Soutien proposé pour l'après-départ (3 fév. 2015)
-> Élise : *« je vais être seule la nuit avec eux si ils sont malades »* — LP : *« tu m'apple, j'airai chez vous, je vais etre a coté »*
 
-→ Le défendeur offre un soutien de proximité après son départ. La réponse sceptique d'Élise (*« tu dis ça maintenant… attends d'avoir une cocotte »*) témoigne d'une tension, mais confirme que la dimension discutée est la continuité future de cette aide.
+Messages 108 à 117 de `googlechat_manager.ChatSequence` pk=3, le 3 février 2015. Les deux tableaux suivent l’ordre de `ChatMessage.timestamp`, puis de `ChatMessage.id` à seconde égale.
+
+| ID en base | UTC | HNE (UTC−5) | Auteur | Texte | Identifiant Google Chat (`message_id`) |
+|---:|---|---|---|---|---|
+| 950 | 19:11:07 | 14:11:07 | Élise | « je vais être seule la nuit avec eux » | `1588IoAAAAE/OqarWKCvQ_M/OqarWKCvQ_M` |
+| 951 | 19:11:12 | 14:11:12 | Élise | « si ils sont malades » | `1588IoAAAAE/gbBhkJq2SJo/gbBhkJq2SJo` |
+| 952 | 19:11:18 | 14:11:18 | Élise | « que j'ai besoin d'aller a la clinique » | `1588IoAAAAE/nGQYn3R3uCo/nGQYn3R3uCo` |
+| 953 | 19:11:24 | 14:11:24 | LP | « tu m'apple » | `1588IoAAAAE/hKrkvuRtCXc/hKrkvuRtCXc` |
+| 954 | 19:11:31 | 14:11:31 | LP | « j'airai chez vous » | `1588IoAAAAE/7JAsivb66zE/7JAsivb66zE` |
+| 955 | 19:11:31 | 14:11:31 | Élise | « oui c'est ça.... » | `1588IoAAAAE/hNZDgSMcvus/hNZDgSMcvus` |
+| 956 | 19:11:38 | 14:11:38 | LP | « je vais etre a coté » | `1588IoAAAAE/yWnivyIBWho/yWnivyIBWho` |
+| 957 | 19:11:49 | 14:11:49 | Élise | « tu dis ça maintenant » | `1588IoAAAAE/m4mPvkYzNp8/m4mPvkYzNp8` |
+| 958 | 19:11:55 | 14:11:55 | Élise | « attends d'avoir une cocotte » | `1588IoAAAAE/3bWVJay8cjw/3bWVJay8cjw` |
+| 959 | 19:11:59 | 14:11:59 | LP | « hahahaha » | `1588IoAAAAE/KQphyEFP518/KQphyEFP518` |
+
+→ Le défendeur offre un soutien de proximité après son départ. La réponse sceptique d'Élise (*« tu dis ça maintenant »* et *« attends d'avoir une cocotte »*) témoigne d'une tension, mais confirme que la dimension discutée est la continuité future de cette aide.
+
+## C7 bis — suite de l'échange, hors séquence
+
+Messages du 3 février 2015 extraits de `googlechat_manager.ChatMessage` (id 960 à 965), absents de `ChatSequence` pk=3.
+
+| ID en base | UTC | HNE (UTC−5) | Auteur | Texte | Identifiant Google Chat (`message_id`) |
+|---:|---|---|---|---|---|
+| 960 | 19:11:59 | 14:11:59 | Élise | « si tu ne l,as pas déjà... » | `1588IoAAAAE/FSUN6OSZfx4/FSUN6OSZfx4` |
+| 961 | 19:13:12 | 14:13:12 | Élise | « c'est pas drole ca aussi ca me stresse » | `1588IoAAAAE/BpQEBkvEoX0/BpQEBkvEoX0` |
+| 962 | 19:13:17 | 14:13:17 | Élise | « ta blonde et tout » | `1588IoAAAAE/-VH8aMCuRC4/-VH8aMCuRC4` |
+| 963 | 19:13:23 | 14:13:23 | LP | « pquoi? » | `1588IoAAAAE/TOuF5jkKGZo/TOuF5jkKGZo` |
+| 964 | 19:14:03 | 14:14:03 | Élise | « parce que pendant 11 ans j'ai voulu que tu m,aimes et je vais etre obligée de te regarder en aimer une autre » | `1588IoAAAAE/b645vP2aifY/b645vP2aifY` |
+| 965 | 19:14:31 | 14:14:31 | LP | « ... » | `1588IoAAAAE/lDwK3J6xqqs/lDwK3J6xqqs` |
 
 ## C8 — Projection familiale après l'annonce du départ (13 fév. 2015)
 > Élise : *« Le film joue a 4h15, on pourrait y aller les 4 […] et manger au scores après »* — LP : *« on devrait faire une journee famille par mois qu'en penses tu? »* — Élise : *« oui pour la journée familiale »* et *« on ira à la cabane à sucre en mars »*.
