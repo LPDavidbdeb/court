@@ -93,3 +93,33 @@ Une partie du tableau est sans fiche : Events 242 à 262, 266, 267, 316 à 320 ;
 - **Erreur de l'annexe.** « Le demandeur est alors de retour à Saint-Lambert : le 23 juin, il soupe à la maison (courriel du 23 juin) » lit le souper comme un souper à la résidence familiale. À corriger à la rédaction : le 23 juin, le demandeur est de retour à Saint-Lambert, chez ses parents, où il soupe avec un ami ; aucun enfant n'est mentionné.
 - **Portée.** Le courriel concorde avec celui du 27 juin (« 2 semaines » sans voir les enfants) : le demandeur est rentré, et ne voit pas ses enfants. Les indices du voyage à Cuba (7.4) en sont renforcés. Addendum transmis au correcteur (fiche du fil, courriels 366 à 368).
 
+## 9. Résultats de l'audit du correcteur (commit `4553d88`, 16 h 15)
+
+Livrables : `audit_ete_2013/inventaire_maitre.md`, `rapport_integrite.md`, `rapport_exhaustivite.md`, `calendrier_probatoire.md`.
+
+### 9.1 Le décompte
+
+- **21 journées** avec photographie annotée situant le demandeur avec au moins un enfant (catégorie a) ; **5** de plus par le relevé d'escalade (entrée enfant payée, Alexia selon l'annotation ; a*) ; **26 journées distinctes** au total, réparties ainsi : juin 2, juillet 10, août 10, septembre 4 ; sur **11 des 19 semaines** civiles touchées. **13 journées** de présence ou d'initiative d'Élise (catégorie c). Une déclaration de récurrence (M35, 19 juillet ; catégorie b), sans jours attribués par extension.
+- **L'annexe actuelle surcompte** (« plus de trente dates ») : elle mêle initiatives, projets, démarches et présence. Le calendrier dissocie les unités ; le texte reprendra ses chiffres.
+- **Intervalles sans catégorie a** : du 15 juillet au 10 août (27 jours, le plus long ; il contient M35 et le mois des nuits chez les parents) ; du 16 au 27 septembre ; les semaines du 10 au 23 juin (Cape Cod du demandeur et suite).
+
+### 9.2 Intégrité
+
+- Fil 109 (30 juin) : résolu, aucun fil 80 en base ; courriel à Ève Brunet : Email 35, EmailThread 28, 13 h 10 HAE (M36 à 12 h 48). Les deux nuits de M443 à M445 remontent à la naissance de Nicolas.
+- Escalade : relevé rétrospectif sans heure ; écarter « à 12 h 20 » (annexe) et « au soir » (journal) pour le 27 juin.
+- 162 fichiers, 113 sur 114 dates EXIF concordantes ; l'identité des enfants et le rôle de photographe reposent sur les annotations du demandeur. E250 dépend de l'annotation (total photographique à 20 si on l'écarte).
+- Citations du journal à corriger (orthographe normalisée, paraphrases entre guillemets).
+- Souper du 23 juin : lecture « chez les parents » jugée concordante ; à écarter du décompte de toute façon.
+
+### 9.3 Cuba
+
+Aucune confirmation indépendante (Gmail : Cuba, voyage, vol, Varadero, tout inclus, agence). Le « 2 semaines » de M39 couvre une période qui **inclut déjà** les jours de Cape Cod (programme des parents du 15 au 22 juin, G367) : le découpage de l'annexe en « deux semaines », dont une à Cuba, ne se calcule pas par soustraction. Après le retour du demandeur (22 ou 23 juin), il reste environ quatre à cinq jours sans les enfants avant le 27. Le 24 juin, G300 : « je vais surment aller coucher a la maison ce soir ». Rédaction proposée par le correcteur : « Le 23 juin, le demandeur écrit à sa mère qu'il est rentré et qu'il a soupé avec Imad. Le 27 juin au matin, il écrit à Karl Grimmel qu'il y a près de deux semaines qu'il n'a pas vu ses enfants. Selon le demandeur, la défenderesse a voyagé à Cuba avec les enfants en juin. Les documents retrouvés ne précisent pas les dates de ce voyage. »
+
+Conséquence pour l'argument de 7.3 (le conseil du 11 juin et le voyage d'Élise) : il dépend d'un voyage dont ni les dates ni la durée ne sont établies ; à présenter, s'il est gardé, comme reposant sur le témoignage.
+
+### 9.4 Analyse de Claude
+
+- **Le fondement quantitatif tient, mesuré honnêtement.** Ce qui contredit « tout l'été » n'est pas le volume (26 jours sur 122), mais la **répartition** : chacun des quatre mois, 11 semaines sur 19, des moments à la maison avec Nicolas et des sorties avec Alexia ; 13 jours où Élise est présente ou à l'initiative. « Seule avec les deux (2) enfants » est contredit par la présence commune (c) et par M35.
+- **L'intervalle du 15 juillet au 10 août** sera le point d'attaque. Trois écrits contemporains y situent une routine sans créer de jour : M35, 19 juillet (« je vois les enfants a tout les jours, avec Elise, je soupes a la maison ») ; M360, 27 juillet, la mère du demandeur, tiers sans enjeu, lui demande de sortir la poubelle chez ses parents « dimanche en fin de journée ou après le bain des enfants » : elle tient pour acquis qu'il donne le bain aux enfants le dimanche soir ; M32, 29 juillet (« Y a pas dw soccer demain mais je passerai peut etre »). Proposition : les traiter comme indices de récurrence (catégorie b), sans jour attribué.
+- **La meilleure réserve du correcteur** (le sens de « parti » : dormir ailleurs et s'occuper des enfants le jour) est la concession déjà faite : environ un mois de nuits chez les parents. La requête dit plus : « tout l'été » et « seule ».
+
