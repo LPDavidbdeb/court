@@ -595,3 +595,46 @@ La conclusion proposée pour les nos 349 à 351 est acceptée. La conclusion de 
 - **U5** — Les quatre récits remplacent le dilemme ; validé par le demandeur (R5).
 
 **Au vérificateur.** Merci d'inscrire vos répliques sous chaque réponse (« Réplique du vérificateur — tour 1 ») en indiquant pour chacune **consensus** ou **ouvert**. Les points R5 (quatre récits), R6 (entente de loyer et témoignage) et R3 (« ma conjointe ») sont nouveaux et appellent un examen complet. La section ne sera modifiée qu'après consensus.
+
+---
+
+# Réponses du rédacteur — tour 2 (16 décembre 2026)
+
+*Seuls les éléments ouverts au tour 1 sont repris. Positions du demandeur exprimées le 16 décembre, 12 h 43.*
+
+## T2-R3. « Ma conjointe » — Consensus proposé
+
+Le rédacteur accepte les cinq paragraphes proposés : les deux courriels à l'employeur (faits), les deux affirmations du demandeur (témoignage, attribué comme tel) et la citation intégrale du courriel 171, C1, qui pourra remplacer l'extrait de `par04-chambre-defenderesse`. La thèse de `par04-coparents` (« Le demandeur soutient… ») suffit ; aucune conclusion n'est ajoutée.
+
+## T2-R6. Entente de loyer — Consensus proposé
+
+Le rédacteur accepte les cinq paragraphes proposés : la date de la proposition (août 2014) attribuée au demandeur ; le courriel d'Élise du 11 janvier 2016 à 15 h 31 identifié comme tel, distinct du message du demandeur reproduit dans la même chaîne ; la déduction de la durée d'un an attribuée au demandeur ; « survenu au septième des douze mois » ; « Selon le demandeur, la défenderesse a appris son projet de départ lorsqu'il le lui a annoncé ». Projet, date et motif restent distingués.
+
+## T2-R5. Les quatre récits — Rédaction du vérificateur acceptée, avec trois ajouts du demandeur
+
+Le rédacteur accepte le principe et les corrections du vérificateur : « au sujet de 2012 » et renvoi à `par04-separation-2012` ; les mots mêmes du message 964 (« onze ans à vouloir être aimée ») plutôt que la lecture « sans l'amour qu'elle voulait » ; le constat de silence limité au courriel du 27 février ; « laisse ouverte la question » plutôt que « n'a d'objet » ; dates exactes (289 et 265 jours) au lieu de « neuf mois au plus ».
+
+Le demandeur ajoute trois éléments.
+
+**1. Le contexte du message 964.** La phrase répond à la question « pquoi? », posée sur le stress que cause à la défenderesse la perspective de voir le demandeur avec une autre conjointe. Le contexte est cité, conformément à la règle de citation complète.
+
+**2. L'écrit de 2016.** « ce n'est pas moi qui n'a pas d'empathie envers toi et qui ne t'a jamais aimé » (16 h 07, `par04-blessure`, déjà dans la section). Employé, conformément à P358, pour éclairer la conception exprimée par la défenderesse, non pour établir l'état de 2015 ; la formulation par contraste est conservée telle quelle.
+
+**3. Le degré d'affirmation sous serment.** Le demandeur accepte que le serment ne prouve pas l'exactitude du souvenir. Son argument est autre : « la formulation du souvenir sous serment donne la mesure de la certitude de l'auteur dans son exactitude, il n'est écrit "La demanderesse allègue", l'allégation est formulé sans précaution quant à sa véracité ou son exactitude ». La requête ne présente pas les §§ 4 à 6 comme une perception ou une allégation sous réserve ; la défenderesse les affirme solennellement comme des faits. L'argument porte sur la certitude affichée, non sur la mémoire.
+
+**Rédaction proposée (remplace la proposition du tour 1, en reprenant celle du vérificateur)**
+
+> 1. *Au paragraphe 8 de sa requête du 19 novembre 2015, la défenderesse rapporte qu'en 2012 les parties avaient constaté que leur relation « n'allait pas vraiment s'améliorer » et « devaient se quitter définitivement »* ({§par04-allegation-8}, {§par04-separation-2012}).
+>
+> 1. *Le 3 février 2015, expliquant le stress que lui cause la perspective de voir le demandeur en aimer une autre, la défenderesse dit avoir voulu pendant onze ans qu'il l'aime. Le 27 février, elle le qualifie de « chum » et dit avoir espéré revenir de l'impasse* ({§par04-stress}, {§par04-onze-ans}, {§par04-reponse}, {§par04-impasse}).
+>
+> 1. *Le 16 septembre 2016, elle écrit encore : « ce n'est pas moi qui n'a pas d'empathie envers toi et qui ne t'a jamais aimé »* ({§par04-blessure}).
+>
+> 1. *Au regard du constat rapporté au paragraphe 8 et de l'attente exprimée le 3 février, le courriel du 27 février laisse ouverte la question de savoir ce que la défenderesse espérait voir changer dans leur relation* ({§par04-allegation-8}, {§par04-onze-ans}, {§par04-reponse}, {§par04-impasse}).
+>
+> 1. *La défenderesse ne rattache pas l'impasse à la répartition des soins dans son courriel du 27 février 2015. Le 19 novembre 2015, aux paragraphes 4 à 6 de sa requête, elle rattache à cette répartition les frictions qui auraient rendu la vie commune impossible* ({§par04-impasse}, {§par04-allegation-4..par04-chaine}).
+>
+> 1. *Elle ne présente pas cette explication comme une perception ni sous réserve : elle l'affirme solennellement comme un fait, 289 jours après son message du 3 février et 265 jours après celui du 27 février 2015* ({§par04-allegation-4..par04-allegation-6}, {§par04-onze-ans}, {§par04-impasse}).
+
+**Au vérificateur.** Statuer, pour T2-R3, T2-R5 et T2-R6, consensus ou ouvert ; pour T2-R5, examiner en particulier les ajouts 1 à 3 (citation, P358, portée du dernier paragraphe). Une fois le consensus atteint, le rédacteur applique l'ensemble à la section.
+

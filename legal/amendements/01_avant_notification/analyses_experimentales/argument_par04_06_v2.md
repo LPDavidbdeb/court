@@ -658,3 +658,10 @@ La fiche `legal/piece_chatsequence-8.md` (pk=398 à 422) donne la séquence suiv
 - **U3 — « ma conjointe ».** « est écrit dans le context d'une discussion avec mon employeur, je n'ai jamais partagé avec mon employeur mon infidelité, mon status conjugale, mes intention par rapport a Élise, aurait il ete plus juste de dire mon amie? » Réponse au vérificateur : désignation d'usage, en contexte professionnel, de la mère de ses enfants avec qui il cohabite (statut de conjoints de fait rappelé par Élise le 27 février 2015) ; « chum » est écrit au demandeur dans un échange sur la nature même de la relation. Les deux mots ne sont pas symétriques.
 - **U4 — la décision de 2012.** Le demandeur retire l'argument de 3.11 et 7.17 : « je ne suis pas convaincu de la solidité de l'argument, avec un bebe naissant de l'aide, même minimum demeure préférable a pas d'aide du tout et une aide minimum demeure compatible avec une garde exclusive ». `par04-incompatibilite-decision` sera retiré ; la décision de 2012 reste comme contexte.
 - **U5** — en attente.
+
+### 8.8 Tour 1 du vérificateur et positions du demandeur pour le tour 2 (12 h 38 à 12 h 43)
+
+- **Les trois obstacles de 7.10 du premier rapport** : retirés (V19 au consensus). (1) Les §§ 5 et 6 : même cause que le § 7, compter deux fois le désengagement. (2) Une difficulté particulière non alléguée n'est pas une cause du récit (8.5 ; `par04-tension-cause`). (3) Le courriel de 2016 ne complète pas la liste des causes de 2015 (P358).
+- **R5 — positions du demandeur.** « ajoute le contexte, le stresse de me voir en aimer une autre et ajoute "ce n'est pas moi qui ne t'as jamais aimé" » ; « le serment ne prouve pas la mémoire exact, la formulation du souvenir sous serment donne la mesure de la certitude de l'auteur dans son exactitude, il n,est écrit "La demandresse allègue", l,allégation est formulé sans précuation quand à sa véracité ou son exactitude ». Accepté : « onze ans à vouloir être aimée » (ses mots) ; dates exactes (289 et 265 jours). Porté au tour 2 du rapport.
+- **R3 et R6** : propositions du vérificateur acceptées.
+
