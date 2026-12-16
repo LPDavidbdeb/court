@@ -123,3 +123,29 @@ Conséquence pour l'argument de 7.3 (le conseil du 11 juin et le voyage d'Élise
 - **L'intervalle du 15 juillet au 10 août** sera le point d'attaque. Trois écrits contemporains y situent une routine sans créer de jour : M35, 19 juillet (« je vois les enfants a tout les jours, avec Elise, je soupes a la maison ») ; M360, 27 juillet, la mère du demandeur, tiers sans enjeu, lui demande de sortir la poubelle chez ses parents « dimanche en fin de journée ou après le bain des enfants » : elle tient pour acquis qu'il donne le bain aux enfants le dimanche soir ; M32, 29 juillet (« Y a pas dw soccer demain mais je passerai peut etre »). Proposition : les traiter comme indices de récurrence (catégorie b), sans jour attribué.
 - **La meilleure réserve du correcteur** (le sens de « parti » : dormir ailleurs et s'occuper des enfants le jour) est la concession déjà faite : environ un mois de nuits chez les parents. La requête dit plus : « tout l'été » et « seule ».
 
+## 10. Rapprochement de l'annexe et du calendrier du correcteur (16 h 20)
+
+*Méthode du demandeur : « premiere choses est d'établir si une erreur a ete commise par le correcteur, ensuite il est important de noter les refutations ou les confirmation. »*
+
+### 10.1 Le décompte de l'annexe
+
+Le tableau de l'annexe (27 juin au 29 septembre) compte **37 dates distinctes** (juin 2, juillet 16, août 14, septembre 5 ; sans compter les jours de préparation de la fête du 15 au 18 juillet). Son résumé dit « plus de trente dates » de « présence du demandeur ».
+
+### 10.2 Le passage de 37 à 26
+
+| Écart | Dates | Raison |
+|---|---|---|
+| Dates retirées : aucune pièce ne situe le demandeur avec un enfant | 30 juin (proposition de sortie d'Élise) ; 2 juillet (thérapeute) ; 19 juillet (fête ; présence des enfants du demandeur non documentée) ; 22 juillet (retour sur la fête) ; 27 juillet (demande de la mère) ; 29 et 30 juillet (soccer, au conditionnel) ; 1er août (consignes de Cape Cod) ; 27 août (inscription à la natation) ; 10 septembre (voyage proposé) | Initiatives, démarches, projets ou demandes : catégories c ou b, ou aucune |
+| Dates retirées : non photographiées à Cape Cod | 13 et 15 août | Le correcteur n'interpole pas entre les séries des 12, 14 et 16 |
+| Date ajoutée | 9 juin (E241, Alexia à la maison) | Hors du tableau de l'annexe, qui commence le 27 juin ; dans les bornes du 1er juin retenues |
+
+37 − 12 + 1 = **26**.
+
+### 10.3 Diagnostic
+
+- **Le correcteur n'a pas commis d'erreur de compte.** Il applique la définition fixée dans la consigne (catégorie a : pièce datée qui situe le demandeur avec un enfant). La différence vient de l'unité de compte.
+- **L'erreur est dans l'annexe** : son résumé (« la présence du demandeur est documentée à plus de trente dates ») range sous « présence » des initiatives, des démarches, des projets et des jours de Cape Cod non photographiés. Le tableau lui-même est exact date par date ; c'est la phrase de synthèse qui surcompte.
+- **Deux classements du correcteur sont discutables, sans être des erreurs** :
+  1. Les 13 et 15 août : la famille séjourne du 11 au 16 août dans une maison louée ; des photographies avec les enfants existent les 11, 12, 14 et 16. Compter les 13 et 15 est une inférence de continuité, non une pièce. Option : les signaler comme « séjour continu », hors du décompte a.
+  2. Le 27 juillet (M360) : la mère du demandeur, tiers sans enjeu, lui demande de sortir la poubelle « dimanche en fin de journée ou après le bain des enfants ». Ce n'est pas une présence datée (a), mais c'est un indice de récurrence au sens de la catégorie b, que le correcteur a limitée aux déclarations du demandeur.
+
