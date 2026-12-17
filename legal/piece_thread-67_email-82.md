@@ -4,7 +4,13 @@
 
 ## Verbatim pertinent
 
-Johanne écrit :
+Johanne écrit, en ouverture :
+
+> « Ca ne me dérange pas que ca ait ou non rapport avec moi - je suis très confortable avec la situation - ne t'en fais pas pour moi - j'ai relu son courriel plusieurs fois et je me rends bien compte que c'est très immature et pas vraiment en lien avec moi. »
+
+Le courriel ne nomme pas l'auteur de « son courriel » ; selon le demandeur, il s'agit du courriel de la défenderesse à Johanne Bazinet, introuvable en base. Passage ajouté le 17 décembre 2026 d'après l'export `legal/amendements/01_avant_notification/rapports_audit/export_courriels_LP_Johanne_2026-12-15.md` (F65, texte intégral hors historique).
+
+Puis :
 
 > « je veux juste m'assurer que je vais garder mon lien avec Alexia »
 
