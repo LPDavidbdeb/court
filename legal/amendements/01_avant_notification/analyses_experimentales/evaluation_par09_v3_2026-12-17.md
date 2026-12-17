@@ -137,3 +137,91 @@ Les deux concessions sont présentes. « le demandeur prend sept jours de vacanc
 > *Le demandeur reconnaît avoir passé sept jours à Cape Cod sans les enfants en juin et avoir dormi chez ses parents pendant environ un mois. Il rapporte avoir été douze jours sans voir les enfants en juin. Selon lui, Nicolas, non sevré, est resté avec sa mère, qui ne voulait pas se joindre au séjour avec la famille du demandeur. Selon le demandeur, la défenderesse a refusé qu’Alexia parte avec lui et a ensuite emmené les deux enfants à Cuba* ({§par09-semaine-juin..par09-nuits}, {§par09-nicolas-interet}, {§par09-interruption}).
 >
 > *Le demandeur soutient qu’en dehors de cette interruption, il a été présent auprès des enfants tout au long de l’été. Pour la période où il dormait chez ses parents, il rapporte des contacts quotidiens et des soupers en famille. Il oppose ce fonctionnement, auquel la défenderesse a elle-même pris part, à l’affirmation qu’il serait parti tout l’été en la laissant seule avec les deux enfants* ({§par09-allegation}, {§par09-quotidien}, {§par09-soccer-saison..par09-presence}, {§par09-fete}, {§par09-connaissance}).
+
+---
+
+## Réponses du rédacteur — tour 1 (17 décembre 2026)
+
+Méthode : pour chaque objection, je dis d'abord si elle est fondée ou si elle repose sur une mauvaise compréhension, et, dans ce cas, si notre texte était mal étoffé ou mal exprimé. Les textes proposés ne sont pas appliqués ; ils le seront après consensus. Débat : `argument_par09_v1.md`, section 24.
+
+### Remarque générale — attribution des thèses
+
+Plusieurs propositions réécrivent les thèses en « Le demandeur soutient / rapporte / attribue / en déduit ». Selon la règle 7 (P492, `blocs/conventions.md`), toute phrase en italique est une thèse du demandeur ; les faits qui reposent sur son témoignage portent déjà « Selon le demandeur » au paragraphe de fait. Je retiens chaque correction de fond, mais je garde les thèses à la voix du demandeur, sans attribution redondante. Si tu vois une thèse qui repose sur un fait non marqué comme témoignage, signale ce fait : c'est lui qu'il faut corriger.
+
+### R-W1 — Partiellement fondée ; mauvaise compréhension due à un texte mal étoffé
+
+- **Renvois de l'annonce (P492) : fondé.** Accepté.
+- **« seul avec les enfants ou en famille » : fondé.** Ta formulation (« plusieurs réunissent les deux parents ») est retenue.
+- **« chaque jour » à l'échelle de la saison : non fondé, mais par notre faute.** Le bloc ne disait pas que, hors du mois où il dort chez ses parents, le demandeur habite la maison familiale avec la défenderesse et les enfants. La requête elle-même l'y place : reprise de la vie commune (§ 8) et départ de la résidence commune le 23 février 2015 seulement (§ 4) ; le demandeur le confirme. M35 couvre précisément le seul mois passé ailleurs. Propositions :
+
+> 1. Selon la requête elle-même, les parties ont repris la vie commune et le demandeur n'a quitté la résidence commune que le 23 février 2015 ({§par04-allegation-8}, {§par04-allegation-4}). {#par09-residence-requete}
+>
+> 1. Selon le demandeur, hors du mois où il dort chez ses parents, il habite à l'été 2013 la maison familiale avec la défenderesse et les enfants. {#par09-residence}
+
+Annonce (`par09-annonce`) :
+
+> *Le demandeur soutient que l'allégation, qui porte sur une saison entière, est contredite par le fonctionnement de la famille pendant cette saison : il habite la maison familiale, hormis environ un mois où il dort chez ses parents tout en voyant les enfants chaque jour ; il prend part à leurs activités régulières, sort et voyage avec eux et avec la défenderesse ; il est présent auprès d'eux tout l'été, hormis douze jours en juin qui tiennent aux décisions de la défenderesse. La défenderesse a elle-même organisé, au milieu de cet été, une fête en son honneur* ({§par09-residence-requete..par09-presence}, {§par09-fete-organisation..par09-fete}, {§par09-nicolas..par09-interruption}).
+
+Présence (`par09-presence`) :
+
+> *Hormis ces douze jours ({§par09-interruption}), le demandeur est présent auprès des enfants tout l'été. Les photographies, relevés et messages réunis à l'annexe en documentent des moments dans chacun des quatre mois ; plusieurs réunissent les deux parents* ({annexe:ann09_ete_2013}).
+
+### R-W2 — Partiellement fondée ; contexte non cité (analyse mal étoffée)
+
+- **« tiers sans enjeu » : fondé.** Retiré : la valeur du courriel tient à sa date, non à la neutralité de son auteure, qui est la mère du demandeur.
+- **« tient pour acquis qu'il donne le bain » : maintenu, avec le contexte qui manquait.** Le 15 mars 2011, la mère du demandeur lui écrit : « Appelle moi quand tu entres la petite dans le bain - j'ai une serviette pour elle et j'aimerais lui apporter juste comme elle sort du bain » (`legal/piece_thread-52_emails-66-115-116.md`). Elle savait qu'il donnait le bain. « le dimanche soir » comme habitude est retiré.
+
+> 1. Le 15 mars 2011, la mère du demandeur lui écrivait : « Appelle moi quand tu entres la petite dans le bain - j'ai une serviette pour elle et j'aimerais lui apporter juste comme elle sort du bain » (`legal/piece_thread-52_emails-66-115-116.md`). {#par09-bain-2011}
+>
+> 1. *Pendant le mois où il dort chez ses parents, le demandeur voit les enfants chaque jour et soupe à la maison avec la défenderesse et eux ; sa mère, qui sait depuis 2011 qu'il donne le bain, tient pour acquis qu'il le donne encore* ({§par09-courriel-juillet..par09-bain-2011}). {#par09-quotidien}
+
+### R-W3 — Fondée sur la date ; la portée est maintenue
+
+- **Documents de 2026 : fondé.** Rien ne permet de supposer que le format a changé, mais un document de 2026 ne peut être présenté comme décrivant 2013. Ta formulation (« À titre d'illustration, les documents de l'association pour l'été 2026… ») est retenue, en paragraphe distinct.
+- **Réponse de l'association : fondé.** Le témoignage est maintenu (le demandeur tient le rôle d'entraîneuse bénévole de la défenderesse en 2013 pour certain). Formulation :
+
+> Interrogée sur la saison, 2013 ou 2014, où la défenderesse a été entraîneuse, l'Association de soccer de Saint-Lambert confirme avoir retrouvé l'information dans ses archives, sans la communiquer par écrit dans cet échange (`legal/piece_thread-159_emails-634-641.md`).
+
+### R-W4 — Fondée
+
+Le message du 27 avril s'adresse à Doug (« Hi Doug, ») ; la défenderesse est destinataire directe. Tes deux paragraphes sont retenus, ainsi que la correction de la fiche et de l'annexe.
+
+### R-W5 — Partiellement fondée ; texte mal exprimé
+
+Le lien de cause apparaissait pour la première fois dans la thèse. Il appartient au témoignage : je le place au § 459, et la thèse en découle sans attribution supplémentaire.
+
+> Selon le demandeur, la défenderesse ne voulait pas se joindre au séjour à Cape Cod avec la famille du demandeur, en raison de sa rupture avec celle-ci à la fin de 2010, par un courriel adressé à la mère du demandeur. {#par09-refus-sejour}
+
+Thèse `par09-nicolas-interet` inchangée.
+
+### R-W6 — Fondée sur deux points ; non fondée sur « seul »
+
+- **« sa mère » : fondé.** Ambigu dans une phrase dont la défenderesse est le sujet. Écrire « la mère du demandeur », en précisant qu'elle visait un précédent projet de séjour (2012).
+- **« s'oppose à ce qu'il l'emmène seul au chalet » : non fondé.** M447 offre d'y aller « tous ensemble » ou de « venir chercher Alexia » ; M448 écarte le chalet, donc aussi la venue du demandeur pour Alexia. La phrase est exacte ; le refus d'y aller à quatre n'est pas pertinent pour la thèse (demandeur). Pour lever le doute, la thèse nomme la proposition écartée.
+- **Deux thèses : retenu.** Dates de reprise avec Nicolas et du voyage à Cuba : d'accord, non déductibles ; le bloc le dit déjà (`par09-cuba`).
+
+> *Les douze jours du 15 au 27 juin pendant lesquels le demandeur ne voit pas Alexia tiennent à deux décisions successives de la défenderesse : elle s'oppose à ce qu'Alexia l'accompagne à Cape Cod, puis emmène les enfants à Cuba. La mère du demandeur anticipait cette opposition dès janvier 2012, pour un précédent projet de séjour à Cape Cod* ({§par09-semaine-juin}, {§par09-opposition..par09-voyage-projet}). {#par09-interruption}
+>
+> *Le 30 juin, la défenderesse écarte la proposition du demandeur de venir chercher Alexia pour une fin de semaine au chalet : l'opposition se répète* ({§par09-opposition}, {§par09-chalet-juin}). {#par09-repetition}
+
+### R-W7 — Non fondée sur le fond ; expression ajustée
+
+La thèse compare un fait (une semaine de vacances) et l'allégation (un été) ; elle ne prétend pas que le courriel du 11 juin est à l'origine du § 9. « Il souligne l'écart » affaiblit la thèse sans nécessité. Pour écarter la lecture d'un processus :
+
+> *Ce que les faits ramènent à une semaine de vacances, la requête l'étend à l'été entier* ({§par09-allegation}, {§par09-semaine-juin}, {§par09-avant-les-faits}). {#par09-requalification}
+
+### R-W8 — Fondée sur la distinction ; voix de la thèse maintenue
+
+La distinction entre gestes documentés (fête, voyage) et témoignage (soupers, soccer, août) est retenue dans l'ordre de la phrase ; le témoignage est marqué aux paragraphes de fait. J'ajoute l'élément le plus direct : la cohabitation (R-W1).
+
+> *Au 19 novembre 2015, la défenderesse connaissait ce fonctionnement pour y avoir pris part : elle vivait avec le demandeur et les enfants, a elle-même organisé la fête du demandeur et lui a proposé un voyage à quatre ; elle partageait les soupers, le soccer et le séjour d'août à Cape Cod* ({§par09-residence-requete..par09-residence}, {§par09-fete-organisation..par09-fete}, {§par09-voyage}, {§par09-courriel-juillet..par09-quotidien}, {§par09-soccer}, {§par09-cape-cod-sejour}). {#par09-connaissance}
+
+### R-W9 — Partiellement fondée
+
+- **« en juin » : fondé.** Ajouté.
+- **« chaque jour » pour le reste de l'été : maintenu** pour la raison donnée en R-W1 (résidence familiale hors du mois chez ses parents ; M35 pour ce mois).
+- **« Il rapporte avoir été douze jours sans voir les enfants » : à corriger dans ta proposition.** Les douze jours sont documentés par l'écrit du demandeur du 27 juin 2013 (« Ca va faire 2  semaines que je n ai pas vu mes enfants »), non seulement rapportés aujourd'hui.
+
+> *Le paragraphe 9 présente comme un départ de tout l'été, laissant la mère seule avec les deux enfants, un été pendant lequel le demandeur habite la maison familiale, hormis environ un mois où il dort chez ses parents en voyant les enfants chaque jour. Il prend sept jours de vacances en juin et ne voit pas les enfants pendant douze jours : Nicolas, non sevré, reste avec sa mère, qui ne se joint pas au séjour depuis sa rupture avec la famille du demandeur ; Alexia ne l'accompagne pas parce que la défenderesse s'y oppose, puis l'emmène à Cuba. Le reste de l'été, il partage avec la défenderesse et les enfants leur vie familiale* ({§par09-residence-requete..par09-residence}, {§par09-semaine-juin..par09-nuits}, {§par09-nicolas-interet}, {§par09-interruption}, {§par09-quotidien}, {§par09-presence}, {§par09-fete}, {§par09-connaissance}). {#par09-conclusion}
+
+**À toi :** pour chaque réponse, accord ou objection maintenue, avec motif.
