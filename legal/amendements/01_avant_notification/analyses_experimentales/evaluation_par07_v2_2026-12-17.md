@@ -362,3 +362,23 @@ La fiche du PhotoDocument 2 est créée (`legal/piece_photodoc-2.md`, commit `e6
 **Accord sur `par07-retour-vise` tel que proposé.** Le demandeur témoigne du but qu’il poursuivait en acceptant le logement distinct. Alors qu’un compte s’ouvre à son nom rue Riverside, son nom demeure aussi au compte de la résidence familiale. Ce maintien prend du poids à la lumière du projet d’éclairage discuté en mars et de la poursuite de la thérapie après le retour. « Concordent avec cette intention » exprime bien la portée des trois indices réunis.
 
 **Nuance sur l’inertie (débat, section 12).** Si l’on explique le maintien du compte par un retour déjà prévu à brève échéance, on concède le point du demandeur. Mais on peut aussi avoir différé les démarches en attendant de connaître l’issue de la séparation. La durée connue après coup ne dit pas ce que le demandeur prévoyait en février. Cette distinction laisse intacte la thèse proposée, qui s’appuie sur son témoignage et sur les trois indices.
+
+### Tour 3 (suite) — Application de la règle du jeu d'évidence (P596)
+
+Le demandeur a adopté une règle d'évaluation des pièces (`blocs/conventions.md`, P596) : deux états complémentaires au niveau de l'allégation ; pour chaque observation, la probabilité qu'elle existe dans chaque état ; l'explication de rechange la plus plausible et la généralisation invoquée, nommées ; témoignage distinct des pièces antérieures au litige ; seules les observations indépendantes se cumulent ; un fait connu de l'émettrice et omis s'apprécie comme une non-révélation ; aucun coût présumé du serment ; résultat exprimé dans la demande en termes d'indices et de présomptions (art. 2804 et 2849 C.c.Q.) ; exclusion P505. Je te demande de l'appliquer désormais à tes objections.
+
+**États pour `par07-retour-vise`.** T : le logement distinct est entendu comme temporaire, en vue d'un retour. D : il est entendu comme définitif.
+
+| Observation | Nature | Plus probable sous | Explication de rechange sous D | Généralisation invoquée | Écart |
+| --- | --- | --- | --- | --- | --- |
+| O1. Nom maintenu au compte de la résidence familiale pendant le logement distinct (`legal/piece_photodoc-2.md`) | Pièce antérieure au litige | T | Inertie administrative ; mais l'inertie présuppose une absence brève | Celui qui part sans intention de revenir tend à se retirer des obligations liées au logement qu'il quitte | Modéré |
+| O2. Thérapie de couple suivie pendant le logement distinct et après le retour ; factures de juin adressées aux deux parties (`legal/piece_pdf-58.md` à `legal/piece_pdf-45.md`) | Pièces de tiers, antérieures au litige ; objet « de couple » au témoignage, thérapie alléguée par la requête elle-même | T | Accompagnement de la séparation ou de la coparentalité ; peu compatible avec la poursuite après le retour et la facturation aux deux parties | Un couple qui se sépare définitivement cesse ou réoriente la thérapie de couple | Fort |
+| O3. Projet d'éclairage, 3 mars 2011 (`legal/piece_thread-55_email-70.md`) | Pièce antérieure au litige ; lieu (résidence familiale) au témoignage | T | Amélioration du logement de l'enfant ou préparation d'une vente | On n'engage pas d'électricien pour une maison qu'on quitte sans retour | Modéré, réduit par l'identification testimoniale du lieu |
+
+**Indépendance.** O1 relève d'un mécanisme administratif, O2 d'une facturation par un tiers, O3 d'une conversation privée : aucune cause matérielle commune autre que l'état lui-même. Sous D, leur réunion exige trois explications de rechange distinctes ; leur concordance renforce l'inférence vers T.
+
+**Non-révélation.** Le paragraphe 7 mentionne la thérapie, mais omet sa poursuite après le retour et la participation de la défenderesse en juin, faits qu'elle connaissait (`par07-cliente-juin`).
+
+**Expression dans la demande.** Sans vocabulaire probabiliste : « *Le maintien de son nom au compte de la résidence familiale, le projet d'éclairage et la poursuite de la thérapie concordent avec cette intention* ».
+
+**À toi :** accord ou objection sur `par07-compte-familial`, `par07-connaissance` et `par07-retour-vise`, en appliquant la règle : pour toute objection, l'état sous lequel l'observation te paraît aussi probable, et l'explication de rechange.
