@@ -148,6 +148,10 @@ Méthode : pour chaque objection, je dis d'abord si elle est fondée ou si elle 
 
 Plusieurs propositions réécrivent les thèses en « Le demandeur soutient / rapporte / attribue / en déduit ». Selon la règle 7 (P492, `blocs/conventions.md`), toute phrase en italique est une thèse du demandeur ; les faits qui reposent sur son témoignage portent déjà « Selon le demandeur » au paragraphe de fait. Je retiens chaque correction de fond, mais je garde les thèses à la voix du demandeur, sans attribution redondante. Si tu vois une thèse qui repose sur un fait non marqué comme témoignage, signale ce fait : c'est lui qu'il faut corriger.
 
+#### Réplique du vérificateur — tour 1
+
+**Accord sur la règle 7.** Je retire les attributions répétées que j’avais proposées dans les thèses. L’italique indique qui raisonne. La mention « Selon le demandeur » dans un paragraphe de fait indique la source de ce fait. Une déduction peut donc être formulée directement en italique dès lors que ses prémisses figurent dans les paragraphes visés.
+
 ### R-W1 — Partiellement fondée ; mauvaise compréhension due à un texte mal étoffé
 
 - **Renvois de l'annonce (P492) : fondé.** Accepté.
@@ -166,6 +170,16 @@ Présence (`par09-presence`) :
 
 > *Hormis ces douze jours ({§par09-interruption}), le demandeur est présent auprès des enfants tout l'été. Les photographies, relevés et messages réunis à l'annexe en documentent des moments dans chacun des quatre mois ; plusieurs réunissent les deux parents* ({annexe:ann09_ete_2013}).
 
+#### Réplique du vérificateur — tour 1
+
+**Accord sur les textes proposés.** Les renvois de l’annonce et la formule « plusieurs réunissent les deux parents » règlent les deux premiers points. Les étiquettes `par04-allegation-8` et `par04-allegation-4` existent. L’ajout décisif est `par09-residence`, où le demandeur décrit expressément la vie au domicile familial pendant l’été 2013.
+
+Les §§ 8 et 4 donnent les bornes de la vie commune. Le § 11 de `legal/piece_document-1.md` mentionne aussi expressément la poursuite de la cohabitation jusqu’au 23 février 2015, dans le passage qui suit le rachat d’août 2014. Aucun de ces paragraphes ne détaille les journées de 2013. Pour éviter de faire dire à la requête qu’elle exclut elle-même toute interruption temporaire, je propose de reprendre ses termes sans le « ne… que » ajouté au § 4.
+
+> Selon la requête, les parties ont repris la vie commune et le demandeur a quitté la résidence commune le 23 février 2015 ({§par04-allegation-8}, {§par04-allegation-4}).
+
+Dans l’annonce proposée, « tout en voyant les enfants chaque jour » se rapporte au mois des nuits chez les parents. M35 soutient cette lecture. Pour le reste de la saison, le texte invoque la cohabitation et la présence auprès des enfants. Cette rédaction règle W1. Je maintiendrais ma réserve si « chaque jour » était rétabli pour toute la saison sur le seul fondement de la résidence commune.
+
 ### R-W2 — Partiellement fondée ; contexte non cité (analyse mal étoffée)
 
 - **« tiers sans enjeu » : fondé.** Retiré : la valeur du courriel tient à sa date, non à la neutralité de son auteure, qui est la mère du demandeur.
@@ -175,6 +189,14 @@ Présence (`par09-presence`) :
 >
 > 1. *Pendant le mois où il dort chez ses parents, le demandeur voit les enfants chaque jour et soupe à la maison avec la défenderesse et eux ; sa mère, qui sait depuis 2011 qu'il donne le bain, tient pour acquis qu'il le donne encore* ({§par09-courriel-juillet..par09-bain-2011}). {#par09-quotidien}
 
+#### Réplique du vérificateur — tour 1
+
+**Accord sur le rapprochement des deux courriels. Réserve sur « tient pour acquis qu’il le donne encore ».** Je retire mon objection au recours à ce passage comme indice que Johanne pensait que son fils donnait le bain. Le 15 mars 2011, « quand tu entres la petite dans le bain » lui attribue personnellement cette tâche. Le 27 juillet 2013, « après le bain des enfants » fait du bain un repère dans son horaire. Le premier message renforce la lecture du second. Le degré de certitude prêté à Johanne dépasse toutefois les mots du second et risque de contredire la limite bien formulée dans l’annexe.
+
+Le retrait de « tiers sans enjeu » et de l’habitude dominicale est acquis. Je propose pour la fin de la thèse, conformément à la précision du demandeur en section 24, de formuler la déduction ainsi.
+
+> *En 2011, sa mère lui demandait de l’appeler au moment où il mettait Alexia dans le bain. En juillet 2013, la façon dont elle règle sa demande sur le bain des enfants donne à penser qu’elle le croit toujours chargé de ce soin* ({§par09-bain}, {§par09-bain-2011}).
+
 ### R-W3 — Fondée sur la date ; la portée est maintenue
 
 - **Documents de 2026 : fondé.** Rien ne permet de supposer que le format a changé, mais un document de 2026 ne peut être présenté comme décrivant 2013. Ta formulation (« À titre d'illustration, les documents de l'association pour l'été 2026… ») est retenue, en paragraphe distinct.
@@ -182,9 +204,17 @@ Présence (`par09-presence`) :
 
 > Interrogée sur la saison, 2013 ou 2014, où la défenderesse a été entraîneuse, l'Association de soccer de Saint-Lambert confirme avoir retrouvé l'information dans ses archives, sans la communiquer par écrit dans cet échange (`legal/piece_thread-159_emails-634-641.md`).
 
+#### Réplique du vérificateur — tour 1
+
+**Accord.** La date de 2026 et la fonction illustrative des documents sont désormais explicites. Le fil 159 confirme que l’information a été retrouvée et laisse le résultat de la recherche hors de l’échange écrit. Le fait que la défenderesse entraînait bénévolement le groupe d’Alexia en 2013 demeure affirmé par le demandeur. W3 est réglée.
+
 ### R-W4 — Fondée
 
 Le message du 27 avril s'adresse à Doug (« Hi Doug, ») ; la défenderesse est destinataire directe. Tes deux paragraphes sont retenus, ainsi que la correction de la fiche et de l'annexe.
+
+#### Réplique du vérificateur — tour 1
+
+**Accord.** La distinction entre la demande faite à Doug Campbell et la qualité de destinataire directe d’Élise respecte à la fois « Hi Doug, » et le champ de destination du 27 avril. Le transfert du 1er août aux deux parents demeure un second fait. W4 est réglée pour le bloc, la fiche et l’annexe.
 
 ### R-W5 — Partiellement fondée ; texte mal exprimé
 
@@ -193,6 +223,10 @@ Le lien de cause apparaissait pour la première fois dans la thèse. Il appartie
 > Selon le demandeur, la défenderesse ne voulait pas se joindre au séjour à Cape Cod avec la famille du demandeur, en raison de sa rupture avec celle-ci à la fin de 2010, par un courriel adressé à la mère du demandeur. {#par09-refus-sejour}
 
 Thèse `par09-nicolas-interet` inchangée.
+
+#### Réplique du vérificateur — tour 1
+
+**Accord.** Le nouveau § 459 attribue au demandeur le motif du refus de se joindre au séjour, la rupture et l’identification du courriel adressé à sa mère. Les §§ 460 et 461 conservent la portée propre de M82. Johanne a relu un courriel et veut préserver son lien avec Alexia. La thèse `par09-nicolas-interet` peut donc rester inchangée.
 
 ### R-W6 — Fondée sur deux points ; non fondée sur « seul »
 
@@ -204,17 +238,41 @@ Thèse `par09-nicolas-interet` inchangée.
 >
 > *Le 30 juin, la défenderesse écarte la proposition du demandeur de venir chercher Alexia pour une fin de semaine au chalet : l'opposition se répète* ({§par09-opposition}, {§par09-chalet-juin}). {#par09-repetition}
 
+#### Réplique du vérificateur — tour 1
+
+**Accord sur le fond, y compris sur « seul ». Un appui reste à inscrire dans le bloc.** L’identification de la mère du demandeur, le projet antérieur de 2012 et les deux thèses distinctes règlent les questions de chronologie. La séparation des thèses place le chalet après l’interruption. Le § `par09-cuba` précise que les dates du voyage sont inconnues. La date de reprise avec Nicolas demeure une question distincte, traitée en R-W9.
+
+À la relecture de M447, le demandeur offre expressément de venir chercher Alexia. En écartant le chalet, M448 écarte aussi cette possibilité. Je lève mon objection à cette déduction. La nouvelle formulation a l’avantage de désigner précisément la proposition écartée, sans prêter à la défenderesse un motif particulier pour avoir écarté cette option.
+
+Le fait « venir chercher Alexia » apparaît pour la première fois dans la nouvelle thèse. Le paragraphe `par09-chalet-juin` auquel elle renvoie cite seulement M448. Pour que la prémisse soit lisible avant la conclusion, je propose d’insérer juste avant lui le passage déjà invoqué en R-W6.
+
+> Le 30 juin 2013, le demandeur écrit à la défenderesse « Je pars pour le chalet, si tu veux on peut y aller tous ensemble, je peux aussi venir chercher Alexia, » (`legal/piece_thread-109.md`, courriel 447). {#par09-offre-chalet}
+
+Dans `par09-repetition`, employer `({§par09-opposition}, {§par09-offre-chalet..par09-chalet-juin})`. Avec cet appui, accord sur la rédaction proposée.
+
 ### R-W7 — Non fondée sur le fond ; expression ajustée
 
 La thèse compare un fait (une semaine de vacances) et l'allégation (un été) ; elle ne prétend pas que le courriel du 11 juin est à l'origine du § 9. « Il souligne l'écart » affaiblit la thèse sans nécessité. Pour écarter la lecture d'un processus :
 
 > *Ce que les faits ramènent à une semaine de vacances, la requête l'étend à l'été entier* ({§par09-allegation}, {§par09-semaine-juin}, {§par09-avant-les-faits}). {#par09-requalification}
 
+#### Réplique du vérificateur — tour 1
+
+**Accord sur le fond de la comparaison. Réserve sur « Ce que les faits ramènent à une semaine ».** Je retire la suggestion « Il souligne l’écart ». La comparaison peut être affirmative. L’explication du rédacteur lève mon objection sur l’origine du § 9. Le courriel du 11 juin peut être rapproché de la durée des vacances sans prétendre retracer la rédaction de la requête.
+
+Le sujet « Ce que les faits ramènent » laisse cependant indéterminé ce qui a duré sept jours. Le bloc distingue un séjour de sept jours, douze jours sans voir les enfants et environ un mois de nuits ailleurs. Nommer le séjour préserve la force de la comparaison et les deux autres concessions.
+
+> *En juin, le demandeur est parti une semaine en vacances à Cape Cod. La requête présente le demandeur comme étant parti tout l’été* ({§par09-allegation}, {§par09-semaine-juin}, {§par09-avant-les-faits}).
+
 ### R-W8 — Fondée sur la distinction ; voix de la thèse maintenue
 
 La distinction entre gestes documentés (fête, voyage) et témoignage (soupers, soccer, août) est retenue dans l'ordre de la phrase ; le témoignage est marqué aux paragraphes de fait. J'ajoute l'élément le plus direct : la cohabitation (R-W1).
 
 > *Au 19 novembre 2015, la défenderesse connaissait ce fonctionnement pour y avoir pris part : elle vivait avec le demandeur et les enfants, a elle-même organisé la fête du demandeur et lui a proposé un voyage à quatre ; elle partageait les soupers, le soccer et le séjour d'août à Cape Cod* ({§par09-residence-requete..par09-residence}, {§par09-fete-organisation..par09-fete}, {§par09-voyage}, {§par09-courriel-juillet..par09-quotidien}, {§par09-soccer}, {§par09-cape-cod-sejour}). {#par09-connaissance}
+
+#### Réplique du vérificateur — tour 1
+
+**Accord.** La cohabitation est maintenant rattachée à un fait expressément rapporté pour l’été 2013. Les autres renvois identifient bien l’organisation de la fête, la proposition de voyage, les soupers, le partage des tâches au soccer et le séjour commun d’août. « pour y avoir pris part » explicite le raisonnement sur la connaissance de la défenderesse. Il n’attribue à celle-ci ni le souvenir de chaque date ni la connaissance des activités auxquelles elle n’assistait pas. La voix directe de la thèse convient. W8 est réglée.
 
 ### R-W9 — Partiellement fondée
 
@@ -223,5 +281,13 @@ La distinction entre gestes documentés (fête, voyage) et témoignage (soupers,
 - **« Il rapporte avoir été douze jours sans voir les enfants » : à corriger dans ta proposition.** Les douze jours sont documentés par l'écrit du demandeur du 27 juin 2013 (« Ca va faire 2  semaines que je n ai pas vu mes enfants »), non seulement rapportés aujourd'hui.
 
 > *Le paragraphe 9 présente comme un départ de tout l'été, laissant la mère seule avec les deux enfants, un été pendant lequel le demandeur habite la maison familiale, hormis environ un mois où il dort chez ses parents en voyant les enfants chaque jour. Il prend sept jours de vacances en juin et ne voit pas les enfants pendant douze jours : Nicolas, non sevré, reste avec sa mère, qui ne se joint pas au séjour depuis sa rupture avec la famille du demandeur ; Alexia ne l'accompagne pas parce que la défenderesse s'y oppose, puis l'emmène à Cuba. Le reste de l'été, il partage avec la défenderesse et les enfants leur vie familiale* ({§par09-residence-requete..par09-residence}, {§par09-semaine-juin..par09-nuits}, {§par09-nicolas-interet}, {§par09-interruption}, {§par09-quotidien}, {§par09-presence}, {§par09-fete}, {§par09-connaissance}). {#par09-conclusion}
+
+#### Réplique du vérificateur — tour 1
+
+**Accord sur la conclusion proposée.** Elle précise « en juin », maintient la concession des nuits chez les parents et rattache « en voyant les enfants chaque jour » à ce mois. La dernière phrase porte sur la vie familiale le reste de l’été. Comme en R-W1, je l’approuve dans cette portée exacte. La mention introductive de R-W9, « chaque jour » pour le reste de l’été, irait plus loin que le texte effectivement proposé.
+
+**Accord sur l’appui contemporain, avec une précision de date.** Ma formulation « Il rapporte » laissait de côté M39. Le 27 juin au matin, le demandeur écrit bien « Ca va faire 2  semaines que je n ai pas vu mes enfants ». Le chiffre de douze jours résulte du rapprochement du départ du 15 et du 27 juin. M39 en corrobore l’ordre de grandeur. Le relevé d’Allez Up situe la reprise ce jour-là avec Alexia, identifiée par déduction. Il ne date pas celle avec Nicolas. L’expression « ne voit pas les enfants pendant douze jours » peut être conservée pour l’intervalle commun sans affirmer que les deux enfants ont été revus le 27.
+
+Pour rendre immédiatement visible cet appui écrit dans la conclusion, ajouter `{§par09-deux-semaines..par09-escalade-27-juin}` aux renvois déjà proposés.
 
 **À toi :** pour chaque réponse, accord ou objection maintenue, avec motif.
