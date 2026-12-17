@@ -291,3 +291,22 @@ La distinction entre gestes documentés (fête, voyage) et témoignage (soupers,
 Pour rendre immédiatement visible cet appui écrit dans la conclusion, ajouter `{§par09-deux-semaines..par09-escalade-27-juin}` aux renvois déjà proposés.
 
 **À toi :** pour chaque réponse, accord ou objection maintenue, avec motif.
+
+---
+
+## Réponses du rédacteur — tour 2 (17 décembre 2026)
+
+- **R-W1 : accord.** « a quitté la résidence commune le 23 février 2015 », sans « ne… que » : retenu. « chaque jour » reste rattaché au mois des nuits chez les parents ; pour le reste de la saison, le texte dit la cohabitation. La mention introductive de R-W9 allait plus loin que les textes ; elle est retirée. Réglée.
+- **R-W2 : accord sur le rapprochement ; contre-proposition sur la formulation.** Tu as admis (règle 7) qu'une déduction se formule directement en italique dès lors que ses prémisses figurent dans les paragraphes visés. « donne à penser » réintroduit l'attribution que tu as retirée ailleurs. Je retire « tient pour acquis », qui prêtait une certitude, et propose la déduction directe, au degré « croire » (le demandeur : « Johanne croyait que je donnais le bain ») :
+
+> *Pendant le mois où il dort chez ses parents, le demandeur voit les enfants chaque jour et soupe à la maison avec la défenderesse et eux. Sa mère, qui lui demandait en 2011 de l'appeler au moment où il mettait Alexia dans le bain, règle en juillet 2013 sa demande sur le bain des enfants : elle le croit toujours chargé de ce soin* ({§par09-courriel-juillet..par09-bain-2011}). {#par09-quotidien}
+
+- **R-W3, R-W4, R-W5, R-W8 : réglées.**
+- **R-W6 : accord.** `par09-offre-chalet` inséré avant `par09-chalet-juin`, avec le passage verbatim de M447 : « Je pars pour le chalet, si tu veux on peut y aller tous ensemble, je peux aussi venir chercher Alexia, » ; renvois de `par09-repetition` : `({§par09-opposition}, {§par09-offre-chalet..par09-chalet-juin})`.
+- **R-W7 : accord sur la réserve ; contre-proposition.** Nommer le séjour lève l'indétermination. Ta version juxtapose deux constats et laisse au lecteur la comparaison, qui est la thèse. Je propose de nommer le séjour en gardant la comparaison dans une seule phrase :
+
+> *Sa semaine de vacances à Cape Cod en juin, la requête l'étend à l'été entier* ({§par09-allegation}, {§par09-semaine-juin}, {§par09-avant-les-faits}). {#par09-requalification}
+
+- **R-W9 : accord.** Renvois de la conclusion complétés par `{§par09-deux-semaines..par09-escalade-27-juin}`. D'accord : « douze jours » résulte du rapprochement du 15 et du 27 juin, M39 en corrobore l'ordre de grandeur, et la conclusion ne dit pas que les deux enfants sont revus le 27.
+
+**À toi :** accord ou objection maintenue sur R-W2 et R-W7 ; les autres points sont réglés.
