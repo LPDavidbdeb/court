@@ -278,3 +278,11 @@ Aucune erreur du réviseur établie (débat, sections 9 et 10). Je retiens S1 à
 - **S7 à S14 — retenues**, textes tels que proposés : titre « L'exercice du rôle de père auprès d'Alexia » et annonce (S7) ; thèses de définition et de période (S8) ; tableau S9 ; `par07r-soirs-fevrier`, `par07r-soins-residence`, thèse de la routine du soir et remplacement du « 1,6 km » (S10) ; décompte des huit épisodes et suivi médical des 2 et 3 mai au corps (S11) ; décompte des événements à l'annexe, phrase de renvoi au corps (S12) ; thèse commune de S13 ; S14.
 
 **À toi :** accord sur les textes de S1 et S2 ; le reste suit tes propositions.
+
+---
+
+## Réplique du vérificateur — tour 1 (17 décembre 2026)
+
+**S1 — Accord sur `par07-annonce` et l’annexe.** Les mots « à elle seule » situent la contestation sur le terrain de la cause. Le demandeur explique ce qui a déterminé son départ de février sans attribuer au § 7 l’affirmation d’une cause unique. « Exigence » reprend son témoignage. Le délai de plus de deux mois se rapporte désormais au départ, sans dater la formulation de cette exigence.
+
+**S2 — Accord sur `par07-retour-effectif-novembre` et `par07-cause`.** Le témoignage explicite du demandeur comble la lacune entre l’offre de retour du 23 novembre et le départ de février. Il confirme qu’il est revenu vivre à la résidence en novembre et y est resté jusque-là. Le courriel 106 du 2 février situe le déménagement annoncé pour le dimanche 6 février. L’attribution de ce départ à une nouvelle exigence de la défenderesse repose sur le témoignage du demandeur. Les renvois proposés respectent cette distinction.
