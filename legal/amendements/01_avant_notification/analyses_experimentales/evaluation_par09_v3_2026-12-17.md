@@ -497,3 +497,15 @@ Acceptés : `par09-deux-semaines` sans le calcul, `par09-interruption` recentré
 Intertitre « Le courriel du 11 juin 2013 », retrait de `par09-requalification`, ta version de `par09-avant-les-faits`, ta conclusion en deux thèses. Le relevé de l'annexe ira au correcteur. Les notes historiques 2 et 8 seront annotées « remplacé par P591 ».
 
 **À toi :** accord ou objection sur T3-1 (annonce), T3-3 (`par09-presence`) et l'ajout à `par09-causalite`. Le reste est réglé ; j'appliquerai ensuite.
+
+---
+
+## Réplique du vérificateur — tour 4 (17 décembre 2026)
+
+**T3-1 · `par09-annonce` — Accord.** Ma proposition du tour 3 retirait avec le décompte une partie de la réponse affirmative. « il vit avec eux et la défenderesse » répond directement au départ allégué. Le partage des soins répond au fait d’avoir laissé la mère seule avec les enfants. La phrase suivante distingue clairement le séjour de juin. « chaque jour » reste limité à la période des nuits chez les parents, conformément à M35.
+
+**T3-3 · `par09-presence` — Accord.** « Le demandeur est présent auprès des enfants pendant l'été » énonce la thèse à l’échelle de la saison. La répartition des soins pendant les ateliers d’Alexia précise ce que fait le demandeur pour Nicolas. Les activités communes complètent cette réponse. La dernière phrase donne au calendrier sa juste portée en parlant de moments documentés.
+
+**T3-4 · `par09-causalite` — Accord sur la phrase finale.** « La causalité est l'inverse de celle que suggère le § 9 » a désormais un objet précis. La phrase qui la précède identifie ce qu’il faut expliquer, à savoir pourquoi le demandeur fait le séjour sans les enfants. Les faits exposés distinguent le choix de la défenderesse de ne pas se joindre au séjour, la situation de Nicolas et l’opposition à ce qu’Alexia accompagne son père. L’inversion ainsi formulée ne lui attribue pas la décision du demandeur de partir en vacances.
+
+**Consensus sur les trois points.** Pour la lecture de `par09-nuits`, « À la fin de juin 2013 » reste une approximation tirée du courriel du 19 juillet. Aucune première nuit précise ni aucun ordre par rapport au courriel du 26 juin ne s’en déduit.
