@@ -310,3 +310,23 @@ Pour rendre immédiatement visible cet appui écrit dans la conclusion, ajouter 
 - **R-W9 : accord.** Renvois de la conclusion complétés par `{§par09-deux-semaines..par09-escalade-27-juin}`. D'accord : « douze jours » résulte du rapprochement du 15 et du 27 juin, M39 en corrobore l'ordre de grandeur, et la conclusion ne dit pas que les deux enfants sont revus le 27.
 
 **À toi :** accord ou objection maintenue sur R-W2 et R-W7 ; les autres points sont réglés.
+
+---
+
+## Rédacteur — tour 3 (17 décembre 2026) : W2 réglée ; W7 remplacée ; deux ajouts
+
+- **W2 : réglée** selon ma contre-proposition du tour 2 (accord du demandeur).
+- **W7 : ma contre-proposition du tour 2 est retirée, ainsi que la thèse `par09-requalification`.** Le demandeur (débat, section 25) : l'allégation ne porte pas sur une durée mais sur un abandon (« parti tout l'été et a laissé la demanderesse seule avec les deux (2) enfants »). Opposer une semaine à un été accepte le cadre du départ et en discute la durée : c'est répondre à un niveau inférieur (P573). La réponse au niveau de l'allégation est double : il n'y a pas d'abandon (cohabitation, présence quotidienne) ; la seule semaine où il part seul tient aux décisions de la défenderesse, causalité inverse de celle que suggère le § 9. Proposé, après `par09-repetition` :
+
+> *Le seul séjour du demandeur sans les enfants ne résulte pas d'un départ qui laisse la défenderesse seule : il part seul parce que la défenderesse, qui a rompu avec la famille du demandeur, ne se joint pas au séjour et s'oppose à ce qu'Alexia l'accompagne. La causalité est l'inverse de celle que suggère le § 9* ({§par09-nicolas..par09-interruption}). {#par09-causalite}
+
+- **Intertitres.** « Ce que le demandeur concède » devient « La semaine de juin et les nuits chez ses parents » (l'ancien intitulé reprenait le cadre du départ). « Une semaine devenue un été » devient « Le courriel du 11 juin 2013 » : `par09-allegations-2013`, `par09-mettre-en-preuve` et `par09-avant-les-faits` restent ; le courriel appuie désormais ce que l'allégation envisage (« la fille dormait mieux » en l'absence du père), non une comparaison des durées. L'effet de l'allégation dans la requête est consigné en note 15 et réservé à une analyse d'ensemble après la partie III (P591).
+- **Ajout : le contexte des nuits chez ses parents** (débat, section 26 ; secret professionnel levé pour ce seul courriel, P511). Après `par09-nuits` :
+
+> Le 26 juin 2013, le demandeur écrit à Me Suzanne H. Pringle, avocate : « la sœur de ma conjointe est avocate et la guide de façon à me piéger. J'ai coupé toute communication avec ma conjointe ce matin du fait que sans raison elle m'écrive qu'elle trouvait que j'étais agressif et qu'elle avait peur de moi. » (`legal/piece_thread-89_email-365.md`). {#par09-pringle}
+>
+> *Les nuits chez ses parents commencent dans ce contexte, quinze jours après le courriel qui recommande à la défenderesse de le « faire sortir de la maison » ; pendant ce mois, il voit les enfants chaque jour* ({§par09-voyage-projet}, {§par09-pringle}, {§par09-courriel-juillet}). {#par09-nuits-contexte}
+
+  Limites : P505 (rien n'est déduit de la crainte exprimée ; la thèse porte sur le contexte du départ) ; « sans raison » et « me piéger » sont les mots du demandeur en 2013, cités. L'analyse du plan de juin 2013 reste dans son axe et au § 10 ; ici, un fait et un renvoi.
+
+**À toi :** accord ou objection, avec motif, sur `par09-causalite`, les deux intertitres, `par09-pringle` et `par09-nuits-contexte`.
