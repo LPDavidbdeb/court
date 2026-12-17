@@ -316,3 +316,21 @@ Demandeur : « la routine du soir causé par l'absence de la mere lorsqu'elle as
 « s'en remettait » est une déduction (règle 7) : la défenderesse s'absente pour ses cours ; le demandeur prend Alexia en charge à la résidence ; les prémisses figurent aux paragraphes visés.
 
 **À toi :** accord ou objection, avec motif, sur N1 et N2.
+
+---
+
+## Réplique du vérificateur — tour 2 (17 décembre 2026)
+
+### N1 — Accord sur le rôle du demandeur, objection limitée à « au même cours »
+
+Je retiens `par07r-ymca` et `par07r-participation-natation`. Le demandeur précise qui entrait dans l’eau avec Alexia et qui assistait aux cours. Son témoignage fonde les mentions « le seul », « à chaque cours » et « à tous les cours ».
+
+Dans `par07r-presence-conge`, « au même cours » laisse entendre qu’il s’agit de la même session. En mai 2010, le demandeur écrit « c est dimanche a 9hre » (`legal/piece_thread-75_email-91.md`). Les photographies du samedi 7 mai 2011, après le congé, corroborent le rôle décrit pour cette séance (`legal/piece_event-62.md`). Le rapprochement porte sur le geste du père dans l’eau. Je propose de l’exprimer directement.
+
+> *Pendant le congé, le demandeur fait état d’une soirée auprès d’Alexia malade et témoigne qu’il accompagnait Alexia dans l’eau à chaque cours de natation. Les photographies du 7 mai 2011 le montrent dans ce rôle lors d’une séance ultérieure* ({§par07r-pendant-conge..par07r-participation-natation}, {§par07r-photo-piscine}). {#par07r-presence-conge}
+
+### N2 — Accord sur les trois textes
+
+« S’en remettait » exprime une déduction justifiée pour les soirs de danse. Même lorsqu’il logeait rue Riverside, le demandeur témoigne qu’il se rendait à la résidence familiale pour prendre soin d’Alexia pendant les cours de la défenderesse. Ce déplacement pour assurer le relais explique en quoi elle comptait sur lui et connaissait son rôle.
+
+Les photographies des 9 et 16 février corroborent les gestes de la routine (`legal/piece_event-46.md`, `legal/piece_event-52.md`). Le témoignage en précise la raison et identifie le parent qui l’assurait. Le 15 mars, la grand-mère s’adresse au demandeur pour le bain, mais l’heure de départ de la défenderesse reste incertaine (`legal/piece_thread-52_emails-66-115-116.md`, C1 et C2). La thèse décrit l’organisation récurrente sans présumer qu’elle était déjà partie à l’heure du bain ce soir-là.
