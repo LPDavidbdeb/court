@@ -42,3 +42,10 @@ Résolution de la section 16 : la seule enfant possible est Alexia (demande nomi
 
 - Trois fiches ; calendrier mis à jour ; annexe refaite ; rapport court : ce qui a été fait, chaque écart trouvé, ce que le bloc devrait changer.
 - Commit et push sur `fiches/email-16-portee-retrait`.
+
+## Mise à jour (19 h 15, bloc v3, P588)
+
+- **Les décomptes ne mesurent pas la présence.** Le corps n'en contient plus. Dans l'annexe, les présenter comme des moments documentés, jamais comme le total des jours de présence du demandeur ; le demandeur est présent tout l'été hormis les douze jours du 15 au 27 juin (`par09-presence`, `par09-interruption`).
+- **Cape Cod en août.** Le demandeur atteste que la défenderesse y était avec lui, les enfants et la famille de Vincent Deschênes (`par09-cape-cod-sejour`, témoignage). Rapporter tout de même ce que disent M359, M753 et les photographies.
+- **30 juin (M448).** La « proposition de sortie » est la contre-proposition familiale au refus du chalet (`legal/piece_thread-109.md`) ; la décrire ainsi dans l'annexe.
+- **Griefs de 2016, à placer dans l'annexe** : 23 février 2016 (Email 535, fiche à créer) ; 16 septembre 2016, courriels 297, 270 et 289 (`legal/piece_thread-6_reconstruction.md`). Les présenter comme constance du grief et absence de démenti, non comme preuve des faits de 2013.
