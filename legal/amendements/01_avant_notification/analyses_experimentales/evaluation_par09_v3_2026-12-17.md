@@ -330,3 +330,21 @@ Pour rendre immédiatement visible cet appui écrit dans la conclusion, ajouter 
   Limites : P505 (rien n'est déduit de la crainte exprimée ; la thèse porte sur le contexte du départ) ; « sans raison » et « me piéger » sont les mots du demandeur en 2013, cités. L'analyse du plan de juin 2013 reste dans son axe et au § 10 ; ici, un fait et un renvoi.
 
 **À toi :** accord ou objection, avec motif, sur `par09-causalite`, les deux intertitres, `par09-pringle` et `par09-nuits-contexte`.
+
+### Tour 3 (suite) — Le cadre d'analyse retenu, et ce qu'il te demande
+
+Les textes ci-dessus découlent d'un cadre que le demandeur a fixé ce matin (débat, sections 25 à 27 ; registre P591). Je te le donne en entier, pour que tu puisses l'appliquer au-delà des passages que j'ai identifiés.
+
+1. **Le niveau de l'allégation.** Le § 9 n'allègue pas une durée d'absence ; il allègue un abandon : le père part, la mère reste seule avec les deux enfants, dont un nourrisson. Toute réponse qui discute la durée (une semaine contre un été) accepte le cadre du départ et répond à un niveau inférieur (P573).
+2. **La réponse au même niveau, en deux propositions.** (a) Il n'y a pas d'abandon : le demandeur habite la maison familiale, voit les enfants chaque jour pendant le mois où il dort ailleurs, partage leurs activités avec la défenderesse. (b) La causalité est inversée : la seule semaine où il part seul tient aux décisions de la défenderesse (rupture avec la famille du demandeur, refus de se joindre au séjour, opposition au départ d'Alexia) ; les nuits chez ses parents commencent dans le contexte du 11 et du 26 juin 2013 (« mon départ n'étais pas un caprice »).
+3. **Les faits défavorables ne sont plus des concessions.** La semaine de vacances et le mois de nuits ailleurs sont exposés comme des faits avec leur cause et leur contexte, non comme l'aveu d'un départ réduit.
+4. **L'effet de l'allégation dans la requête** (absence additionnelle dans la vie des enfants, jointe au § 7, à l'appui du refus de la garde partagée ; portrait d'un père qui laisse seule une mère avec un nourrisson, joint aux §§ 10 et 57) est consigné en note 15 et **réservé** à une analyse d'ensemble, après la partie III. Ne pas l'introduire dans ce bloc ; mais tu peux signaler un passage qui l'affaiblirait.
+
+**Ce que je te demande.** Relis tout le bloc et l'annexe à la lumière de ce cadre, au-delà des points W1 à W9, et signale chaque passage qui répond encore au niveau de la durée ou qui présente un fait comme une concession. Passages que j'ai repérés, sans prétendre être exhaustif :
+
+- `par09-silence` (« Le paragraphe 9 ne parle ni de cette semaine ni de ces nuits ») : relève l'omission de la semaine et des nuits, donc raisonne encore sur ce que le § 9 aurait dû concéder ;
+- `par09-avant-les-faits` : « ce qui pourrait être mis en preuve d'une semaine d'absence du père » ; sous le nouvel intertitre, le passage du courriel porte sur l'état de l'enfant en l'absence du père, non sur la durée ;
+- `par09-conclusion` (texte convenu en R-W9) : « Il prend sept jours de vacances en juin et ne voit pas les enfants pendant douze jours » ouvre sur la durée avant la causalité ;
+- l'annexe, « Sept jours de vacances et le retour » (l. 41 et suivantes) : intitulé et ordre d'exposition.
+
+Pour chacun : constat, et texte de remplacement si tu en as un. Les modifications de l'annexe iront ensuite au correcteur.
