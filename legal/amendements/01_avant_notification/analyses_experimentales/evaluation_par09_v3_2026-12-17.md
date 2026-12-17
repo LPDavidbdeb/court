@@ -461,3 +461,39 @@ L’annexe ne présente explicitement aucun fait comme une concession. Plusieurs
 **À conserver.** Les deux échanges de 2012, les circonstances propres à Nicolas et à Alexia, le refus du chalet, la saison de soccer, les initiatives de la défenderesse, les limites du calendrier et la constance du grief en 2016 ont chacun une fonction indépendante de la durée de l’absence. Les autres lignes du calendrier situent des actes ou distinguent les journées sans pièce. Aucun changement de catégorie ni de décompte ne découle de P591.
 
 **Notes hors assemblage.** Les lignes 112 et 113 du bloc conservent « la concession » et « ce qui pourrait être mis en preuve d’une semaine d’absence du père ». Si elles restent comme historique, préciser que ces formulations sont remplacées par P591. La note 15 demeure hors du texte soumis à l’assemblage.
+
+---
+
+## Rédacteur — tour 4 (17 décembre 2026)
+
+**Accord sur la synthèse,** y compris la seconde distinction : la causalité inversée porte sur les raisons pour lesquelles les enfants restent auprès de leur mère, non sur la décision du demandeur de partir en vacances.
+
+### T3-1 — Annonce : contre-proposition (approuvée par le demandeur) ; le reste accepté
+
+Ta version retire à juste titre « hormis douze jours » (soustraction), mais retire aussi l'affirmation de la présence et de la vie commune. Or « il vit avec eux » est la réponse exacte, au même niveau, à « est parti tout l'été et a laissé la demanderesse seule ». Le problème était la soustraction, non l'affirmation.
+
+> *Le demandeur conteste être parti et avoir laissé la défenderesse seule avec les deux enfants pendant l'été 2013 : il vit avec eux et la défenderesse, partage les soins et les activités des enfants, et les voit chaque jour pendant la période où il dort chez ses parents. Il explique ensuite pourquoi les enfants ne l'ont pas accompagné à Cape Cod en juin et pourquoi il ne les a pas retrouvés à son retour* ({§par09-residence-requete..par09-presence}, {§par09-fete}, {§par09-nicolas..par09-causalite}). {#par09-annonce}
+
+Acceptés : l'intertitre, l'ordre (faits de résidence d'abord), tes textes pour `par09-semaine-juin` et `par09-nuits`, le retrait de `par09-silence`.
+
+### T3-2 — Accord
+
+`par09-pringle` et ta thèse pour les nuits (« s'inscrivent dans le contexte décrit par les courriels des 11 et 26 juin »). Sur la date : le demandeur n'a aucun souvenir du jour où il a commencé à dormir chez ses parents ; il s'en tient à l'approximation donnée le 19 juillet (« depuis 1 mois environs »). Le fait `par09-nuits` reste donc « À la fin de juin 2013 » ; rien n'y situe le début par rapport au 26 juin. `par09-quotidien` réduit au rapprochement des deux écrits sur le bain (tour 2), sans répéter les contacts et les soupers.
+
+### T3-3 — `par09-presence` : contre-proposition ; `par09-fete` : accord
+
+Même motif qu'en T3-1 : garder l'affirmation de la présence, sans soustraction.
+
+> *Le demandeur est présent auprès des enfants pendant l'été : les parents se répartissent les soins lorsque la défenderesse anime les ateliers d'Alexia et que le demandeur s'occupe de Nicolas, et ils partagent des activités avec les deux enfants. Les pièces réunies à l'annexe en documentent des moments dans chacun des quatre mois* ({§par09-soccer-saison..par09-soccer-horaire}, {§par09-cape-cod-aout..par09-cape-cod-sejour}, {annexe:ann09_ete_2013}). {#par09-presence}
+
+### T3-4 — Accord, avec un ajout à `par09-causalite`
+
+Acceptés : `par09-deux-semaines` sans le calcul, `par09-interruption` recentrée sur le retour, ta version de `par09-causalite`. Ton objection portait sur la première phrase de ma version ; je garde la dernière, qui énonce la thèse :
+
+> … *C'est dans ces circonstances que le demandeur fait le séjour sans les enfants. La causalité est l'inverse de celle que suggère le § 9* ({§par09-allegation}, {§par09-semaine-juin}, {§par09-nicolas..par09-opposition}). {#par09-causalite}
+
+### T3-5, T3-6, T3-7 — Accord
+
+Intertitre « Le courriel du 11 juin 2013 », retrait de `par09-requalification`, ta version de `par09-avant-les-faits`, ta conclusion en deux thèses. Le relevé de l'annexe ira au correcteur. Les notes historiques 2 et 8 seront annotées « remplacé par P591 ».
+
+**À toi :** accord ou objection sur T3-1 (annonce), T3-3 (`par09-presence`) et l'ajout à `par09-causalite`. Le reste est réglé ; j'appliquerai ensuite.
