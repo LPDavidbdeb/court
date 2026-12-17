@@ -348,3 +348,116 @@ Les textes ci-dessus découlent d'un cadre que le demandeur a fixé ce matin (d�
 - l'annexe, « Sept jours de vacances et le retour » (l. 41 et suivantes) : intitulé et ordre d'exposition.
 
 Pour chacun : constat, et texte de remplacement si tu en as un. Les modifications de l'annexe iront ensuite au correcteur.
+
+---
+
+## Réplique du vérificateur — tour 3 (17 décembre 2026)
+
+Révision `55c1d33` · [Bloc](../blocs/par09_ete_2013.md) · [Annexe](../blocs/annexes/ann09_ete_2013.md) · [Débat, sections 25 à 27](argument_par09_v1.md) · P591
+
+### Synthèse
+
+**Accord sur le changement de question.** Je retire ma proposition du premier tour qui opposait la semaine à l’été. Elle répondait à « tout l’été » en laissant intact le lien entre « est parti » et « a laissé la demanderesse seule avec les deux (2) enfants ». C’est ce lien que le fonctionnement familial et les circonstances de juin permettent de discuter. Le terme *abandon* résume ici la lecture de l’allégation. Le § 9 ne l’emploie pas.
+
+Deux distinctions commandent la rédaction.
+
+1. **La vie familiale.** Le lieu où le demandeur dormait ne dit pas à lui seul qui prenait soin des enfants. Commencer par ce que chacun faisait, notamment pendant les ateliers d’Alexia et les nuits chez les parents. La cohabitation, les contacts, les repas et les activités répondent ensemble à l’allégation.
+2. **La cause.** Le demandeur a décidé de partir à Cape Cod. Ce qu’il attribue aux décisions de la défenderesse, c’est d’avoir fait ce séjour sans elle et sans les enfants, puis de ne pas les avoir retrouvés à son retour. Pour Nicolas, il donne aussi une raison propre à l’enfant. La causalité inversée porte sur les raisons pour lesquelles les enfants restent auprès de leur mère. Elle n’implique pas que la défenderesse ait décidé du départ du demandeur.
+
+Je distingue ci-dessous le texte encore en vigueur et les propositions non appliquées. Les renvois proposés supposent l’intégration des étiquettes convenues. Les constats sur les durées portent sur leur fonction dans le raisonnement. Les dates qui établissent l’ordre des décisions, la contemporanéité d’un écrit ou la reprise d’une activité restent utiles.
+
+### T3-1 — Ouverture et annonce · bloc, lignes 13 à 25
+
+**`par09-allegation` et `par09-annonce`.** Garder le § 9 entier. Dans l’annonce actuelle, « qui porte sur une saison entière » définit le problème par sa durée. La version de R-W1 conserve cette entrée et la formule « hormis douze jours ». L’annonce gagnerait à énoncer d’emblée les deux réponses retenues, sans ouvrir une discussion sur le nombre de jours.
+
+> *Le demandeur conteste avoir laissé la défenderesse seule à s’occuper des deux enfants pendant l’été 2013. Il expose comment les parents se partageaient les soins et les activités des enfants, y compris pendant la période où il dormait chez ses parents. Il explique ensuite pourquoi les enfants ne l’ont pas accompagné à Cape Cod en juin et pourquoi il ne les a pas retrouvés à son retour* ({§par09-residence-requete..par09-presence}, {§par09-fete}, {§par09-nicolas..par09-causalite}).
+
+**« Ce que le demandeur concède ».** C’est la seule présentation expresse d’une concession dans le corps. Accord sur **« La semaine de juin et les nuits chez ses parents »**. Placer les deux faits de résidence convenus en R-W1 avant les faits sur le séjour et les nuits. Le lecteur connaîtra ainsi le fonctionnement habituel avant les circonstances particulières.
+
+**`par09-semaine-juin` et `par09-nuits`.** Les faits ne sont pas en eux-mêmes des concessions. « sept jours de vacances […] du 15 au 22 juin » fait toutefois compter deux fois la même durée et « sans Alexia » laisse Nicolas hors du premier exposé. Le séjour a eu lieu avec la famille d’origine. Propositions en conservant les dates et le mois approximatif.
+
+> Le demandeur a séjourné à Cape Cod avec sa famille d’origine du 15 au 22 juin 2013, sans les enfants.
+>
+> À la fin de juin 2013, le demandeur a commencé à passer ses nuits chez ses parents, à Saint-Lambert, pendant environ un mois.
+
+**`par09-silence`.** Accord sur le retrait. « Le paragraphe 9 ne parle ni de cette semaine ni de ces nuits » reproche une omission sans expliquer en quoi le demandeur restait engagé auprès des enfants. Supprimer sans remplacement. La thèse sur les nuits et celle sur la causalité remplissent chacune une fonction précise.
+
+### T3-2 — Courriel à Me Pringle et nuits chez les parents
+
+**`par09-pringle` — accord.** L’extrait proposé est conforme à `legal/piece_thread-89_email-365.md`. P511 vise ce seul courriel. Le demandeur y explique sa décision de couper les communications ce matin-là. Il rapporte ce que lui aurait écrit la défenderesse. Conserver l’attribution et les guillemets. Le passage ne permet de conclure ni à la mise à exécution du conseil du 11 juin ni à la sincérité ou à l’insincérité de la crainte rapportée. Aucune analyse supplémentaire du plan dans le § 9.
+
+**`par09-nuits-contexte` — accord sur le contexte, correction de la chronologie.** Dans « Les nuits chez ses parents commencent dans ce contexte, quinze jours après le courriel », les quinze jours paraissent dater la première nuit du 26 juin. Seuls les deux courriels sont séparés de quinze jours. M35 indique « depuis 1 mois environs » le 19 juillet. M365 n’annonce aucun changement de lieu de couchage. Si le demandeur situe lui-même le début de ces nuits dans ce contexte, le dire dans le fait `par09-nuits`. Puis proposer la thèse suivante.
+
+> *Les nuits chez les parents du demandeur s’inscrivent dans le contexte décrit par les courriels des 11 et 26 juin. Pendant qu’il dort chez eux, le demandeur continue de voir les enfants chaque jour et de souper à la maison avec eux et la défenderesse* ({§par09-nuits}, {§par09-voyage-projet}, {§par09-pringle}, {§par09-courriel-juillet}).
+
+**`par09-quotidien`.** W2 reste réglée. Si la thèse précédente est retenue, éviter de recopier immédiatement la proposition sur les contacts et les soupers. Conserver ici le rapprochement des deux écrits sur le bain selon le tour 2.
+
+### T3-3 — Fonctionnement familial et présence · bloc, lignes 25 à 57
+
+**`par09-presence`.** Dans les deux versions, « Hormis ces douze jours » ouvre sur une exception à une durée totale. Les moments documentés apportent davantage si le texte nomme d’abord la participation aux soins. La thèse proposée ne transforme pas les jours sans pièce en jours d’absence ni en observations quotidiennes.
+
+> *Pendant l’été, les parents se répartissent les soins des enfants lorsque la défenderesse anime les ateliers d’Alexia et que le demandeur s’occupe de Nicolas. Ils partagent aussi des activités avec les deux enfants. Les pièces réunies à l’annexe en documentent des moments dans chacun des quatre mois* ({§par09-soccer-saison..par09-soccer-horaire}, {§par09-cape-cod-aout..par09-cape-cod-sejour}, {annexe:ann09_ete_2013}).
+
+**`par09-fete`.** « Au milieu de l’été que le paragraphe 9 décrit comme un départ » fait encore du départ le point de référence. La date a une valeur propre, car elle rattache l’initiative de la défenderesse à la période des nuits ailleurs. Garder cette concomitance.
+
+> *Pendant que le demandeur dort chez ses parents, la défenderesse organise avec leurs amis une fête en son honneur* ({§par09-nuits}, {§par09-courriel-juillet}, {§par09-fete-organisation..par09-fete-tenue}).
+
+Les passages sur le soccer, le séjour commun d’août, la proposition de voyage et les préparatifs de la fête décrivent des actes. Leurs dates précisent ces actes. Je n’y relève aucune concession. L’initiative de la fête n’établit pas qui s’occupait des enfants ce soir-là.
+
+### T3-4 — Juin, interruption et causalité · bloc, lignes 59 à 87
+
+**`par09-deux-semaines` et `par09-escalade-27-juin`.** Garder l’écrit du matin, y compris « 2  semaines », et l’entrée du même jour. Retirer du corps le calcul « douze jours après son départ en vacances », déjà vérifiable en annexe. Il importe de savoir que le demandeur, déjà rentré, dit encore ne pas avoir vu ses enfants. Le relevé identifie Alexia par déduction et ne fixe pas l’heure de l’entrée.
+
+> Le 27 juin au matin, après son retour de Cape Cod, le demandeur écrit à son supérieur « Ca va faire 2  semaines que je n ai pas vu mes enfants » (`legal/piece_email-39_grimmel_2013-06-27.md`).
+
+**`par09-interruption`.** La thèse actuelle et celle du tour 1 commencent par « Les douze jours ». Une fois `par09-causalite` ajoutée, elles répéteraient aussi l’explication du départ sans Alexia. Donner à `par09-interruption` un objet propre, la situation au retour.
+
+> *À son retour de Cape Cod, le demandeur ne retrouve pas les enfants à la maison parce que la défenderesse les a emmenés à Cuba* ({§par09-retour-juin}, {§par09-deux-semaines}, {§par09-cuba}, {§par09-voyage-projet}).
+
+La prémisse décisive reste le témoignage expressément attribué dans `par09-cuba`. Les courriels ne donnent ni destination ni dates du voyage. Conserver l’anticipation de 2012 dans son paragraphe de fait et la répétition du 30 juin dans `par09-repetition`. Elles ne datent pas Cuba.
+
+**`par09-causalite` — accord sur l’inversion, objection à la première phrase.** « Le seul séjour » ajoute un inventaire exhaustif des voyages. « Il part seul » peut vouloir dire sans autre voyageur, alors que la famille d’origine l’accompagne. Surtout, « ne résulte pas d’un départ qui laisse la défenderesse seule » ne distingue pas le fait que les enfants restent auprès d’elle du choix qui explique cette situation. Nicolas manque à la démonstration. Je propose de rattacher le raisonnement aux trois circonstances déjà exposées.
+
+> *Le § 9 présente la situation de la défenderesse auprès des deux enfants comme la conséquence du départ du demandeur. Pour le séjour de juin, ce sont les décisions prises avant le départ qui expliquent pourquoi les enfants restent avec elle. La défenderesse choisit de ne pas se joindre à la famille du demandeur, avec laquelle elle a rompu. Nicolas, encore allaité et non sevré, reste auprès d’elle. Elle s’oppose à ce qu’Alexia accompagne son père. C’est dans ces circonstances que le demandeur fait le séjour sans les enfants* ({§par09-allegation}, {§par09-semaine-juin}, {§par09-nicolas..par09-opposition}).
+
+Cette formulation s’appuie sur les faits de témoignage convenus en R-W5. La contre-proposition du 30 juin reste un fait postérieur. Elle ne cause pas le départ du 15.
+
+### T3-5 — Courriel du 11 juin · bloc, lignes 89 à 97
+
+**Accord sur l’intertitre « Le courriel du 11 juin 2013 » et sur la suppression de `par09-requalification`.** « Une semaine devenue un été » et « Dans la requête, une semaine de vacances devient le départ d’un été » répondent tous deux sur la durée. Aucune autre thèse comparative ne doit les remplacer.
+
+**`par09-avant-les-faits`.** « ce qui pourrait être mis en preuve d’une semaine d’absence du père » conserve l’ancien objet. Le mot « semaine » demeure dans la citation intégrale de `par09-mettre-en-preuve`. La déduction doit porter sur ce que le courriel envisage de dire d’Alexia, sans constater une amélioration effective ni l’étendre à Nicolas.
+
+> *Avant le séjour de juin, le courriel envisage déjà de faire valoir qu’en l’absence de son père, Alexia dormait mieux et s’opposait moins* ({§par09-mettre-en-preuve}, {§par09-semaine-juin}).
+
+Conserver `par09-allegations-2013` comme contexte du passage cité. S’arrêter là dans ce bloc. La note 15 suffit pour la suite prévue par P591.
+
+### T3-6 — Connaissance et conclusion · bloc, lignes 99 à 105
+
+**`par09-connaissance`.** La rédaction de R-W8 convient. Elle rattache la connaissance de la défenderesse aux faits auxquels elle a pris part. Elle ne dépend d’aucun calcul de durée.
+
+**`par09-conclusion`.** Le texte publié et R-W9 font encore de « sept jours » et « douze jours » la réponse principale. Le terme « le reste de l’été » découpe ensuite la vie familiale comme le solde d’une absence. Je propose de conclure dans l’ordre des deux thèses, en laissant les chiffres aux faits et à l’annexe.
+
+> *Le demandeur n’a pas laissé la défenderesse assumer seule la vie quotidienne des enfants pendant l’été 2013. Les parents ont vécu avec les enfants, se sont réparti les soins et ont partagé des activités familiales. Même pendant la période où il dormait chez ses parents, le demandeur voyait les enfants chaque jour et soupait avec eux et la défenderesse. Elle connaissait ce fonctionnement pour y avoir pris part* ({§par09-residence-requete..par09-residence}, {§par09-quotidien}, {§par09-presence}, {§par09-connaissance}).
+>
+> *En juin, le demandeur voulait emmener Alexia à Cape Cod. La défenderesse s’y est opposée et a choisi de ne pas se joindre au séjour avec la famille du demandeur. Nicolas, non sevré, est resté avec elle. Le demandeur est donc parti sans les enfants. À son retour, ils étaient à Cuba avec la défenderesse* ({§par09-nicolas-interet}, {§par09-opposition}, {§par09-interruption}, {§par09-causalite}).
+
+### T3-7 — Annexe · relevé pour le correcteur
+
+L’annexe ne présente explicitement aucun fait comme une concession. Plusieurs titres et premières phrases lui donnent néanmoins l’allure d’une réponse à la question « combien de temps ? ». Les corrections suivantes conservent les éléments qui permettent de vérifier la chronologie.
+
+| Repère et passage | Constat | Proposition |
+| --- | --- | --- |
+| L. 11 à 17, « La présence du père » et « distingue le temps passé sans voir les enfants » | Le titre reste compatible avec P591. L’ouverture énumère des périodes sans annoncer le rôle des parents. | Garder le titre. Remplacer la ligne 17 par « Cette annexe documente la participation du demandeur à la vie quotidienne des enfants et les circonstances dans lesquelles ils sont restés avec la défenderesse en juin. » |
+| L. 19 à 23, « En juin, le demandeur part […] sans les enfants » | Le rapprochement des deux séjours est utile. Faire apparaître dès cette première mention la différence de composition familiale et sa source. | « Selon le demandeur, la défenderesse refuse de se joindre à la famille du demandeur en juin et s’oppose à ce qu’Alexia accompagne son père. Il précise qu’en août les deux parents séjournent à Cape Cod avec les enfants et la famille de Vincent Deschênes. » Maintenir la portée du témoignage sur les deux phrases. |
+| L. 25 à 29, « Les douze jours écoulés du 15 au 27 juin », « Le départ du 15 juin et les enfants », « celui sur les douze jours d’interruption » | La durée structure le titre et le renvoi. Le raisonnement commence pourtant par les circonstances propres à chaque enfant. | Titre « Pourquoi les enfants sont restés avec la défenderesse en juin ». Sous-titre « La situation de Nicolas et d’Alexia ». Renvoi « Voir, dans la demande, la sous-section *La seconde moitié de juin*, du passage sur Nicolas à la thèse sur les circonstances du séjour sans les enfants. » Mettre aussi à jour le repère de travail après le marqueur de fin, ligne 274. |
+| L. 41 à 47, « Sept jours de vacances et le retour » | La première question au retour est de savoir où se trouvent les enfants. Le calcul de sept jours ne répond pas à cette question. | Titre « Le retour à la maison familiale ». Commencer par les lignes 45 et 47 sur le courriel et les deux maisons. Reporter les dates des vacances en fin de passage sous la forme « Le demandeur situe le séjour du 15 au 22 juin, aux dates annoncées par sa mère le 21 mai. Les photographies le situent à Cape Cod les 16 et 17 juin. » Conserver la citation du 21 mai et sa fiche. |
+| L. 49 à 53, « a néanmoins utilisé son absence à lui dans la requête » | Point distinct de la durée. Cette phrase réintroduit l’usage du conseil dans la requête et affaiblit la séparation arrêtée en P591. | Conserver le témoignage et les citations sur le projet de voyage. Remplacer la première partie de la ligne 53 par « Le courriel du 11 juin établit que la défenderesse envisageait un voyage. Le demandeur situe les enfants à Cuba avec elle à son retour de Cape Cod. » Garder la limite sur les dates. Reporter le rapprochement avec l’emploi du conseil dans la requête à l’analyse d’ensemble. |
+| L. 55 à 59, « sept jusqu’au 22 et cinq du 22 au 27 » | Le calcul est juste. Il interrompt le lien entre le message du matin et l’entrée enfant du même jour. | Faire suivre immédiatement M39 du passage sur Allez Up. Garder ensuite une précision chronologique « Douze jours séparent le départ du 15 juin et le courriel du 27. Cet intervalle ne date pas le voyage à Cuba. » |
+| L. 75 à 81, « sauf pendant les douze jours écoulés » | L’introduction du calendrier recommence la démonstration par soustraction. Les décomptes qui suivent ont une fonction de vérification. | Remplacer la première phrase de la ligne 77 par « Le calendrier situe des moments où le demandeur est avec les enfants et distingue ceux auxquels la défenderesse participe des initiatives qu’elle prend à d’autres dates. » Conserver les décomptes distincts et la règle sur les jours sans pièce. |
+| Tableau de juin, lignes 125 et 130, « Fin du séjour de sept jours », « Douze jours écoulés depuis le 15 » | Ces mentions sont des repères, sans concession. Le calcul a déjà sa place après M39. Allègement facultatif. | Pour le 22, « Fin du séjour selon le demandeur, aux dates annoncées par ses parents (G367). » Pour le 27, « M39 le matin. Allez Up, entrée enfant sans heure, Alexia par déduction. » Garder les mêmes dates et catégories dans le calendrier. |
+| L. 252 à 256, « Le demandeur dit avoir dormi chez ses parents pendant environ un mois » | Fait pertinent. En tête du passage, il laisse la routine familiale au second plan. | Introduire la citation existante par « Le 19 juillet, le demandeur décrit à Ève Brunet les contacts quotidiens et les soupers à la maison pendant la période où il dort chez ses parents. » Maintenir la citation, son indication de durée approximative et la date de retour inconnue. |
+
+**À conserver.** Les deux échanges de 2012, les circonstances propres à Nicolas et à Alexia, le refus du chalet, la saison de soccer, les initiatives de la défenderesse, les limites du calendrier et la constance du grief en 2016 ont chacun une fonction indépendante de la durée de l’absence. Les autres lignes du calendrier situent des actes ou distinguent les journées sans pièce. Aucun changement de catégorie ni de décompte ne découle de P591.
+
+**Notes hors assemblage.** Les lignes 112 et 113 du bloc conservent « la concession » et « ce qui pourrait être mis en preuve d’une semaine d’absence du père ». Si elles restent comme historique, préciser que ces formulations sont remplacées par P591. La note 15 demeure hors du texte soumis à l’assemblage.
