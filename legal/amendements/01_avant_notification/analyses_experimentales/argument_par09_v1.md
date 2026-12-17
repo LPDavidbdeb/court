@@ -254,3 +254,9 @@ Après `par09-semaine-juin` :
 Fin de `par09-annonce` : « …et il est présent auprès d'eux tout l'été, hormis douze jours en juin qui tiennent aux décisions de la défenderesse. »
 
 Griefs de 2016 (courriels 535, 297, 270, 289) : à l'annexe. Ouverts : présence d'Élise à Cape Cod en août (`par09-connaissance`) ; courriel du 11 juin.
+
+## 21. Août et courriel du 11 juin (19 h 07 à 19 h 09)
+
+- **Août (demandeur).** « elise et moi etions a cape code avec les enfants et la famille de vincent deschenes ». Ajout proposé après `par09-cape-cod-aout` : « Selon le demandeur, la défenderesse et lui y séjournent avec les enfants et la famille de Vincent Deschênes. » {#par09-cape-cod-sejour} ; `par09-connaissance` y renvoie.
+- **Courriel du 11 juin, objection de Claude retirée.** Claude jugeait que le courriel jouait dans les deux sens (voyage « suspendu »). Demandeur : « le voyage etait suspendu au moment ou le plan est suggere mais elise est allee a cuba avec les enfants ». Claude se range : la suspension est le conseil de Me Ayoub à cette date ; le fait est qu'Élise est partie. Le courriel établit que le voyage était son projet, avant l'été ; il appuie la cause des douze jours (`par09-interruption`) et ajoute à Cuba un appui écrit, sans en fixer les dates.
+- **Ajout proposé après `par09-cuba`** : « Le 11 juin 2013, Me Marie-Josée Ayoub écrivait à la défenderesse : « Tu dois le faire sortir de la maison avant de penser partir en voyage. cela peut attendre! » (`legal/piece_pdf-1.md`). » {#par09-voyage-projet} ; la référence de `par09-interruption` couvre ce paragraphe.
