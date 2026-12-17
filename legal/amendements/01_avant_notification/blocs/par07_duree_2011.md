@@ -1,9 +1,9 @@
 ---
 bloc: par07_duree_2011
 requete: [7]
-statut: v2 du 17 décembre 2026 (P593), à soumettre au réviseur
+statut: v3 du 17 décembre 2026 (P594), consensus du réviseur (S1 à S14)
 depend_de: []
-registre: [P213, P214, P237, P238, P451, P593]
+registre: [P213, P214, P237, P238, P451, P593, P594]
 remplace: "§§ 131 à 135 du document de travail du 19 novembre 2026 (commit d27ef4c)"
 ---
 
@@ -11,23 +11,31 @@ remplace: "§§ 131 à 135 du document de travail du 19 novembre 2026 (commit d2
 
 1. Au paragraphe 7 de la requête, la défenderesse Élise Ayoub affirme solennellement : « En 2011, suite à une infidélité du défendeur, les parties ont vécu séparées pendant un (1) an et ont été en thérapie. » (`legal/piece_document-1.md`). {#par07-allegation}
 
-1. *Le demandeur admet l'infidélité et la thérapie de couple. Il conteste le reste du paragraphe 7 : la séparation ne suit pas l'infidélité, elle résulte d'une exigence de la défenderesse, formulée plus de deux mois plus tard et acceptée par le demandeur en vue d'un retour à la vie commune ; le logement distinct a duré au plus quatre mois ; la durée d'environ un an est celle de la thérapie de couple, poursuivie après le retour. La seconde phrase du paragraphe est examinée dans la section suivante* ({§par07-aveu..par07-cause}, {§par07-hydro..par07-fin}, {§par07-eclairage-mere..par07-duree-therapie}, {§par07r-allegation}). {#par07-annonce}
+1. *Le demandeur reconnaît l'infidélité de novembre 2010 et la thérapie de couple. Il conteste la durée de la séparation et précise la décision que le paragraphe 7 passe sous silence : l'infidélité ne cause pas, à elle seule, la séparation ; plus de deux mois plus tard, revenu vivre à la résidence familiale, il l'a quittée à l'exigence de la défenderesse, dans la perspective de reprendre la vie commune. Le logement distinct a duré au plus quatre mois. Les factures de thérapie s'échelonnent sur près d'un an. La seconde phrase du paragraphe est examinée dans la section suivante* ({§par07-aveu..par07-cause}, {§par07-hydro..par07-fin}, {§par07-eclairage-mere..par07-duree-therapie}, {§par07r-allegation}). {#par07-annonce}
 
 1. Le demandeur admet l'infidélité de novembre 2010 et la thérapie de couple qui a suivi. {#par07-these}
 
 #### L'infidélité et le départ
 
-1. Selon le demandeur, il avoue l'infidélité à la défenderesse au matin du lendemain ; elle lui demande alors de quitter la maison ; il dort une nuit chez un ami, puis la nuit suivante à l'hôtel. {#par07-aveu}
+1. Selon le demandeur, il a révélé son infidélité à la défenderesse le lendemain matin. {#par07-aveu}
+
+1. Selon le demandeur, la défenderesse lui a alors demandé de quitter la maison. {#par07-demande-novembre}
+
+1. Selon le demandeur, il a passé une nuit chez un ami et la suivante à l'hôtel. {#par07-nuits-novembre}
 
 1. Le 22 novembre 2010, le demandeur reçoit la confirmation d'une réservation dans un hôtel Fairmont (`legal/piece_thread-70_email-85.md`). {#par07-fairmont}
 
 1. Le 23 novembre 2010, il écrit à la défenderesse : « si ce que tu veux c'est que je revienne et que je couche en bas, cest ce que je vais faire » (`legal/piece_thread-69_email-84.md`). {#par07-retour-novembre}
 
+1. Selon le demandeur, il est revenu vivre à la résidence familiale en novembre 2010 et y est resté jusqu'à son déménagement de février 2011. {#par07-retour-effectif-novembre}
+
 1. Selon le demandeur, son départ de la résidence familiale, au début de février 2011, a été exigé par la défenderesse. {#par07-depart}
 
 1. Selon le demandeur, il s'est plié à cette exigence par contrition, en vue d'un retour à la vie commune. {#par07-contrition}
 
-1. *L'infidélité ne cause pas, à elle seule, la séparation : après l'infidélité, le demandeur revient à la maison ; le logement distinct commence plus de deux mois plus tard, à l'exigence de la défenderesse. Le paragraphe 7 omet cette décision* ({§par07-aveu..par07-contrition}). {#par07-cause}
+1. Le 2 février 2011, le demandeur annonce « je demenage dimanche ». Le dimanche suivant est le 6 février (`legal/piece_thread-59_email-106.md`). {#par07-demenagement-annonce}
+
+1. *L'infidélité ne cause pas, à elle seule, la séparation : après l'infidélité, le demandeur est revenu vivre à la résidence familiale ; son déménagement, au début de février 2011, fait suite à une nouvelle exigence de la défenderesse, que le paragraphe 7 ne mentionne pas* ({§par07-allegation}, {§par07-aveu..par07-contrition}, {§par07-demenagement-annonce}). {#par07-cause}
 
 #### Le logement distinct
 
@@ -37,9 +45,9 @@ remplace: "§§ 131 à 135 du document de travail du 19 novembre 2026 (commit d2
 
 1. Selon le demandeur, il a quitté le logement distinct et est revenu à la résidence familiale avant la fin de son obligation à l'égard du logement. {#par07-retour-logement}
 
-1. Selon le demandeur, ni la défenderesse ni les enfants ne sont jamais venus au logement de la rue Riverside. {#par07-riverside}
+1. Selon le demandeur, ni la défenderesse ni Alexia ne sont venues au logement de la rue Riverside. {#par07-riverside}
 
-1. *Le logement distinct a duré au plus quatre mois, du 1er février au 29 mai 2011, et non un an* ({§par07-hydro}, {§par07-retour-logement}). {#par07-fin}
+1. *La séparation résidentielle a duré au plus quatre mois. Le compte de Riverside couvre la période du 1er février au 29 mai 2011. Le déménagement est annoncé pour le 6 février et le demandeur situe son retour avant la fin de son obligation relative au logement* ({§par07-hydro}, {§par07-demenagement-annonce}, {§par07-retour-logement}). {#par07-fin}
 
 #### Le retour visé
 
@@ -49,7 +57,7 @@ remplace: "§§ 131 à 135 du document de travail du 19 novembre 2026 (commit d2
 
 1. Selon le demandeur, ces travaux visaient la résidence familiale. {#par07-eclairage-maison}
 
-1. Les treize factures du psychologue Marc Pistorio, de février 2011 à janvier 2012, témoignent d'une thérapie suivie pendant près d'un an avec le même professionnel (`legal/piece_pdf-58.md` à `legal/piece_pdf-45.md`). Elles en donnent la durée à titre indicatif, non le début ni la fin exacts. {#par07-therapie}
+1. Les treize factures du psychologue Marc Pistorio (quatorze fiches, la facture 3506 y figurant deux fois) portent sur 39 dates de séance, du 2 février 2011 au 24 janvier 2012 ; la dernière facture est datée du 31 janvier 2012 (`legal/piece_pdf-58.md` à `legal/piece_pdf-45.md`). {#par07-therapie}
 
 1. Les factures de juin 2011, après la fin du logement distinct, sont adressées l'une au demandeur, l'autre à la défenderesse Élise Ayoub, pour les quatre mêmes dates (`legal/piece_pdf-51.md`, `legal/piece_pdf-55.md`). {#par07-factures-juin}
 
@@ -59,9 +67,9 @@ remplace: "§§ 131 à 135 du document de travail du 19 novembre 2026 (commit d2
 
 1. Au paragraphe 8, la requête elle-même énonce : « Les parties ont repris la vie commune » (`legal/piece_document-1.md`). {#par07-reprise-vie-commune}
 
-1. *Pendant le logement distinct, le demandeur prépare le retour : il projette des travaux à la résidence familiale, reste responsable de son compte d'électricité et suit avec la défenderesse une thérapie de couple* ({§par07-compte-familial}, {§par07-eclairage-mere..par07-factures-juin}). {#par07-retour-vise}
+1. *Le demandeur a accepté le logement distinct en vue de reprendre la vie commune. Le projet d'éclairage à la résidence familiale et la poursuite de la thérapie concordent avec cette intention* ({§par07-contrition}, {§par07-eclairage-mere..par07-factures-juin}). {#par07-retour-vise}
 
-1. *La durée d'environ un an est celle de la thérapie de couple, poursuivie après le retour du demandeur à la résidence familiale* ({§par07-therapie..par07-reprise-vie-commune}). {#par07-duree-therapie}
+1. *Les factures couvrent près d'un an. Les factures adressées aux deux parties pour les mêmes dates de juin situent la poursuite de la démarche après le retour du demandeur à la résidence familiale* ({§par07-retour-logement}, {§par07-fin}, {§par07-therapie..par07-factures-juin}). {#par07-duree-therapie}
 
 #### La connaissance de la défenderesse
 
@@ -69,24 +77,25 @@ remplace: "§§ 131 à 135 du document de travail du 19 novembre 2026 (commit d2
 
 1. La défenderesse Élise Ayoub était elle-même cliente du psychologue en juin 2011 ({§par07-factures-juin}). {#par07-cliente-juin}
 
-1. Le demandeur est revenu vivre avec la défenderesse Élise Ayoub et les enfants ({§par07-reprise-vie-commune}). {#par07-retour-famille}
+1. Selon le demandeur, il est revenu vivre à la résidence familiale avec la défenderesse et Alexia ({§par07-retour-logement}, {§par07-reprise-vie-commune}). {#par07-retour-famille}
 
-1. *La défenderesse connaissait la décision du départ, qu'elle avait exigé, sa durée, qu'elle a vécue, et le retour, que la thérapie commune préparait* ({§par07-depart}, {§par07-connaissance..par07-retour-famille}). {#par07-duree-vecue}
+1. *La défenderesse connaissait les circonstances du déménagement qu'elle avait exigé et la durée de la vie séparée qu'elle avait elle-même vécue jusqu'à la reprise de la cohabitation* ({§par07-depart}, {§par07-retour-logement}, {§par07-reprise-vie-commune}, {§par07-retour-famille}). {#par07-duree-vecue}
 
 #### Conclusion
 
-1. *Le paragraphe 7 présente comme la suite d'une infidélité une séparation d'un an. Le logement distinct, exigé par la défenderesse plus de deux mois après l'infidélité, a duré au plus quatre mois ; le demandeur l'a quitté pour la vie commune que la thérapie de couple préparait. La durée d'un an est celle de cette thérapie, suivie par les deux parties* ({§par07-cause}, {§par07-fin}, {§par07-retour-vise}, {§par07-duree-therapie}, {§par07-duree-vecue}). {#par07-conclusion}
+1. *Le paragraphe 7 mentionne l'infidélité et omet la nouvelle exigence de départ de la défenderesse qui a précédé le déménagement de février. Le demandeur a accepté cette séparation dans la perspective de reprendre la vie commune. La séparation résidentielle a duré au plus quatre mois. La thérapie s'est poursuivie après le retour, et les factures s'échelonnent sur près d'un an* ({§par07-cause}, {§par07-fin}, {§par07-retour-vise}, {§par07-duree-therapie}, {§par07-duree-vecue}). {#par07-conclusion}
 
 <!-- fin-du-texte -->
 
 ## Notes de rédaction
 
-1. **Objet.** Le bloc ne vise que la durée (évaluation de la partie III, bloc B). Le constat de la seconde phrase (« il est ressorti que le défendeur avait de la difficulté à assumer son rôle de père ») est traité par l'annexe du § 7 (`claude/annexe_paragraphe7_role_de_pere_v2.md`, registre P238), à convertir.
-2. **Hydro-Québec.** Les PhotoDocuments id=1 et id=2 n'ont pas de fiche ; leur contenu est rapporté par `legal/allegation_62_separation_2011.md` (62.8, 62.9). Créer la fiche après relecture des captures. `document_de_faits.md` (S3) les rattache par erreur à `piece_pdf-35.md`, qui est un avis de cotisation de 2018.
+1. **Objet (caduc depuis P593 : la seconde phrase est au bloc `par07_role_de_pere`).** Le bloc ne vise que la durée (évaluation de la partie III, bloc B). Le constat de la seconde phrase (« il est ressorti que le défendeur avait de la difficulté à assumer son rôle de père ») est traité par l'annexe du § 7 (`claude/annexe_paragraphe7_role_de_pere_v2.md`, registre P238), à convertir.
+2. **Hydro-Québec.** Le PhotoDocument 1 a sa fiche (`legal/piece_photodoc-1.md`) ; le PhotoDocument 2 (compte de la résidence familiale) n'en a pas : `par07-compte-familial` et `par07-connaissance` restent réservés (S4) ; son contenu est rapporté par `legal/allegation_62_separation_2011.md` (62.8, 62.9). Créer la fiche après relecture des captures. `document_de_faits.md` (S3) les rattache par erreur à `piece_pdf-35.md`, qui est un avis de cotisation de 2018.
 3. **Borne maximale (décision du demandeur, P451).** Les données d'Hydro-Québec et les factures sont indicatives : elles bornent la séparation (au plus du 1er février au 29 mai 2011) et la thérapie (près d'un an), sans en dater le début ni la fin exacts. Le retour précède la fin de l'obligation à l'égard du logement ; sa date n'est pas documentée. L'analyse du dépôt l'estime à environ douze semaines (`legal/allegation_62_separation_2011.md`), au témoignage. Le raisonnement de P237 (« la fin de la responsabilité marque la fin de l'occupation ») est remplacé par celui de la borne.
-4. **Event 47** (9 février 2011, 21 h 57 ; `legal/liste_evenements_2006-2023.md`, E-47) : seule photographie prise au logement temporaire (P214). Sans fiche ; non utilisée dans le corps. Elle confirme le début de la période, que les données d'Hydro-Québec établissent déjà.
+4. **Event 47** (9 février 2011, 21 h 57 ; `legal/liste_evenements_2006-2023.md`, E-47) : l'annotation situe Jason, un ami, à l'appartement temporaire ; elle n'atteste pas une présence du demandeur (S3). Sans fiche ; non utilisée.
 5. **Repris et retirés du document de travail.** § 134 (la cause, reprise de la requête) : remplacé par l'aveu d'une ligne (`par07-these`). § 135 (le départ exigé, accepté par contrition) : repris comme témoignage (`par07-depart`), sur décision du demandeur (P451). L'évaluation de la partie III le jugeait hors de l'objet fixé en P226 et prévoyait qu'il ouvre un débat sur la conduite de 2010 ; la défense pourra s'en saisir. La note égarée « (Le moment de l'offre vs le moment de l'instauration) » relève du bloc des §§ 14 à 17.
 6. **« revenu vivre avec elle et les enfants »** (`par07-connaissance`) : établi par la fin du compte du logement distinct, le courriel du 12 septembre 2011 et la thérapie commune ; la date exacte du retour n'est pas documentée.
 7. **Pièces créées.** `legal/piece_thread-95_email-382.md` et `legal/piece_thread-95_email-383.md`, générées le 23 novembre 2026 à partir de l'extraction `email_analysis_2009_2015.txt`. Fil (id=95) déduit de l'objet et de la fiche de l'email-381, à vérifier en base. Cote au dépôt : P-70.
 8. **Vocabulaire.** Aucune qualification ; la section décrit et juxtapose.
 9. **Version 2 (17 décembre 2026, P593).** Débat : `analyses_experimentales/argument_par07_v1.md`, sections 1 à 8. Ajouts : la chronologie de l'infidélité (novembre 2010 ; réservation Fairmont ; retour du 23 novembre), la cause omise du départ (exigence de la défenderesse, acceptée par contrition en vue du retour), la rue Riverside jamais visitée par la défenderesse ni les enfants, le retour visé (travaux d'éclairage du 3 mars 2011 ; thérapie ; compte conservé), une annonce, les thèses en italique. Retirés : `par07-seconde-phrase` (le bloc du rôle de père suit), `par07-durees-comparees` (repris dans la conclusion), le renvoi à « l'axe 4 ». Note 1 caduque : la seconde phrase est traitée au bloc `par07_role_de_pere`. Version antérieure : `archive/2026-12-17_par07_reprise/`.
+10. **Version 3 (17 décembre 2026, P594).** Consensus avec le réviseur (`analyses_experimentales/evaluation_par07_v2_2026-12-17.md`, S1 à S14). Annonce corrigée (causalité, non chronologie) ; retour effectif de novembre 2010 (témoignage) ; déménagement annoncé pour le 6 février (courriel 106) ; « Alexia » au lieu de « les enfants » ; factures : 13, 39 dates, dernière du 31 janvier 2012 ; retour visé réduit à la concordance des indices ; cotitularité réservée. Version antérieure : `archive/2026-12-17_par07_consensus_reviseur/`.

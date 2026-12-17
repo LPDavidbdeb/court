@@ -157,7 +157,7 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 1. *Le paragraphe 7 rattache la séparation et la thérapie à une infidélité et rapporte un constat relatif au rôle de père. Le paragraphe 8 rapporte ensuite que la relation « n'allait pas vraiment s'améliorer »* ({§par07-allegation}, {§par07r-allegation}, {§par04-allegation-8}). {#par04-recit-7-8}
 
-1. *Le demandeur oppose à la difficulté alléguée les responsabilités parentales qu'il exerçait avant et pendant la thérapie* ({§par07r-partage}, {§par07r-frequence}, {§par07r-exercice-role}, {§par07r-these-generale}). {#par04-role-contredit}
+1. *Le demandeur oppose à la difficulté alléguée les responsabilités parentales qu'il exerçait avant et pendant la thérapie* ({§par07r-partage}, {§par07r-exercice-role}, {§par07r-these-generale}). {#par04-role-contredit}
 
 1. *Une fois écartée, dans le récit des paragraphes 6 et 7, l'explication tirée du désengagement parental, le demandeur rattache par élimination à l'infidélité de novembre 2010 le constat du paragraphe 8 selon lequel la relation « n'allait pas vraiment s'améliorer »* ({§p1-role-de-pere}, {§par04-allegation-8}, {§par04-recit-7-8..par04-role-contredit}, {§par07r-exercice-role}, {§par07r-these-generale}). {#par04-elimination}
 

@@ -1,38 +1,38 @@
 ---
 bloc: par07_role_de_pere
 requete: [7]
-statut: v2 du 17 décembre 2026 (P593), à soumettre au réviseur
+statut: v3 du 17 décembre 2026 (P594), consensus du réviseur (S1 à S14)
 depend_de: [par07_duree_2011]
 annexes: [ann07_role_de_pere]
-registre: [P142, P213, P214, P215, P238, P239, P269, P451, P593]
+registre: [P142, P213, P214, P215, P238, P239, P269, P451, P593, P594]
 remplace: "aucun paragraphe du document de travail ; reprend le fait soutenu proposé dans l'annexe du § 7 (P215)"
 ---
 
-# Le paragraphe 7, seconde phrase — Le constat attribué à la thérapie
+# Le paragraphe 7, seconde phrase — L'exercice du rôle de père auprès d'Alexia
 
 1. Au paragraphe 7 de la requête, après la durée de la séparation, la défenderesse Élise Ayoub affirme : « A ce moment il est ressorti que le défendeur avait de la difficulté à assumer son rôle de père et s'investir. » (`legal/piece_document-1.md`). {#par07r-allegation}
 
-1. *Le demandeur conteste le constat : la requête ne l'attribue à personne et ne le fonde sur aucune pièce ; elle invoque le rôle de père sans dire en quoi il consiste ; défini, ce rôle est celui que le demandeur exerce auprès d'Alexia de sa naissance à la fin de la thérapie, logement distinct compris* ({§par07r-attribution..par07r-piece}, {§par07r-definition..par07r-composantes}, {§par07r-therapie..par07r-volume}). {#par07r-annonce}
+1. *Le demandeur conteste la difficulté qui lui est attribuée. Le paragraphe 7 ne précise ni qui l'a constatée, ni dans quelles tâches elle se serait manifestée. Pour la période visée, le demandeur expose les soins qu'il donnait à Alexia, sa disponibilité et les responsabilités qu'il prenait en charge, y compris lorsqu'il logeait rue Riverside* ({§par07r-allegation..par07r-piece}, {§par07r-definition..par07r-composantes}, {§par07r-pendant-conge..par07r-fin-conge}, {§par07r-therapie..par07r-liens}). {#par07r-annonce}
 
 1. La seconde phrase du paragraphe 7 n'attribue le constat à personne. {#par07r-attribution}
 
-1. La requête ne produit aucune pièce au soutien du constat. {#par07r-piece}
+1. Le paragraphe 7 ne cite aucune pièce à l'appui de ce constat. {#par07r-piece}
 
-1. Selon la requête elle-même, ce sont les parties qui ont été en thérapie : une démarche de couple, poursuivie après le retour du demandeur ({§par07-therapie..par07-factures-juin}). {#par07r-demarche}
+1. Le paragraphe 7 indique que les parties ont été en thérapie. Le demandeur précise qu'il s'agissait d'une démarche de couple ({§par07-allegation}, {§par07-these}). {#par07r-demarche}
 
-1. *De la naissance d'Alexia, le 6 octobre 2009, jusqu'à la fin de la thérapie, en janvier 2012, le demandeur a exercé son rôle parental auprès d'elle*, tel qu'il appert de {annexe:ann07_role_de_pere}. {#par07r-fait}
+1. *De la naissance d'Alexia, le 6 octobre 2009, jusqu'à la dernière facture de thérapie, datée du 31 janvier 2012, le demandeur a exercé son rôle parental auprès d'elle*, tel qu'il appert de {annexe:ann07_role_de_pere}. {#par07r-fait}
 
-1. *Le constat ne pouvait reposer que sur ce qui existait au moment de la thérapie*. {#par07r-moment-constat}
+1. *Pour éprouver le constat situé par la requête « A ce moment », l'examen porte sur la vie d'Alexia de sa naissance à la dernière facture de thérapie disponible* ({§par07r-allegation}, {§par07-therapie}, {annexe:ann07_role_de_pere}). {#par07r-moment-constat}
 
-1. *Le rôle de père s'entend ici du rôle parental exercé par le père*. {#par07r-definition}
+1. *Le rôle de père désigne ici les responsabilités parentales exercées par le demandeur auprès d'Alexia* ({§par07r-code-civil..par07r-dimension}). {#par07r-definition}
 
 1. Le Code civil reconnaît aux père et mère les mêmes droits et devoirs de garde, de surveillance et d'éducation, et leur confie ensemble l'autorité parentale (art. 599 et 600 C.c.Q.). {#par07r-code-civil}
 
 1. La requête ne nomme aucune dimension propre au père. {#par07r-dimension}
 
-1. *Le rôle parental s'apprécie donc selon trois composantes : l'engagement auprès de l'enfant, l'accessibilité et la responsabilité de ses soins* ({§par07r-definition..par07r-dimension} ; {annexe:ann07_role_de_pere}). {#par07r-composantes}
+1. *Pour apprécier leur exercice, le demandeur retient trois composantes, l'engagement auprès d'Alexia, la disponibilité et la prise en charge de ses soins* ({annexe:ann07_role_de_pere}). {#par07r-composantes}
 
-#### Le premier congé de maternité
+#### Le congé de maternité et le congé parental
 
 1. Le demandeur admet que, pendant le premier congé de maternité, l'écart dans la répartition des soins était à son plus grand. {#par07r-conge}
 
@@ -42,7 +42,7 @@ remplace: "aucun paragraphe du document de travail ; reprend le fait soutenu pro
 
 1. Le demandeur a pris ses 5 semaines de paternité, dont 3 dès octobre 2009 (`legal/piece_photodoc-14.md`). {#par07r-semaines-pere}
 
-1. Pendant les 32 semaines du congé parental de la défenderesse, la mère était à la maison et le père travaillait. {#par07r-disponibilites}
+1. Selon le demandeur, la défenderesse assurait les soins d'Alexia durant les heures où il travaillait. {#par07r-disponibilites}
 
 1. Le 26 janvier 2010, Alexia a trois mois et demi et le demandeur reste à la maison avec elle : « Non la petite est tres malade. Nous allons rester tranquil ce soir ! » (`legal/piece_emails_petite_enfance_2010.md`). {#par07r-pendant-conge}
 
@@ -52,57 +52,59 @@ remplace: "aucun paragraphe du document de travail ; reprend le fait soutenu pro
 
 1. Selon le demandeur, il participait au cours de natation avec Alexia. {#par07r-participation-natation}
 
-1. Au YMCA de la rue Stanley, le 7 mai 2011, des photographies montrent le demandeur dans la piscine avec Alexia (`legal/piece_event-62.md`). {#par07r-photo-piscine}
+1. *Pendant le congé, le demandeur fait état d'une soirée auprès d'Alexia malade et connaît l'horaire de ses cours de natation. Il témoigne y avoir participé* ({§par07r-pendant-conge..par07r-participation-natation}). {#par07r-presence-conge}
 
-1. *Les pièces montrent le demandeur auprès d'Alexia même pendant le premier congé de maternité* ({§par07r-pendant-conge..par07r-natation-mai}). {#par07r-presence-conge}
+1. Le 8 novembre 2010, lors d'une réorganisation de la garde, le demandeur annonce à sa mère qu'il prend le mercredi. Il écrit « je moi je prends le mercredi !!! » (`legal/piece_emails_petite_enfance_2010.md`, C3). {#par07r-fin-conge}
 
-1. Dès la fin des prestations, à l'automne 2010, le demandeur annonce qu'il prend lui-même une journée de garde par semaine : « je moi je prends le mercredi !!! » (8 novembre 2010, `legal/piece_emails_petite_enfance_2010.md`). {#par07r-fin-conge}
-
-1. *Une répartition inégale des soins pendant un congé parental que les parents ont attribué à la mère n'est pas une difficulté à assumer son rôle de père* ({§par07r-conge}, {§par07r-semaines-mere..par07r-disponibilites}). {#par07r-portee-ecart}
+1. *Le partage du congé parental aide à expliquer l'écart de disponibilité entre les parents. À lui seul, cet écart n'établit pas la difficulté alléguée* ({§par07r-conge..par07r-disponibilites}). {#par07r-portee-ecart}
 
 #### Pendant la thérapie
 
 1. Pendant la thérapie, l'engagement du demandeur est documenté par la routine du soir d'Alexia les soirs de danse de la défenderesse, dès février 2011 ({annexe:ann07_role_de_pere}). {#par07r-therapie}
 
+1. Les 9 et 16 février 2011, les photographies montrent Alexia à la résidence, au bain puis en pyjama le 9, au repas puis au bain le 16 (`legal/piece_event-46.md`, `legal/piece_event-52.md`). {#par07r-soirs-fevrier}
+
+1. Selon le demandeur, pendant qu'il logeait rue Riverside, il se rendait à la résidence familiale pour s'occuper d'Alexia les soirs de danse de la défenderesse. {#par07r-soins-residence}
+
 1. Le 15 mars 2011, pendant le logement distinct, la mère du demandeur lui écrit : « Appelle moi quand tu entres la petite dans le bain - j'ai une serviette pour elle et j'aimerais lui apporter juste comme elle sort du bain » (`legal/piece_thread-52_emails-66-115-116.md`). {#par07r-bain-2011}
 
-1. *Les soins que le demandeur donne à Alexia pendant le logement distinct, dont le bain les soirs de danse, ont lieu à la résidence familiale : ni la défenderesse ni les enfants ne sont jamais venus au logement de la rue Riverside* ({§par07-riverside}, {§par07r-bain-2011}). {#par07r-lieu}
+1. *Le demandeur continuait ainsi d'assurer la routine du soir d'Alexia à la résidence familiale pendant la séparation* ({§par07-riverside}, {§par07r-soirs-fevrier..par07r-soins-residence}, {§par07r-bain-2011}, {annexe:ann07_role_de_pere}). {#par07r-lieu}
 
 1. Pendant la thérapie, l'engagement du demandeur est ensuite documenté par les sorties et les cours d'Alexia ({annexe:ann07_role_de_pere}). {#par07r-sorties-cours}
 
-1. Pendant la séparation, l'accessibilité du demandeur est documentée par un logement à 1,6 km de la résidence familiale ({annexe:ann07_role_de_pere}). {#par07r-accessibilite-separation}
+1. Au YMCA de la rue Stanley, le 7 mai 2011, des photographies montrent le demandeur dans la piscine avec Alexia (`legal/piece_event-62.md`). {#par07r-photo-piscine}
+
+1. *Sa disponibilité pendant la séparation se manifeste notamment par ses déplacements à la résidence familiale les soirs de danse* ({§par07r-soins-residence}, {§par07r-lieu}). {#par07r-accessibilite-separation}
 
 1. L'accessibilité du demandeur après le retour est documentée par sa présence le soir et la fin de semaine ({§par07-retour..par07-reprise-vie-commune}). {#par07r-accessibilite-retour}
 
-1. La responsabilité du demandeur est documentée par huit absences ou adaptations de son travail pour Alexia en 2011 (quatre pour maladie, dont une visite chez le médecin ; deux pour une garde défaillante ; une pour ses vaccins chez le pédiatre ; une sans motif précisé) ({annexe:ann07_role_de_pere}). {#par07r-responsabilite}
+1. En 2011, huit épisodes documentent une absence ou une adaptation du travail du demandeur pour Alexia. Trois concernent explicitement sa maladie, deux un défaut de garde et un ses vaccins. Pour deux autres, le motif précis n'est pas indiqué ({annexe:ann07_role_de_pere}). {#par07r-responsabilite}
+
+1. Le 3 mai 2011, le demandeur indique avoir conduit Alexia chez le médecin la veille et rapporte que la défenderesse a consulté un autre médecin le jour même (`legal/piece_thread-50_emails-64-118.md`). {#par07r-medecin-mai}
 
 1. Pendant la thérapie, {annexe:ann07_role_de_pere} documente la responsabilité du demandeur pour la garderie d'Alexia. {#par07r-garderie}
 
 1. Pendant la thérapie, {annexe:ann07_role_de_pere} documente la responsabilité du demandeur pour les liens d'Alexia avec la famille paternelle. {#par07r-liens}
 
-1. *Pendant la thérapie, le demandeur assurait sa part de l'ensemble des responsabilités parentales et était investi auprès d'Alexia*, tel qu'il appert de {annexe:ann07_role_de_pere}. {#par07r-partage}
+1. *Pendant la période documentée par les factures, y compris lorsqu'il logeait ailleurs, le demandeur s'occupait d'Alexia les soirs de danse. Il participait aux activités de l'enfant, adaptait son travail aux besoins de celle-ci et coordonnait avec la défenderesse la garde et le suivi médical. Ces actes répétés documentent l'engagement, la disponibilité et la responsabilité du demandeur* ({§par07r-therapie..par07r-liens}, {annexe:ann07_role_de_pere}). {#par07r-partage}
 
-1. *Pendant la thérapie, séparation comprise, chacune des trois composantes est documentée presque chaque mois* ({§par07r-therapie..par07r-liens}). {#par07r-frequence}
-
-1. Du 6 février 2011 au 6 février 2012, la base compte 104 événements photographiés sur 80 dates ; 89 d'entre eux, répartis sur 69 dates, nomment Alexia ; {annexe:ann07_role_de_pere} en donne le relevé, par composante. {#par07r-volume}
+1. L'annexe présente, par composante, une sélection de pièces de la période étudiée ({annexe:ann07_role_de_pere}). {#par07r-volume}
 
 #### La connaissance de la défenderesse
 
-1. C'est pendant les cours de danse de la défenderesse Élise Ayoub, le soir, que le demandeur assurait la routine d'Alexia. {#par07r-connaissance}
+1. C'est pendant les cours de danse de la défenderesse Élise Ayoub, le soir, que le demandeur assurait la routine d'Alexia ({§par07r-therapie..par07r-lieu}). {#par07r-connaissance}
 
 1. La défenderesse Élise Ayoub a elle-même photographié le demandeur embrassant Alexia à la table familiale, le 13 novembre 2010 (`legal/piece_event-28.md`). {#par07r-photo-table}
 
 1. La défenderesse Élise Ayoub participait à la thérapie : en juin 2011, les factures lui sont adressées pour les mêmes dates que celles du demandeur ({§par07-therapie..par07-factures-juin}). {#par07r-factures}
 
-1. *La routine d'Alexia, la photographie et la thérapie sont des faits de la vie commune de la défenderesse Élise Ayoub* ({§par07r-connaissance..par07r-factures}). {#par07r-vie-commune}
+1. *La défenderesse connaissait la prise en charge d'Alexia par le demandeur pendant ses cours de danse. Elle a également participé au suivi médical d'Alexia en mai 2011 et à l'organisation de son retour de la garderie en novembre* ({§par07r-therapie..par07r-lieu}, {§par07r-responsabilite..par07r-garderie}, {annexe:ann07_role_de_pere}). {#par07r-vie-commune}
 
-1. *Le paragraphe 7 rattache donc à la thérapie un constat dont il ne nomme pas l'auteur* ({§par07r-attribution}). {#par07r-conclusion}
+1. *Le paragraphe 7 rattache donc à la thérapie un constat dont il ne nomme pas l'auteur* ({§par07r-allegation..par07r-piece}). {#par07r-conclusion}
 
 1. *Le paragraphe 7 présente le constat sans les faits que la défenderesse connaissait* ({§par07r-connaissance..par07r-vie-commune}). {#par07r-faits-omis}
 
-1. *Avant comme pendant la thérapie, le demandeur exerçait les trois composantes du rôle parental* ({§par07r-fait}, {§par07r-therapie..par07r-frequence}). {#par07r-exercice-role}
-
-1. *L'écart le plus marqué, celui du premier congé de maternité, tient au partage du congé parental* ({§par07r-conge..par07r-disponibilites}). {#par07r-ecart-conge}
+1. *Le paragraphe 7 énonce une difficulté sans préciser les tâches parentales dans lesquelles elle se manifestait. Avant le déménagement, le demandeur participait aux soins d'Alexia et coordonnait sa garde. Pendant la séparation puis après la reprise de la vie commune, il s'est investi dans la routine du soir, les activités et le suivi des besoins de l'enfant. Ces responsabilités concrètes fondent sa contestation du constat général* ({§par07r-allegation..par07r-piece}, {§par07r-pendant-conge..par07r-fin-conge}, {§par07r-therapie..par07r-liens}, {annexe:ann07_role_de_pere}). {#par07r-exercice-role}
 
 1. *Le constat du paragraphe 7 s'inscrit dans la thèse générale de la requête, que l'axe de la participation contredit pour toute la vie commune* ({§ax4-portrait}, {§ax4-termes-contestes..ax4-portrait-vie-commune}). {#par07r-these-generale}
 
@@ -119,3 +121,4 @@ remplace: "aucun paragraphe du document de travail ; reprend le fait soutenu pro
 7. **Témoignage sur le départ** : traité dans `par07_duree_2011.md` (`par07-depart`), non repris ici.
 8. **Vocabulaire.** Aucune qualification ; la section décrit et juxtapose.
 - **Version 2 (17 décembre 2026, P593).** Annonce ajoutée ; thèses en italique ; « (témoignage du demandeur) » remplacé par « Selon le demandeur » ; « axe 4 » remplacé par « l'axe de la participation » (numérotation en cours, P563) ; ajout du bain du 15 mars 2011 et du lieu des soins pendant le logement distinct (`par07r-bain-2011`, `par07r-lieu`). Débat : `analyses_experimentales/argument_par07_v1.md`, sections 7 et 8. Version antérieure : `archive/2026-12-17_par07_reprise/`.
+- **Version 3 (17 décembre 2026, P594).** Consensus avec le réviseur (S7 à S14) : titre « L'exercice du rôle de père auprès d'Alexia » ; annonce ; définition et période (dernière facture du 31 janvier 2012) ; congés ; soirs de février et routine du soir à la résidence (Events 46 et 52) ; huit épisodes et suivi médical de mai 2011 ; décompte des événements reporté à l'annexe ; thèse commune des composantes ; connaissance et conclusion. Retirés : `par07r-frequence`, `par07r-ecart-conge` (fondus). `par07r-photo-piscine` déplacé dans la période de la thérapie. Version antérieure : `archive/2026-12-17_par07_consensus_reviseur/`.
