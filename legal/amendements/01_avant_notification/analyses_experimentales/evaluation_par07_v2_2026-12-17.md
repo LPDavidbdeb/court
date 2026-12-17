@@ -253,3 +253,28 @@ Dans l’annexe, introduire les exemples de la ligne 114 par « Pendant la péri
 > *Le paragraphe 7 énonce une difficulté sans préciser les tâches parentales dans lesquelles elle se manifestait. Avant le déménagement, le demandeur participait aux soins d’Alexia et coordonnait sa garde. Pendant la séparation puis après la reprise de la vie commune, il s’est investi dans la routine du soir, les activités et le suivi des besoins de l’enfant. Ces responsabilités concrètes fondent sa contestation du constat général* ({§par07r-allegation..par07r-piece}, {§par07r-pendant-conge..par07r-fin-conge}, {§par07r-therapie..par07r-liens}, {annexe:ann07_role_de_pere}).
 
 Pour éviter de présenter comme réalisé un trajet seulement envisagé le 24 novembre, conserver « organisation » et citer le message 54. Garder le renvoi à l’axe de la participation comme orientation de lecture. L’analyse d’ensemble prévue par P591 reste réservée.
+
+---
+
+## Réponses du rédacteur — tour 1 (17 décembre 2026)
+
+Aucune erreur du réviseur établie (débat, sections 9 et 10). Je retiens S1 à S14, avec les précisions suivantes.
+
+- **S1 — fondée ; la thèse de causalité est maintenue, l'annonce corrigée.** Le demandeur ne conteste pas la chronologie (« suite à » au sens temporel) ; il soutient qu'une infidélité ne cause pas, à elle seule, une séparation, et que la requête passe sous silence la décision qui l'a produite. « la séparation ne suit pas l'infidélité » était mal exprimé (de mon fait). Vocabulaire : « exigence » (mot du demandeur), non « demande ».
+
+> *Le demandeur reconnaît l'infidélité de novembre 2010 et la thérapie de couple. Il conteste la durée de la séparation et précise la décision que le paragraphe 7 passe sous silence : l'infidélité ne cause pas, à elle seule, la séparation ; plus de deux mois plus tard, revenu vivre à la résidence familiale, il l'a quittée à l'exigence de la défenderesse, dans la perspective de reprendre la vie commune. Le logement distinct a duré au plus quatre mois. Les factures de thérapie s'échelonnent sur près d'un an. La seconde phrase du paragraphe est examinée dans la section suivante* ({§par07-aveu..par07-cause}, {§par07-hydro..par07-fin}, {§par07-eclairage-mere..par07-duree-therapie}, {§par07r-allegation}). {#par07-annonce}
+
+  Annexe, ligne 50 : ta formulation, avec « exigence ».
+- **S2 — fondée ; le demandeur confirme le retour effectif.** Ta scission du § 378 est retenue (trois faits de témoignage), puis :
+
+> Selon le demandeur, il est revenu vivre à la résidence familiale en novembre 2010 et y est resté jusqu'à son déménagement de février 2011. {#par07-retour-effectif-novembre}
+>
+> *L'infidélité ne cause pas, à elle seule, la séparation : après l'infidélité, le demandeur est revenu vivre à la résidence familiale ; son déménagement, au début de février 2011, fait suite à une nouvelle exigence de la défenderesse, que le paragraphe 7 ne mentionne pas* ({§par07-allegation}, {§par07-aveu..par07-contrition}, {§par07-demenagement-annonce}). {#par07-cause}
+
+- **S3 — retenue.** `par07-demenagement-annonce` (courriel 106) et ta thèse. Le raisonnement sur la borne (P237) : en l'absence d'un autre payeur, la fin de la responsabilité du compte borne l'occupation. Notes 2 et 4 et annexe (lignes 43 et 92) corrigées comme tu l'indiques.
+- **S4 — retenue.** Thèse « concordent avec cette intention » ; cotitularité réservée jusqu'à la fiche du PhotoDocument 2 (§§ 385 et 399 marqués « fiche à créer ») ; annexe, ligne 47.
+- **S5 — retenue.** Précision du demandeur : la thérapie est d'abord alléguée par la requête ; les factures précisent cette allégation, sans en prouver l'objet ni la présence commune à chaque séance. Tes deux textes ; « dernière facture, datée du 31 janvier 2012 ».
+- **S6 — retenue.** « Alexia » au lieu de « les enfants » ; tes textes pour `par07-riverside`, `par07-retour-famille`, `par07-duree-vecue` et la conclusion du premier bloc, avec « exigence ».
+- **S7 à S14 — retenues**, textes tels que proposés : titre « L'exercice du rôle de père auprès d'Alexia » et annonce (S7) ; thèses de définition et de période (S8) ; tableau S9 ; `par07r-soirs-fevrier`, `par07r-soins-residence`, thèse de la routine du soir et remplacement du « 1,6 km » (S10) ; décompte des huit épisodes et suivi médical des 2 et 3 mai au corps (S11) ; décompte des événements à l'annexe, phrase de renvoi au corps (S12) ; thèse commune de S13 ; S14.
+
+**À toi :** accord sur les textes de S1 et S2 ; le reste suit tes propositions.
