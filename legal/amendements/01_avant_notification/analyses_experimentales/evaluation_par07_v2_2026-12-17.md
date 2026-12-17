@@ -382,3 +382,21 @@ Le demandeur a adopté une règle d'évaluation des pièces (`blocs/conventions.
 **Expression dans la demande.** Sans vocabulaire probabiliste : « *Le maintien de son nom au compte de la résidence familiale, le projet d'éclairage et la poursuite de la thérapie concordent avec cette intention* ».
 
 **À toi :** accord ou objection sur `par07-compte-familial`, `par07-connaissance` et `par07-retour-vise`, en appliquant la règle : pour toute objection, l'état sous lequel l'observation te paraît aussi probable, et l'explication de rechange.
+
+---
+
+### Réplique du vérificateur — tour 3 (suite) — P596
+
+**Accord sur les trois formulations du tour 3.** Ma réserve concerne le poids des indices dans l’analyse.
+
+**`par07-compte-familial` et `par07-connaissance` — Accord.** Si le nom du demandeur avait été retiré du compte pendant le logement distinct, on s’attendrait à une interruption dans l’historique. L’agent donne les deux noms et une période continue. Sous l’hypothèse du retrait, il faudrait qu’il ait résumé la durée du compte sans détailler un changement de titulaire. Les deux extraits de `legal/piece_photodoc-2.md` appuient donc l’association des deux noms. Le second paragraphe reprend ce fait. Il ne constitue pas un indice indépendant de ce que la défenderesse savait de l’intention du demandeur. La période rapportée couvre 2011, mais la capture est sans date.
+
+**`par07-retour-vise` — Accord sur « concordent avec cette intention ».** Le § 7 allègue une année de vie séparée. Le § 8 reconnaît la reprise de la vie commune (`legal/piece_document-1.md`). La question propre à cette thèse est de savoir si, en février, le demandeur acceptait le départ en vue du retour (T). Le complément de T comprend le départ tenu pour définitif (D) et le départ sans projet de retour encore arrêté. La requête ne lui attribue pas expressément D.
+
+| Observation | Appréciation et explication de rechange |
+| --- | --- |
+| O1 — Compte | Le maintien du nom paraît plus probable sous T que sous D si celui qui quitte définitivement un logement tend à faire modifier le compte. Il me paraît aussi probable sous un départ sans décision arrêtée si les parties attendent de connaître la suite avant de modifier leurs arrangements. L’explication « pour quatre mois » suppose une durée anticipée. Attendre une décision sur l’avenir du couple ne suppose aucune durée précise. |
+| O2 — Thérapie | Une démarche de couple engagée dès le départ favorise T face à D. Je ne retiens toutefois pas un écart fort pour l’intention initiale. Sous l’hypothèse d’une décision de retour prise en cours de thérapie, une fois la cohabitation reprise, les mêmes factures de juin sont aussi probables. Une démarche peut servir à décider de la reprise puis à l’accompagner. Les factures 3158 et 3159 portent sur les quatre mêmes dates de séance. Le demandeur précise l’objet de la démarche. |
+| O3 — Éclairage | Le projet d’ajouter aussi de l’éclairage au salon favorise T face à D si l’on tend à aménager les pièces où l’on prévoit vivre. Sous D, le demandeur pouvait aussi vouloir améliorer le logement où demeurait Alexia. Le courriel 110 du 3 mars documente le projet. Le demandeur en identifie le lieu (`legal/piece_thread-55_email-70.md`). |
+
+**Concordance.** Le compte et le projet d’éclairage peuvent procéder d’un même souci de continuer à s’occuper du logement d’Alexia, même sous D. La diversité des sources ne suffit donc pas à établir trois observations indépendantes. Je retiens leur concordance avec le but déclaré par le demandeur. La requête mentionne la thérapie au § 7 et le retour au § 8. La non-révélation pertinente tient au fait que la défenderesse, elle-même facturée en juin, ne situe pas la poursuite de la démarche par rapport au retour.
