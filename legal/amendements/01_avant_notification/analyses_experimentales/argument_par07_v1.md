@@ -73,3 +73,11 @@ Les écrits de la défenderesse de 2016 (« 13 mois … avant que tu me trompes 
 - **S3 :** les dates du compte « délimitent cependant la durée maximum, si l'on tient pour vrai que personne n'a payé mon électricité autre que moi » (raisonnement de P237).
 - **S5 :** « la therapie est d'abord référée par la demanderesse, les factures précisent son allégation ».
 - **S2 :** retour effectif confirmé : « ou serais-je allé, mon départ de la maison est établi en 2011 ». Témoignage ajouté ; le courriel 106 (« je demenage dimanche ») date le déménagement depuis la résidence.
+
+## 11. Natation et routine du soir (17 décembre, 10 h 41 à 10 h 46)
+
+- **Demandeur, natation.** « Les cours se donnent au YMCA ou j'etais le membre, je suis le seul qui accompagnait Alexia dans l'eau a chaque cours, pour tout les cours, Elise nous accompagnait, il s'agissait de sortie familiale ».
+- **Analyse.** Le courriel de mai 2010 établit la connaissance de l'horaire ; le témoignage précise le rôle (le seul dans l'eau, à chaque cours) ; les photographies du 7 mai 2011 (un samedi) le montrent dans la piscine avec Alexia au même cours et corroborent ce rôle. La présence de la défenderesse à tous les cours (sorties familiales) relève de sa connaissance personnelle.
+- **Demandeur, routine du soir.** « la routine du soir causé par l'absence de la mere lorsqu'elle assiste a ses cours de dance ».
+- **Analyse.** La routine n'est pas une coïncidence de calendrier : elle existe parce que la défenderesse s'absente pour ses cours de danse et que le demandeur prend Alexia en charge, y compris pendant le logement distinct, où il vient à la résidence pour cela. Pour la connaissance : la défenderesse s'en remettait au demandeur pour ces soirs (déduction tirée des faits ; thèse du demandeur).
+- **Suite.** Textes proposés au demandeur, puis soumis au réviseur (tour 2, après consensus) ; aucune modification avant accord.
