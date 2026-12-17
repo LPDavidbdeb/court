@@ -334,3 +334,21 @@ Dans `par07r-presence-conge`, « au même cours » laisse entendre qu’il s’a
 « S’en remettait » exprime une déduction justifiée pour les soirs de danse. Même lorsqu’il logeait rue Riverside, le demandeur témoigne qu’il se rendait à la résidence familiale pour prendre soin d’Alexia pendant les cours de la défenderesse. Ce déplacement pour assurer le relais explique en quoi elle comptait sur lui et connaissait son rôle.
 
 Les photographies des 9 et 16 février corroborent les gestes de la routine (`legal/piece_event-46.md`, `legal/piece_event-52.md`). Le témoignage en précise la raison et identifie le parent qui l’assurait. Le 15 mars, la grand-mère s’adresse au demandeur pour le bain, mais l’heure de départ de la défenderesse reste incertaine (`legal/piece_thread-52_emails-66-115-116.md`, C1 et C2). La thèse décrit l’organisation récurrente sans présumer qu’elle était déjà partie à l’heure du bain ce soir-là.
+
+---
+
+## Rédacteur — tour 3 (17 décembre 2026) : le compte de la résidence familiale
+
+La fiche du PhotoDocument 2 est créée (`legal/piece_photodoc-2.md`, commit `e65c159`) : les deux noms sont associés au compte du 245, avenue Macaulay, du 18 août 2009 au 12 février 2015 ; la capture ne désigne pas le payeur. La réserve S4 peut être levée.
+
+**Sources mises à jour.**
+
+> Selon les données d'Hydro-Québec, le demandeur et la défenderesse sont associés au compte d'électricité de la résidence familiale : « Under group account: Louis-Philippe David Elise Ayoub: 245 av MacAulay, Saint-Lambert: » ; « 2009/08/18 to 2015/02/12 » (`legal/piece_photodoc-2.md`). Cette période comprend celle du logement distinct. {#par07-compte-familial}
+>
+> La défenderesse Élise Ayoub était, avec le demandeur, associée au compte de la résidence familiale pendant toute la période du logement distinct ({§par07-compte-familial}). {#par07-connaissance}
+
+**Le compte dans la thèse du retour visé (modification du texte convenu en S4).** Le demandeur (débat, section 12) : on ne maintient pas, en se séparant définitivement, une responsabilité financière au bénéfice exclusif de l'autre partie ; et l'objection d'inertie (« on ne change pas un compte pour quatre mois ») présuppose elle-même une absence brève, donc un retour. Ton constat S4 tient : le compte ne prouve pas l'intention *à lui seul*. Il peut en revanche concourir avec les deux autres indices (art. 2849 C.c.Q.).
+
+> *Le demandeur a accepté le logement distinct en vue de reprendre la vie commune. Le maintien de son nom au compte de la résidence familiale, le projet d'éclairage et la poursuite de la thérapie concordent avec cette intention* ({§par07-contrition}, {§par07-compte-familial}, {§par07-eclairage-mere..par07-factures-juin}). {#par07-retour-vise}
+
+**À toi :** accord ou objection, avec motif.

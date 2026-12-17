@@ -81,3 +81,11 @@ Les écrits de la défenderesse de 2016 (« 13 mois … avant que tu me trompes 
 - **Demandeur, routine du soir.** « la routine du soir causé par l'absence de la mere lorsqu'elle assiste a ses cours de dance ».
 - **Analyse.** La routine n'est pas une coïncidence de calendrier : elle existe parce que la défenderesse s'absente pour ses cours de danse et que le demandeur prend Alexia en charge, y compris pendant le logement distinct, où il vient à la résidence pour cela. Pour la connaissance : la défenderesse s'en remettait au demandeur pour ces soirs (déduction tirée des faits ; thèse du demandeur).
 - **Suite.** Textes proposés au demandeur, puis soumis au réviseur (tour 2, après consensus) ; aucune modification avant accord.
+
+## 12. Le compte de la résidence familiale (17 décembre, 10 h 57 à 11 h 01)
+
+- **Fiche créée** par le correcteur : `legal/piece_photodoc-2.md` (clavardage : « Under group account: Louis-Philippe David Elise Ayoub: 245 av MacAulay, Saint-Lambert: » ; « 2009/08/18 to 2015/02/12 ») ; limite : ne désigne pas le payeur. Réserve S4 levée.
+- **Demandeur.** « les gens qui se séparent définitivement maintiennent normalement des responsabilité financiere pour le bénéfice d'une des parties exlcusivement, cela t'apparait raisonable? » Puis, sur l'objection d'inertie (« on ne change pas un compte pour quatre mois ») : « pour 4 mois implique un retour a la maison, le point de l'observation ».
+- **Analyse.** L'objection d'inertie présuppose une absence brève, donc un retour : elle concède le point. Le compte n'est pas neutre ; il ne prouve pas l'intention à lui seul (S4), mais concourt avec le projet d'éclairage et la thérapie (art. 2849 C.c.Q., présomptions graves, précises et concordantes).
+- **Correction de Claude.** J'avais cité le rachat d'août 2014, suivi du maintien du compte jusqu'en février 2015, comme exemple d'inertie. C'est inexact : les parties vivaient encore ensemble jusqu'au 23 février 2015 ; le compte suit la cohabitation, non la propriété, et prend fin onze jours avant le départ définitif.
+- **Piste signalée (non développée).** Contraste : nom maintenu pendant le logement distinct de 2011 ; compte clos le 12 février 2015, à l'approche du départ définitif.
