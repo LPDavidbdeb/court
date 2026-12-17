@@ -1,10 +1,10 @@
 ---
 bloc: par07_role_de_pere
 requete: [7]
-statut: v3 du 17 décembre 2026 (P594), consensus du réviseur (S1 à S14)
+statut: v3 du 17 décembre 2026 (P594, P595), consensus du réviseur (S1 à S14)
 depend_de: [par07_duree_2011]
 annexes: [ann07_role_de_pere]
-registre: [P142, P213, P214, P215, P238, P239, P269, P451, P593, P594]
+registre: [P142, P213, P214, P215, P238, P239, P269, P451, P593, P594, P595]
 remplace: "aucun paragraphe du document de travail ; reprend le fait soutenu proposé dans l'annexe du § 7 (P215)"
 ---
 
@@ -48,11 +48,11 @@ remplace: "aucun paragraphe du document de travail ; reprend le fait soutenu pro
 
 1. En mai 2010, c'est au demandeur que sa mère demande l'horaire du cours de natation du dimanche d'Alexia. Elle lui écrit : « dis moi si tu y vas en fin de semaine prochain e- je vais y aller aussi » (`legal/piece_thread-75_email-90.md` à `legal/piece_thread-75_email-92.md`). {#par07r-natation-mai}
 
-1. Selon le demandeur, le cours se donnait au YMCA de la rue Stanley, dont il était le seul membre de la famille. {#par07r-ymca}
+1. Selon le demandeur, les cours se donnaient au YMCA de la rue Stanley, dont il était le seul membre de la famille. {#par07r-ymca}
 
-1. Selon le demandeur, il participait au cours de natation avec Alexia. {#par07r-participation-natation}
+1. Selon le demandeur, il était le seul à accompagner Alexia dans l'eau, à chaque cours ; la défenderesse les accompagnait à tous les cours, qui étaient des sorties familiales. {#par07r-participation-natation}
 
-1. *Pendant le congé, le demandeur fait état d'une soirée auprès d'Alexia malade et connaît l'horaire de ses cours de natation. Il témoigne y avoir participé* ({§par07r-pendant-conge..par07r-participation-natation}). {#par07r-presence-conge}
+1. *Pendant le congé, le demandeur fait état d'une soirée auprès d'Alexia malade et témoigne qu'il accompagnait Alexia dans l'eau à chaque cours de natation. Les photographies du 7 mai 2011 le montrent dans ce rôle lors d'une séance ultérieure* ({§par07r-pendant-conge..par07r-participation-natation}, {§par07r-photo-piscine}). {#par07r-presence-conge}
 
 1. Le 8 novembre 2010, lors d'une réorganisation de la garde, le demandeur annonce à sa mère qu'il prend le mercredi. Il écrit « je moi je prends le mercredi !!! » (`legal/piece_emails_petite_enfance_2010.md`, C3). {#par07r-fin-conge}
 
@@ -60,7 +60,7 @@ remplace: "aucun paragraphe du document de travail ; reprend le fait soutenu pro
 
 #### Pendant la thérapie
 
-1. Pendant la thérapie, l'engagement du demandeur est documenté par la routine du soir d'Alexia les soirs de danse de la défenderesse, dès février 2011 ({annexe:ann07_role_de_pere}). {#par07r-therapie}
+1. Pendant la thérapie, l'engagement du demandeur est documenté par la routine du soir d'Alexia, qu'il assure en l'absence de la défenderesse, partie à ses cours de danse, dès février 2011 ({annexe:ann07_role_de_pere}). {#par07r-therapie}
 
 1. Les 9 et 16 février 2011, les photographies montrent Alexia à la résidence, au bain puis en pyjama le 9, au repas puis au bain le 16 (`legal/piece_event-46.md`, `legal/piece_event-52.md`). {#par07r-soirs-fevrier}
 
@@ -68,7 +68,7 @@ remplace: "aucun paragraphe du document de travail ; reprend le fait soutenu pro
 
 1. Le 15 mars 2011, pendant le logement distinct, la mère du demandeur lui écrit : « Appelle moi quand tu entres la petite dans le bain - j'ai une serviette pour elle et j'aimerais lui apporter juste comme elle sort du bain » (`legal/piece_thread-52_emails-66-115-116.md`). {#par07r-bain-2011}
 
-1. *Le demandeur continuait ainsi d'assurer la routine du soir d'Alexia à la résidence familiale pendant la séparation* ({§par07-riverside}, {§par07r-soirs-fevrier..par07r-soins-residence}, {§par07r-bain-2011}, {annexe:ann07_role_de_pere}). {#par07r-lieu}
+1. *Pendant la séparation, le demandeur continuait d'assurer à la résidence familiale la routine du soir d'Alexia, en l'absence de la défenderesse, partie à ses cours de danse* ({§par07-riverside}, {§par07r-soirs-fevrier..par07r-soins-residence}, {§par07r-bain-2011}, {annexe:ann07_role_de_pere}). {#par07r-lieu}
 
 1. Pendant la thérapie, l'engagement du demandeur est ensuite documenté par les sorties et les cours d'Alexia ({annexe:ann07_role_de_pere}). {#par07r-sorties-cours}
 
@@ -98,7 +98,7 @@ remplace: "aucun paragraphe du document de travail ; reprend le fait soutenu pro
 
 1. La défenderesse Élise Ayoub participait à la thérapie : en juin 2011, les factures lui sont adressées pour les mêmes dates que celles du demandeur ({§par07-therapie..par07-factures-juin}). {#par07r-factures}
 
-1. *La défenderesse connaissait la prise en charge d'Alexia par le demandeur pendant ses cours de danse. Elle a également participé au suivi médical d'Alexia en mai 2011 et à l'organisation de son retour de la garderie en novembre* ({§par07r-therapie..par07r-lieu}, {§par07r-responsabilite..par07r-garderie}, {annexe:ann07_role_de_pere}). {#par07r-vie-commune}
+1. *La défenderesse s'en remettait au demandeur pour la routine du soir d'Alexia pendant ses cours de danse, y compris pendant la séparation, et assistait aux cours de natation où il accompagnait Alexia dans l'eau. Elle a également participé au suivi médical d'Alexia en mai 2011 et à l'organisation de son retour de la garderie en novembre* ({§par07r-therapie..par07r-lieu}, {§par07r-ymca..par07r-participation-natation}, {§par07r-responsabilite..par07r-garderie}, {annexe:ann07_role_de_pere}). {#par07r-vie-commune}
 
 1. *Le paragraphe 7 rattache donc à la thérapie un constat dont il ne nomme pas l'auteur* ({§par07r-allegation..par07r-piece}). {#par07r-conclusion}
 
@@ -122,3 +122,4 @@ remplace: "aucun paragraphe du document de travail ; reprend le fait soutenu pro
 8. **Vocabulaire.** Aucune qualification ; la section décrit et juxtapose.
 - **Version 2 (17 décembre 2026, P593).** Annonce ajoutée ; thèses en italique ; « (témoignage du demandeur) » remplacé par « Selon le demandeur » ; « axe 4 » remplacé par « l'axe de la participation » (numérotation en cours, P563) ; ajout du bain du 15 mars 2011 et du lieu des soins pendant le logement distinct (`par07r-bain-2011`, `par07r-lieu`). Débat : `analyses_experimentales/argument_par07_v1.md`, sections 7 et 8. Version antérieure : `archive/2026-12-17_par07_reprise/`.
 - **Version 3 (17 décembre 2026, P594).** Consensus avec le réviseur (S7 à S14) : titre « L'exercice du rôle de père auprès d'Alexia » ; annonce ; définition et période (dernière facture du 31 janvier 2012) ; congés ; soirs de février et routine du soir à la résidence (Events 46 et 52) ; huit épisodes et suivi médical de mai 2011 ; décompte des événements reporté à l'annexe ; thèse commune des composantes ; connaissance et conclusion. Retirés : `par07r-frequence`, `par07r-ecart-conge` (fondus). `par07r-photo-piscine` déplacé dans la période de la thérapie. Version antérieure : `archive/2026-12-17_par07_consensus_reviseur/`.
+- **Natation et routine du soir (17 décembre 2026, P595).** Tour 2 avec le réviseur (N1, N2) : le demandeur seul dans l'eau avec Alexia à chaque cours, la défenderesse présente à tous les cours (sorties familiales) ; la séance photographiée le 7 mai 2011 n'est pas celle de 2010 (demandeur : « il ne s'agit pas de la même session ») ; la routine du soir répond à l'absence de la défenderesse, partie à ses cours de danse ; « s'en remettait » (déduction). Version antérieure : `archive/2026-12-17_par07_natation_routine/`.
