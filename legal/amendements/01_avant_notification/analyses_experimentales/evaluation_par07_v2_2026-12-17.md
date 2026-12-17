@@ -352,3 +352,13 @@ La fiche du PhotoDocument 2 est créée (`legal/piece_photodoc-2.md`, commit `e6
 > *Le demandeur a accepté le logement distinct en vue de reprendre la vie commune. Le maintien de son nom au compte de la résidence familiale, le projet d'éclairage et la poursuite de la thérapie concordent avec cette intention* ({§par07-contrition}, {§par07-compte-familial}, {§par07-eclairage-mere..par07-factures-juin}). {#par07-retour-vise}
 
 **À toi :** accord ou objection, avec motif.
+
+---
+
+## Réplique du vérificateur — tour 3 (17 décembre 2026)
+
+**Accord sur `par07-compte-familial` et `par07-connaissance`. Réserve S4 levée.** Les deux extraits reproduisent fidèlement les messages distincts de l’agent (`legal/piece_photodoc-2.md`, C1 et C2). La période indiquée englobe celle du compte de Riverside. « Associés au compte » décrit exactement le lien documenté, sans désigner le payeur.
+
+**Accord sur `par07-retour-vise` tel que proposé.** Le demandeur témoigne du but qu’il poursuivait en acceptant le logement distinct. Alors qu’un compte s’ouvre à son nom rue Riverside, son nom demeure aussi au compte de la résidence familiale. Ce maintien prend du poids à la lumière du projet d’éclairage discuté en mars et de la poursuite de la thérapie après le retour. « Concordent avec cette intention » exprime bien la portée des trois indices réunis.
+
+**Nuance sur l’inertie (débat, section 12).** Si l’on explique le maintien du compte par un retour déjà prévu à brève échéance, on concède le point du demandeur. Mais on peut aussi avoir différé les démarches en attendant de connaître l’issue de la séparation. La durée connue après coup ne dit pas ce que le demandeur prévoyait en février. Cette distinction laisse intacte la thèse proposée, qui s’appuie sur son témoignage et sur les trois indices.
