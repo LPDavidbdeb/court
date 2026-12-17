@@ -236,3 +236,21 @@ Le tableau de l'annexe (27 juin au 29 septembre) compte **37 dates distinctes** 
   - 30 juin : « l opposition du 30 est effectivement une oposition, mais elle succede a celle du coyage a cape cod. » Chronologie : opposition à Cape Cod (avant le 15 juin) ; Cuba (après le 22 juin) ; opposition au chalet (30 juin). Le chalet ne cause pas les douze jours ; il atteste la répétition de l'opposition dès le retour.
 
   - Nicolas, précision (19 h 03) : « je ne prétends pas que nicolas ne pouvait pas m accompagner […] je dis qu en fonction de son age et des circonstances il etait dans son interet de rester avec sa mere ». Formulation de `par09-nicolas` corrigée en conséquence (intérêt de l'enfant, non impossibilité).
+
+## 20. Proposition consolidée pour le bloc (19 h 05 ; approuvée sur le fond, non appliquée)
+
+Après `par09-semaine-juin` :
+
+1. Selon le demandeur, Nicolas, âgé de quatre mois, était allaité par sa mère, qui ne souhaitait pas se joindre au séjour à Cape Cod. {#par09-nicolas}
+2. *Il était donc dans l'intérêt de Nicolas de rester avec sa mère* ({§par09-nicolas}). {#par09-nicolas-interet}
+3. *Selon le demandeur, il souhaitait emmener Alexia ; la défenderesse s'y est opposée, au motif qu'elle était trop jeune.* {#par09-opposition}
+4. Le 13 janvier 2012, en lui proposant des maisons à Cape Cod, la mère du demandeur lui écrivait : « je m'attends à ce qu'Élise ne soit pas d'accord » et « ce sera plus tard lorsque A sera plus grande » (`legal/piece_emails_cape_cod_2012.md`). {#par09-anticipation-2012}
+5. Selon le demandeur, la défenderesse a décidé d'emmener les enfants à Cuba ; ils y étaient à son retour de Cape Cod. Les documents retrouvés ne précisent pas les dates de ce voyage. {#par09-cuba}
+6. Le 30 juin 2013, au demandeur qui veut passer une fin de semaine au chalet avec Alexia, la défenderesse répond : « Le chalet a tes parents me dégoute » et propose d'autres sorties : « si tu veux on peut aller la tout le monde ensemble! » (`legal/piece_thread-109.md`). {#par09-chalet-juin}
+7. *Les douze jours du 15 au 27 juin pendant lesquels le demandeur ne voit pas Alexia tiennent aux décisions de la défenderesse : elle s'oppose à ce que l'enfant l'accompagne à Cape Cod, comme sa mère l'anticipait dès 2012, puis part avec les enfants à Cuba. Dès le 30 juin, elle s'oppose de nouveau à ce qu'il l'emmène seul au chalet* ({§par09-semaine-juin..par09-chalet-juin}). {#par09-interruption}
+
+`par09-presence` : *Hormis ces douze jours ({§par09-interruption}), le demandeur est présent auprès des enfants tout l'été. Les photographies, relevés et messages réunis à l'annexe ne mesurent pas cette présence : ils en enregistrent des moments, seul avec les enfants ou en famille, dans chacun des quatre mois* ({annexe:ann09_ete_2013}).
+
+Fin de `par09-annonce` : « …et il est présent auprès d'eux tout l'été, hormis douze jours en juin qui tiennent aux décisions de la défenderesse. »
+
+Griefs de 2016 (courriels 535, 297, 270, 289) : à l'annexe. Ouverts : présence d'Élise à Cape Cod en août (`par09-connaissance`) ; courriel du 11 juin.
