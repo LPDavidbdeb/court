@@ -153,13 +153,13 @@ remplace: "nouveau bloc (objection O22) ; argument consigné dans analyses_exper
 
 #### La cause de la rupture, dans le récit de la requête et dans les écrits de la défenderesse
 
-1. Le demandeur reconnaît l'infidélité de 2011 et la thérapie qui a suivi ({§par07-these}). {#par04-infidelite}
+1. Le demandeur reconnaît l'infidélité de novembre 2010 et la thérapie qui a suivi ({§par07-these}). {#par04-infidelite}
 
-1. *Le paragraphe 7 rattache la séparation et la thérapie à l'infidélité de 2011 et rapporte un constat relatif au rôle de père. Le paragraphe 8 rapporte ensuite que la relation « n'allait pas vraiment s'améliorer »* ({§par07-allegation}, {§par07r-allegation}, {§par04-allegation-8}). {#par04-recit-7-8}
+1. *Le paragraphe 7 rattache la séparation et la thérapie à une infidélité et rapporte un constat relatif au rôle de père. Le paragraphe 8 rapporte ensuite que la relation « n'allait pas vraiment s'améliorer »* ({§par07-allegation}, {§par07r-allegation}, {§par04-allegation-8}). {#par04-recit-7-8}
 
 1. *Le demandeur oppose à la difficulté alléguée les responsabilités parentales qu'il exerçait avant et pendant la thérapie* ({§par07r-partage}, {§par07r-frequence}, {§par07r-exercice-role}, {§par07r-these-generale}). {#par04-role-contredit}
 
-1. *Une fois écartée, dans le récit des paragraphes 6 et 7, l'explication tirée du désengagement parental, le demandeur rattache par élimination à l'infidélité de 2011 le constat du paragraphe 8 selon lequel la relation « n'allait pas vraiment s'améliorer »* ({§p1-role-de-pere}, {§par04-allegation-8}, {§par04-recit-7-8..par04-role-contredit}, {§par07r-exercice-role}, {§par07r-these-generale}). {#par04-elimination}
+1. *Une fois écartée, dans le récit des paragraphes 6 et 7, l'explication tirée du désengagement parental, le demandeur rattache par élimination à l'infidélité de novembre 2010 le constat du paragraphe 8 selon lequel la relation « n'allait pas vraiment s'améliorer »* ({§p1-role-de-pere}, {§par04-allegation-8}, {§par04-recit-7-8..par04-role-contredit}, {§par07r-exercice-role}, {§par07r-these-generale}). {#par04-elimination}
 
 1. Le 16 septembre 2016, à 12 h 07, la défenderesse écrit au demandeur : « Louis Philippe ta participation n'a jamais été de 50%. Même quand Alexia était bébé pendant les 13 mois de sa vie avant que tu me trompes et tout devienne encore pire. Jamais. » (`legal/piece_thread-6_email-295.md` ; {§ax2-seuil-50}). {#par04-pire}
 
