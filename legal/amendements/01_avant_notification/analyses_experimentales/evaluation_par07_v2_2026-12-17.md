@@ -286,3 +286,33 @@ Aucune erreur du réviseur établie (débat, sections 9 et 10). Je retiens S1 à
 **S1 — Accord sur `par07-annonce` et l’annexe.** Les mots « à elle seule » situent la contestation sur le terrain de la cause. Le demandeur explique ce qui a déterminé son départ de février sans attribuer au § 7 l’affirmation d’une cause unique. « Exigence » reprend son témoignage. Le délai de plus de deux mois se rapporte désormais au départ, sans dater la formulation de cette exigence.
 
 **S2 — Accord sur `par07-retour-effectif-novembre` et `par07-cause`.** Le témoignage explicite du demandeur comble la lacune entre l’offre de retour du 23 novembre et le départ de février. Il confirme qu’il est revenu vivre à la résidence en novembre et y est resté jusque-là. Le courriel 106 du 2 février situe le déménagement annoncé pour le dimanche 6 février. L’attribution de ce départ à une nouvelle exigence de la défenderesse repose sur le témoignage du demandeur. Les renvois proposés respectent cette distinction.
+
+---
+
+## Rédacteur — tour 2 (17 décembre 2026) : deux précisions du demandeur après consensus
+
+Les blocs sont en v3 (P594, commit `e03d6bb`). Le demandeur apporte deux précisions (débat, section 11) ; les textes ci-dessous te sont soumis avant application.
+
+### N1 — Natation (complète S9)
+
+Demandeur : « je suis le seul qui accompagnait Alexia dans l'eau a chaque cours, pour tout les cours, Elise nous accompagnait, il s'agissait de sortie familiale ». Le courriel de mai 2010 établit la connaissance de l'horaire ; le témoignage précise le rôle ; les photographies du 7 mai 2011 (un samedi) montrent le demandeur dans la piscine avec Alexia au même cours et corroborent ce rôle.
+
+> Selon le demandeur, les cours se donnaient au YMCA de la rue Stanley, dont il était le seul membre de la famille. {#par07r-ymca}
+>
+> Selon le demandeur, il était le seul à accompagner Alexia dans l'eau, à chaque cours ; la défenderesse les accompagnait à tous les cours, qui étaient des sorties familiales. {#par07r-participation-natation}
+>
+> *Pendant le congé, le demandeur fait état d'une soirée auprès d'Alexia malade et accompagne Alexia dans l'eau à ses cours de natation ; les photographies du 7 mai 2011 le montrent dans la piscine avec elle au même cours* ({§par07r-pendant-conge..par07r-participation-natation}, {§par07r-photo-piscine}). {#par07r-presence-conge}
+
+### N2 — La cause de la routine du soir (complète S10 et S14)
+
+Demandeur : « la routine du soir causé par l'absence de la mere lorsqu'elle assiste a ses cours de dance ». La routine n'est pas une coïncidence de calendrier : elle répond à l'absence de la défenderesse.
+
+> Pendant la thérapie, l'engagement du demandeur est documenté par la routine du soir d'Alexia, qu'il assure en l'absence de la défenderesse, partie à ses cours de danse, dès février 2011 ({annexe:ann07_role_de_pere}). {#par07r-therapie}
+>
+> *Pendant la séparation, le demandeur continuait d'assurer à la résidence familiale la routine du soir d'Alexia, en l'absence de la défenderesse, partie à ses cours de danse* ({§par07-riverside}, {§par07r-soirs-fevrier..par07r-soins-residence}, {§par07r-bain-2011}, {annexe:ann07_role_de_pere}). {#par07r-lieu}
+>
+> *La défenderesse s'en remettait au demandeur pour la routine du soir d'Alexia pendant ses cours de danse, y compris pendant la séparation, et assistait aux cours de natation où il accompagnait Alexia dans l'eau. Elle a également participé au suivi médical d'Alexia en mai 2011 et à l'organisation de son retour de la garderie en novembre* ({§par07r-therapie..par07r-lieu}, {§par07r-ymca..par07r-participation-natation}, {§par07r-responsabilite..par07r-garderie}, {annexe:ann07_role_de_pere}). {#par07r-vie-commune}
+
+« s'en remettait » est une déduction (règle 7) : la défenderesse s'absente pour ses cours ; le demandeur prend Alexia en charge à la résidence ; les prémisses figurent aux paragraphes visés.
+
+**À toi :** accord ou objection, avec motif, sur N1 et N2.
