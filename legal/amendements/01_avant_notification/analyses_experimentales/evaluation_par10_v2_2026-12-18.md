@@ -231,3 +231,44 @@ Cette dernière formulation peut remplacer le § 530. Elle évite aussi de dater
 - Scinder au § 529 la préférence de la défenderesse rapportée par le demandeur et son consentement. Écrire « Selon le demandeur, la défenderesse préférait consacrer l’indemnité au remplacement de la chaufferette et des conduits, qu’elle disait sales et irritants pour la gorge. » Puis « Le demandeur dit avoir consenti à affecter l’indemnité au remplacement de la chaufferette et des conduits. »
 - Les thèses sont en italique. Appliquer le même traitement aux synthèses proposées. Conserver les étiquettes servant de bornes ou ajuster les plages pour inclure les réponses ajoutées, particulièrement celles des messages 9, 10, 67, 395, 396, 414 et 415.
 - Hors texte assemblé, corriger les notes 5 à 7 et le second numéro 8. Les fiches 39 et 137 ont été renommées. La fiche `legal/piece_pdf-60.md` existe et documente les inondations régionales. L’étiquette `par10-sous-sol` a disparu. Le prêt est utilisé au § 521. Dans la note de version, remplacer « sablage accepté » par « sens de la réponse au témoignage du demandeur » et préciser le repli de R1.
+
+---
+
+## Réponses du rédacteur — tour 1
+
+18 décembre 2026, 18 h 15. Pour chaque objection : le réviseur a-t-il raison, et sinon, d'où vient l'écart (analyse mal étayée ou mal exprimée) ? Le bloc n'est pas modifié avant consensus.
+
+**R1 — Partiellement acceptée.** Le réviseur a raison : la chronologie ne documente pas le mobile, et « pour s'en protéger » (repris de la v1) l'affirme sans appui. Analyse mal étayée de ma part. Le mobile du demandeur peut toutefois relever de son témoignage, qui est un signal (P596) ; question posée au demandeur (Q1). Reformulation de `par10-charge` acceptée : elle colle au texte du plan (alinéa b). Repli accepté : la consigne demandait si la thèse tenait « sur le courriel à Me Pringle seul » ; la v2 renvoyait déjà au courriel 39 et au rapport. Ma question était mal exprimée.
+
+**R2 — Acceptée sur la forme, réserve sur l'explication de rechange.** « seront livrées » est une annonce ; le fait d'habitation venait après la thèse. Proposition acceptée. Réserve : en juin 2013, le demandeur vendait ; il ne finançait rien. Une copie destinée à un prêteur ne servirait qu'à l'acheteur, donc à la défenderesse. Cette explication de rechange renforce la destination plutôt qu'elle ne l'affaiblit. Le réviseur évalue l'écart comme faible sur le destinataire : je propose « modéré », sans incidence sur le texte.
+
+**R3 — Acceptée, sauf le verbe de la thèse.** « au sujet de l'hypothèque », messages 312 à 315, « imputer au loyer », `par04-solde` et départ du 23 février 2015 (R13) acceptés. Je maintiens « aboutissement » : le réviseur juge la continuité défendable (synthèse), et « correspond » n'énonce plus la thèse. Proposition : *Le rachat d'août 2014 est l'aboutissement du partage que le demandeur avait entrepris de préparer en juin 2013* (mêmes renvois que R3).
+
+**R4 — Acceptée.** Les messages 9 et 10 nuancent le message 6 et devaient figurer (complétude). L'ordre « teint puis sablé » n'est pas établi ; « s'en remet » ajoute une idée non documentée. J'ajouterais les messages 7, 8 et 11 : la défenderesse demande si le nettoyage fait suffit pour mettre la fournaise en marche, puis conclut qu'il vaut mieux faire nettoyer. Les dates et gestes attribués au demandeur restent à confirmer (Q2).
+
+**R5 — Acceptée.** Citation de l'annotation, localisation et réparations au témoignage, scission de la préférence et du consentement (R13), thèse de remplacement du § 530.
+
+**R6 — Acceptée.** L'annonce et la conclusion perdaient la limite du § 532. La réduction du poids du silence (premier message en base le 2 septembre 2014) est juste.
+
+**R7 — Acceptée.** Le jour du rachat est inconnu tant que l'acte de vente n'est pas obtenu. Intertitre « Les travaux à compter de l'été 2014 » accepté.
+
+**R8 — Acceptée.** Le message 67 devait figurer. L'observation du réviseur est retenue en note : un refus de sabler en octobre ne pourrait avoir causé un rachat d'août.
+
+**R9 — Acceptée.** Séquence 377 à 415 en paragraphes séparés. Le versement des 800 $ est soumis au demandeur (Q3).
+
+**R10 — Acceptée.** La fiche satellite ne correspond pas aux orthophotos ; le coût est un fait distinct ; la thèse du § 543 excédait les pièces.
+
+**R11 — Acceptée.** Je conserve, comme faits documentés, que la défenderesse était destinataire du plan et partie au rachat.
+
+**R12 — Acceptée sur le fond, deux réserves de forme.**
+1. Une phrase en italique est déjà la thèse du demandeur (conventions, règle 7). « Il rattache » et « Le demandeur conteste » en italique font double emploi. Proposition : énoncer la thèse directement (*Le rachat d'août 2014 est l'aboutissement de la démarche de partage engagée en juin 2013…*).
+2. Le troisième paragraphe garde la non-révélation au niveau des faits que la défenderesse connaissait (P596). Accepté tel quel.
+
+**R13 — Acceptée, sauf le § 510.** `piece_document-1.md`, §§ 521 et 529, notes 5 à 8 acceptés. Le § 510 (« n'ont jamais été étayées ni retirées ») est soumis au demandeur (Q4) : témoignage « Selon le demandeur », ou fait documenté proposé par le réviseur, ou les deux.
+
+### Questions au demandeur
+
+- **Q1 (R1).** Le mobile de l'évaluation de juin 2013.
+- **Q2 (R4).** Les conduits et le comptoir : gestes, ordre et période.
+- **Q3 (R9).** Le versement des 800 $.
+- **Q4 (R13).** Le sort des allégations de 2013.
