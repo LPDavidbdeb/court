@@ -1,9 +1,9 @@
 ---
 bloc: par07_duree_2011
 requete: [7]
-statut: v3 du 17 décembre 2026 (P594), consensus du réviseur (S1 à S14)
+statut: v3 du 17 décembre 2026 (P594), complétée le 18 décembre (P597), consensus du réviseur (S1 à S14)
 depend_de: []
-registre: [P213, P214, P237, P238, P451, P593, P594]
+registre: [P213, P214, P237, P238, P451, P593, P594, P597]
 remplace: "§§ 131 à 135 du document de travail du 19 novembre 2026 (commit d27ef4c)"
 ---
 
@@ -41,7 +41,7 @@ remplace: "§§ 131 à 135 du document de travail du 19 novembre 2026 (commit d2
 
 1. Selon les données d'Hydro-Québec, le demandeur est responsable du compte d'électricité d'un logement distinct, au 311, rue Riverside, à Saint-Lambert : « 311 rue Riverside 12, Saint-Lambert: 2011/02/01 to 2011/05/29 » (`legal/piece_photodoc-1.md`). {#par07-hydro}
 
-1. Du 1er février au 29 mai 2011, le demandeur reste responsable, avec la défenderesse, du compte d'électricité de la résidence familiale (PhotoDocument 2, Hydro-Québec, fiche à créer ; `legal/allegation_62_separation_2011.md`, 62.9). {#par07-compte-familial}
+1. Selon les données d'Hydro-Québec, le demandeur et la défenderesse sont associés au compte d'électricité de la résidence familiale : « Under group account: Louis-Philippe David Elise Ayoub: 245 av MacAulay, Saint-Lambert: » ; « 2009/08/18 to 2015/02/12 » (`legal/piece_photodoc-2.md`). Cette période comprend celle du logement distinct. {#par07-compte-familial}
 
 1. Selon le demandeur, il a quitté le logement distinct et est revenu à la résidence familiale avant la fin de son obligation à l'égard du logement. {#par07-retour-logement}
 
@@ -67,13 +67,13 @@ remplace: "§§ 131 à 135 du document de travail du 19 novembre 2026 (commit d2
 
 1. Au paragraphe 8, la requête elle-même énonce : « Les parties ont repris la vie commune » (`legal/piece_document-1.md`). {#par07-reprise-vie-commune}
 
-1. *Le demandeur a accepté le logement distinct en vue de reprendre la vie commune. Le projet d'éclairage à la résidence familiale et la poursuite de la thérapie concordent avec cette intention* ({§par07-contrition}, {§par07-eclairage-mere..par07-factures-juin}). {#par07-retour-vise}
+1. *Le demandeur a accepté le logement distinct en vue de reprendre la vie commune. Le maintien de son nom au compte de la résidence familiale, le projet d'éclairage et la poursuite de la thérapie concordent avec cette intention* ({§par07-contrition}, {§par07-compte-familial}, {§par07-eclairage-mere..par07-factures-juin}). {#par07-retour-vise}
 
 1. *Les factures couvrent près d'un an. Les factures adressées aux deux parties pour les mêmes dates de juin situent la poursuite de la démarche après le retour du demandeur à la résidence familiale* ({§par07-retour-logement}, {§par07-fin}, {§par07-therapie..par07-factures-juin}). {#par07-duree-therapie}
 
 #### La connaissance de la défenderesse
 
-1. La défenderesse Élise Ayoub était, avec le demandeur, responsable du compte de la résidence familiale pendant toute la période du logement distinct ({§par07-compte-familial}). {#par07-connaissance}
+1. La défenderesse Élise Ayoub était, avec le demandeur, associée au compte de la résidence familiale pendant toute la période du logement distinct ({§par07-compte-familial}). {#par07-connaissance}
 
 1. La défenderesse Élise Ayoub était elle-même cliente du psychologue en juin 2011 ({§par07-factures-juin}). {#par07-cliente-juin}
 
@@ -90,7 +90,7 @@ remplace: "§§ 131 à 135 du document de travail du 19 novembre 2026 (commit d2
 ## Notes de rédaction
 
 1. **Objet (caduc depuis P593 : la seconde phrase est au bloc `par07_role_de_pere`).** Le bloc ne vise que la durée (évaluation de la partie III, bloc B). Le constat de la seconde phrase (« il est ressorti que le défendeur avait de la difficulté à assumer son rôle de père ») est traité par l'annexe du § 7 (`claude/annexe_paragraphe7_role_de_pere_v2.md`, registre P238), à convertir.
-2. **Hydro-Québec.** Le PhotoDocument 1 a sa fiche (`legal/piece_photodoc-1.md`) ; le PhotoDocument 2 (compte de la résidence familiale) n'en a pas : `par07-compte-familial` et `par07-connaissance` restent réservés (S4) ; son contenu est rapporté par `legal/allegation_62_separation_2011.md` (62.8, 62.9). Créer la fiche après relecture des captures. `document_de_faits.md` (S3) les rattache par erreur à `piece_pdf-35.md`, qui est un avis de cotisation de 2018.
+2. **Hydro-Québec.** Le PhotoDocument 1 a sa fiche (`legal/piece_photodoc-1.md`) ; le PhotoDocument 2 (compte de la résidence familiale) a la sienne depuis le 17 décembre (`legal/piece_photodoc-2.md`) ; réserve S4 levée ; son contenu est rapporté par `legal/allegation_62_separation_2011.md` (62.8, 62.9). Créer la fiche après relecture des captures. `document_de_faits.md` (S3) les rattache par erreur à `piece_pdf-35.md`, qui est un avis de cotisation de 2018.
 3. **Borne maximale (décision du demandeur, P451).** Les données d'Hydro-Québec et les factures sont indicatives : elles bornent la séparation (au plus du 1er février au 29 mai 2011) et la thérapie (près d'un an), sans en dater le début ni la fin exacts. Le retour précède la fin de l'obligation à l'égard du logement ; sa date n'est pas documentée. L'analyse du dépôt l'estime à environ douze semaines (`legal/allegation_62_separation_2011.md`), au témoignage. Le raisonnement de P237 (« la fin de la responsabilité marque la fin de l'occupation ») est remplacé par celui de la borne.
 4. **Event 47** (9 février 2011, 21 h 57 ; `legal/liste_evenements_2006-2023.md`, E-47) : l'annotation situe Jason, un ami, à l'appartement temporaire ; elle n'atteste pas une présence du demandeur (S3). Sans fiche ; non utilisée.
 5. **Repris et retirés du document de travail.** § 134 (la cause, reprise de la requête) : remplacé par l'aveu d'une ligne (`par07-these`). § 135 (le départ exigé, accepté par contrition) : repris comme témoignage (`par07-depart`), sur décision du demandeur (P451). L'évaluation de la partie III le jugeait hors de l'objet fixé en P226 et prévoyait qu'il ouvre un débat sur la conduite de 2010 ; la défense pourra s'en saisir. La note égarée « (Le moment de l'offre vs le moment de l'instauration) » relève du bloc des §§ 14 à 17.
@@ -99,3 +99,4 @@ remplace: "§§ 131 à 135 du document de travail du 19 novembre 2026 (commit d2
 8. **Vocabulaire.** Aucune qualification ; la section décrit et juxtapose.
 9. **Version 2 (17 décembre 2026, P593).** Débat : `analyses_experimentales/argument_par07_v1.md`, sections 1 à 8. Ajouts : la chronologie de l'infidélité (novembre 2010 ; réservation Fairmont ; retour du 23 novembre), la cause omise du départ (exigence de la défenderesse, acceptée par contrition en vue du retour), la rue Riverside jamais visitée par la défenderesse ni les enfants, le retour visé (travaux d'éclairage du 3 mars 2011 ; thérapie ; compte conservé), une annonce, les thèses en italique. Retirés : `par07-seconde-phrase` (le bloc du rôle de père suit), `par07-durees-comparees` (repris dans la conclusion), le renvoi à « l'axe 4 ». Note 1 caduque : la seconde phrase est traitée au bloc `par07_role_de_pere`. Version antérieure : `archive/2026-12-17_par07_reprise/`.
 10. **Version 3 (17 décembre 2026, P594).** Consensus avec le réviseur (`analyses_experimentales/evaluation_par07_v2_2026-12-17.md`, S1 à S14). Annonce corrigée (causalité, non chronologie) ; retour effectif de novembre 2010 (témoignage) ; déménagement annoncé pour le 6 février (courriel 106) ; « Alexia » au lieu de « les enfants » ; factures : 13, 39 dates, dernière du 31 janvier 2012 ; retour visé réduit à la concordance des indices ; cotitularité réservée. Version antérieure : `archive/2026-12-17_par07_consensus_reviseur/`.
+11. **Compte de la résidence familiale (18 décembre 2026, P597).** Tour 3 avec le réviseur : fiche du PhotoDocument 2 ; « associés au compte » (la capture ne désigne pas le payeur) ; le compte réintégré parmi les indices concordants du retour visé. Réserves du réviseur sur le poids des indices (débat, section 13) ; le texte n'en dépend pas. Version antérieure : `archive/2026-12-18_par07_compte_familial/`.
