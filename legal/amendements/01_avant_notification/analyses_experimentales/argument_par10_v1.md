@@ -1,0 +1,61 @@
+# Argumentaire — § 10 de la requête (le rachat de la résidence)
+
+Ouvert le 18 décembre 2026. Méthode : arguments et contre-arguments consignés avant la rédaction ; rédacteur (Claude) et réviseur ; règles P573 (niveau de l'allégation), P591 (effet d'ensemble réservé), P596 (jeu d'évidence). Bloc : `blocs/par10_rachat.md` (v1 du 23 novembre 2026, « à valider », jamais soumis au réviseur).
+
+## 1. L'allégation
+
+Requête, § 10 (`legal/piece_document-1.md`) : « Au mois d'août 2014, la demanderesse a racheté la part du défendeur dans la résidence commune car il refusait de faire des réparations et rénovations nécessaires dans la maison. »
+
+## 2. État du bloc v1
+
+Thèse : rachat admis, cause contestée ; le rachat est l'aboutissement du partage que le demandeur engage le 27 juin 2013 pour se protéger du plan du 11 juin 2013 (la résidence comme charge financière). Faits : plan (`legal/piece_pdf-1.md`) ; courriel à Me Pringle (26 juin) ; « je dois vendre ma maison » et mandat d'évaluation (27 juin) ; rapport « à des fins de partage » (11 juillet) ; deux copies livrées à la résidence (16 juillet) ; sous-sol et indemnité d'assurance (19 juillet 2013, choix commun) ; aucune demande de réparation ni refus documentés ; connaissance de la défenderesse. Notes ouvertes : acte de vente absent ; seconde copie au témoignage ; allégations de 2013 citées (P448) ; fiches à renommer ; *La Presse* sans fiche ; prêt de 9 000 $ « non utilisé ».
+
+## 3. Apports du demandeur (18 décembre, 14 h 27)
+
+- **Seconde copie du rapport.** « Quelle autre option réaliste existe-t-il pour un autre destinataire qu'Élise? N'est-elle pas celle qui doit accepter l'offre d'achat? »
+- **Allégations de 2013.** « je maintiens les citations, mais il est possible qu'elles doivent être supprimées en fonction de si la pièce est admise ou non comme pièce, ma correspondance avec Me Pringle demeure un proxy satisfaisant ».
+- **Prêt de 9 000 $ et nécessité des travaux.** « Le prêt de 9000$ a servi à payer des rénovations faites sur la maison, il confirme la vente de la maison. L'allégation suscite une indignation en mobilisant un refus à effectuer quelque chose de nécessaire. La cause de la vente est contestée et la nécessité des travaux l'est aussi. » Après le rachat, la défenderesse fait installer une piscine hors terre, reconfigurer les pièces des deux étages, refaire la cuisine et poser des planchers chauffants, pour près de 100 000 $. Ses dettes (Google Chat) s'expliquent par le rachat (320 000 $) et les rénovations.
+- **Historique.** En 2009, à l'aménagement, les parents du demandeur ont payé les rénovations ; des champignons découverts dans le mur de la salle de bain ont été traités sans difficulté ; la défenderesse a préféré affecter l'indemnité d'assurance au remplacement du système de ventilation (chaufferette et conduits), qu'elle disait sales et irritants pour la gorge ; le demandeur y a consenti.
+
+## 4. Vérification de Claude
+
+- **Dettes.** `legal/piece_chatsequence-6.md` (3 février 2015) : « j'ai 400k$ de pret » ; « j'ai 320 à 2,5 » ; « 20 à 5 » ; « 30 à 10 » ; « 30 entre 4 et 20 ». La tranche de 320 000 $ à 2,5 % a le profil d'un prêt hypothécaire ; le lien avec le rachat et l'affectation des 80 000 $ restants aux rénovations reposent sur le témoignage.
+- **Prêt de 9 000 $.** Documenté comme crédit de loyer (`legal/piece_chatsequence-5.md`, `-8.md`, `-9.md` ; bloc des §§ 4 à 6, `par04-pret` à `par04-entente-duree`) ; son affectation aux rénovations n'est écrite nulle part (témoignage).
+- **Rénovations postérieures au rachat** (piscine, cuisine, planchers chauffants, reconfiguration) : aucune fiche ; sources possibles : photographies en base (2014-2015), permis municipaux (Ville de Saint-Lambert), relevés.
+- **Historique de 2009 et salle de bain** : aucune fiche ; l'export des courriels avec la mère du demandeur ne contient rien sur ces points. Le courriel du 19 juillet 2013 parle de « système de chauffage » ; le demandeur, de « ventilation (chaufrette et conduit) » : compatibles (note 6 du bloc).
+- **Acte de vente d'août 2014** : public, au Registre foncier du Québec (prix, date, hypothèque inscrite). À obtenir.
+
+## 5. Niveau de l'allégation (P573) et fonction (P591)
+
+- Le § 10 n'allègue pas seulement un événement (le rachat, admis) ; il en donne la cause par une disposition : un refus habituel de faire « des réparations et rénovations nécessaires ». Deux éléments contestés : la cause de la vente et la nécessité des travaux.
+- Fonction : l'allégation suscite l'indignation en prêtant un refus de faire le nécessaire pour la maison des enfants. Réservée à l'analyse d'ensemble (P591) ; ne pas l'introduire dans le bloc.
+
+## 6. Jeu d'évidence (P596), première esquisse
+
+États : R, le rachat est causé par un refus du demandeur de faire des réparations nécessaires ; C, son complément (rachat issu du partage engagé en 2013 ; aucun refus de réparations nécessaires).
+
+| Observation | Nature | Plus probable sous | Rechange sous R | Écart |
+| --- | --- | --- | --- | --- |
+| Aucune demande ni aucun refus écrits, dans une correspondance abondante (2012-2015) | Absence dans un corpus étendu | C | Demandes orales | Modéré : l'absence pèse parce qu'on attendrait une trace écrite |
+| Partage engagé le 27 juin 2013, seize jours après le plan (évaluation « à des fins de partage ») | Pièces antérieures au litige | C | Le partage préparait déjà un rachat motivé par les réparations | Fort |
+| 19 juillet 2013 : indemnité d'assurance affectée au chauffage plutôt qu'au sous-sol, « préférant » (choix commun) | Pièce antérieure, écrite à un tiers | C | Le sous-sol inachevé serait la réparation refusée | Modéré ; l'explication de rechange est la plus dangereuse : à traiter |
+| Travaux après le rachat : piscine, cuisine, planchers chauffants (améliorations, non réparations) | Témoignage ; pièces à chercher | C | Les réparations nécessaires auraient été faites aussi | Modéré, fort si documenté |
+| Prêt de 9 000 $ du demandeur, août 2014 ; selon lui, affecté aux rénovations | Prêt documenté ; affectation au témoignage | C | Prêt sans lien avec les travaux | Fort si l'affectation est documentée |
+| Projet d'éclairage de mars 2011 (`legal/piece_thread-55_email-70.md`) | Pièce antérieure | C | — | Faible à modéré (initiative de travaux par le demandeur) |
+
+## 7. Seconde copie du rapport
+
+- Argument du demandeur : la défenderesse, copropriétaire, est celle qui doit accepter l'offre de rachat ; les deux copies sont livrées « directement à votre résidence », qu'elle habite.
+- Jeu d'évidence : qu'une seconde copie existe et soit livrée à la résidence familiale est nettement plus probable si elle est destinée à la copropriétaire. Explication de rechange : une copie pour un notaire ou un prêteur, que le demandeur aurait transmise lui-même ; moins probable, puisqu'elle serait livrée là où la défenderesse habite. Écart : modéré à fort. Le bloc garde l'attribution au témoignage, avec cette inférence en thèse.
+
+## 8. Allégations de 2013 et repli
+
+- Décision du demandeur : citations maintenues (P448). Si `legal/piece_pdf-1.md` n'était pas admis, le courriel à Me Pringle du 26 juin 2013 (« la guide de façon à me piéger ») sert de substitut pour la menace perçue. Structurer le bloc pour que la thèse du partage tienne sur le courriel Pringle seul.
+
+## 9. Questions ouvertes
+
+1. Obtenir l'acte de vente (Registre foncier du Québec).
+2. Documents des rénovations postérieures (photographies, permis, factures, échanges).
+3. Traces de l'affectation du prêt de 9 000 $.
+4. Traces de 2009 (rénovations payées par les parents ; salle de bain).
+5. Le sous-sol inachevé : comment répondre à l'explication de rechange (la réparation refusée serait le sous-sol) ?
