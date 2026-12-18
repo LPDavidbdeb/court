@@ -25,7 +25,7 @@ Les numéros E renvoient aux Events décrits dans `legal/piece_ete_2013_calendri
 
 Pour le séjour du 10 au 17 août, Vincent Deschênes écrit aux deux parents (`legal/piece_thread-86_email-359.md`). Le 12 août, Johanne Bazinet écrit à l’adresse du demandeur et évoque les enfants et le retour. Les annotations des 11, 12, 14 et 16 nomment les enfants. Le demandeur atteste la présence de la défenderesse pendant le séjour. Ce témoignage ne modifie pas le décompte des présences communes relevées dans les annotations.
 
-M39, M366 à M368 et M448 renvoient à `legal/piece_email-39_grimmel_2013-06-27.md`, `legal/piece_thread-90_emails-366-368.md` et `legal/piece_thread-109.md`. Pour juillet, voir `legal/piece_email_brunet_2013-07-19_17h10.md`, `legal/piece_thread-27_email-34.md`, `legal/piece_thread-87_email-360.md` et `legal/piece_thread-26_emails-33-32.md`. Pour septembre, voir `legal/piece_thread-81_emails-350-352.md`. Les autres repères de recherche sont détaillés dans l’[inventaire](inventaire_maitre.md). Ils ne produisent aucun jour supplémentaire.
+M39, M366 à M368 et M448 renvoient à `legal/piece_thread-31_email-39.md`, `legal/piece_thread-90_emails-366-368.md` et `legal/piece_thread-109.md`. Pour juillet, voir `legal/piece_email_brunet_2013-07-19_17h10.md`, `legal/piece_thread-27_email-34.md`, `legal/piece_thread-87_email-360.md` et `legal/piece_thread-26_emails-33-32.md`. Pour septembre, voir `legal/piece_thread-81_emails-350-352.md`. Les autres repères de recherche sont détaillés dans l’[inventaire](inventaire_maitre.md). Ils ne produisent aucun jour supplémentaire.
 
 ## Semaines civiles
 

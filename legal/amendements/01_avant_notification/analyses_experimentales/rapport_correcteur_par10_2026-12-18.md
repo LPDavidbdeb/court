@@ -1,0 +1,19 @@
+# § 10 — Rachat de la résidence · 18 décembre 2026
+
+**Pour le rédacteur.** La formule « Aucune pièce de 2012 à 2014 ne documente une demande » est à revoir. Le 7 octobre 2014, **après le rachat**, Élise demande au demandeur de sabler le comptoir. Elle lui demande ensuite ce que signifie « heu non ». L’échange ne tranche pas entre les deux lectures qu’elle propose. Aucun refus antérieur au rachat portant sur une réparation nécessaire et expliquant la vente n’a été repéré.
+
+## Travaux et financement
+
+- **Travaux.** [Armoires et niveau au laser](../../../piece_thread-253_emails-842-843.md), 20 août. [Google Chat](../../../piece_chat_travaux_2014.md), conduits, four, hotte, céramique et plafond du sous-sol en septembre, comptoir (57 à 73) et porte en octobre. Le sous-sol n’est donc pas le seul projet évoqué. Aucune pièce trouvée sur le déplacement de l’escalier, la reconfiguration des chambres ou les planchers chauffants. La [hotte à 800 $](../../../piece_thread-18_email-159.md) fait l’objet d’un paiement envisagé en sens inverse.
+- **Junior.** [Messages 380 et 384](../../../piece_chatsequence-10.md), deux mentions. Sa qualité d’entrepreneur vient du témoignage. Le 394 porte `8oo`. Élise répond qu’elle s’arrangera autrement (397). Le demandeur renouvelle l’offre en deux messages (414 et 415). Aucun versement des 800 $ retrouvé. Le fil reprend le 17 novembre.
+- **9 000 $.** [Loyer et calculs](../../../piece_chat_pret_9000.md). Le [27 octobre 2015](../../../piece_thread-14_emails-18-227.md), le demandeur évoque 15 000 $. Élise conteste ce chiffre, reconnaît 9 000 $ et conteste le solde réclamé. Elle rattache le loyer au rachat dans le [courriel 245](../../../piece_thread-12_emails-235-245-253.md). Pas de chèque, virement, reçu ou autre pièce identifiant la date et le mode de remise. L’affectation des 9 000 $ et des 80 000 $ de dettes aux travaux reste au témoignage.
+
+## Photographies et historique
+
+- **Façade.** Entre [juillet 2014](../../../piece_street_view_2014-07_245_macaulay.md) et [mai 2015](../../../piece_street_view_2015-05_245_macaulay.md), la porte, les garde-corps et les cadres de la fenêtre changent d’aspect. Le petit rectangle clair est visible aux deux dates. Il est illisible. La [piscine](../../../piece_satellite_245_macaulay_piscine.md) est visible sans date d’imagerie. Ces vues ne datent pas les travaux par rapport au rachat et n’en établissent pas la nécessité.
+- **2009 et 2011.** Aucun justificatif du paiement par les parents retrouvé. Un seul courriel de 2009 en base. L’[Event 130](../../../piece_event-130.md) mentionne des champignons le 12 novembre 2011. Aucun justificatif distinct du traitement retrouvé.
+- **2012 et 2013.** [La Presse](../../../piece_pdf-60.md) documente les inondations régionales. L’[Event 205](../../../piece_event-205.md) et le [PhotoDocument 6](../../../piece_photodoc-6.md) se recoupent. Les sept photos classées [« avant »](../../../piece_photodoc-7.md) portent la date du 19 octobre 2012. Le [courriel 137](../../../piece_thread-28_email-137.md) dit « système de chauffage ». Aucun document de l’assureur ni facture retrouvés pour confirmer l’emploi de l’indemnité. L’initiative attribuée à Élise et le détail des conduits relèvent du témoignage.
+
+**Périmètre.** Août 2014 à février 2015 inclus, 92 courriels, 1 131 messages Google Chat à compter du 2 septembre, 18 événements et 144 photos examinées par leurs métadonnées et descriptions, avec contrôle ciblé des vues intérieures. Aucun chantier identifié sur ces vues. Recherche dans les transcriptions de captures, sans corpus autonome de SMS identifié. Recherche élargie aux sources antérieures et aux échanges ultérieurs concernant les sommes.
+
+**Renvois.** [Grimmel, fil 31](../../../piece_thread-31_email-39.md) et [Brunet, fil 28](../../../piece_thread-28_email-137.md). Les anciens noms restent des liens pour le § 10 inchangé.
