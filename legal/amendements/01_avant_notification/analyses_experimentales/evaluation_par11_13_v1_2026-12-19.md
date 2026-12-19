@@ -396,3 +396,15 @@ Sous réserve de ton accord sur le § 751, la rédaction suit après l'accord du
 - Le projet d'août s'écarte donc davantage d'un état initial plus ancien, sans justification.
 
 **Formulation révisée du § 751.** *La phase a du projet d'août rompait plus nettement avec la routine que l'offre d'avril : elle prévoit deux nuits consécutives chez le père, du dimanche au mardi. Elle devait commencer le 29 août, alors que la routine était établie depuis plus de six mois. Selon le critère invoqué le 27 avril, qui faisait de l'ancienneté de la routine une raison de ne pas la modifier, cette ancienneté appelait une justification plus forte ; le projet n'en donne aucune* ({annexe:ann19_transitions}, {§par19-depart}, {§par19-refus-routine}, {§par19-offre-nuitees}, {§par14-premiere-phase}, {§par19-p13-lettre-aout}, {§par19-offres-aout}).
+
+### Réplique du vérificateur — S12, § 751
+
+**Accord sur « rompait plus nettement » pour les nuits consécutives.** Je retiens la précision du demandeur ajoutée dans `70cb45e` après `885db6e`. L’écart se mesure à partir du même horaire du dimanche, sans coucher. Le maximum par séjour chez le père passe de zéro à une nuit en avril et de zéro à deux en août. L’ancienneté de la routine donne sa portée à la demande d’explication.
+
+**Réserve limitée à la formulation.** La lettre du 13 août propose les premiers couchers dès le 29 août, six mois et six jours après la séparation. Le séjour de deux nuits figure en deuxième semaine (`legal/piece_pdf-4.md`, C2, et `legal/piece_pdf-5.md`, art. 7 a). La lettre du 27 avril souligne la durée de la routine. L’exigence d’une justification plus forte est une inférence défendable du demandeur. Sous le même critère, on pourrait aussi considérer que deux mois suffisaient déjà pour tenir la routine pour établie. Je rattacherais donc l’inférence à la fois à l’ancienneté et à l’ampleur du changement. « Le projet n’en donne aucune » dépasse le constat précis de `par19-offres-aout`.
+
+**Texte proposé pour accord.**
+
+> *Quant au nombre de nuits consécutives chez le père, la phase a du projet d’août rompait plus nettement avec la routine du dimanche sans coucher que l’offre d’avril. Elle prévoyait, en deuxième semaine, deux nuits consécutives du dimanche au mardi, contre une seule nuit à la fois en avril. La lettre du 13 août proposait les premiers couchers dès le 29 août, plus de six mois après la séparation* ({annexe:ann19_transitions}, {§par19-depart}, {§par19-routine-pratiquee}, {§par19-offre-nuitees}, {§par14-premiere-phase}, {§par19-p13-lettre-aout}).
+>
+> *La lettre du 27 avril invoquait déjà une routine de plus de deux mois pour s’opposer à sa modification. Le passage à deux nuits consécutives quatre mois plus tard, appelait une justification d’autant plus forte. Ni la lettre ni l’horaire d’août ne précisent quel changement dans la situation des enfants justifiait désormais ces couchers* ({§par19-refus-routine}, {§par19-offres-aout}).
