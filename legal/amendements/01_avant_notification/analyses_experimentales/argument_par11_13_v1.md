@@ -406,3 +406,7 @@ La question 2 dépasse ces paragraphes ; elle concerne la demande entière (pres
 - **Vocabulaire.** « Instrumentalisation » est une qualification ; elle reste hors du récit des faits (conventions) et relève de la section de droit et du projet doctrinal.
 
 **Décision proposée.** L'absence de 2016 n'entre pas dans le bloc des §§ 13 à 35. Elle est versée à l'analyse d'ensemble, avec le lien 2015-2019.
+
+## 21. Paragraphe 59 (19 décembre, 14 h 57)
+
+Admis, comme les §§ 22, 25, 27, 32, 36 à 40, 50, 65 et 66. Le traitement envisagé (l'intérêt des enfants comme critère, les demandes refusées, l'accueil du 3 septembre six semaines après le baptême, la non-concordance des paroles et des actes, la rotation des motifs) est écarté par le demandeur : « son rendement est faible et le temps court ». Il reste disponible dans ce débat.
