@@ -56,3 +56,12 @@ Repérage complémentaire dans l'extraction des courriels de 2009 à 2015 : aucu
 **Formulations proposées (sous réserve de la réponse).**
 - Témoignage : « Selon le demandeur, il a annulé la rencontre parce que la psychologue avait été choisie par la défenderesse et qu'après l'échange du 3 septembre, où l'intérêt des enfants n'avait été invoqué pour aucune raison précise, une consultation sur la garde ne pouvait rien changer à l'issue de la négociation. »
 - Thèse : *Le refus du 3 septembre ne reposait sur aucune raison tirée de la situation des enfants. Une consultation sur la garde, fondée sur leur bien-être, ne répondait pas à ce qui faisait obstacle* ({§par19-refus-septembre/a}, {§par28-offre-ecrement/b..par28-offre-ecrement/c}).
+
+## 7. Autres réponses du demandeur (19 décembre, 15 h 06)
+
+- **Autre proposition de médiation.** « Élise n'a jamais proposé de médiation. » Cela entre comme témoignage : « Selon le demandeur, la défenderesse ne lui a jamais proposé de médiation. » La suite (« ses comportements ne sont pas ceux d'une personne ouverte à ce que l'intérêt des enfants commande ») est une qualification et reste hors du texte.
+- **Courriel du 7 janvier 2011** (`legal/piece_thread-61_email-76.md`, sans cote), rappelé au demandeur. Il est adressé à la défenderesse et à Marc Pistorio, sous l'objet « Clairification pour mardi ». Le demandeur y écrit que son avocate lui a « fortement recommandé d'entreprendre un processus de médiation » et ne lui a « aucunement conseillé d'entreprendre un processus judiciaire, au contraire ». Il rappelle aussi « mes dispositions en terme de garde vu le jeune age d'Alexia ».
+  - Sous R, une disposition favorable à la médiation est peu attendue ; écart faible, vu les quatre ans d'intervalle.
+  - Double tranchant : la phrase sur le jeune âge d'Alexia peut être retournée par la partie adverse, qui invoque le jeune âge en 2015.
+  - Le courriel touche aussi au secret professionnel : il rapporte le conseil d'une avocate. Le demandeur l'a lui-même communiqué à la défenderesse et à un tiers en 2011, mais la question est à faire évaluer.
+  - Décision en attente.
