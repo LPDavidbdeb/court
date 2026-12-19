@@ -125,7 +125,7 @@ remplace: "§§ 206 à 212 du document de travail du 19 novembre 2026 (commit d2
 
 1. *Pendant ces travaux, la défenderesse continue de consulter le demandeur et sollicite une avance pour payer Junior* ({§par10-consultations..par10-junior-reitere}). {#par10-consultations-these}
 
-1. *Les démarches de vente et de partage, que la défenderesse connaissait, précèdent d'environ un an le projet de rénovation qu'elle a confié à Junior* ({§par10-vendre..par10-rapport}, {§par10-junior-qualite..par10-armoires}, {§par10-facade}, {§par10-connaissance..par10-reception}). {#par10-anteriorite}
+1. *Les démarches de vente et de partage, que la défenderesse connaissait, coïncident avec la découverte par le demandeur d'un risque qui dépendait du bon vouloir de la défenderesse. Elles précèdent d'environ un an le projet de rénovation qu'elle a confié à Junior* ({§par10-dependance..par10-risque}, {§par10-pringle..par10-rapport}, {§par10-junior-qualite..par10-armoires}, {§par10-facade}, {§par10-connaissance..par10-reception}). {#par10-anteriorite}
 
 #### L'intérêt du demandeur à l'égard des travaux
 
@@ -149,7 +149,7 @@ remplace: "§§ 206 à 212 du document de travail du 19 novembre 2026 (commit d2
 
 #### Conclusion
 
-1. *Le rachat d'août 2014 est l'aboutissement de la démarche de partage que le demandeur a engagée en juin 2013, seize jours après un plan qui faisait de la résidence un risque financier pour lui. Cette démarche précède d'environ un an les rénovations* ({§par10-risque}, {§par10-partage}, {§par10-aboutissement}, {§par10-anteriorite}). {#par10-conclusion}
+1. *Le rachat d'août 2014 est l'aboutissement de la démarche de partage que le demandeur a engagée en juin 2013, dès qu'il a découvert un plan qui faisait de la résidence un risque financier dépendant du bon vouloir de la défenderesse. Cette démarche précède d'environ un an les rénovations* ({§par10-dependance..par10-risque}, {§par10-partage}, {§par10-aboutissement}, {§par10-anteriorite}). {#par10-conclusion}
 
 1. *Le paragraphe 10 rattache le rachat à un refus du demandeur sans qu'aucune pièce n'établisse ce lien, et qualifie de nécessaires des travaux sans en nommer aucun. Les transformations décrites relèvent d'un réaménagement* ({§par10-absence..par10-pieces-reparations}, {§par10-reamenagement-these}, {§par10-refus-vente}). {#par10-conclusion-necessite}
 
@@ -169,6 +169,6 @@ remplace: "§§ 206 à 212 du document de travail du 19 novembre 2026 (commit d2
 8. **Me Ayoub.** Elle est l'autrice du plan, non de la requête ; la section ne lui impute aucune omission dans la requête. Aucune qualification morale à son sujet (convention).
 9. **Vocabulaire.** Aucune qualification juridique ; le fondement juridique du risque (usage exclusif lié à la garde) est réservé à la section de droit (débat, section 24). Les mots « cosmétiques » et « illogique » ne sont pas repris.
 10. **Version 2 (18 décembre 2026, P598).** Débat, sections 1 à 14 ; rapport du correcteur (commit `454587f`). Version : `archive/2026-12-18_par10_v2/`.
-11. **Version 3 (19 décembre 2026, P599).** Réponse à l'évaluation de la v2 (R1 à R13, réponses du rédacteur et du demandeur dans `analyses_experimentales/evaluation_par10_v2_2026-12-18.md`) et débat, sections 15 à 24. Bloc complet, l'élagage étant reporté à la vue d'ensemble. Retirés : l'entretien antérieur (conduits, comptoir, sablage ; les messages portent sur les nouveaux conduits et le nouveau comptoir, section 21), le sort des allégations et l'absence de plainte (section 22). Ajouts : le levier du plan et la dépendance au bon vouloir de la défenderesse ; le mobile au témoignage ; le locataire sans bail, le départ et la requête de 2015 muette sur la résidence (concordance, non indice de la cause, section 23) ; l'antériorité ; l'intérêt du demandeur (incitatif, améliorations, refus sans vente). Version antérieure : `archive/2026-12-19_par10_v3/`.
+11. **Version 3 (19 décembre 2026, P599).** Réponse à l'évaluation de la v2 (R1 à R13, réponses du rédacteur et du demandeur dans `analyses_experimentales/evaluation_par10_v2_2026-12-18.md`) et débat, sections 15 à 24. Bloc complet, l'élagage étant reporté à la vue d'ensemble. Retirés : l'entretien antérieur (conduits, comptoir, sablage ; les messages portent sur les nouveaux conduits et le nouveau comptoir, section 21), le sort des allégations et l'absence de plainte (section 22). Ajouts : le levier du plan et la dépendance au bon vouloir de la défenderesse ; le mobile au témoignage ; le locataire sans bail, le départ et la requête de 2015 muette sur la résidence (concordance, non indice de la cause, section 23) ; l'antériorité et sa coïncidence avec la découverte du risque (demandeur, 19 décembre, 11 h) ; l'intérêt du demandeur (incitatif, améliorations, refus sans vente). Version antérieure : `archive/2026-12-19_par10_v3/`.
 12. **Orthophotos.** Les orthophotos de 2013 et de 2015 seront versées en base par le demandeur ; leurs fiches sont à créer. `par10-piscine` reste au témoignage jusque-là.
 13. **Montant des travaux.** La v2 rapportait « près de 100 000 $ » ; le demandeur a dit « 80 000 $ » le 18 décembre (débat, section 16). Chiffre à confirmer.
