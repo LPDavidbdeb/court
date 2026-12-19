@@ -72,3 +72,10 @@ Ouvert le 19 décembre 2026. Rédacteur : Claude. Bloc : `blocs/par56_58_assuran
 - Témoignage, à dater : « Selon le demandeur, la défenderesse lui a demandé quels documents fournir pour obtenir un remboursement ; il lui a répondu, et elle n'a pas donné suite. »
 
 **Questions restantes.** Date et support de la question de la défenderesse ; qui a soumis les réclamations de juillet ; absence de la séance du 15 septembre au relevé.
+
+## 8. Décisions du demandeur (19 décembre, 15 h 25)
+
+- **Remboursements de juillet.** « Je ne mentionnerais pas les paiements, seulement l'absence de demande, c'est suffisant. » Les paragraphes sur juillet (`par56-trois-depenses`, `par56-depenses-juillet`, `par56-tarif`, `par56-lettre-psychologue`, `par56-remboursements`, `par56-demande-remise`) sont retirés au profit de l'absence de demande.
+  - Risque noté (une ligne) : le relevé `piece_pdf-63.md`, cité pour les paiements au fournisseur, montre aussi ces lignes ; la partie adverse peut les soulever. La réponse reste dans ce débat (section 7).
+- **La question de la défenderesse sur les pièces à fournir.** Un fil de discussion existe ; il n'est pas dans l'extraction des courriels de 2009 à 2015 ni dans les fiches. Date et support à préciser ; une fiche est à créer par le correcteur.
+- **Les réclamations.** Témoignage : « Selon le demandeur, après son départ, il n'a jamais accompagné les enfants chez un médecin, un pharmacien, un dentiste ou une psychologue. » Toutes les réclamations au nom des enfants ont été faites pendant qu'ils étaient sous la responsabilité de la défenderesse. Cela renforce `par56-jour-acces` contre « lui seul peut bénéficier […] lorsqu'il a les enfants ».
