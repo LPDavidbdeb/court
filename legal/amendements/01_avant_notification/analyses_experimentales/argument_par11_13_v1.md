@@ -263,3 +263,19 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 - **Double tranchant.** L'absence peut aussi nourrir l'image du désengagement que conteste le bloc des §§ 19 à 35. Elle n'est utilisable contre le motif financier que si le texte donne, au témoignage, la raison de l'absence. À demander au demandeur.
 
 **Formulation proposée (sous réserve de cette raison).** *Le demandeur ne s'est pas présenté à l'audience du 14 janvier 2016, où la pension a été fixée avec une majoration. Cette absence s'accorde mal avec un refus motivé par l'intérêt financier.*
+
+**Raison de l'absence, selon le demandeur (13 h 22).**
+- La légitimité du processus judiciaire en matière de garde est l'intérêt de l'enfant.
+- Or ce que la défenderesse demande au § 26 ne change pas la situation des enfants. Ce sont les accès mêmes que le demandeur avait mis en place dès la rupture, et dont le maintien avait été associé à l'intérêt des enfants.
+- La seule raison pour laquelle il se serait présenté aurait été financière.
+
+**Analyse.**
+- Le § 26 demande « des accès réguliers auprès des enfants mineurs, à raison d'une (1) fois par semaine ». C'est le régime du dimanche, établi à la demande du demandeur (§ 20) et maintenu au nom de la routine (`par19-maintien`, `par19-conduite-demandeur`).
+- Sous le motif tenant aux enfants, il n'y avait rien à contester, puisque la requête demandait le régime que la défenderesse elle-même rattachait à leur intérêt. Sous le motif financier, la présence était attendue.
+- L'absence départage donc en faveur du motif déclaré. Elle répond aussi à la lecture du désengagement : se présenter pour combattre ce régime aurait contredit le critère que le demandeur avait accepté.
+
+**Limite.** Par son absence, le demandeur a aussi laissé passer d'autres conclusions (autorité parentale, voyages, majoration de 20 %). Le jugement par défaut n'en vérifie pas le fond (`p2_axe2_grief`). La concession du § 31 couvre une partie de l'autorité parentale.
+
+**Formulations proposées.**
+- Témoignage : « Selon le demandeur, la requête demandait de consacrer, pour les enfants, le régime qu'il avait mis en place dès la rupture ; seul un motif financier l'aurait amené à se présenter à l'audience. »
+- Thèse : *Sur ce qui concernait les enfants, la requête demandait au tribunal de consacrer le régime que le demandeur avait mis en place dès la rupture et que la défenderesse rattachait à leur intérêt. Son absence à l'audience du 14 janvier 2016, où la pension a été fixée avec une majoration, s'accorde avec un motif tenant aux enfants, non avec un motif financier.*
