@@ -88,3 +88,10 @@ Ouvert le 19 décembre 2026. Rédacteur : Claude. Bloc : `blocs/par56_58_assuran
 - Témoignage retenu dans le texte (le 7 octobre en note) : *il avait consenti aux consultations, mais il n'était informé ni de leurs dates ni des dépenses engagées ; la défenderesse ne lui a jamais demandé de les rembourser*.
 - Le témoignage « jamais accompagné les enfants chez un professionnel » n'est pas repris : `par56-jour-acces` l'établit par les pièces (§ 20 et relevé).
 - Décision : « procède » (15 h 31). Bloc v2 (P606).
+
+## 10. Juillet rétabli (19 décembre, 15 h 34 à 15 h 39)
+
+- Le demandeur : « Élise a-t-elle pu utiliser les assurances ? » Oui : les trois consultations de juillet ont été remboursées. Taire juillet perd l'argument favorable (refus d'utilisation contredit pour les consultations de spécialistes) et garde le risque.
+- Le demandeur : l'argent est versé à son compte parce qu'il est l'assuré et paie les primes ; il y est resté parce qu'elle ne l'a pas avisé, et un dépôt de 88 $ passe inaperçu.
+- Qui a soumis : le rédacteur note que le relevé donne la date de la consultation, non celle de la réclamation. Le demandeur précise : vrai seulement pour les dépôts au participant ; pour les paiements au fournisseur, la réclamation est faite au point de service. Pour juillet, il n'avait ni les reçus ni connaissance des dépenses.
+- Décision : « oui parfait » (15 h 39). Bloc v3 (P607) : `par56-remboursements-juillet`, `par56-assure`, `par56-utilisation-consultations`, `par56-avis`, `par56-soumission` ; notes 7 et 8bis.

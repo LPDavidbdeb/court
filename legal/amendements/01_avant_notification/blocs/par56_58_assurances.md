@@ -1,9 +1,9 @@
 ---
 bloc: par56_58_assurances
 requete: [56, 57, 58]
-statut: v2 (P606), à soumettre au réviseur
+statut: v3 (P607), à soumettre au réviseur
 depend_de: []
-registre: [P315, P369, P370, P312, P313, P314, P320, P316, P321, P322, P606]
+registre: [P315, P369, P370, P312, P313, P314, P320, P316, P321, P322, P606, P607]
 remplace: "§§ 217 à 227 du document de travail du 19 novembre 2026 (commit d27ef4c) ; sections/proposition_par56_58_assurances.md"
 ---
 
@@ -73,11 +73,21 @@ remplace: "§§ 217 à 227 du document de travail du 19 novembre 2026 (commit d2
 
 1. Au paragraphe 22, que le demandeur admet, la requête affirme : « Afin d'accompagner les enfants dans le processus de la rupture, de consentement entre les parties, la demanderesse a consulté la psychologue Dr. Claudia Écrement, les 9, 24 et 30 juillet et le 15 septembre 2015 » (`legal/piece_document-1.md`). {#par56-consultations-p22}
 
+1. Pour les consultations des 9, 24 et 30 juillet 2015, l'assureur rembourse 88 $ sur chaque dépense de 110 $ ; le relevé indique un dépôt direct au participant (`legal/piece_pdf-63.md`). {#par56-remboursements-juillet}
+
+1. Selon le demandeur, les remboursements sont versés au participant parce qu'il est l'assuré du régime et en paie les primes. {#par56-assure}
+
+1. *Les assurances ont donc servi pour les consultations de spécialistes que vise le paragraphe 57* ({§par56-consultations-p57..par56-remboursements-juillet}). {#par56-utilisation-consultations}
+
 1. Le premier courriel de la psychologue au demandeur figurant au dossier est daté du 16 septembre 2015 (`legal/piece_thread-16_ecrement_2015.md`). {#par56-premier-courriel}
 
 1. Le tarif de la psychologue est communiqué au demandeur le 17 septembre 2015, en réponse à sa question de la veille : « Les frais sont de 110$/ rencontre d'une heure » (`legal/piece_thread-16_ecrement_2015.md`). {#par56-tarif-septembre}
 
 1. Selon le demandeur, il avait consenti aux consultations, mais il n'était informé ni de leurs dates ni des dépenses engagées. {#par56-consentement-dates}
+
+1. Selon le demandeur, la défenderesse ne l'a pas avisé que ces dépenses avaient été engagées, et les dépôts de 88 $ sont passés inaperçus dans son compte. {#par56-avis}
+
+1. Selon le demandeur, il n'a pas soumis ces réclamations : il n'avait ni les reçus ni connaissance des dépenses. {#par56-soumission}
 
 1. Selon le demandeur, la défenderesse, qui avait engagé ces dépenses, ne lui a jamais demandé de les rembourser. {#par56-consultations-temoignage}
 
@@ -135,7 +145,8 @@ remplace: "§§ 217 à 227 du document de travail du 19 novembre 2026 (commit d2
 4. **Les relevés (registre P320).** Obtenus par le demandeur après le serment ; ils documentent des événements de la période. La connaissance de la défenderesse ne repose pas sur eux. Les montants et les dates viennent des fiches `piece_pdf-63.md` et `piece_pdf-64.md` ; une vérification visuelle des PDF (`media/pdf_documents/2015.pdf` et `2016.pdf`) est requise avant le dépôt. Dans la demande déposée, ces relevés portent les cotes P-84 et P-85.
 5. **Le même jour.** Le 11 janvier 2016, la défenderesse écrit aussi au demandeur avoir demandé à l'avocate de retirer la caractérisation du père non impliqué (`legal/piece_thread-12_email-16.md`). La demande déposée (§ 25) rapproche déjà les deux faits ; ce rapprochement relève du bloc des paragraphes 6 et 15 à 17, et n'est pas repris ici.
 6. **Formulations (registre P316 et P321).** L'exclusion du demandeur repose sur le § 20 ; la présence de la défenderesse au point de service, sur le § 57 lui-même.
-7. **Juillet 2015 (registre P606).** Sur décision du demandeur, la section ne traite que de l'absence de demande ; les remboursements de juillet ne sont pas exposés. Le relevé (`piece_pdf-63.md`) montre trois remboursements de 88 $ versés au compte du participant les 9, 24 et 30 juillet 2015, aux dates des consultations du § 22. Si la partie adverse les soulève : avant le jugement, aucune règle de remboursement n'existait ; l'obligation naît de la demande (jugement du 14 janvier 2016 : « dans les 10 jours de la demande qui lui sera faite par madame avec pièces justificatives ») ; la défenderesse, qui avait engagé les dépenses, avait l'information ; aucune demande n'est documentée. Débat : `argument_par56_58_v1.md`, sections 7 à 9.
+7. **Juillet 2015 (registre P606 et P607).** D'abord retirés (P606), les remboursements de juillet sont rétablis (P607) : ils montrent que l'assurance a servi pour les consultations de spécialistes que vise le § 57. La partie adverse peut relever que l'argent a été versé au compte du demandeur. Réponse : le régime verse les remboursements au participant ; avant le jugement, aucune règle de remboursement n'existait ; l'obligation naît de la demande (jugement du 14 janvier 2016 : « dans les 10 jours de la demande qui lui sera faite par madame avec pièces justificatives ») ; la défenderesse, qui avait engagé les dépenses, avait l'information ; aucune demande n'est documentée. Primes : vérifier si les talons de paie de 2015 les montrent (pièce possible). Débat : `argument_par56_58_v1.md`, sections 7 à 10.
+8bis. **Date de la réclamation.** Pour les prestations payées au fournisseur, la réclamation est faite au point de service, le jour de la prestation : aucune n'ayant eu lieu un dimanche, le demandeur ne les a pas faites. Pour les dépôts directs au participant, la réclamation peut être soumise plus tard, à partir des reçus : d'où `par56-soumission`, fondé sur l'absence de reçus et d'information, non sur le jour de la semaine.
 12. **Question restée sans suite.** Selon le demandeur, la défenderesse lui a demandé quels documents fournir pour obtenir un remboursement ; il a répondu, et elle n'a pas donné suite. Le fil n'est pas au corpus ; date et support à préciser avant toute mention.
 13. **Le § 22 et le consentement.** Le demandeur admet le § 22. Consentir aux consultations n'emporte pas la connaissance de leurs dates ni des dépenses ; le courriel du 7 octobre 2015 (« Je suis bien heureux que mes enfants aient pu profiter de vos services ») est postérieur aux séances et ne porte ni sur les dates ni sur les montants. Le tarif est connu du demandeur à partir du 17 septembre 2015 : `par56-consentement-dates` ne vise que la période des séances.
 8. **Le mécanisme (`par56-refus-utilisation`).** Verser la documentation de l'assureur sur le paiement direct (absence d'autorisation transaction par transaction).
