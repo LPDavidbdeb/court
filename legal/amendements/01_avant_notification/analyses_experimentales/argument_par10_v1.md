@@ -198,3 +198,27 @@ Les sections 15 à 18 (incitatif, améliorations, refus sans vente) sont des inf
 **Précision du demandeur (20 h 08).** « les photos montrent le changement de la porte et des fenêtres, et l'ajout d'une piscine ». Les photographies jouent deux rôles dans l'option A.
 - **Datation.** La porte et la fenêtre sont d'origine en juillet 2014 et changées en mai 2015. Le changement est donc postérieur à juillet 2014, plus d'un an après la démarche de vente. Pour la piscine, seules les orthophotos (absente en 2013, présente en 2015) donneront des dates ; leurs fiches sont à créer. La vue satellite n'est pas datée.
 - **Nature.** Une piscine n'est pas une réparation nécessaire. La porte et la fenêtre sont neutres : les vues montrent un changement d'aspect, pas l'état antérieur (R10).
+
+## 20. Bloc complet ; entretien ; allégations de 2013 (19 décembre, 10 h 01)
+
+**Décision.** Option B, le bloc complet. L'élagage viendra une fois la vue d'ensemble établie.
+
+**Entretien.** Le demandeur : « l'historique montre que les réparations nécessaires étaient effectuées ». Le nettoyage des conduits et le sablage du comptoir ont normalement eu lieu avant les rénovations et avant l'installation du nouveau système de chauffage. Le comptoir de bois a été installé à leur arrivée en 2009. Dates des discussions à valider.
+
+Dates vérifiées dans `legal/piece_chat_travaux_2014.md` :
+- **2 septembre 2014.** « hier tu disais que tu as nettoyé tous les conduits sauf un? » ; « donc pas besoin de les faire nettoyer pour partir la fournaise sauf celui de l'entrée? » ; « car le monsieur vient demain ». Le nettoyage par le demandeur précède la mise en marche de la fournaise. Le choix d'affecter l'indemnité au chauffage date de juillet 2013 (courriel 137).
+- **7 octobre 2014.** « Pour le comptoir as tu teint avec un pinceau ou un en mousse » ; « Pinceau ». La teinture est antérieure, en 2009 selon le demandeur. Le demandeur conseille ensuite le sablage (« Faudrait que tu le sable avec un papier tres fin et que tu enleves le poele svp », message 59). Élise lui demande de sabler (message 64). Le sablage d'octobre 2014 est une remise en état pendant le réaménagement ; il n'est pas antérieur aux rénovations.
+
+**Effet des allégations : correction de Claude.**
+- P591 vise l'effet des allégations de la requête sur le portrait du père. Il ne vise pas les allégations du courriel du 11 juin 2013 : selon le demandeur, celles-ci n'ont jamais été communiquées à des tiers.
+- Le plan a eu deux effets concrets, selon le demandeur :
+  1. La mobilisation de la violence conjugale pour justifier des restrictions d'accès, jusque-là expliquées par le jeune âge des enfants. Exemple : 30 juin 2013 ; aveu d'Élise pour l'effet global. Ce point relève du § 19 et de l'axe 1 ; il est seulement renvoyé dans le § 10.
+  2. L'effet de sa connaissance du plan sur son comportement. Seul le bon vouloir d'Élise le séparait d'une intervention de l'État qui, selon le plan, le priverait de son domicile et de sa relation avec ses enfants. Pour le § 10, c'est le cœur du risque.
+- Les qualifications morales visant Me Ayoub (vérité, assermentation, scrupules) restent hors du texte (convention).
+
+**Sort des allégations.** « Elles ne l'ont jamais été, mais elles n'ont jamais été utilisées. » Dans le plan, elles servent à faire sortir le demandeur du domicile et à créer un précédent. Son départ de 2015 a rendu cet objectif caduc. Élise s'est inspirée de la suggestion pour justifier des restrictions d'accès.
+
+**Absence de plainte.** « ce n'est pas selon moi, le projet à consentement ainsi que la requête de novembre l'affirment ».
+- Requête, § 3 : « Les enfants ne font pas l'objet d'une décision de la Cour du Québec, chambre de la jeunesse ni d'une instance en cours, ni d'une entente avec le directeur de la protection de la jeunesse. »
+- Projet de consentement (`piece_pdf-5.md`, C8) : même énoncé, sans l'instance.
+- Portée : les deux pièces établissent l'absence de dossier de protection de la jeunesse. Elles ne disent rien d'une plainte policière. La fiche avertit qu'il s'agit d'un récital usuel, à ne pas survendre.
