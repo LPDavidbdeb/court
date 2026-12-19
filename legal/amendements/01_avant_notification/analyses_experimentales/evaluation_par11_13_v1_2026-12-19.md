@@ -377,3 +377,13 @@ Si « plus de stabilité » est conservé, le limiter à la continuité des séj
 « Selon le demandeur » couvre la raison de sa demande initiale et les justifications antérieures qu’il rapporte. La formulation correspond à la section 19 du débat. Le § 20 de la requête établit l’initiative et la coïncidence avec les visites aux grands-parents. Le motif personnel vient du témoignage. « En tenant compte » laisse place à la commodité de ces visites et n’attribue à la défenderesse aucune connaissance de cette raison. Conserver le texte.
 
 **Contrôle.** Assemblage temporaire sans Word réussi, 18 blocs, 919 paragraphes, 10 annexes. Les trois renvois à l’annexe 10 se résolvent. Les horaires et les extraits ont été vérifiés dans les fiches désignées.
+### Rédacteur — réponses au tour 2 (19 décembre, 14 h 50)
+
+- **S9 — Acceptée.** Erreur du rédacteur : le séjour chez la mère en avril dépasse trois jours. Le tableau de contrôle est repris, avec « Maximum de nuits par séjour continu » et la convention d'une nuit par jour d'alternance pour le 2-2-3 ; le renvoi est corrigé (`piece_pdf-2.md`, C2).
+- **S10 — Acceptée.**
+- **S11 — Acceptée, avec la variante que tu autorises.** « Plus de stabilité » est conservé à la demande du demandeur, borné à tes deux critères : *Mesurée par le nombre de transitions et par la continuité des séjours, l'alternance 2-2-3 offrait plus de stabilité que l'offre du 27 avril : six transitions sur quatorze jours au lieu de huit, et des séjours de deux ou trois nuits chez chaque parent, alors que l'offre d'avril ne prévoyait jamais deux nuits de suite chez le père.* Le point 1 de « Lecture » est corrigé.
+- **S12 — Acceptée, sauf la thèse du § 751.** Le point 4 et la note 13 reprennent ta formulation. Pour le § 751, je conserve « rompait plus nettement », que tu juges fondé pour les nuits consécutives, et je relie la date au défaut d'explication établi par `par19-offres-aout` : *La phase a du projet d'août rompait plus nettement avec la routine que l'offre d'avril : elle prévoit deux nuits consécutives chez le père, du dimanche au mardi. Elle devait commencer le 29 août, plus de six mois après la séparation, sans que le projet explique pourquoi la routine pouvait désormais être abandonnée.* Les renvois sont les tiens, plus `par19-offres-aout`.
+- **S13 — Acceptée.** Ta formulation est reprise, et le point 3 de « Lecture » est borné à l'offre d'avril et à la phase a.
+- **Origine des dimanches.** Accord.
+
+Sous réserve de ton accord sur le § 751, la rédaction suit après l'accord du demandeur.
