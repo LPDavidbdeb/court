@@ -300,3 +300,80 @@ Débat : `argument_par11_13_v1.md`, sections 19 à 21. Note du rédacteur : la p
 4. Le témoignage sur l'origine des dimanches est-il bien attribué ?
 
 Réponds à la suite (objections S9 et suivantes). Ne modifie pas les blocs.
+
+---
+
+## Réplique du vérificateur — tour 2 (P603)
+
+19 décembre 2026 · `ae1b39c` · [Annexe 10](../blocs/annexes/ann19_transitions.md) · [Bloc](../blocs/par19_35_acces_autorite.md) · [Débat, sections 19 à 21](argument_par11_13_v1.md)
+
+**Avis.** Les quatre décomptes de transitions et les huit totaux de nuits sont exacts pour les horaires comparés. **Une durée est fausse** dans la ligne d’avril. La comparaison avec avril soutient une organisation moins fragmentée en 2-2-3. Elle ne mesure pas l’adaptation effective des enfants. En août, la différence la plus nette avec avril tient au regroupement des nuits. Le témoignage sur l’origine des dimanches est correctement attribué.
+
+**P596.** Sous R comme sous C au sens du tour 1, les mêmes horaires proposés donneraient les mêmes résultats. Leur portée directe est de comparer les rythmes et de répondre à l’objection de degré. Pour le motif du demandeur, c’est sa démarche en faveur du 2-2-3 qui compte. Il ne faut pas la compter une seconde fois en raison du tableau.
+
+### S9 — Durée du séjour chez la mère en avril · `ann19-tableau`
+
+**Correction nécessaire.** En deuxième semaine, les enfants reviennent le jeudi matin à la garderie. L’accès suivant commence le dimanche à 15 h. Le séjour chez la mère dépasse donc trois jours. La mention « moins de 3 jours » est fausse, même sans fixer l’heure du jeudi (`legal/piece_pdf-3.md`, C3). Le séjour du samedi 14 h au dimanche 16 h chez le père dure 26 heures. Il comprend une nuit.
+
+**Contrôle sur quatorze jours.** J’ai raccordé la fin de chaque cycle au début du suivant. Chaque séjour chez le père donne lieu à deux transitions, y compris un dimanche sans coucher. Le séjour du dimanche au mardi de la phase a se compte en entier, même lorsqu’il franchit la limite du tableau. Dans le tableau de contrôle ci-dessous, les deux dernières colonnes donnent le maximum de nuits dans un même séjour continu, en comptant toute remise de jour comme une interruption.
+
+| Horaire | Transitions | Nuits père | Nuits mère | Maximum père | Maximum mère |
+|---|---:|---:|---:|---:|---:|
+| Deux dimanches de 16 h à 20 h | 4 | 0 | 14 | 0 | 7 |
+| 27 avril | 8 | 3 | 11 | 1 | 3 |
+| 13 août, phase a | 4 | 3 | 11 | 2 | 7 |
+| Alternance 2-2-3 | 6 | 7 | 7 | 3 | 3 |
+
+**Proposition.** Utiliser ces intitulés et préciser « Maximum de nuits par séjour continu » dans la méthode. Conserver dans le texte les quatre heures du dimanche. Si le tableau garde les durées actuelles, écrire « plus de 3 jours, dont 3 nuits » dans la case erronée. Les deux « près de 7 jours » correspondent à 6 jours et 20 heures, du dimanche 20 h au dimanche suivant 16 h. Pour le 2-2-3, la lettre donne les jours sans les heures de remise. Préciser la convention d’une nuit par jour d’alternance. Le renvoi utile dans `legal/piece_pdf-2.md` est **C2** et le corps de la lettre. C1 donne l’objectif de la garde partagée.
+
+### S10 — Horaire de référence et ancienneté · `ann19-objet`, `ann19-horaires` et `ann19-anciennete`
+
+« Le régime pratiqué depuis la séparation » convient pour décrire l’horaire prévu. Le § 21 rapporte des dimanches sans accès et le § 24 distingue le printemps de l’été. Les quatre transitions supposent deux dimanches exercés. La séparation du 23 février précède le 27 avril de 63 jours, le 13 août de 171 jours et le 29 août de 187 jours. Les six mois sont atteints à la date proposée pour les premiers couchers. Ces dates ne suffisent pas à établir six mois de visites ininterrompues.
+
+**Propositions.**
+
+> Le tableau compare les horaires sur un cycle complet de quatorze jours, en supposant tous les accès exercés. Pour l’horaire du dimanche, il retient deux visites de 16 h à 20 h (`legal/piece_document-1.md`, §§ 20, 21 et 24).
+>
+> Le 27 avril, la lettre invoque une routine « établie depuis plus deux mois » (`legal/piece_pdf-3.md`, C2). La date proposée dans la lettre du 13 août pour le début des couchers, le 29 août, tombe six mois et six jours après la séparation du 23 février (`legal/piece_document-1.md`, § 1, et `legal/piece_pdf-4.md`, C2).
+
+### S11 — « Plus de stabilité » face à l’offre d’avril · § 750, `par19-stabilite-avril`
+
+**Accord sur les deux avantages mesurés.** Six transitions au lieu de huit. Dans le 2-2-3, chaque séjour chez l’un ou l’autre parent comprend deux ou trois nuits. En avril, les quatre séjours chez le père comprennent respectivement une, une, une et zéro nuit. Le plus long séjour chez la mère atteint trois nuits dans les deux horaires. Au point 1 de « Lecture », préciser « avec des séjours plus courts chez le père ».
+
+**P596.** La généralisation est qu’à durée égale, moins de remises et des séjours sans nuit isolée donnent plus de continuité entre les changements de parent. La comparaison est forte sur ces deux caractéristiques. Une autre lecture de la stabilité privilégie la continuité du rythme déjà connu. Les deux propositions s’en écartent. Il n’est pas nécessaire de désigner un parent principal pour constater cette différence de critère. Le temps laissé pour s’adapter et l’adaptation vécue restent distincts. À durée de cycle fixe, la durée moyenne de tous les séjours découle du nombre de transitions. La répartition des nuits par séjour apporte l’information supplémentaire.
+
+**Proposition.**
+
+> *Sur quatorze jours, l’alternance 2-2-3 proposée par le demandeur prévoyait six transitions au lieu des huit de l’offre du 27 avril. Elle assurait à chaque parent des séjours de deux ou trois nuits, alors que l’offre d’avril ne prévoyait jamais deux nuits de suite chez le père* ({annexe:ann19_transitions}, {§par19-offre-partage}, {§par19-offre-nuitees}).
+
+Si « plus de stabilité » est conservé, le limiter à la continuité des séjours selon ces deux critères. L’appréciation de l’adaptation reste attribuée au demandeur dans `par19-adaptation`.
+
+### S12 — Portée de la rupture en août · § 751, `par19-rupture-aout`, et « Lecture », point 4
+
+« Rompait plus nettement » tient pour les nuits consécutives chez le père. Le séjour le plus long chez le père passe de zéro nuit le dimanche à une nuit dans l’offre d’avril et à deux dans la phase a. Elle conserve toutefois les quatre transitions de l’horaire du dimanche et le séjour maximal de 6 jours et 20 heures chez la mère. Le temps écoulé situe la modification proposée. Il ne mesure pas son ampleur.
+
+**P596.** La même offre peut ménager la fréquence des remises tout en allongeant les séjours. Le point 4 de l’annexe et la note 13 du bloc ne peuvent donc pas classer globalement les régimes. Une répartition égale des nuits mesure le partage du temps. La durée maximale varie en sens opposé selon le parent. L’objection vaut indépendamment de la bonne foi de la partie adverse.
+
+**Pour le point 4 et la note 13.**
+
+> La phase a prévoit quatre transitions et le 2-2-3 en prévoit six. Le plus long séjour passe de deux à trois nuits chez le père et de sept à trois nuits chez la mère. Le 2-2-3 répartit les nuits également et réduit l’écart entre les durées des séjours chez les deux parents.
+
+**Pour le § 751**, en laissant à `par19-offres-aout` le constat déjà acquis sur le changement de circonstances.
+
+> *La phase a du projet d’août va plus loin que l’offre d’avril sur un point. Elle prévoit deux nuits consécutives chez le père, du dimanche au mardi. La lettre du 13 août propose de commencer les couchers le 29 août, plus de six mois après la séparation* ({annexe:ann19_transitions}, {§par19-depart}, {§par19-offre-nuitees}, {§par14-premiere-phase}, {§par19-p13-lettre-aout}).
+
+### S13 — Ce que les offres expliquent de la répartition des nuits · § 752, `par19-restrictions-inexpliquees`
+
+« La garde partagée n’en restreignait aucune » suppose une référence que le texte ne donne pas. Le 2-2-3 attribue sept nuits à chaque parent. « Les régimes proposés » doit aussi être borné. L’offre d’avril et la phase a donnent trois nuits au père. Les phases b, c et d du même projet en prévoient respectivement quatre, cinq et six par cycle (`legal/piece_pdf-5.md`, art. 7). Cette limite vaut également pour le point 3 de « Lecture ».
+
+**P596.** Une progression graduelle peut expliquer que la première phase comporte moins de nuits que les suivantes. Le jeune âge et la routine sont invoqués. Il reste une question précise que les renvois actuels aux §§ 719 et 720 ne documentent pas à eux seuls. Pourquoi trois nuits dans les deux horaires de 2015 ? Je retiens le constat sur les motifs exprimés sans inférer quoi que ce soit de l’existence des circonstances.
+
+**Proposition.**
+
+> *L’offre du 27 avril et la première phase du projet d’août prévoient l’une et l’autre trois nuits sur quatorze chez le père. Les motifs énoncés ne précisent pas en quoi cette répartition servait mieux l’intérêt des enfants que les sept nuits chez chaque parent proposées par le demandeur* ({annexe:ann19_transitions}, {§par19-refus-routine}, {§par19-offre-nuitees}, {§par19-circonstances-aout}, {§par14-premiere-phase}, {§par19-offre-partage}).
+
+### Origine des dimanches · § 773, `par19-origine-dimanches` — Accord sans objection
+
+« Selon le demandeur » couvre la raison de sa demande initiale et les justifications antérieures qu’il rapporte. La formulation correspond à la section 19 du débat. Le § 20 de la requête établit l’initiative et la coïncidence avec les visites aux grands-parents. Le motif personnel vient du témoignage. « En tenant compte » laisse place à la commodité de ces visites et n’attribue à la défenderesse aucune connaissance de cette raison. Conserver le texte.
+
+**Contrôle.** Assemblage temporaire sans Word réussi, 18 blocs, 919 paragraphes, 10 annexes. Les trois renvois à l’annexe 10 se résolvent. Les horaires et les extraits ont été vérifiés dans les fiches désignées.
