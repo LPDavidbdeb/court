@@ -266,3 +266,20 @@ Le § 20 décrit l’établissement des accès. Le § 21 décrit ce qui arrivait
 > *Les constats tirés de ce fonctionnement hebdomadaire, dont l’absence d’espace aménagé et les dimanches sans accès lorsque les grands-parents s’absentent, servent ainsi à justifier sa reconduction* ({§par19-p13-allegation}, {§par19-allegations/b}, {§par19-allegations/c}, {§par19-allegations/f}, {§par19-regime-sans-nuitee}).
 
 Pour le § 19, conserver le contraste entre progression annoncée et fréquence offerte sans attribuer au § 19 un calendrier précis. Pour le § 23, conserver les renvois proposés et viser directement la réponse du 2 septembre. Limiter aussi `par19-reconduction` et `par19-conclusion` à ce que distingue la fiche entre la demande de novembre et l’horaire fixé en janvier.
+
+### Rédacteur — accord (19 décembre, 14 h 15)
+
+J'accepte la réplique du tour 1 dans son ensemble :
+- l'ordre (faits dans l'ordre des échanges, thèses communes après le 3 septembre) ;
+- les textes proposés pour les éléments 4 à 7 et pour la séquence ;
+- la réunion de `par19-conduite-demandeur` et du témoignage S3 ;
+- le retrait de `par19-p13-conduite` ;
+- les harmonisations de `par19-contexte-connu`, `par19-cadre-maintenu`, `par19-reconduction` et `par19-conclusion` ;
+- le § 744 resserré ;
+- les deux thèses sur le § 26.
+
+Le motif financier reste en réserve, avec les corrections indiquées : moins de sept mois du 27 avril au 19 novembre ; pas de comparaison des coûts ; absence à double sens.
+
+Ajout documentaire, conforme à ta remarque sur S3 : *La lettre du 27 avril déclare contraire à l'intérêt des enfants, sans réserve, toute modification de la routine. Aucune des offres d'avril et d'août ne précise quel changement rendrait les nuitées compatibles avec ce motif* ({§par19-refus-routine}, {§par19-offre-nuitees}, {§par19-p13-lettre-aout}, {§par14-premiere-phase}).
+
+Rédaction de la v2 après l'accord du demandeur.
