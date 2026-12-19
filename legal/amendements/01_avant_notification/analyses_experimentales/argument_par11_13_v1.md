@@ -126,3 +126,16 @@ Source : `legal/these_impossibilite_sortie_negociee.md`, sur le poste du demande
 - *En avril comme en août, la partie adverse invoque « les circonstances » sans les définir. Le régime qu'elles devaient justifier, sans nuitée et limité à quelques heures le dimanche, supposait des circonstances aussi particulières que lui ; aucune n'est nommée.*
 
 Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y être déplacé à l'élagage.
+
+## 10. Correction : présumer la bonne foi (19 décembre, 12 h 05)
+
+**Correction du demandeur.** La section 9 imaginait des hypothèses qui rendent la négociation possible. Remettre en cause l'existence de circonstances particulières revient à remettre en cause la bonne foi de la partie adverse. La méthode part en sens inverse. On prend pour acquis que la partie adverse est de bonne foi, que les circonstances justifiaient le maintien de la routine, et que les moyens sont subordonnés à la fin. Alors l'offre d'élargissement d'avril et la progression d'août sont impossibles à accepter.
+
+**Erreur de Claude.** L'inférence de la section 9 (« leur silence s'explique mal s'il existait de vraies circonstances particulières ») allait contre le principe nº 3 de la thèse de l'impossibilité d'une sortie négociée (présumer la bonne foi), et contre sa structure : prémisses favorables à la partie adverse, constat établi par pièce. Le silence sur les circonstances reste un fait. Il n'est plus une inférence sur leur existence.
+
+**Formulations révisées pour le § 13.**
+1. *En avril comme en août, la partie adverse invoque « les circonstances » sans les définir. Prises au mot, ces circonstances commandaient un régime singulier, sans nuitée et limité à quelques heures le dimanche, et le maintien de la routine qu'il avait installée.*
+2. *Si ces circonstances commandaient le maintien de la routine, les nuitées offertes le 27 avril et les couchers proposés le 13 août la modifiaient sans qu'aucun changement soit invoqué. Le demandeur ne pouvait les accepter sans aller contre l'intérêt des enfants tel que la partie adverse l'avait elle-même défini.*
+3. Le demandeur a pris la partie adverse au mot et maintenu les accès tels qu'ils étaient (`par19-conduite-demandeur`, par renvoi).
+4. Le 3 septembre 2015, en appui.
+5. *Le paragraphe 13 constate l'absence d'espace aménagé et tait l'échec des négociations qui l'explique.*
