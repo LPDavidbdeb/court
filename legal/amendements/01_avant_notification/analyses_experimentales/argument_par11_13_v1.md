@@ -330,3 +330,9 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 - La séquence (section 17) : *Le demandeur n'a pas installé la routine invoquée : elle découlait de la séparation, pendant qu'il demandait la garde partagée. Après la lettre du 27 avril 2015, qui la déclarait conforme à l'intérêt des enfants, seul un changement de circonstances pouvait la modifier ; aucune offre n'en a invoqué.*
 - Témoignage S3 : « Selon le demandeur, faute d'un changement de circonstances invoqué, les accès du dimanche devaient rester tels qu'ils étaient, selon le motif que la partie adverse lui avait opposé le 27 avril. »
 - Clôture du § 20 : *Établis à la rupture à la demande du demandeur, les accès du dimanche sont ensuite restés tels qu'ils étaient : aucun changement de circonstances n'a été invoqué pour modifier une routine que la partie adverse déclarait conforme à l'intérêt des enfants.*
+
+## 18. La thèse du § 26 (19 décembre, 13 h 41)
+
+**Décision du demandeur.** Thèse acceptée : « oui, elle est documentaire ». Elle repose sur la requête elle-même (§§ 13, 20, 21 et 26) et sur le régime documenté (`par19-dimanches`, `par19-regime-sans-nuitee`, `par19-presence-tiers..par19-tiers-separation`) ; elle ne dépend pas du témoignage. Pour le § 21, le lien avec les restrictions de la vie commune reste au témoignage, mais la thèse n'en a pas besoin : elle constate seulement que les accès se tiennent chez les grands-parents.
+
+*Le paragraphe 26 demande de consacrer le régime dont les paragraphes 13, 20 et 21 décrivent les effets et qu'ils servent à justifier* ({§par19-allegations}, {§par19-p13-allegation}, {§par19-demande-hebdomadaire}, {§par19-dimanches}, {§par19-regime-sans-nuitee}, {§par19-presence-tiers..par19-tiers-separation}).

@@ -185,3 +185,5 @@ Réponds à la suite de ce rapport. Ne modifie pas les blocs. Commit et push.
 **Complément (13 h 50).** Réponse au double tranchant de la branche 2 : la routine naît de la séparation, pendant que le demandeur demande la garde partagée (4 mars et 20 avril). Le maintien des accès suit la lettre du 27 avril. Formulation : débat, section 17, fin.
 
 **Complément (14 h 00).** Correction du demandeur : il n'a pas « maintenu » les accès. Selon le critère du 27 avril, seul un changement de circonstances pouvait modifier la routine, et aucune offre n'en invoquait. Les reformulations de `par19-conduite-demandeur`, du témoignage S3, de la séquence et de la clôture du § 20 figurent au débat, section 17, fin. Elles remplacent les formulations qui attribuent le maintien au demandeur.
+
+**Complément (14 h 05).** Le demandeur accepte la thèse du § 26, qu'il tient pour documentaire : elle repose sur la requête elle-même et sur le régime documenté. Formulation et renvois : débat, section 18.
