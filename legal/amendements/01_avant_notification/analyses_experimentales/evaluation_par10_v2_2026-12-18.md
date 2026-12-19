@@ -297,3 +297,5 @@ La phrase « Le demandeur situe ces travaux avant le rachat » (R4) est retirée
 - § 511 : renvoi limité à `{§par19-plainte}`.
 
 Sous réserve de l'accord du demandeur sur cette lecture.
+
+**Précision du demandeur (19 h 38) sur `par10-charge`.** Le plan prévoyait aussi qu'il retourne vivre chez ses parents pour s'acquitter de ses obligations financières (alinéas c et d). Proposition révisée : *Le plan prévoyait que la défenderesse obtienne l'usage exclusif de la résidence et que le demandeur se reloge, en continuant d'assumer la moitié des charges et l'hypothèque, au besoin en vivant chez ses parents* ({§par10-plan}).
