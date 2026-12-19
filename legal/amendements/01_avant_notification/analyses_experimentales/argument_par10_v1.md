@@ -222,3 +222,17 @@ Dates vérifiées dans `legal/piece_chat_travaux_2014.md` :
 - Requête, § 3 : « Les enfants ne font pas l'objet d'une décision de la Cour du Québec, chambre de la jeunesse ni d'une instance en cours, ni d'une entente avec le directeur de la protection de la jeunesse. »
 - Projet de consentement (`piece_pdf-5.md`, C8) : même énoncé, sans l'instance.
 - Portée : les deux pièces établissent l'absence de dossier de protection de la jeunesse. Elles ne disent rien d'une plainte policière. La fiche avertit qu'il s'agit d'un récital usuel, à ne pas survendre.
+
+## 21. Retrait des gestes d'entretien (19 décembre, 10 h 37)
+
+**Correction du demandeur.** Il a vérifié les dates. Les messages ne documentent pas ce qu'il croyait.
+- Le nettoyage des conduits du 2 septembre 2014 porte sur les nouveaux conduits.
+- La teinture et le sablage d'octobre 2014 portent sur le nouveau comptoir.
+- Les deux suivent les rénovations ; ils ne les précèdent pas.
+- Le demandeur s'est occupé de ces tâches auparavant, mais sans preuve documentaire. Ce sont des points subsidiaires : « ce que nous avons n'est pas ce que je pensais que nous avions ».
+
+**Conséquences pour la v3.**
+- Retirés : `par10-entretien`, `par10-conduits`, `par10-comptoir`, `par10-entretien-these`, ainsi que les propositions de R4 et la partie de R11 qui s'y rapporte. Sont aussi retirés `par10-sablage` et `par10-sablage-sens` (R8).
+- Restent dans la section de l'état de la maison avant le rachat : la salle de bain de 2011, le sous-sol et l'indemnité de 2013, et l'absence de toute réparation nommée et de toute demande ou de tout refus documentés.
+- `par10-connaissance-partage` ne renvoie plus aux conduits ni au comptoir.
+- Après le rachat restent : les armoires, Junior selon le demandeur, les consultations de septembre 2014 (four, céramique, plafond du sous-sol), la demande de prêt pour payer Junior, le réaménagement, la façade et la piscine.
