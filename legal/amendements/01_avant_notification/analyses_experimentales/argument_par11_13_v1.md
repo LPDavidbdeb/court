@@ -336,3 +336,43 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 **Décision du demandeur.** Thèse acceptée : « oui, elle est documentaire ». Elle repose sur la requête elle-même (§§ 13, 20, 21 et 26) et sur le régime documenté (`par19-dimanches`, `par19-regime-sans-nuitee`, `par19-presence-tiers..par19-tiers-separation`) ; elle ne dépend pas du témoignage. Pour le § 21, le lien avec les restrictions de la vie commune reste au témoignage, mais la thèse n'en a pas besoin : elle constate seulement que les accès se tiennent chez les grands-parents.
 
 *Le paragraphe 26 demande de consacrer le régime dont les paragraphes 13, 20 et 21 décrivent les effets et qu'ils servent à justifier* ({§par19-allegations}, {§par19-p13-allegation}, {§par19-demande-hebdomadaire}, {§par19-dimanches}, {§par19-regime-sans-nuitee}, {§par19-presence-tiers..par19-tiers-separation}).
+
+## 19. Réponses du demandeur à l'évaluation de la v2 (19 décembre, 14 h 04)
+
+**§ 13 — Raison personnelle.** Une seule observation suffit, et elle est documentaire : aucun changement n'a été proposé depuis avril, et le temps s'est écoulé. Les deux militent pour le maintien de la routine, donc contre les couchers, donc contre un aménagement pour dormir. Le lien ne dépend pas du témoignage, qui n'en est qu'un complément. Force du § 13 révisée : forte.
+
+**§ 20 — Origine des dimanches.** « J'ai demandé les dimanches […] basé sur l'historique des justifications pour la mise en place de restrictions sur mes accès. » La demande initiale est donc elle-même conditionnée par les restrictions ; elle relie le § 20 au cadre du § 21. Témoignage proposé : « Selon le demandeur, il a demandé les accès du dimanche chez ses parents en tenant compte des restrictions que la défenderesse justifiait, pendant la vie commune, par la sécurité des enfants. »
+
+**§ 21 — Explications de rechange** (demandées par le demandeur).
+1. **La commodité.** Les accès se greffaient sur le souper hebdomadaire chez ses parents (§ 20 : « coïncidant ainsi avec ses visites hebdomadaires chez ses parents »). Sans souper, pas de visite.
+2. **La dépendance.** Il comptait sur l'aide de ses parents pour s'occuper d'enfants de 2 et 5 ans.
+3. **La logistique.** Le logement n'était pas équipé (§ 13).
+
+P596 : l'offre de garde partagée (4 mars 2015) départage. Elle aurait placé le demandeur seul avec les enfants la moitié du temps, ce qui est incompatible avec les explications 1 et 2. Les pièces de l'axe 4 (soins assumés seul pendant la vie commune) et l'échange du 30 juin 2013 (deux nuits seul avec Alexia) contredisent aussi l'explication 2. L'explication 3 est circulaire avec le § 13. Force du § 21 révisée : moyenne. L'offre de garde partagée y est un appui documentaire.
+
+**L'objection du degré — Le bénéfice des restrictions et deux mesures objectives.**
+- La partie adverse n'explique les restrictions que par « les circonstances » (non définies), l'âge et la routine. Aucun écrit n'énonce le bénéfice que les enfants en retirent (`par19-circonstances-lettre`, `par19-ecrits-posterieurs`).
+- Les deux mesures, sur quatorze jours :
+  - régime du dimanche : 4 transitions, aucune nuit ;
+  - offre du 27 avril : 8 transitions, 3 nuits, jamais deux nuits consécutives ;
+  - alternance 2-2-3 : 6 transitions, 7 nuits, séjours de 2 à 3 jours.
+- L'offre d'avril double donc les transitions du régime en place, et ne laisse qu'une nuit à la fois. Elle comporte plus de transitions que la garde partagée refusée, avec des séjours plus courts.
+- Me Poirier avait choisi le format 2-2-3 en raison du jeune âge des enfants (`piece_pdf-2.md`, C2).
+- **Limite.** Pour un enfant de 2 ans (Nicolas), une partie des recommandations privilégie des séparations courtes et fréquentes d'avec le parent principal. La partie adverse peut invoquer ce courant pour défendre les nuits isolées. Les mesures sont objectives ; leur lecture en termes de stabilité est contestable. Le nombre de transitions reste un fait.
+
+**Les phrases du fil avec Me Poirier.**
+- 8 mai : refus de l'accès progressif proposé par son propre avocat ; « je ne désire pas m'engagé dans une discussion couteuse et qui n'aboutira à rien ».
+- 12 mai (courriel 404) : il veut que la mère exerce l'autorité parentale sans lui demander la permission.
+- 15 mai : la pension « différente de si j'avais 30% de la garde ».
+- 21 mai : « Je suis à l'aise à voir mes enfants une fois par semaine » ; trois options « non négociables », dont « l'arrangement actuel avec transfert de l'autorité parentale » ; « c'est elle qui exerce toutes les responsabilités parentales ».
+
+**L'absence à l'audience — usage prévisible par la partie adverse.**
+1. Acquiescement : le demandeur a eu l'occasion de contester et ne l'a pas fait.
+2. Crédibilité : pourquoi contester en 2026 des allégations laissées sans réponse en 2016 ?
+3. Désintérêt : absent d'une audience portant sur la garde de ses enfants.
+
+Réponses disponibles :
+- un jugement par défaut ne vérifie pas le fond (`p2_axe2_grief`) ;
+- la requête ne demandait, pour les enfants, que le régime en place (section 16).
+
+La question 2 dépasse ces paragraphes ; elle concerne la demande entière (prescription, découverte du préjudice).
