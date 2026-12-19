@@ -236,3 +236,25 @@ Dates vérifiées dans `legal/piece_chat_travaux_2014.md` :
 - Restent dans la section de l'état de la maison avant le rachat : la salle de bain de 2011, le sous-sol et l'indemnité de 2013, et l'absence de toute réparation nommée et de toute demande ou de tout refus documentés.
 - `par10-connaissance-partage` ne renvoie plus aux conduits ni au comptoir.
 - Après le rachat restent : les armoires, Junior selon le demandeur, les consultations de septembre 2014 (four, céramique, plafond du sous-sol), la demande de prêt pour payer Junior, le réaménagement, la façade et la piscine.
+
+## 22. Le sort des allégations ne relève pas du § 10 (19 décembre, 10 h 44)
+
+**Réponse du demandeur.** Aucune plainte n'a été faite. Le plan n'a pas été exécuté au moment où il a été suggéré ; la vie commune s'est poursuivie jusqu'en 2015. Le plan a été exécuté en 2015 seulement, et une plainte était alors inutile vu le départ volontaire du demandeur. Il demande quel est le lien avec la vente de la maison, et à quoi servent ses réponses dans l'exercice.
+
+**Analyse.**
+- Dans le § 10, les allégations n'ont qu'une fonction : elles sont le levier du plan (garde exclusive d'urgence, usage exclusif de la résidence), donc la source du risque d'éviction.
+- Ce qui compte pour la cause de la vente, c'est ce que le demandeur savait en juin 2013, au moment de décider.
+- Le sort ultérieur des allégations relève du § 19 et de l'axe 1, où il est déjà traité (`par19-plainte`, `par19-requete-2015`) : jamais invoquées, aucune plainte, aucun dossier de protection de la jeunesse.
+- Ce sort ne change pas le risque de 2013. Il n'éclaire pas la cause du rachat.
+
+**Proposition pour la v3.** Retirer du § 10 :
+- `par10-sort-allegations` et `par10-plainte` ;
+- les formulations proposées sur la requête de 2015, sur l'objectif devenu caduc et sur l'énoncé relatif à la protection de la jeunesse (section 20).
+
+Garder :
+- la citation des allégations (`par10-allegations-2013`), présentée comme levier du plan ;
+- le témoignage sur la dépendance au bon vouloir de la défenderesse.
+
+Cette proposition rejoint R13 : le réviseur proposait déjà de supprimer le § 510 dans cette section.
+
+**Piste (une ligne, non soumise).** Le plan exécuté en 2015 a trouvé un demandeur qui n'était plus copropriétaire. La vente de 2014 l'avait soustrait aux charges d'une résidence qu'il quittait.
