@@ -1,7 +1,7 @@
 ---
 bloc: par28_29_mediation
 requete: [28, 29]
-statut: v3 du 19 décembre 2026 (P608), à soumettre au réviseur pour confirmation ; texte intégral du paragraphe 29 à confronter à l'original (note 8)
+statut: v4 du 19 décembre 2026 (P608), consensus avec le réviseur (M1 à M10) ; texte intégral du paragraphe 29 à confronter à l'original (note 8)
 depend_de: []
 registre: [P309, P310, P605, P608]
 remplace: "§§ 213 et 214 du document de travail du 19 novembre 2026 ; sections/proposition_par28_29_mediation.md (commit a291eee)"
@@ -19,7 +19,7 @@ remplace: "§§ 213 et 214 du document de travail du 19 novembre 2026 ; sections
 
 1. Le paragraphe 29 nomme Claudia Écrement et renvoie à la pièce P-4. {#par28-identification}
 
-1. *La succession des échanges des 7 et 8 octobre, le témoignage du demandeur et l'absence d'offre distincte dans les pièces examinées conduisent à rattacher les paragraphes 28 et 29 à la même intervention* ({§par28-allegations}, {§par28-jamais-proposee}, {§par28-p4}, {§par28-email-190..par28-six-semaines}). {#par28-intervention-unique}
+1. *La succession des échanges des 7 et 8 octobre, le témoignage du demandeur et l'absence d'offre distincte dans les pièces examinées conduisent à rattacher les paragraphes 28 et 29 à la même intervention* ({§par28-allegations}, {§par28-jamais-proposee..par28-autre-proposition}, {§par28-p4}, {§par28-email-190..par28-six-semaines}). {#par28-intervention-unique}
 
 1. *La consultation que le demandeur a annulée n'était pas une médiation* ({§par28-nature}). {#par28-mediation}
 
@@ -33,7 +33,7 @@ remplace: "§§ 213 et 214 du document de travail du 19 novembre 2026 ; sections
 
 1. Selon le demandeur, il n'a jamais rencontré la psychologue. {#par28-jamais-rencontree}
 
-1. Le 3 septembre 2015, la défenderesse juge prématuré d'envisager la garde partagée dès février 2016, sans préciser quelle circonstance propre aux enfants rendrait cette échéance prématurée ({§par19-refus-septembre/a}, {§par19-restrictions-inexpliquees}). {#par28-septembre}
+1. Le 3 septembre 2015, la défenderesse juge prématuré d'envisager la garde partagée dès février 2016, sans préciser quelle circonstance propre aux enfants rendrait cette échéance prématurée ({§par19-refus-septembre/a}). {#par28-septembre}
 
 1. Le 16 septembre 2015, Claudia Écrement écrit au demandeur (`legal/piece_thread-16_ecrement_2015.md`) : {#par28-offre-ecrement}
    a) « J'ai vu la mère des enfants seule à seule cette semaine. J'avais suggéré de la voir seule comme il était assez difficile d'avoir un bon aperçu de la situation familiale lorsque les enfants étaient présents. »
@@ -108,7 +108,7 @@ remplace: "§§ 213 et 214 du document de travail du 19 novembre 2026 ; sections
 
 1. *Le demandeur a annulé une consultation individuelle sur la garde, auprès de la psychologue que la défenderesse consultait avec les enfants, après l'avoir acceptée, et en maintenant son accord aux services offerts à ses enfants* ({§par28-psychologue}, {§par28-offre-ecrement/a}, {§par28-acceptation}, {§par28-annulation..par28-services}). {#par28-conclusion}
 
-1. *Dans les échanges documentés, le demandeur a annulé la consultation sur la garde qu'il avait acceptée. Aucun écrit du demandeur dans ces échanges n'exprime un refus de participer à des séances de médiation proposées par la défenderesse* ({§par28-offre-ecrement}, {§par28-acceptation}, {§par28-annulation..par28-services}, {§par28-p4}, {§par28-email-190..par28-autre-proposition}). {#par28-absence-mediation}
+1. *Dans les échanges documentés, le demandeur a annulé la consultation sur la garde qu'il avait acceptée. Aucun écrit du demandeur dans ces échanges n'exprime un refus de participer à des séances de médiation proposées par la défenderesse* ({§par28-offre-ecrement}, {§par28-autre-proposition}, {§par28-acceptation}, {§par28-annulation..par28-services}, {§par28-p4}, {§par28-email-190}). {#par28-absence-mediation}
 
 1. *Lorsqu'elle a produit ce courriel, la défenderesse connaissait la portée du refus. Le demandeur avait renoncé à la rencontre sur la garde tout en consentant à ce que la psychologue continue de voir les enfants au besoin* ({§par28-allegations/b}, {§par28-p4}). {#par28-connaissance-refus}
 
@@ -132,3 +132,4 @@ remplace: "§§ 213 et 214 du document de travail du 19 novembre 2026 ; sections
 14. **Version 2 (19 décembre 2026, P605).** Relecture selon la méthode actuelle (`analyses_experimentales/argument_par28_29_v1.md`). Thèses en italique (règle 7). Paragraphe 29 cité tel que la fiche le donne, avec ses coupures, jusqu'à vérification sur l'original (note 8). Renvoi au courriel du 8 octobre corrigé (message 190 reproduit dans la chaîne du courriel 220). Connaissance de la défenderesse reformulée en thèse. Absence d'autre proposition bornée aux pièces examinées (repérage complet des courriels de 2009 à 2015). Ajouts : témoignage selon lequel la défenderesse n'a jamais proposé de médiation ; constat sur le 3 septembre, sans en faire le motif d'époque du demandeur, qui ne se rappelle pas ce qui a changé entre le 16 septembre et le 7 octobre ; renvoi à la thérapie de couple de 2011-2012 (§ 7), appui non privilégié préféré au courriel du 7 janvier 2011 (note 7, maintenue). Version antérieure : `archive/2026-12-19_par28_v2/`.
 15. **Version 3 (19 décembre 2026, P608).** Objections M1 à M8 du réviseur acceptées (`analyses_experimentales/evaluation_par28_29_v2_2026-12-19.md`, réponses du rédacteur). Inférences présentées comme constats corrigées (M2, M4, M5) ; formulations prêtant aux pièces ce qu'elles ne disent pas corrigées (M6, M7) ; phrase du courriel du 16 septembre sur l'absence d'entente restituée (M6) ; concession avancée (M7) ; heures du 7 octobre ajoutées (8 h 01 et 8 h 06, vérifiées sur les fiches). Réponses du demandeur : bornage « pour régler ce litige » ; il n'a jamais rencontré la psychologue ; le 3 septembre ramené à un constat neutre (« Élise n'a jamais daigné expliciter aucune des circonstances qui justifiaient ses positions, ni en avril ni en août, ni en septembre » : renvoi au bloc des accès). Retirés : `par28-exclusion` (fusionné dans `par28-nature`), `par28-therapie` (note 16), `par28-qualification`, `par28-reprise-serment`, `par28-accumulation`, `par28-categorie`, `par28-repetition`, `par28-cooperation`, `par28-autrice`, `par28-experience`. Version antérieure : `archive/2026-12-19_par28_v3/`.
 16. **Réserve : la thérapie de couple.** Le demandeur reconnaît avoir suivi une thérapie de couple avec la défenderesse ({§par07-these}) ; les factures de Marc Pistorio portent sur des dates de séance de février 2011 à janvier 2012 ({§par07-therapie..par07-factures-juin}). À invoquer seulement si la partie adverse prête au demandeur une aversion générale pour les démarches avec un tiers. Le courriel du 7 janvier 2011 reste exclu (note 7).
+17. **Version 4 (19 décembre 2026).** M9 et M10 du rapport de confirmation (`analyses_experimentales/evaluation_par28_29_v3_2026-12-19.md`) appliquées : renvois des thèses `par28-intervention-unique` et `par28-absence-mediation` ; renvoi de `par28-septembre` limité à `par19-refus-septembre/a`. Consensus. Version antérieure : `archive/2026-12-19_par28_v4/`.
