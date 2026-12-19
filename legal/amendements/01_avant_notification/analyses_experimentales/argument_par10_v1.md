@@ -156,3 +156,18 @@ Captures remises par le demandeur, déposées dans `analyses_experimentales/capt
 
 **Place dans le bloc.** Thèse de la section sur la connaissance, ou de la conclusion :
 *Les démarches de vente et de partage, que la défenderesse connaissait, précèdent d'environ un an le projet de rénovation qu'elle a confié à Junior.*
+
+## 18. Le refus ne cause pas la vente (18 décembre, 20 h 01)
+
+**Position du demandeur.** « comme les travaux n'etaient pas necessaire, j'aurais aussi pu m'opposer au renovation et ne pas vendre la maison, l'un le refus de renovations ne cause pas l'autre, la vente de la maison ».
+
+**Analyse.** Le paragraphe 10 suppose une chaîne : refus des travaux, puis rachat. Il y manque un maillon. Le rachat est une vente du demandeur à la défenderesse et exige donc la volonté du vendeur. Un refus de travaux non nécessaires laisse l'indivision intacte, et le demandeur pouvait refuser et rester copropriétaire. La décision de vendre est la sienne. Son motif est documenté (le risque financier, sections 15 à 17), et il précède d'un an le projet de rénovation.
+
+**Jeu d'évidence.**
+- Généralisation invoquée : un désaccord sur des travaux facultatifs n'oblige personne à vendre.
+- Sous R, il faudrait expliquer pourquoi le demandeur vend au lieu de simplement refuser. La requête ne l'explique pas.
+- Sous C, la vente s'explique par le motif déjà déclaré et documenté.
+
+**Thèse proposée.** *Un refus de travaux qui n'étaient pas nécessaires n'obligeait pas le demandeur à vendre. Le rachat suppose sa décision de vendre, qu'il avait prise en juin 2013 pour se dégager du risque financier.*
+
+**Piste (une ligne, non soumise).** Le droit d'un indivisaire de demander le partage relève de la qualification juridique et reste hors du texte (conventions).
