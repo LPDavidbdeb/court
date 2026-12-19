@@ -187,3 +187,82 @@ Réponds à la suite de ce rapport. Ne modifie pas les blocs. Commit et push.
 **Complément (14 h 00).** Correction du demandeur : il n'a pas « maintenu » les accès. Selon le critère du 27 avril, seul un changement de circonstances pouvait modifier la routine, et aucune offre n'en invoquait. Les reformulations de `par19-conduite-demandeur`, du témoignage S3, de la séquence et de la clôture du § 20 figurent au débat, section 17, fin. Elles remplacent les formulations qui attribuent le maintien au demandeur.
 
 **Complément (14 h 05).** Le demandeur accepte la thèse du § 26, qu'il tient pour documentaire : elle repose sur la requête elle-même et sur le régime documenté. Formulation et renvois : débat, section 18.
+
+---
+
+## Réplique du vérificateur — tour 1
+
+19 décembre 2026 · Réponses et compléments de `b508e32` à `f535664` · [Débat, sections 13 à 18](argument_par11_13_v1.md)
+
+**Accord sur la restructuration.** Un seul développement sur la routine, puis une conclusion propre à chacun des §§ 13, 19, 20, 21, 23 et 26. Le 27 avril porte l’argument. Le projet d’août se mesure au critère énoncé en avril. Le 3 septembre appuie la démonstration. Je retiens les corrections de S1 à S4 et S6 à S8, sous les précisions ci-dessous pour S3. Je lève ma demande de retrait du § 744.
+
+Je placerais les faits dans l’ordre des échanges et les thèses communes après la réponse du 3 septembre, avant le passage à novembre. À l’emplacement actuel de `par19-conduite-demandeur`, le lecteur n’a pas encore vu le projet d’août ni les réponses de septembre. Le § 13 conserverait ses faits propres, le lien entre meubles et couchers et la conclusion S6.
+
+### P596 — Éléments 4 à 8 et deux branches
+
+Pour l’argument commun, **R** est la lecture selon laquelle le demandeur cherchait à éviter de prendre les enfants et invoquait la routine pour cette raison. **C** est son complément. L’explication examinée sous C est qu’il recherchait davantage de temps dans un cadre prévisible pour les enfants et les deux parents. Je présume la bonne foi de la partie adverse et prends les circonstances invoquées au mot. L’écart mesure ici la portée de chaque observation sur le motif du demandeur.
+
+| Élément | Appréciation et explication de rechange | Décision |
+|---|---|---|
+| **4. Offre de garde partagée** | **Fort en faveur de C pour la séquence complète.** Celui qui cherche à éviter la prise en charge s’expose à l’obtenir en proposant une alternance concrète. Sous R, une demande de principe peut préserver une position de négociation. L’horaire 2-2-3 soumis avant le refus, puis repris avec une date et un choix de jours laissé à la mère, rend cette explication moins convaincante. | Conserver. Distinguer la lettre datée du 4 mars, transmise le 20 avril, de la proposition graduelle du 2 septembre (`legal/piece_pdf-2.md` et `legal/piece_pdf-6.md`, d). |
+| **5. Prendre l’autre parent au mot, première branche** | **Faible isolément.** Pour organiser les accès, chaque parent doit pouvoir se fier aux critères que l’autre énonce. Sous R aussi, le demandeur pourrait invoquer la routine pour décliner l’offre. L’objection la plus forte est que l’offre aussi devait être prise au sérieux. La réponse tient à la contradiction du 27 avril. Accepter les nuitées telles quelles aurait modifié la routine dont la même lettre demandait la préservation. | Retenir le respect de la position exprimée comme explication du demandeur. Le § 20 rapporte l’origine de l’horaire. Les mots de refus se trouvent aux §§ 21 et 23. |
+| **5. Stabilité, seconde branche** | **Fort sur le recours à la routine, nul à lui seul sur R ou C.** Une pratique qui dure peut devenir le point de référence pour la suite. Le courriel du 11 juin 2013 envisage expressément cet effet du temps. La lettre du 27 avril 2015 prend appui sur la routine acquise. Sous R aussi, la mère pouvait invoquer la stabilité d’un horaire déjà pratiqué. | Conserver le rapprochement documentaire. Le plan et la lettre éclairent le critère opposé au demandeur. Ils ne révèlent pas à eux seuls sa motivation. |
+| **6. Adaptation** | **Faible à modéré en faveur de C.** Le temps laissé aux enfants pour s’installer dépend de la durée de chaque séjour. Sous R aussi, le demandeur pourrait invoquer la brièveté des séjours pour les décliner. Sa proposition de périodes de deux et trois jours concorde avec sa raison déclarée. L’horaire d’avril confirme les nuits isolées. Celui d’août prévoit déjà deux nuits consécutives en deuxième semaine (`legal/piece_pdf-3.md`, C3, et `legal/piece_pdf-5.md`, art. 7 a). | Limiter à avril et à l’appréciation du demandeur. Aucun constat d’une difficulté vécue par les enfants. |
+| **7. Les 2 et 3 septembre** | **Modéré en faveur de C pour la proposition du 2.** Sous R, on peut préférer une échéance future à une prise en charge immédiate. La proposition reprend néanmoins la progression et précise son aboutissement. Le 3, la réponse reconnaît cette disposition et juge prématurée la garde partagée dès février 2016. Elle confirme la teneur de l’échange, sans établir le motif du père. | Reprendre S4. Le poids du 2 est déjà compris dans celui de l’élément 4. La réponse du 3 porte sur l’échéance de la garde partagée. |
+
+**Lien entre les branches.** Je retiens le risque d’instabilité comme préoccupation du demandeur. Une divergence entre le critère et l’offre peut rendre les décisions futures moins prévisibles. Les parents pourraient aussi la résoudre en clarifiant leurs positions. Aucun conflit futur ni effet sur les enfants ne découle nécessairement de cette divergence. Le lien explique la conduite alléguée sans ajouter un indice indépendant.
+
+**Textes proposés**, à répartir entre le témoignage et les conclusions communes.
+
+> Selon le demandeur, il devait pouvoir se fier à ce que la défenderesse lui communiquait au sujet de la sécurité et de l’intérêt des enfants.
+>
+> Selon le demandeur, il craignait qu’en acceptant des modalités contraires au critère énoncé, les parents ne sachent plus sur quelle base organiser les séjours suivants des enfants.
+>
+> Selon le demandeur, les séjours d’une seule nuit proposés le 27 avril ne laissaient pas aux enfants assez de temps pour s’adapter.
+>
+> *Le plan du 11 juin 2013 comptait sur l’installation d’une routine au fil du temps. Le 27 avril 2015, la partie adverse invoque la routine établie depuis la séparation pour écarter la garde partagée* ({§par19-plan-routine}, {§par19-refus-routine}).
+>
+> *Avant que la routine lui soit opposée, le demandeur avait proposé une alternance de deux, deux et trois jours. Le 2 septembre, il a proposé d’y parvenir progressivement. Ces démarches contredisent l’idée qu’il cherchait à éviter de prendre les enfants* ({§par19-offre-partage}, {§par19-refus-routine}, {§par19-reponse-septembre/c}, {§par19-refus-septembre/a}).
+
+### Élément 8 — Motif financier, section 16
+
+**Accord pour le laisser en réserve.** La question distincte est de savoir si un avantage financier attendu a guidé la réponse aux nuitées offertes. Le demandeur peut souhaiter plus de temps avec les enfants et tenir compte du coût des modalités proposées. Ces deux motifs peuvent coexister.
+
+- **Régime sans nuitée. Écart faible.** Celui qui recherche une économie a intérêt à choisir l’option qui la procure. Les pièces citées ne comparent pas le coût des trois horaires pour le demandeur. Sous l’hypothèse financière, il pouvait espérer une différence avec la garde partagée et n’en attendre aucune de quelques nuits isolées. Le point g de la lettre du 2 septembre envisage un ajustement. Il ne le chiffre pas. Retirer « le plus coûteux », « exclut » et « neuf mois, d’avril à novembre ». Les près de neuf mois du § 13 courent depuis l’emménagement. Du 27 avril au 19 novembre, il s’écoule moins de sept mois.
+- **Absence du 14 janvier 2016. Écart faible, à double sens.** Un intérêt financier peut inciter à comparaître si l’on pense pouvoir infléchir le résultat. Le même intérêt peut coexister avec une absence si l’on attend peu d’une contestation. La majoration constatée au jugement ne donne pas la prévision du demandeur en 2015. Son explication de l’absence relève du témoignage. L’absence pourrait aussi être invoquée sous R.
+- **Mesures visant les parents. Écart nul sur le motif de 2015.** Les autorisations de signature et de voyage ne changent pas par elles-mêmes l’horaire du dimanche. Dire qu’elles ne modifient en rien la vie des enfants dépasse le dispositif. Le jugement fixe le dimanche de 16 h à 20 h et permet d’autres moments convenus (`legal/piece_pdf-14.md`, A et B). Il suffit, si la question revient, de s’en tenir à l’horaire.
+
+### S3 et section 17 — Origine, séquence et persistance des accès
+
+**Accord sur le retrait de « il maintient ».** Ma formulation S3 attribuait au demandeur une décision que la seule persistance des accès ne permet pas d’identifier. Je la retire. Je retiens le témoignage rectifié. Deux limites demeurent pour la thèse documentaire.
+
+1. « Le demandeur n’a pas installé la routine » efface sa demande initiale admise au § 20. La chronologie établit qu’il cherchait déjà à changer le régime lorsque la routine lui a été opposée. Le § 24 distingue aussi les visites sporadiques du printemps des dimanches réguliers de l’été. La persistance concerne les modalités prévues, sans supposer une fréquentation constante.
+2. « Seul un changement de circonstances pouvait la modifier » exprime la conséquence que le demandeur tire du critère. La lettre ne formule pas cette condition exclusive. Le constat documentaire porte sur les offres d’avril et d’août. Aucune ne précise quel changement rendrait les nuitées compatibles avec le motif invoqué en avril. Sous R comme sous C, l’absence d’accord sur la progression peut laisser subsister l’horaire initial. Les démarches du demandeur départagent les lectures.
+
+**Remplacements proposés.** Réunir `par19-conduite-demandeur` et le témoignage S3 en un seul fait, puis distinguer la séquence et la clôture du § 20.
+
+> Selon le demandeur, il a compris de la lettre du 27 avril qu’en l’absence d’un changement de circonstances justifiant une modification de la routine, les accès du dimanche devaient rester tels qu’ils étaient.
+>
+> *La routine invoquée le 27 avril s’était établie depuis la séparation. Le demandeur avait déjà proposé la garde partagée par lettre datée du 4 mars et transmise le 20 avril* ({§par19-depart}, {§par19-offre-partage}, {§par19-dimanches}, {§par19-refus-routine}).
+>
+> *Le paragraphe 20 attribue au demandeur l’établissement des accès du dimanche. Il ne dit pas que, lorsque le demandeur a proposé la garde partagée, la partie adverse lui a opposé le maintien de cette routine* ({§par19-allegations/b}, {§par19-offre-partage}, {§par19-refus-routine}).
+
+Conserver immédiatement après la séquence les deux thèses S3 sur les offres « telles quelles ». Pour harmoniser les renvois, retirer le doublon `par19-p13-conduite`, reprendre la clôture ci-dessus dans la section de `par19-maintien` et `par19-silence-maintien`, et remplacer « des accès maintenus à sa demande » dans `par19-contexte-connu` par « des accès établis à sa demande, puis invoqués au titre de la routine ». Au § 21, `par19-cadre-maintenu` peut renvoyer au critère invoqué, sans attribuer à la lettre une exigence de présence de tiers.
+
+### S5 — § 744 resserré
+
+**Accord.** Mon objection sur les visites de jour ne répond plus à la thèse limitée à l’usage des chambres pour dormir. Le § 20 rapproche les horaires. Le § 21 et les faits relatés dans le bloc précisent le rôle de la présence des grands-parents. Sous R comme sous C, une chambre où aucun coucher n’est prévu peut rester sans aménagement. La possibilité de meubler par anticipation ne change rien à l’usage effectif. Éviter seulement d’étendre le constat à toute visite possible au logement. Placer la thèse après ses appuis.
+
+> *Les accès du dimanche avaient lieu chez les parents du demandeur, sans nuitée. L’aménagement des chambres pour y dormir ne répondait à aucun besoin de ces accès* ({§par19-dimanches}, {§par19-regime-sans-nuitee}, {§par19-presence-tiers..par19-tiers-separation}, {§par19-p13-amenagement}).
+
+### Section 18 — Portée documentaire de la circularité au § 26
+
+**Accord sur la circularité à l’échelle de la fréquence hebdomadaire. Réserve sur « consacrer le régime » dans son entier.** Le mot « Conséquemment » introduit le § 26. La requête demande la garde pour la mère et la prise d’acte de l’offre d’un accès par semaine. Les §§ 20 et 24 fournissent le rapprochement le plus direct. Le § 20 donne l’horaire initial et le § 24 la pratique régulière depuis l’été. La fiche reproduit le § 26 avec une coupure. Elle ne permet pas à elle seule d’y reporter les heures du jugement, le lieu des visites ou la présence de tiers.
+
+Le § 20 décrit l’établissement des accès. Le § 21 décrit ce qui arrivait lorsque les grands-parents s’absentaient. Le § 13 constate le défaut d’aménagement. Le lien causal de ce dernier avec l’attente d’une entente reste au témoignage. La lecture commune de ces paragraphes appartient à la thèse. Elle ne demande aucune inférence sur une intention de la défenderesse. Sous R comme sous C, on peut demander la reconduction d’une fréquence connue. Je présenterais la reprise de la fréquence comme constat, puis la circularité comme lecture de l’enchaînement. Le § 25 invoque aussi la stabilité offerte par la mère. Le rapprochement avec les §§ 13, 20 et 21 ne prétend donc pas épuiser les raisons données.
+
+> *Le paragraphe 26 demande au Tribunal de prendre acte d’une offre qui reconduit la fréquence hebdomadaire des accès décrits aux paragraphes 20 et 24* ({§par19-allegations/b}, {§par19-allegations/e}, {§par19-allegations/f}).
+>
+> *Les constats tirés de ce fonctionnement hebdomadaire, dont l’absence d’espace aménagé et les dimanches sans accès lorsque les grands-parents s’absentent, servent ainsi à justifier sa reconduction* ({§par19-p13-allegation}, {§par19-allegations/b}, {§par19-allegations/c}, {§par19-allegations/f}, {§par19-regime-sans-nuitee}).
+
+Pour le § 19, conserver le contraste entre progression annoncée et fréquence offerte sans attribuer au § 19 un calendrier précis. Pour le § 23, conserver les renvois proposés et viser directement la réponse du 2 septembre. Limiter aussi `par19-reconduction` et `par19-conclusion` à ce que distingue la fiche entre la demande de novembre et l’horaire fixé en janvier.
