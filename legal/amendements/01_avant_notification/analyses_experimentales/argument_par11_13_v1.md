@@ -189,3 +189,17 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 **Limite.** Prendre au mot ne veut pas dire tenir les craintes pour fondées. Cela veut dire respecter la position exprimée comme critère de la coparentalité.
 
 **Thèse proposée (argument commun).** *Dans le cadre de la coparentalité, le demandeur a pris la défenderesse au mot sur ce qu'elle affirmait de la sécurité et de l'intérêt des enfants. La requête présente comme des refus les conduites qui en découlent.*
+
+## 14. L'offre de garde partagée et la relation où les mots ne servent à rien (19 décembre, 13 h 04)
+
+**Question du demandeur.** Comment expliquer, dans ce contexte, son offre de garde partagée ? « Ce que j'évite est le début d'une relation chaotique où les mots ne servent à rien. »
+
+**Analyse (P596).**
+- L'hypothèse du prétexte (« prendre au mot » pour éviter les enfants) est contredite par l'offre de garde partagée : 4 mars, transmise le 20 avril 2015, puis réitérée le 2 septembre avec une progression et un terme.
+- Sous cette hypothèse, un parent qui veut éviter ses enfants ne demande pas la moitié du temps. Sous son complément, la demande est attendue. C'est l'observation qui départage le plus nettement, plus encore que le 2 septembre ; celui-ci la confirme.
+- La conduite est cohérente. Le demandeur demande davantage de temps. On le lui refuse au nom de la routine. On lui offre ensuite des modifications de cette même routine. Ce qu'il décline, ce n'est pas le temps avec les enfants : c'est un cadre où le motif énoncé ne gouverne plus les décisions.
+- Le 2 septembre, il accepte la progression dès qu'elle a un terme défini.
+
+**Formulations proposées.**
+- Témoignage : « Selon le demandeur, accepter des offres contraires au motif invoqué l'aurait engagé dans une coparentalité où les positions énoncées ne liaient plus personne. » Le mot « chaotique » n'est pas repris.
+- Thèse : *L'offre de garde partagée du demandeur, refusée au nom de la routine, contredit l'idée qu'il cherchait à éviter les enfants. Ce qu'il déclinait, ce sont des offres contraires au motif même qui fondait ce refus.*
