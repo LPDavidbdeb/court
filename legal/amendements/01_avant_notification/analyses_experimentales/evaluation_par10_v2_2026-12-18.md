@@ -301,3 +301,166 @@ Sous réserve de l'accord du demandeur sur cette lecture.
 **Précision du demandeur (19 h 38) sur `par10-charge`.** Le plan prévoyait aussi qu'il retourne vivre chez ses parents pour s'acquitter de ses obligations financières (alinéas c et d). Proposition révisée : *Le plan prévoyait que la défenderesse obtienne l'usage exclusif de la résidence et que le demandeur se reloge, en continuant d'assumer la moitié des charges et l'hypothèque, au besoin en vivant chez ses parents* ({§par10-plan}).
 
 **Position du demandeur (19 h 44).** « la maison etait un risque financier, point ». La cause du rachat tient en une thèse : avec le plan, la résidence devient un risque financier pour le demandeur, qui engage le partage pour s'en dégager. L'entretien de la maison n'entre pas dans la démonstration de la cause. Il répond seulement au refus que lui prête le paragraphe 10 ; son maintien, réduit ou non, est à trancher par le demandeur.
+
+---
+
+## Tour 2 — version 3
+
+19 décembre 2026 · P599 · [Bloc](../blocs/par10_rachat.md) · [Débat, sections 15 à 24](argument_par10_v1.md) · [Consigne](consigne_verificateur_par10_v2.md)
+
+J’ai vérifié `cf51791` et la précision approuvée dans `0e43877` aux §§ 555 et 564 et à la note 11. Les observations sur « coïncident avec la découverte » et « dès qu’il a découvert » concernent uniquement ce dernier commit.
+
+**Avis d’ensemble.** Je retiens « aboutissement ». L’annonce de la vente et le mandat d’évaluation du 27 juin 2013 donnent une assise indépendante au projet de partage. Le demandeur en précise maintenant le mobile. **« Environ un an » tient sans l’acte de vente** pour comparer la démarche de juin 2013 aux échanges sur les travaux de l’été 2014. La date de conception du projet et celle de la découverte du plan restent à distinguer de ces dates documentées.
+
+Je conserverais les trois raisonnements sur l’intérêt du demandeur en les limitant respectivement à la préservation de sa part, à l’effet d’une participation financière hypothétique et à l’antériorité de sa propre démarche. La conclusion doit encore distinguer le motif du vendeur de celui que la défenderesse attribue à son rachat.
+
+### Sort de R1 à R13
+
+| Objection | Statut | Motif et suite proposée |
+|---|---|---|
+| R1 · Partage | **Levée** | Le § 514 donne le mobile au témoignage. J’accepte le repli à quatre éléments du tour 1. Le courriel 365 atteste la crainte d’un piège, le témoignage identifie le risque et les deux sources du 27 juin attestent la démarche. La date de découverte ajoutée ensuite fait l’objet de R16. |
+| R2 · Seconde copie | **Levée** | Les §§ 518 à 521 distinguent envoi annoncé et destination. La réception reste au témoignage (§ 562). Je révise le poids de la destination à modéré. Le financement d’un éventuel rachat par la copropriétaire peut expliquer qu’un exemplaire lui soit destiné. Même en ce cas, la livraison effective reste à distinguer. |
+| R3 · Aboutissement | **Levée** | Au § 529, la continuité est énoncée comme thèse. Même maison, mêmes copropriétaires, évaluation aux fins de partage puis rachat de la part. Le § 524 n’assimile plus le financement au prix. Les §§ 525 à 527 distinguent entente et occupation. |
+| R4 · Entretien | **Levée, sans objet** | Retrait conforme à la section 21. Les nouveaux conduits et le nouveau comptoir ne servent plus à dater des gestes antérieurs. |
+| R5 · Salle de bain et indemnité | **Partiellement levée** | Les §§ 531 à 536 distinguent annotation, écrit et témoignage. Au § 537, « avant tout litige » dépasse ce qui est daté. Remplacer « avant tout litige » par « plus d’un an avant le rachat ». Sous R aussi, un choix commun en 2013 peut précéder un désaccord sur la remise en état. Une affectation initiale ne décide pas de l’achèvement ultérieur du sous-sol. |
+| R6 · Absence de trace | **Partiellement levée** | Le § 539 est juste. Rétablir au § 505 les limites « pièces […] examinées » et « réparation nécessaire ». Sous R, une discussion orale entre cohabitants peut laisser aussi peu de traces que sous C, surtout avant le début du corpus Google Chat en septembre 2014. Voir R21. |
+| R7 · Été 2014 | **Levée** | L’intertitre et le § 541 ne situent plus le message du 20 août après une vente dont le jour est inconnu. Le courriel 842 est identifié comme support du message cité. |
+| R8 · Sablage | **Levée, sans objet** | Demande, réponse et interprétation retirées ensemble. |
+| R9 · Junior | **Levée** | Les §§ 543 à 547 rétablissent l’ordre des messages, la réponse intermédiaire et la réitération. L’offre est établie. Le versement reste indéterminé. |
+| R10 · Réaménagement | **Partiellement levée** | Les §§ 548 à 552 séparent témoignage, coût, façade, satellite et orthophotos. La qualification de l’ensemble au § 553 excède encore la portée des images. Voir R20. |
+| R11 · Connaissance | **Levée** | Le § 563 porte sur la connaissance de la démarche. La réception de la copie selon le demandeur (§ 562) est l’appui décisif. Le § 559 établit que le plan était adressé à Élise. Il ne date pas sa connaissance du mandat. Voir R21 pour le renvoi précis. |
+| R12 · Annonce et conclusion | **Partiellement levée** | Accord sur l’énoncé direct en italique et sur les deux objets de contestation. Le § 566 revient à « d’un an » et les bornes varient entre le projet et les rénovations. Voir R16 et R21. |
+| R13 · Attribution et forme | **Levée** | Le renvoi à la requête, la ventilation des faits et les notes du premier tour ont été repris. La section 22 règle le retrait du sort des allégations et de la plainte. Les réserves de forme propres à la v3 figurent en R21. |
+
+### Nouvelles objections
+
+**P596.** R signifie que le refus du demandeur de faire des réparations et rénovations nécessaires a motivé le rachat par la défenderesse. C couvre les cas où ce lien manque. Un motif de vente propre au demandeur peut exister dans les deux états. Les trois thèses d’intérêt s’appuient en partie sur les mêmes faits. Elles ne constituent pas trois observations indépendantes.
+
+#### R14 — Le levier et la charge · §§ 507 à 512
+
+**Passages.** « ces allégations soutiennent la requête d’urgence », « qui devait donner », « la moitié des charges et l’hypothèque ».
+
+**Constat.** Au ¶ 3 de `legal/piece_pdf-1.md`, la phrase qui relie le plus directement les allégations au départ est absente du bloc. Au ¶ 4, le plan nomme expressément le jeune âge et la disponibilité des parents parmi les motifs à plaider. Il propose de demander l’usage exclusif. Il chiffre à 50 % les charges et évoque l’hypothèque dans le calcul de la pension. Il ne chiffre pas séparément la part hypothécaire du demandeur. Le séjour chez ses parents est envisagé sous condition.
+
+**P596.** Le même conseil est plausible sous R et C. On peut évoquer un danger pour convaincre la destinataire d’agir, puis envisager de plaider d’autres motifs. L’argument employé auprès de la sœur et les moyens proposés devant le tribunal peuvent différer. L’écart est faible sur la cause du rachat. Le rapprochement est solide sur le départ envisagé et le risque que le demandeur dit avoir perçu.
+
+**Propositions.** Ajouter au § 509, après les citations du ¶ 3, puis resserrer les trois thèses.
+
+> Dans le même paragraphe, Me Marie-Josée Ayoub écrit à la défenderesse « Tu dois le faire sortir de la maison avant de penser partir en voyage. » (`legal/piece_pdf-1.md`, ¶ 3).
+>
+> *Le plan envisageait que la défenderesse demande l’usage exclusif de la résidence et que le demandeur se reloge tout en payant la moitié des charges. Il évoquait aussi l’hypothèque dans le calcul de la pension et la possibilité pour le demandeur de loger chez ses parents* ({§par10-plan}).
+>
+> *Les allégations concernant Alexia appuient, dans le courriel, la recommandation de faire sortir le demandeur de la maison. Le plan propose à cette fin une demande urgente de garde exclusive et d’usage exclusif de la résidence* ({§par10-plan}, {§par10-allegations-2013}).
+>
+> *Le risque financier que le demandeur voyait dans ce plan était de perdre l’usage de la résidence tout en continuant à en payer une partie des charges* ({§par10-plan..par10-charge}, {§par10-dependance}, {§par10-mobile}).
+
+Conserver la phrase ajoutée dans le § 509 sous la même étiquette, ou étendre le renvoi du § 510 à cette phrase. La section 24 réserve à juste titre le fondement juridique à une autre analyse.
+
+#### R15 — La résidence en 2015 · §§ 526 à 530
+
+**Passage.** « elle n’est plus en jeu […] n’a plus d’objet ».
+
+**Constat.** Accord avec la section 23 sur la concordance du résultat. Les §§ 4 et 10 de la requête parlent de la maison. Les demandes reproduites dans `legal/piece_document-1.md` ne portent ni sur son usage exclusif ni sur une contribution à ses charges. Cette observation de novembre ne décrit pas tous les rapports financiers en février. Le renvoi du § 530 omet le fait central du rachat (§ 523).
+
+**P596.** Écart nul sur la cause. Sous R aussi, après le rachat puis le départ, la défenderesse peut ne plus avoir intérêt à demander l’usage exclusif. La disparition de cette question découle de la succession des événements. Elle ne renseigne pas sur la raison du rachat. Le prêt et le solde de loyer illustrent pourquoi « plus en jeu » doit être circonscrit.
+
+**Proposition.**
+
+> *Lors de son départ en février 2015, le demandeur avait déjà vendu sa part. La requête de novembre ne reprend pas les deux mesures envisagées en 2013 concernant l’usage exclusif de la résidence et la contribution à ses charges* ({§par10-plan..par10-charge}, {§par10-rachat-aout}, {§par10-depart..par10-requete-residence}).
+
+Au § 526, décrire l’arrangement sans trancher le statut de l’occupant. Si « sans bail » signifie qu’aucun écrit n’a été signé, proposer « Selon le demandeur, il a continué à habiter la résidence après le rachat sans signer de bail écrit. » Sinon, conserver seulement la poursuite de l’occupation et le § 525 sur les crédits de loyer.
+
+#### R16 — Les dates de la démarche, du projet et de la découverte · §§ 505, 522, 555, 564 et 566
+
+**Passage.** « Elles précèdent d'environ un an le projet de rénovation qu'elle a confié à Junior ».
+
+**Oui pour l’intervalle documentaire, sans acte de vente.** Le 27 juin 2013, le courriel 39 annonce la vente envisagée et le rapport atteste le mandat. Le 20 août 2014, le message reproduit dans le courriel 842 porte sur les armoires, **419 jours plus tard**. Les consultations de septembre confortent cette borne. L’acte préciserait le jour du rachat, utile pour situer le 20 août par rapport à la vente. Il ne daterait pas à lui seul le début du projet.
+
+Le § 540 situe le recours à Junior à l’été 2014 selon le demandeur. Le § 541 ne nomme pas Junior. Les vues de façade (§ 550) délimitent un changement d’aspect. Aucune de ces deux dernières observations ne date la conception du projet. Pour la connaissance d’Élise, prendre comme repère la réception rapportée de juillet 2013, sans la faire remonter au jour du mandat.
+
+**Ajout de `0e43877`.** « coïncident avec la découverte » et « dès qu'il a découvert » vont au-delà du § 511. Celui-ci situe le sentiment de dépendance au moment où le demandeur apprend l’existence du plan. Il ne situe pas cette découverte par rapport au mandat. Les seize jours du § 522 séparent le courriel adressé à la défenderesse du mandat. Le courriel 365 du 26 juin parle du piège sans identifier le document lu. Le § 514 donne le mobile. Si le demandeur atteste avoir agi aussitôt informé, donner ce fait au témoignage. Conserver « bon vouloir » dans le récit de sa perception au § 511.
+
+**P596 · section 17.** Une démarche motivée par un différend suppose que ce différend existe déjà. L’ordre des traces favorise C face à l’hypothèse que le chantier décrit ait déclenché la démarche de juin 2013. L’écart est **plus faible sur le motif du rachat en août 2014**. Sous R, le demandeur pouvait vouloir vendre dès juin et la défenderesse ne décider de racheter que plus tard, en raison d’un désaccord sur le sous-sol déjà démoli. Le courriel 137 atteste le choix initial commun. Aucune pièce examinée ne rapporte ce désaccord ultérieur. Il reste une hypothèse.
+
+**Propositions pour le § 555**, en séparant les deux rapprochements.
+
+> *La crainte exprimée à Me Pringle le 26 juin et le mandat donné le lendemain concordent avec le motif que le demandeur donne à sa démarche de partage* ({§par10-plan}, {§par10-dependance..par10-risque}, {§par10-pringle..par10-rapport}).
+>
+> *La démarche de partage engagée le 27 juin 2013 précède d’environ un an les échanges documentés d’août et de septembre 2014 sur les travaux* ({§par10-vendre..par10-rapport}, {§par10-armoires..par10-consultations}).
+
+#### R17 — L’intérêt à préserver sa part · § 556, `par10-incitatif`
+
+**Passage.** « le coût d'une réparation nécessaire se retrouvait dans la valeur de sa part de la résidence » et « rien ne l'incitait à la refuser ».
+
+**Généralisation et limite · section 15.** Un copropriétaire qui entend vendre a intérêt à préserver la valeur de sa part. L’exemple des 50 $ suppose que la dépense personnelle égale la perte évitée sur cette part au moment du rachat. Le rapport d’évaluation établit la copropriété. Il ne mesure aucun de ces montants. Même une égalité des montants laisserait ouverte la question de l’exécution personnelle des travaux, visée par « faire ».
+
+**P596.** La copropriété est acquise sous R comme sous C. Écart nul pour ce fait seul, au mieux faible en faveur de C si une perte évitable devait réduire le prix de sa part. Sous R, le demandeur pouvait préférer que l’acheteuse fasse exécuter la réparation après le transfert et refuser d’en avancer le coût ou de la faire lui-même. Cette explication n’exige ni prix fixé en 2013 ni manque de liquidités. Le prêt de 9 000 $ ne la départage donc pas.
+
+**Proposition.**
+
+> *Copropriétaire engagé dans une démarche de partage, le demandeur avait intérêt à préserver la valeur de sa part de la résidence* ({§par10-vendre..par10-rapport}).
+
+#### R18 — L’intérêt à limiter la mise · § 557, `par10-ameliorations`
+
+**Passage.** « ajoutaient de la valeur » et « elles accroissaient la somme engagée dans un actif à risque ».
+
+**Généralisation et limite · section 16.** Financer des ajouts avant de céder sa part aurait engagé des fonds supplémentaires dans la maison. La v3 perd le conditionnel retenu au débat. Une dépense, une hausse de valeur marchande et une hausse des charges du demandeur sont trois observations distinctes. Aucune évaluation après travaux n’est citée. Les 80 000 $ estimés (§ 549, note 13) ne mesurent ni la plus-value ni la contribution du demandeur. Les échanges de novembre ont lieu après la cession.
+
+**P596.** Sous R aussi, celui qui projette de vendre peut hésiter à financer des améliorations dont l’acquéreuse aura l’usage, tout en refusant séparément une réparation nécessaire. Écart nul sur l’existence de ce dernier refus. L’intérêt de la distinction est de montrer pourquoi une éventuelle réticence à financer les ajouts ne suffirait pas à identifier le refus allégué. Aucun refus n’est admis.
+
+**Proposition.**
+
+> *Avant le rachat, si le demandeur avait participé au financement d’ajouts comme la piscine, il aurait engagé davantage de fonds dans une résidence dont il craignait de perdre l’usage* ({§par10-risque}, {§par10-mobile}, {§par10-rachat-aout}, {§par10-reamenagement}).
+
+#### R19 — Le motif de chaque partie · § 558, `par10-refus-vente`
+
+**Passage.** « Un refus de travaux qui n'étaient pas nécessaires n'obligeait pas le demandeur à vendre. »
+
+**Généralisation et limite · section 18.** Un désaccord sur un ajout laisse concevable le maintien de la copropriété. J’accepte ce point. Le « car » du § 10 donne le motif de l’acheteuse. Il ne dit pas que le vendeur y était contraint. La liberté du vendeur ne répond donc pas à ce « car ».
+
+**P596.** La volonté de céder sa part s’observe aussi bien sous R que sous C dès lors que la vente a eu lieu. La date de la démarche et le mobile déclaré lui donnent sa portée propre (R16). Sous R, chacun peut consentir à la même opération pour un motif différent. Les pièces du 27 juin ne fixent pas un accord définitif avec cette acheteuse. L’argument de l’absence de contrainte n’ajoute aucun poids au calendrier.
+
+**Proposition.**
+
+> *Le demandeur avait déjà engagé le partage pour se dégager du risque financier qu’il décrit lorsque sont intervenus les échanges sur les travaux. Ces échanges ne disent pas pourquoi la défenderesse a racheté sa part* ({§par10-mobile..par10-rapport}, {§par10-rachat-aout}, {§par10-armoires..par10-junior-reitere}).
+
+#### R20 — La portée du réaménagement · §§ 553 à 555 et 565
+
+**Passages.** « relèvent d'un réaménagement, non de réparations nécessaires » et « Pendant ces travaux ».
+
+**P596.** Installer une piscine là où il n’y en avait pas constitue un ajout. Déplacer l’escalier et redistribuer les chambres modifie l’agencement. La nature de ces changements favorise l’hypothèse d’un réaménagement. Elle renseigne peu sur la nécessité de chaque intervention. Sous R, un même chantier peut combiner une remise en état du sous-sol et des choix d’aménagement. Les images de façade et de piscine ne montrent ni l’état intérieur antérieur ni le motif des travaux. La vue satellite est sans date et la comparaison des orthophotos reste rapportée par le demandeur. Écart faible sur R contre C, car le § 10 ne désigne aucun ouvrage.
+
+Les consultations et la demande d’avance sont datées. Les échanges ne les rattachent pas chacun à l’exécution de l’un des trois ouvrages du § 553. Sous R aussi, l’acheteuse peut consulter son ancien copropriétaire sur les choix de finition et lui demander une avance après un désaccord sur d’autres travaux.
+
+**Propositions.**
+
+> *Le déplacement de l’escalier et la redistribution des chambres décrits par le demandeur modifient l’agencement intérieur. L’installation de la piscine constitue un ajout* ({§par10-reamenagement}, {§par10-satellite..par10-piscine}).
+>
+> *En septembre 2014, la défenderesse consulte le demandeur sur les travaux. En novembre, elle lui demande une avance pour payer Junior* ({§par10-consultations..par10-junior-reitere}).
+
+#### R21 — Les renvois, la connaissance et la conclusion · §§ 505 et 563 à 566
+
+**Passages.** « Aucune pièce antérieure au rachat », « sans qu'aucune pièce n'établisse ce lien », « tait la démarche » et « précède d'un an les rénovations ».
+
+**P596.** Recevoir le rapport qui énonce la fin de partage permet d’en connaître l’objet. Au § 563, le lien le plus direct est entre l’objet du rapport (§ 517) et sa réception (§ 562, témoignage). La désignation au rapport ne vaut pas réception. Sous R comme sous C, Élise peut connaître la démarche et l’omettre dans une phrase portant sur son propre motif. La non-révélation importe pour restituer la chronologie. L’écart sur la cause est faible. La réception ne lui révèle pas nécessairement le mobile du demandeur. Conserver cette distinction de la v3.
+
+**Proposition pour la fin de l’annonce** après les deux contestations, en conservant les renvois du § 505.
+
+> *Le rachat a donné suite à la démarche de partage engagée par le demandeur en juin 2013, environ un an avant les échanges documentés sur les travaux. Parmi les pièces antérieures au rachat examinées, aucune ne rapporte que la défenderesse ait demandé au demandeur de faire une réparation nécessaire ni qu’il ait refusé d’y donner suite.*
+
+**Propositions pour les §§ 563 à 566**, dans l’ordre.
+
+> *La copie que la défenderesse a reçue en juillet 2013 selon le demandeur indiquait que l’évaluation avait été faite à des fins de partage. La défenderesse connaissait donc cette démarche avant le rachat* ({§par10-rapport}, {§par10-copies..par10-copie-coproprietaire}, {§par10-reception}, {§par10-rachat-aout}).
+>
+> *Le rachat d’août 2014 est l’aboutissement de la démarche de partage engagée en juin 2013 par le demandeur pour se dégager du risque financier qu’il décrit* ({§par10-risque}, {§par10-mobile}, {§par10-partage}, {§par10-aboutissement}).
+>
+> *Aucune des pièces examinées à l’appui de cette section ne corrobore le lien allégué entre un refus du demandeur d’effectuer des travaux nécessaires et la décision de rachat* ({§par10-pieces-reparations}, {§par10-anteriorite}, {§par10-refus-vente}).
+>
+> *Le paragraphe 10 ne précise pas quels travaux il qualifie de nécessaires. Le réaménagement décrit ne permet pas d’identifier la réparation ou la rénovation qui aurait été refusée* ({§par10-allegation}, {§par10-absence}, {§par10-reamenagement-these}).
+>
+> *Le paragraphe 10 ne mentionne pas la démarche de partage que la défenderesse connaissait et qui précède d’environ un an les échanges documentés sur les travaux* ({§par10-allegation}, {§par10-connaissance-partage}, {§par10-anteriorite}).
+
+**Contrôle de forme.** Assemblage temporaire des §§ 504 à 566, renvois résolus. Les 25 citations du corps correspondent aux fiches désignées, y compris « 8oo » puis « 800 ». Aucune alerte de citation propre au bloc. Les thèses sont en italique. Aucune qualification morale ajoutée. Réserve sur « locataire, sans bail » en R15.
+
+- Pour garder un fait par paragraphe, laisser au § 517 l’objet du rapport et réserver au § 560 l’identité des deux copropriétaires, avec la référence à `legal/piece_pdf-11.md`. Au § 546, séparer les messages 396 et 397 tout en conservant leur ordre et leur fiche. Les deux rapprochements du § 555 et les deux objets du § 565 sont séparés ci-dessus.
+- Aligner la note 4 sur R14 et la note 11 sur R15. À la note 6, écrire « L’article de La Presse mis à jour le 30 mai 2012 documente des inondations dans la région sans nommer la résidence (`legal/piece_pdf-60.md`, P-78). » La date affichée est celle de la mise à jour.
