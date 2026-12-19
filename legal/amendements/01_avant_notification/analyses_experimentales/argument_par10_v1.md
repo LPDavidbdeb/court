@@ -305,3 +305,19 @@ Cette proposition rejoint R13 : le réviseur proposait déjà de supprimer le §
 **À établir.** L'état civil des parties en 2013 (mariées, unies civilement ou conjoints de fait). Il détermine le fondement juridique.
 
 **Dans le bloc.** Aucune qualification juridique dans les faits (convention). Le mécanisme y figure par les mots du plan, écrit par une avocate. Le fondement juridique du risque est à réserver pour la section de droit.
+
+## 25. Le montant des travaux (19 décembre, 11 h 30)
+
+**Position du demandeur.** Le montant de 80 000 $ « c'est ce qu'Élise confirme ».
+
+**Pièces.**
+- Le 3 février 2015, la défenderesse écrit : « j'ai 400k$ de pret », « j'ai 320 à 2,5 », « 20 à 5 », « 30 à 10 », « 30 entre 4 et 20 » (`legal/piece_chatsequence-6.md` ; messages 866 à 869 de `legal/piece_chat_pret_9000.md`).
+- Le 27 octobre 2014 : « et ça c'est sur 320k car je ne pouvais pas avoir plus le reste est sur mes cartes ».
+
+**Portée.** Ces messages établissent 80 000 $ de dettes hors hypothèque. Ils ne disent pas que cette somme correspond aux rénovations ; elle pourrait aussi couvrir une partie du prix du rachat. Le lien avec les rénovations est donc à attribuer au demandeur, sauf si une autre pièce le fait.
+
+**Proposition.** Remplacer `par10-cout` par deux paragraphes :
+- le fait : la décomposition donnée par la défenderesse ;
+- le témoignage : « Selon le demandeur, les 80 000 $ empruntés hors hypothèque ont servi aux rénovations. »
+
+À confirmer par le demandeur.
