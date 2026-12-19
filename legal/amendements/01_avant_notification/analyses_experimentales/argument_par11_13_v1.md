@@ -203,3 +203,18 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 **Formulations proposées.**
 - Témoignage : « Selon le demandeur, accepter des offres contraires au motif invoqué l'aurait engagé dans une coparentalité où les positions énoncées ne liaient plus personne. » Le mot « chaotique » n'est pas repris.
 - Thèse : *L'offre de garde partagée du demandeur, refusée au nom de la routine, contredit l'idée qu'il cherchait à éviter les enfants. Ce qu'il déclinait, ce sont des offres contraires au motif même qui fondait ce refus.*
+
+## 15. Les communications avec Me Poirier (19 décembre, 13 h 07)
+
+**Position du demandeur.** Ses communications avec son avocat établissent deux choses :
+1. l'argument du maintien de la routine a été déterminant pour la suite, et il a été pris au mot dès qu'il a été proposé ;
+2. la volatilité que l'élargissement des accès d'avril imposait aux enfants a aussi été considérée.
+
+**Pièces au dépôt.**
+- Courriel 399 (`legal/piece_thread-100_email-399.md`), 27 avril 2015, le jour même de la lettre de refus : « Dans le but de ne pas changer la routine établie des enfants, nous garderons alors les droits d'accès tels qu'ils sont. »
+- Courriel 401 (`legal/piece_thread-100_email-401.md`), 8 mai 2015 : « il s'en remet donc a votre opinion, soit qu'il n'est pas dans l'intérêt des enfants de modifier une routine établie depuis plus de deux mois ». Le même fil reproduit un message antérieur : « je ne désire pas m'engagé dans une discussion couteuse et qui n'aboutira à rien ».
+- Volatilité : aucune pièce de 2015 repérée. Le raisonnement figure au registre (P414, 21 novembre 2026), qui ne date pas de 2015. Pièce à identifier par le demandeur.
+
+**Jeu d'évidence.** Un écrit privé, contemporain, adressé à son propre avocat, est peu susceptible d'avoir été construit pour le litige. Il pèse fortement sur le motif du demandeur (P596), mais n'établit pas que la défenderesse le connaissait (calibration des fiches). Le courriel 401 est à double tranchant : il montre aussi que le demandeur a refusé l'accès progressif proposé par son propre avocat.
+
+**Secret professionnel.** Ces courriels sont des communications avec l'avocat du demandeur dans le dossier même. Règle du projet : pas de citation sans renonciation (P244, P247 à P249, P455). Une renonciation sur ces échanges présente un risque plus grand que celle visant le courriel à Me Pringle de 2013 : elle pourrait ouvrir l'ensemble des communications avec Me Poirier sur le même sujet. Évaluation par un avocat avant toute décision. D'ici là, rien n'est cité ; la conduite reste établie par la requête (§ 20) et par les lettres non privilégiées entre avocats.
