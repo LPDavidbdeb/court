@@ -79,3 +79,12 @@ Ouvert le 19 décembre 2026. Rédacteur : Claude. Bloc : `blocs/par56_58_assuran
   - Risque noté (une ligne) : le relevé `piece_pdf-63.md`, cité pour les paiements au fournisseur, montre aussi ces lignes ; la partie adverse peut les soulever. La réponse reste dans ce débat (section 7).
 - **La question de la défenderesse sur les pièces à fournir.** Un fil de discussion existe ; il n'est pas dans l'extraction des courriels de 2009 à 2015 ni dans les fiches. Date et support à préciser ; une fiche est à créer par le correcteur.
 - **Les réclamations.** Témoignage : « Selon le demandeur, après son départ, il n'a jamais accompagné les enfants chez un médecin, un pharmacien, un dentiste ou une psychologue. » Toutes les réclamations au nom des enfants ont été faites pendant qu'ils étaient sous la responsabilité de la défenderesse. Cela renforce `par56-jour-acces` contre « lui seul peut bénéficier […] lorsqu'il a les enfants ».
+
+## 9. Les consultations : consentir n'est pas savoir (19 décembre, 15 h 26 à 15 h 31)
+
+- Le demandeur : « Il appartenait à Élise de me demander le remboursement. » Elle avait l'information : elle a engagé la dépense et en connaissait le montant. Une demande aurait suffi.
+- Rédacteur : ne pas dire qu'il ignorait les consultations (§ 22 admis ; courriel du 7 octobre 2015). Le demandeur : « consentir et savoir quand les rendez-vous ont lieu sont deux choses différentes. »
+- Pièces : premier courriel de la psychologue au demandeur, 16 septembre 2015 ; tarif communiqué le 17 septembre, en réponse à sa question. Le tarif est donc connu avant le serment : le témoignage est borné à la période des séances.
+- Témoignage retenu dans le texte (le 7 octobre en note) : *il avait consenti aux consultations, mais il n'était informé ni de leurs dates ni des dépenses engagées ; la défenderesse ne lui a jamais demandé de les rembourser*.
+- Le témoignage « jamais accompagné les enfants chez un professionnel » n'est pas repris : `par56-jour-acces` l'établit par les pièces (§ 20 et relevé).
+- Décision : « procède » (15 h 31). Bloc v2 (P606).
