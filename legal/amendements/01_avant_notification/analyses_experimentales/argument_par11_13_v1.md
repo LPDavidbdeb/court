@@ -306,3 +306,17 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 - *Prendre l'autre parent au mot sur ce qu'il affirme de la sécurité et de l'intérêt des enfants est une condition de la coparentalité, dans la négociation comme dans son exercice.*
 - *La partie adverse a invoqué la stabilité des enfants, sous la forme du maintien de la routine. Le plan du 11 juin 2013 comptait déjà sur cet effet du temps* ({§par19-plan-routine}, {§par19-refus-routine}).
 - *Accepter des offres contraires au motif énoncé aurait rendu incertain, entre les parents, ce qui engage et ce qui n'engage pas. Une coparentalité où les positions énoncées ne lient pas expose les enfants à la volatilité et au conflit, contre la stabilité que la partie adverse invoquait.*
+
+**Réponse du demandeur au double tranchant (13 h 37).** « le maintien des accès n'est explicable que par la lettre du 27 avril 2015 ».
+
+**Analyse.**
+- La séquence documentée réfute l'idée que le demandeur aurait installé le précédent :
+  1. la routine naît de la séparation (23 février 2015) ;
+  2. le demandeur demande la garde partagée (lettre du 4 mars, transmise le 20 avril : `par19-offre-partage`) ;
+  3. le 27 avril, la partie adverse la refuse en déclarant contraire à l'intérêt des enfants de modifier la routine « établie depuis plus deux mois » (`par19-refus-routine`) ;
+  4. c'est ensuite que le demandeur maintient les accès (`par19-conduite-demandeur`).
+- La routine précède donc le maintien, et le maintien suit la lettre.
+- P596 : les autres explications du maintien (désintérêt, motif financier) sont contredites ailleurs : l'offre de garde partagée, le 2 septembre, la conduite la plus coûteuse, l'absence à l'audience. Celle du demandeur est la seule qui concorde avec toutes les pièces.
+- Forme : « n'est explicable que » est une affirmation absolue que le réviseur contestera. La thèse énonce la séquence et laisse au juge la conclusion.
+
+**Formulation proposée.** *Le demandeur n'a pas installé la routine invoquée : elle découlait de la séparation, pendant qu'il demandait la garde partagée. Il l'a maintenue après que la lettre du 27 avril 2015 l'eut déclarée conforme à l'intérêt des enfants* ({§par19-offre-partage}, {§par19-refus-routine}, {§par19-dimanches}, {§par19-conduite-demandeur}).

@@ -181,3 +181,5 @@ Le demandeur relève que les §§ 13, 19, 20, 21, 23 et 26 dépendent du même a
 Réponds à la suite de ce rapport. Ne modifie pas les blocs. Commit et push.
 
 **Complément (13 h 45).** Le demandeur précise que l'argument commun a deux branches : la nécessité de prendre l'autre parent au mot dans l'exercice de la coparentalité, et la stabilité des enfants (l'effet du temps sur lequel comptait le plan). Elles se rejoignent : une communication où les positions énoncées ne lient pas expose les enfants à la volatilité. Formulations et limite : `argument_par11_13_v1.md`, section 17. Elles entreraient dans l'argument commun, avec l'élément 5. Applique-leur P596 avec les éléments 4 à 8.
+
+**Complément (13 h 50).** Réponse au double tranchant de la branche 2 : la routine naît de la séparation, pendant que le demandeur demande la garde partagée (4 mars et 20 avril). Le maintien des accès suit la lettre du 27 avril. Formulation : débat, section 17, fin.
