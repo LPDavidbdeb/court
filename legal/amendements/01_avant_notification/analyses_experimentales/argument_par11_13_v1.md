@@ -376,3 +376,9 @@ Réponses disponibles :
 - la requête ne demandait, pour les enfants, que le régime en place (section 16).
 
 La question 2 dépasse ces paragraphes ; elle concerne la demande entière (prescription, découverte du préjudice).
+
+**Précisions du demandeur (14 h 10).**
+- **Logistique.** « le logement n'était pas équipé, parce qu'il n'avait pas à l'être, aucune entente n'existait qui le nécessitait. » L'explication de rechange n° 3 n'est donc pas indépendante : elle présuppose le régime, comme le § 13.
+- **« Le parent principal, c'est qui ? »** Erreur de Claude. La limite formulée plus haut supposait la mère « parent principal ». C'est précisément ce que contestent la demande (§§ 14 à 17 ; axe 4, participation) et le bloc. En 2015, la position de la mère auprès des enfants résulte du régime lui-même : le raisonnement serait circulaire.
+- Les recommandations sur les jeunes enfants visent le maintien d'un contact fréquent avec chaque figure d'attachement. Lues ainsi, elles ne justifient pas le régime du dimanche (un contact de quelques heures par semaine, sans nuit). Elles désavantageraient même ce régime plus que les deux autres.
+- La limite se réduit donc à ceci : la partie adverse peut invoquer ce courant pour préférer des nuits isolées à des blocs de 2 ou 3 jours, mais seulement en supposant acquise la prémisse contestée.
