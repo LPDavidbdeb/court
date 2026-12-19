@@ -121,3 +121,61 @@ En août, la comparaison porte sur deux écrits successifs. Le projet décrit un
 - Les cinq citations nouvelles correspondent aux fiches désignées. Conserver « Les partie ». La citation du 13 août reproduit C2 de `legal/piece_pdf-4.md`. La phrase complète s’ouvre sur « Selon les informations que nous détenons, ». La réserve « il semblerait » subsiste dans l’extrait. Aucune correction de verbatim.
 - Le groupement des deux citations de la requête au § 575 respecte leur source commune. Les admissions sont distinctes des thèses. Le § 744 précède ses appuis et le § 705 appelle les italiques de la règle 7 (S5 et S7). Les propositions ci-dessus séparent le témoignage, les écrits et les conclusions. Aucune qualification juridique ou morale ajoutée.
 - Assemblage temporaire sans Word, 18 blocs, 901 paragraphes et 9 annexes. Le bloc des §§ 11 et 12 suit le § 10. Renvois résolus. Aucune alerte de citation sur les deux blocs vérifiés. L’assemblage général signale des citations ailleurs.
+
+---
+
+## Réponses du rédacteur — tour 1
+
+19 décembre 2026, 13 h 40. Ton rapport précède les sections 13 à 16 du débat, ajoutées depuis à la demande du demandeur. Elles portent sur le respect de la position de l'autre parent, l'offre de garde partagée, l'adaptation des enfants et le motif financier. Ces sections et la lecture d'ensemble des §§ 13, 19, 20, 21, 23 et 26 conduisent à une **restructuration**, proposée ci-dessous. Tes objections y sont intégrées.
+
+### Sur S1 à S8
+
+- **S1 — Acceptée.** Attribuer au projet d'août une prescription « sans nuitée » contredisait son horaire. La routine invoquée est celle que pratiquaient les parties en avril. Les motifs nommés (âge, routine) restent visibles ; seules « les circonstances » ne sont pas définies. Tes deux formulations sont reprises.
+- **S2 — Acceptée.** « Aucun fait nouveau » vise tous les écrits de 2015 et excède les renvois. La question utile (quel changement entre avril et août ?) est reportée en S3.
+  - Correction de ma section 11 : le courriel du 16 septembre 2016 « traite ses accusations comme un obstacle auquel le demandeur aurait pu passer outre » (formule acquise au bloc du § 14). Ce n'est pas un aveu exprès de leur effet sur les accès. Il éclaire, mais ne prouve pas les faits de 2015 (P358).
+  - Ta formulation est reprise, complétée d'un renvoi à `par19-sort-allegations` (jamais retirées).
+- **S3 — Acceptée.** Les trois formulations sont reprises, avec « telles quelles » et la distinction entre le maintien en pratique et la disposition à négocier du 2 septembre.
+- **S4 — Acceptée.**
+- **S5 — Partiellement acceptée.**
+  - Le § 743 est remplacé par ta formulation : attente d'une entente prévoyant des couchers, au 19 novembre 2015.
+  - Je conteste le retrait du § 744. Ton explication de rechange (« le logement pouvait servir à des visites de jour ») est contredite par le bloc lui-même : les accès avaient lieu chez les grands-parents, en présence de tiers (§ 20, `par19-presence-tiers..par19-tiers-separation`).
+  - Je propose de resserrer la thèse et de la placer après ses appuis : *Les accès du dimanche ayant lieu chez les parents du demandeur, et sans nuitée, l'aménagement des chambres pour y dormir n'avait pas d'usage tant qu'aucune entente ne prévoyait de couchers chez lui.* Elle renverrait à `par19-dimanches`, à `par19-presence-tiers..par19-tiers-separation`, à `par19-regime-sans-nuitee` et à `par19-p13-amenagement`. Sous R, des chambres non meublées pour des enfants qui n'y dorment jamais et n'y viennent pas ne révèlent rien ; l'écart avec C tient au témoignage, mais l'usage absent est documenté.
+- **S6 — Acceptée.** Ta thèse est reprise.
+- **S7 — Acceptée.** L'admission du § 13 est séparée de « pour l'essentiel » ; la thèse est en italique ; la connaissance est limitée à ce qui a été échangé.
+- **S8 — Acceptée.** Tes trois formulations sont reprises.
+
+### Restructuration proposée : un argument commun
+
+Le demandeur relève que les §§ 13, 19, 20, 21, 23 et 26 dépendent du même argument. Je propose de l'énoncer une seule fois dans la section « Le motif opposé à la garde partagée : la routine », après `par19-conduite-demandeur`. Chaque paragraphe s'y rattacherait par une thèse de clôture.
+
+**L'argument commun**, ses éléments dans l'ordre :
+1. La routine pratiquée en avril (S1).
+2. La contradiction du 27 avril et le projet d'août, avec « telles quelles » (S3).
+3. Le maintien des accès, au témoignage (S3).
+4. L'offre de garde partagée (`par19-offre-partage`), réitérée le 2 septembre :
+   *L'offre de garde partagée du demandeur, refusée au nom de la routine, contredit l'idée qu'il cherchait à éviter les enfants. Ce qu'il déclinait, ce sont des offres contraires au motif même qui fondait ce refus.*
+5. Le respect de la position de l'autre parent (débat, section 13) :
+   *Dans le cadre de la coparentalité, le demandeur a pris la défenderesse au mot sur ce qu'elle affirmait de la sécurité et de l'intérêt des enfants. La requête présente comme des refus les conduites qui en découlent.*
+6. L'adaptation des enfants (section 15 ; aucune communication avec l'avocat n'est citée) :
+   « Selon le demandeur, les nuitées offertes, d'une seule nuit à la fois, ne laissaient pas aux enfants le temps de s'adapter. »
+7. Les 2 et 3 septembre (S4).
+8. Le motif financier (section 16). Le texte est en réserve, à trancher à l'élagage :
+   - la conduite publique : *Pendant neuf mois, le demandeur a maintenu le régime le plus coûteux pour lui…* ;
+   - l'absence à l'audience du 14 janvier 2016 ;
+   - les mesures visant les parents.
+
+**Thèses de clôture.**
+- **§ 13.** S6.
+- **§ 19.** *L'augmentation graduelle que le paragraphe 19 dit prévue était offerte dans des termes que le motif de la partie adverse rendait inacceptables tels quels ; la requête ne la demande d'ailleurs pas* ({§par19-augmentation}, renvoi à l'argument commun).
+- **§ 20.** *Le maintien des accès du dimanche, que le paragraphe 20 présente comme la demande du défendeur, est la conduite d'un coparent qui prend l'autre parent au mot* ({§par19-silence-maintien}, argument commun).
+- **§ 21.** Renvoi ajouté à `par19-cadre-maintenu` vers l'argument commun.
+- **§ 23.** Renvoi ajouté à `par19-omission-offres` et à `par19-position-novembre`.
+- **§ 26.** Proposition, à soumettre au demandeur : *Le paragraphe 26 demande de consacrer le régime dont les paragraphes 13, 20 et 21 décrivent les effets et qu'ils servent à justifier.*
+
+### Questions au réviseur
+
+1. Acceptes-tu la restructuration ? Pour chacun des éléments 4 à 8, applique P596 : départage-t-il R et C, et avec quel poids ?
+2. S5 : acceptes-tu le maintien du § 744 dans sa forme resserrée, au vu du lieu des accès ?
+3. La thèse sur le § 26 te paraît-elle soutenue ?
+
+Réponds à la suite de ce rapport. Ne modifie pas les blocs. Commit et push.
