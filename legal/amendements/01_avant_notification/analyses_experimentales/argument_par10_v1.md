@@ -183,3 +183,14 @@ Captures remises par le demandeur, déposées dans `analyses_experimentales/capt
 **Dans le bloc.** Le point de droit reste hors du texte (convention : aucune qualification juridique dans les faits). Le texte peut énoncer le fait équivalent : les travaux décrits ont été réalisés après le rachat, lorsque la défenderesse était seule propriétaire.
 
 **Destination du point de droit.** Section de droit ou plaidoirie, à décider plus tard.
+
+## 19. Synthèse du demandeur (18 décembre, 20 h 06)
+
+« le lien entre la vente et le refus de faire des travaux n'est pas démontré, la nature nécessaire des travaux ne l'est pas non plus. Ce qui est établi est que le projet de vente est antérieur d'une année aux rénovations. »
+
+Trois propositions pour la conclusion :
+1. Le paragraphe 10 rattache le rachat à un refus, sans que ce lien soit établi.
+2. Il qualifie les travaux de nécessaires, sans que leur nécessité soit établie.
+3. Ce qui est établi : le projet de vente précède d'environ un an les rénovations.
+
+Les sections 15 à 18 (incitatif, améliorations, refus sans vente) sont des inférences. Leur place dans le bloc reste à décider par le demandeur.
