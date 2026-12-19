@@ -108,3 +108,15 @@ Captures remises par le demandeur, déposées dans `analyses_experimentales/capt
 - **Portée (P596).** (a) Avant le rachat, le demandeur a fait lui-même des travaux d'entretien (conduits, comptoir), et la défenderesse le sait au point de l'interroger sur sa méthode en 2014 : sous R, ces travaux et ce recours à son savoir-faire sont improbables ; écart fort, sous réserve que les dates antérieures reposent sur le témoignage et sur le temps des verbes. (b) Après le rachat, la défenderesse le consulte sur les travaux confiés à Junior : il reste associé au chantier. (c) La demande de sablage du 7 octobre et le « heu non » relèvent de cette seconde période.
 - **« heu non » (demandeur, 18 décembre, 15 h 33).** « heu non veut dire non, ça me dérange pas de sabler ». Le message 66 répond à « est-ce que ça te dérange » (64) : il exprime l'accord. La lecture de refus est écartée par le témoignage ; la défenderesse elle-même la donnait comme l'une de deux lectures (67).
 - **Orthophotos.** Le demandeur les ajoutera comme PhotoDocument en base ; fiches par le correcteur ensuite.
+
+## 15. L'intérêt du copropriétaire (18 décembre, 19 h 46)
+
+**Argument du demandeur.** « refuser de faire des reparations nécessaire au maintient d'un actif dont on est responsable est illogique ».
+
+**Jeu d'évidence (P596).**
+- Généralisation invoquée : un copropriétaire tenu de l'hypothèque n'a pas intérêt à laisser se déprécier un actif dont il détient la moitié.
+- Sous R, le refus allégué va contre l'intérêt du demandeur. Il faudrait une raison particulière pour l'expliquer, et le paragraphe 10 n'en donne aucune.
+- Explication de rechange la plus plausible : un copropriétaire sur le départ, dont la part est déjà fixée par l'évaluation de juillet 2013, aurait moins intérêt à investir dans une maison qu'il quitte. Elle ne vaut que pour des travaux d'amélioration. Elle ne vaut pas pour une réparation nécessaire, puisque sans elle la valeur baisse avant le partage. Elle suppose aussi que le prix du rachat a été fixé sur l'évaluation, ce qui n'est pas établi (acte de vente non obtenu).
+- Seconde explication de rechange : un désaccord sur ce qui est « nécessaire ». Elle rejoint la contestation de la nécessité (R10).
+
+**Rôle dans le bloc.** Cet argument relie la réponse sur le refus à la thèse unique du risque financier. Le demandeur a géré ce risque par le partage ; laisser se déprécier l'actif l'aurait aggravé. C'est une présomption de fait (art. 2849 C.c.Q.), et non une preuve. Le mot « illogique » n'est pas repris dans le texte : la thèse énonce l'intérêt.
