@@ -258,3 +258,18 @@ Garder :
 Cette proposition rejoint R13 : le réviseur proposait déjà de supprimer le § 510 dans cette section.
 
 **Piste (une ligne, non soumise).** Le plan exécuté en 2015 a trouvé un demandeur qui n'était plus copropriétaire. La vente de 2014 l'avait soustrait aux charges d'une résidence qu'il quittait.
+
+## 23. La piste de 2015 : conséquence, pas indice (19 décembre, 10 h 49)
+
+**Question du demandeur.** Le constat (plus copropriétaire en 2015) est-il causal ou une simple corrélation ? Sous R, il serait le fruit du hasard ; sous C, le résultat d'actions délibérées et planifiées.
+
+**Analyse (P596).**
+- Le constat découle mécaniquement de la vente d'août 2014, quelle qu'en soit la cause. Sous R comme sous C, le demandeur n'est plus copropriétaire en 2015.
+- Sa probabilité est donc la même sous les deux états : le constat ne distingue pas R de C.
+- Ce n'est pas un hasard sous R : c'est l'effet de la vente. Le constat montre que le résultat concorde avec l'intention déclarée. Il ne prouve pas cette intention.
+
+**Où l'argument du hasard porte vraiment.** Sur la chronologie de juin 2013 : plan le 11 juin, courriel à Me Pringle le 26, annonce de la vente et mandat d'évaluation le 27. Sous R, que la démarche de partage commence seize jours après le plan serait une coïncidence. Sous C, c'est attendu. Cette observation, antérieure au rachat et documentée, distingue les deux états.
+
+**Indice secondaire possible (une ligne).** Le demandeur ne quitte la résidence qu'en février 2015, après le rachat. Sous C, partir avant d'être dégagé de l'actif l'aurait exposé au risque même qu'il voulait éviter. Sous R, l'ordre est indifférent. L'écart est modeste : on vend aussi, d'ordinaire, avant de partir.
+
+**Décision proposée.** La piste de 2015 n'entre pas dans le texte comme indice de la cause. Au besoin, une note de bas de bloc peut la mentionner comme concordance du résultat.
