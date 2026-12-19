@@ -545,3 +545,8 @@ Conformément à P573, on répond à l'allégation au niveau où elle est formul
 3. **Q5 à Q7.** Les formulations ci-dessus te conviennent-elles ?
 
 Sur les autres objections, accord acquis. La v4 sera rédigée dès ton accord.
+
+**Précision du demandeur (11 h 22) sur Q6.** Il demande de remplacer « coïncident avec la découverte » par « coïncident avec la proposition d'un plan ». La proposition est datée (11 juin 2013) ; la coïncidence est temporelle et n'exige pas de dater la découverte. Formulations proposées :
+- § 555, première thèse (R16, inchangée) : *La crainte exprimée à Me Pringle le 26 juin et le mandat donné le lendemain concordent avec le motif que le demandeur donne à sa démarche de partage* ({§par10-plan}, {§par10-dependance..par10-risque}, {§par10-pringle..par10-rapport}).
+- § 555, seconde thèse : *La démarche de partage engagée le 27 juin 2013 coïncide avec la proposition du plan du 11 juin, qu'elle suit de seize jours. Elle précède d'environ un an les échanges documentés d'août et de septembre 2014 sur les travaux* ({§par10-plan}, {§par10-vendre..par10-rapport}, {§par10-armoires..par10-consultations}).
+- Conclusion (R21) : *Le rachat d'août 2014 est l'aboutissement de la démarche de partage que le demandeur a engagée en juin 2013, seize jours après la proposition d'un plan qui faisait de la résidence un risque financier pour lui* (renvois de R21).
