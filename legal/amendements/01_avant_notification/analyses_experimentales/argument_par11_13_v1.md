@@ -287,3 +287,22 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 - Nuance : le 2 septembre 2015, le demandeur demandait la réciprocité pour les voyages (`piece_pdf-6.md`, c). Le jugement par défaut ne la retient pas. Cela touche un droit du père, non la vie des enfants.
 
 **Formulation proposée.** *Les autres conclusions accordées en son absence répartissaient des droits et des obligations entre les parents ; elles ne modifiaient pas la situation vécue par les enfants.*
+
+## 17. Les deux branches de l'argument (19 décembre, 13 h 35)
+
+**Position du demandeur.** L'argument a deux branches, reliées entre elles.
+1. **La nécessité de prendre l'autre parent au mot,** non seulement pour la négociation, mais pour l'exercice de la coparentalité. Exemple du demandeur (hors texte) : s'il avait proféré des menaces de mort, aucun juge ne reprocherait à la défenderesse de l'avoir pris au mot.
+2. **Ce sur quoi reposait le plan de Me Ayoub,** reconnu comme un facteur : l'écoulement du temps, l'inertie du statu quo, la stabilité des enfants.
+3. **Le lien.** Une relation où il est difficile de départager le bruit du signal dans la communication est sujette à la volatilité et aux conflits. Elle ne favorise pas un environnement sain pour les enfants.
+
+**Analyse.**
+- La branche 1 donne la généralisation invoquée (P596) : un parent ne peut se voir reprocher d'avoir pris l'autre au mot sur la sécurité et l'intérêt des enfants. Elle est symétrique : elle vaut pour la défenderesse comme pour le demandeur.
+- La branche 2 retourne le motif adverse. La partie adverse invoque la stabilité, sous la forme de la routine, et le plan comptait sur cet effet du temps (`par19-plan-routine`).
+- Le lien : accepter des offres contraires au motif énoncé aurait rendu indiscernable ce qui engage et ce qui n'engage pas. La volatilité qui en découle va contre la stabilité même que la partie adverse invoquait. La conduite du demandeur servait donc deux formes de stabilité : la routine et une communication où les positions énoncées lient.
+
+**Limite (double tranchant de la branche 2).** La partie adverse peut répondre qu'en maintenant les accès, le demandeur a lui-même installé le précédent que visait le plan. Réponse : la routine était le critère de la partie adverse, et le demandeur s'y est conformé. C'est la partie adverse qui invoque ensuite la durée de cette routine pour justifier le régime (§ 26 ; voir P412 à P416).
+
+**Formulations proposées (argument commun).**
+- *Prendre l'autre parent au mot sur ce qu'il affirme de la sécurité et de l'intérêt des enfants est une condition de la coparentalité, dans la négociation comme dans son exercice.*
+- *La partie adverse a invoqué la stabilité des enfants, sous la forme du maintien de la routine. Le plan du 11 juin 2013 comptait déjà sur cet effet du temps* ({§par19-plan-routine}, {§par19-refus-routine}).
+- *Accepter des offres contraires au motif énoncé aurait rendu incertain, entre les parents, ce qui engage et ce qui n'engage pas. Une coparentalité où les positions énoncées ne lient pas expose les enfants à la volatilité et au conflit, contre la stabilité que la partie adverse invoquait.*

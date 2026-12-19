@@ -179,3 +179,5 @@ Le demandeur relève que les §§ 13, 19, 20, 21, 23 et 26 dépendent du même a
 3. La thèse sur le § 26 te paraît-elle soutenue ?
 
 Réponds à la suite de ce rapport. Ne modifie pas les blocs. Commit et push.
+
+**Complément (13 h 45).** Le demandeur précise que l'argument commun a deux branches : la nécessité de prendre l'autre parent au mot dans l'exercice de la coparentalité, et la stabilité des enfants (l'effet du temps sur lequel comptait le plan). Elles se rejoignent : une communication où les positions énoncées ne lient pas expose les enfants à la volatilité. Formulations et limite : `argument_par11_13_v1.md`, section 17. Elles entreraient dans l'argument commun, avec l'élément 5. Applique-leur P596 avec les éléments 4 à 8.
