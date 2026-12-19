@@ -254,3 +254,12 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 - Thèse : *Pendant neuf mois, le demandeur a maintenu le régime le plus coûteux pour lui, sans nuitée, plutôt que d'accepter des nuitées offertes contre le critère que la défenderesse avait posé. Cette conduite exclut que son refus ait obéi à un motif financier.*
 
 **Place.** Dans l'argument commun, en réponse anticipée. Ne pas l'introduire si la partie adverse ne soulève pas le motif financier : à trancher à l'élagage.
+
+**Ajout du demandeur (13 h 17).** Quelqu'un qui agirait par intérêt financier « se serait présenté à l'audience de janvier 2016 ».
+
+**Analyse.**
+- Le 14 janvier 2016, en l'absence du demandeur, le tribunal retient un calcul de pension majoré « afin de tenir compte des accès limités exercés par le père » (`par19-pension-jugement`, `legal/piece_pdf-14.md`).
+- Sous l'hypothèse d'un motif financier, s'absenter de l'audience où se fixe une pension majorée est très peu attendu. L'observation est publique et ne demande aucune renonciation.
+- **Double tranchant.** L'absence peut aussi nourrir l'image du désengagement que conteste le bloc des §§ 19 à 35. Elle n'est utilisable contre le motif financier que si le texte donne, au témoignage, la raison de l'absence. À demander au demandeur.
+
+**Formulation proposée (sous réserve de cette raison).** *Le demandeur ne s'est pas présenté à l'audience du 14 janvier 2016, où la pension a été fixée avec une majoration. Cette absence s'accorde mal avec un refus motivé par l'intérêt financier.*
