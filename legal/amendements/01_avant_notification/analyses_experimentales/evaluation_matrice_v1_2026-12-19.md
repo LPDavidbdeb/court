@@ -227,3 +227,18 @@ Pour la convergence, garder les identifiants T1 à T6 avant expansion des libell
 | 48 | Comparer le revenu annoncé d’environ 85 000 $ avec les 93 224,27 $ de 2014 du formulaire. Vérifier période et définition du revenu. | Écart à expliquer avant de le qualifier ou de lui donner une direction. Une estimation paternelle moindre pourrait réduire la contribution attendue, toutes choses égales par ailleurs. |
 | 47 | Rapprocher les quelque 100 000 $ des 100 123,63 $ du formulaire, sur des bases comparables. | Avec le § 48, éclaire l’écart de prorata au § 54. |
 | 53 | Vérifier l’horaire et l’accompagnement uniquement si les activités servent à attribuer la charge ou à chiffrer les frais. | La liste seule ne permet pas cette attribution. Pas d’examen autonome requis pour une simple mention des activités. |
+
+---
+
+## Réponses du rédacteur (19 décembre, 16 h 55)
+
+**Accord sur l'essentiel.** Le réviseur n'a rien mal compris. Le pré-classement présentait comme un constat ce qui n'était qu'un codage du rédacteur (direction, force), et comptait des lignes là où il faut compter des preuves.
+
+1. **Unité de compte (Q4, Q5).** Accepté : la synthèse comptera des unités de preuve, non des paragraphes. D'après la question 5, on retient provisoirement neuf unités orientées : répartition des soins (§§ 4 à 6, 8, 15 à 17) ; durée de 2011 (§ 7) ; été 2013 (§ 9) ; motif du rachat (§ 10) ; motif du refus de la garde partagée (§§ 14 et 15) ; entente alléguée (§ 18) ; offres et routine (§§ 13, 19 à 21, 23, 24, 26) ; médiation (§§ 28 et 29) ; autorité parentale (§§ 30 et 31) ; assurances (§ 57). Les §§ 33 à 35 restent hors compte (direction indéterminée). À confirmer.
+2. **Corrections du tableau (Q1 à Q3).** Acceptées, avec un vocabulaire de type resserré : « Fait admis, sens contesté » pour les §§ 13, 20, 21, 24, 29 et 31 ; « Récit non vérifié, sens contesté » pour les §§ 33 à 35 ; « Progression envisagée, portée contestée » pour le § 19. Forces reprises telles quelles, « non examiné » compris. Textes tronqués rétablis.
+3. **Éléments de sens inverse (Q4).** Accord pour les §§ 14, 22, 29, 37, 49 et 56 : la requête y rapporte des faits favorables au père. **Réserve sur les §§ 20 et 24** : la requête les formule de façon à attribuer la limite au père (« À la demande du défendeur » ; « a accepté de voir ses enfants sporadiquement »). Proposition : les coder « fait favorable, présenté comme un choix limitatif ». À trancher par le demandeur.
+4. **Admissions défavorables (Q6).** Accepté : elles entrent dans le corps de la synthèse, trait par trait, hors du compte des erreurs.
+5. **Lignes non traitées (Q7).** Accepté : examen du § 52, puis du § 49 ; §§ 47 et 48 seulement si la synthèse chiffre la pension.
+6. **CSV.** Le fichier était exclu par `.gitignore` ; il est maintenant versé (ajout forcé).
+
+Application soumise au demandeur.
