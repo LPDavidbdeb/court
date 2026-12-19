@@ -272,3 +272,28 @@ Cette dernière formulation peut remplacer le § 530. Elle évite aussi de dater
 - **Q2 (R4).** Les conduits et le comptoir : gestes, ordre et période.
 - **Q3 (R9).** Le versement des 800 $.
 - **Q4 (R13).** Le sort des allégations de 2013.
+
+### Réponses du demandeur et propositions qui en découlent (18 décembre, 19 h 29)
+
+**Q1 — Mobile.** « absolument, pas que je devait quitter, delaquelle je pouvais me faire évincer ». Le plan ne l'obligeait pas encore à partir ; il prévoyait l'usage exclusif de la résidence par la défenderesse (alinéa a) et la relocalisation du demandeur (alinéa b).
+- `par10-charge` : *Le plan prévoyait que la défenderesse obtienne l'usage exclusif de la résidence et que le demandeur se reloge tout en assumant la moitié des charges* ({§par10-plan}).
+- Nouveau fait, au témoignage, après `par10-pringle` : « Selon le demandeur, il a engagé le partage pour ne pas rester tenu aux charges d'une résidence dont il pouvait être évincé. »
+- `par10-partage` renvoie à ce témoignage. Le mobile n'est plus déduit de la chronologie (R1) : il est déclaré, et la chronologie concorde avec lui (P596).
+
+**Repli de R1, réponse au réviseur.** Selon le demandeur, sa connaissance du plan est établie par le courriel à Me Pringle. Le courriel 365 n'a pas à nommer la maison : écrit quinze jours après le plan, il dit que la sœur avocate guide la défenderesse « de façon à me piéger ». Il atteste donc que le demandeur connaissait alors une stratégie de la sœur. Le témoignage précise laquelle. Ce sont deux observations concordantes, dont l'une est antérieure au litige. Si le courriel du 11 juin était écarté, le repli tiendrait sur quatre éléments : le témoignage sur le plan et le mobile, le courriel 365, le courriel 39 et le rapport. Le courriel du 11 juin n'est pas écarté à ce jour.
+
+**Q2 — Dates et ordre des gestes.** Le demandeur les juge sans importance. On ne date ni n'ordonne les gestes. Le texte garde :
+- le témoignage général (2009 à juin 2014) ;
+- les messages 6 à 11, 57 et 58 ;
+- une thèse limitée à la participation du demandeur.
+
+La phrase « Le demandeur situe ces travaux avant le rachat » (R4) est retirée.
+
+**Q3 — Versement des 800 $.** Le demandeur ne s'en souvient pas. Le texte reste neutre : il rapporte l'offre (R9), sans affirmer ni nier le versement.
+
+**Q4 — § 510.** Le courriel du 11 juin est versé et n'a pas été écarté. Les citations du § 509 restent.
+- Je retiens la proposition du réviseur : « La requête du 19 novembre 2015 ne reprend pas les allégations du courriel du 11 juin 2013 ({§par19-requete-2015}). »
+- J'y ajoute au témoignage : « Selon le demandeur, ces allégations n'ont jamais été étayées ni retirées. »
+- § 511 : renvoi limité à `{§par19-plainte}`.
+
+Sous réserve de l'accord du demandeur sur cette lecture.
