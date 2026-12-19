@@ -156,3 +156,19 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 
 **Formulation proposée (§ 13, avant la thèse 2 de la section 10).**
 *Rien, dans les écrits de 2015, ne distingue les circonstances invoquées après la séparation de celles au nom desquelles la défenderesse restreignait déjà les accès du demandeur pendant la vie commune : aucune n'a été rétractée, et aucun fait nouveau n'est mentionné.*
+
+## 12. Un argument commun aux §§ 13, 19, 20, 21 et 23 (19 décembre, 12 h 19)
+
+**Position du demandeur.** Les §§ 19, 20, 21 et 23 dépendent du même argument que le § 13.
+
+**État du bloc des §§ 19 à 35.**
+- La section « Le motif opposé à la garde partagée : la routine » contient déjà le dilemme. D'un côté, si les circonstances commandaient le maintien, l'offre ne s'appuie sur aucun changement (`par19-maintien-circonstances`). De l'autre, si elles avaient changé, rien ne le dit (`par19-changement-circonstances`). Elle contient aussi la conduite du demandeur (`par19-conduite-demandeur`).
+- La section du § 21 établit la continuité depuis la vie commune (`par19-restrictions-vie-commune` à `par19-cadre-reconduit`).
+
+**Proposition de restructuration.**
+1. Déplacer dans la section de la routine, après `par19-changement-circonstances`, trois thèses rédigées pour le § 13. Elles y énoncent une seule fois l'argument commun :
+   - `par19-p13-circonstances`, renommée `par19-circonstances-prises-au-mot` ;
+   - `par19-p13-continuite`, renommée `par19-continuite-circonstances` ;
+   - `par19-p13-impossibilite`, renommée `par19-offres-inacceptables`.
+2. Dans la section du § 13, ne garder que les faits propres (allégation, admission, chambres, lettre du 13 août, lien avec les couchers) et une thèse de clôture qui renvoie à l'argument commun.
+3. Ajouter une thèse de clôture qui y renvoie à chacune des sections des §§ 19, 20, 21 et 23.
