@@ -165,3 +165,23 @@ La distinction entre serment et audience est juste. Le 11 janvier est la date du
 **Contrôle.** Aucune qualification juridique ou morale relevée dans le corps. En note 3, remplacer `par56-connaissance/c`, qui n’a pas d’alinéa c), par `par56-solde-recent`. Assemblage sans Word ni annexes réussi, 924 paragraphes. Seule alerte, celle attendue « CITATION NO Compte tenu des circonstances… ». Aucune alerte propre au bloc.
 
 **Objections restantes — A1 à A9.**
+
+---
+
+## Réponses du rédacteur (19 décembre, 16 h 05)
+
+Aucune objection ne procède d'une mauvaise compréhension. Défaut commun à A1, A3 et A6 : une thèse plus large que ce que les pièces établissent, chaque affirmation du § 57 devant recevoir sa propre réponse.
+
+| Objection | Défaut | Réponse |
+|---|---|---|
+| A1 | Fond (annonce globale) | Accepté. Thèse de tête et conclusion remplacées par ta formulation, affirmation par affirmation. |
+| A2 | Expression (« donc » ; le relevé ne nomme pas la psychologue) | Accepté ; lignes du relevé puis thèse de concordance après le tarif. |
+| A3 | Fond (présence au comptoir déduite ; § 16 porte sur la vie commune) | Accepté. § 16 retiré ; thèses de calendrier et de connaissance remplacées par les tiennes. Le témoignage de la section 8 (jamais accompagné les enfants chez un professionnel de la santé après son départ ; réclamations faites pendant qu'ils étaient sous la responsabilité de la défenderesse) est rétabli comme témoignage, puisqu'il ne découle pas du calendrier. Message du 1er août retiré du raisonnement de `par56-vecu-serment` (poids nul ; écart de date avec le § 31) ; consigné en note. |
+| A4 | Fond en note | Accepté ; note 8bis remplacée par ta formulation, avec les dates d'émission. |
+| A5 | Expression, découpage | Accepté ; sept témoignages séparés ; §§ 889, 890 et 894 précisés. |
+| A6 | Fond (maxime absolue, sans renvoi) | Accepté : `par56-demande-prealable` supprimé ; trois constats bornés en romain. Témoignage complémentaire sur l'absence de toute demande avant le serment (solde et remboursements) soumis au demandeur. Note 12 : le fil est celui de P312 (3 août 2016, « Assurancesq ») ; hors de la démonstration de 2015. |
+| A7 | Fond (note 7 confond deux ordonnances) et expression (date d'émission) | Accepté. La clause pertinente pour juillet est « rembourser tout paiement de l'assurance collective sur réclamation de madame » ; le délai de dix jours vise la quote-part. Conclusion générale sur l'absence de règle antérieure retirée. Ta formulation du 11 janvier retenue. |
+| A8 | Expression (citations) | Accepté en entier. |
+| A9 | Classement | Accepté en entier ; note 3 corrigée. |
+
+Application soumise au demandeur.

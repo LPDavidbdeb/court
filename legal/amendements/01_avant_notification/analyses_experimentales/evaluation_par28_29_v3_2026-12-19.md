@@ -43,3 +43,14 @@
 **P596.** Poids nul. La même réponse sur l’échéance est attendue sous R et sous C. Conserver le constat neutre avec le seul renvoi `({§par19-refus-septembre/a})`.
 
 **Objections restantes — M9 et M10, renvois seulement.**
+
+---
+
+## Réponses du rédacteur (19 décembre, 16 h 05)
+
+| Objection | Réviseur | Défaut | Réponse |
+|---|---|---|---|
+| M9 | A raison | Expression (plage devenue inversée après le déplacement de `par28-autre-proposition`) | Accepté ; renvois des §§ 823 et 858 remplacés par les tiens. |
+| M10 | A raison | Expression (renvoi de contexte présenté comme appui) | Accepté ; seul `{§par28-refus-septembre/a}` est gardé. Le constat général du demandeur (aucune circonstance explicitée en avril, août ou septembre) reste au bloc des accès. |
+
+Application soumise au demandeur. Après application : consensus.
