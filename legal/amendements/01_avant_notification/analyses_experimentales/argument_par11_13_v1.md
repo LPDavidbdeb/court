@@ -172,3 +172,5 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
    - `par19-p13-impossibilite`, renommée `par19-offres-inacceptables`.
 2. Dans la section du § 13, ne garder que les faits propres (allégation, admission, chambres, lettre du 13 août, lien avec les couchers) et une thèse de clôture qui renvoie à l'argument commun.
 3. Ajouter une thèse de clôture qui y renvoie à chacune des sections des §§ 19, 20, 21 et 23.
+
+**Suite (12 h 20).** Le demandeur constate que le lien est déjà fait dans la rédaction actuelle. La restructuration proposée n'est pas retenue pour l'instant ; elle pourra être reconsidérée à l'élagage.
