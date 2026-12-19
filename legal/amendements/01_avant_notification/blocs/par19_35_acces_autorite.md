@@ -3,7 +3,7 @@ bloc: par19_35_acces_autorite
 requete: [13, 19, 20, 21, 23, 24, 26, 30, 31, 33, 34, 35]
 statut: à valider
 depend_de: []
-registre: [P315, P370, P343, P441, P429, P438, P430, P585, P601, P602]
+registre: [P315, P370, P343, P441, P429, P438, P430, P585, P601, P602, P603]
 remplace: "paragraphes correspondants du document de travail du 19 novembre 2026 (commit d27ef4c), à repérer à l’intégration ; sections/proposition_par19_35_acces_autorite.md"
 ---
 
@@ -121,6 +121,12 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 
 1. *Avant que la routine lui soit opposée, le demandeur avait proposé une alternance de deux, deux et trois jours. Le 2 septembre, il a proposé d'y parvenir progressivement. Ces démarches contredisent l'idée qu'il cherchait à éviter de prendre les enfants* ({§par19-offre-partage}, {§par19-refus-routine}, {§par19-reponse-septembre/c}, {§par19-refus-septembre/a}). {#par19-demarches-garde-partagee}
 
+1. *Mesurée par le nombre de transitions entre les parents et la durée des séjours, la garde partagée en alternance 2-2-3 offrait plus de stabilité que l'élargissement offert le 27 avril* ({annexe:ann19_transitions}, {§par19-offre-partage}, {§par19-offre-nuitees}). {#par19-stabilite-avril}
+
+1. *Le projet d'août rompait plus nettement avec une routine établie depuis six mois : il introduisait des séjours de deux nuits consécutives chez le père. Il n'explique ni pourquoi cette routine pouvait désormais être abandonnée, ni pourquoi les nuits avec le père restaient limitées à trois sur quatorze* ({annexe:ann19_transitions}, {§par19-projet-aout}, {§par19-p13-lettre-aout}, {§par14-premiere-phase}). {#par19-rupture-aout}
+
+1. *Les régimes proposés par la partie adverse restreignaient les nuits des enfants avec leur père sans en expliquer l'utilité pour eux ; la garde partagée n'en restreignait aucune* ({annexe:ann19_transitions}, {§par19-circonstances-lettre..par19-ecrits-posterieurs}, {§par19-offre-partage}). {#par19-restrictions-inexpliquees}
+
 1. *Le 3 septembre, la partie adverse reconnaît que le demandeur est disposé à une progression des accès, mais juge prématurée la garde partagée qu'il a proposée la veille pour février 2016* ({§par19-reponse-septembre/c}, {§par19-refus-septembre/a}). {#par19-septembre-these}
 
 1. *Le demandeur a pris au mot le critère que la partie adverse rattachait à l'intérêt des enfants. La requête présente comme des refus les conduites qui en découlent* ({§par19-conduite-demandeur..par19-adaptation}, {§par19-critere-sans-reserve..par19-offres-aout}). {#par19-pris-au-mot}
@@ -170,6 +176,8 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 #### Paragraphe 20 de la requête
 
 1. Le paragraphe 20 dit l'origine des accès du dimanche : la demande du défendeur. {#par19-omission-routine}
+
+1. Selon le demandeur, il a demandé les accès du dimanche chez ses parents en tenant compte des restrictions que la défenderesse justifiait, pendant la vie commune, par la sécurité des enfants. {#par19-origine-dimanches}
 
 1. Depuis le 27 avril 2015, les accès du dimanche sont maintenus parce que la partie adverse oppose à la garde partagée la nécessité de ne pas modifier la routine ({§par19-refus-routine..par19-ecrits-posterieurs}). {#par19-maintien}
 
@@ -287,3 +295,4 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 10. **Lacunes (registre P430).** Réception de la lettre du 2 septembre par la défenderesse (`par19-connaissance/e`) repose sur la lettre du 3 septembre, qui y répond) ; communication à la défenderesse de la raison de la présence de tiers (`par19-presence-tiers` : seule la raison est au témoignage ; le fait de la présence est concédé par le § 21) ; version du demandeur sur le 8 novembre 2015 ; distance du logement et chambres des enfants, à documenter si on veut les ajouter au `par19-depart`.
 11. **Paragraphe 13 (19 décembre 2026, P601).** Admis par le demandeur ; traité ici parce qu'il est, comme les paragraphes 19 à 26, présenté sans son contexte. Débat : `analyses_experimentales/argument_par11_13_v1.md`, sections 5 à 11. Cadre : présomption de bonne foi (section 10) ; la contradiction du 27 avril porte l'argument, le 3 septembre l'appuie (`legal/these_impossibilite_sortie_negociee.md`, § 3.1, sur le poste du demandeur). Le fondement juridique (art. 51 C.p.c., art. 2805 C.c.Q., art. 19 et 20 C.p.c.) est réservé à la section de droit. Le lien avec le § 3 de la déclaration assermentée du 21 octobre 2019 (même fait omis : l'échec des négociations) est réservé à l'analyse d'ensemble. Version antérieure : `archive/2026-12-19_par19_avant_par13/`.
 12. **Version 2 de l'argument commun (19 décembre 2026, P602).** Consensus avec le réviseur (`analyses_experimentales/evaluation_par11_13_v1_2026-12-19.md`, S1 à S8, réponses et réplique du tour 1). L'argument commun aux paragraphes 13, 19, 20, 21, 23 et 26 est énoncé une seule fois, sous « Le critère pris au mot », après l'échange du 3 septembre ; chaque section s'y rattache. Le demandeur ne « maintient » pas les accès : selon le critère du 27 avril, la routine ne pouvait être modifiée sans changement de circonstances, et aucune offre n'en indiquait (débat, section 17). L'adaptation vaut pour l'offre d'avril (nuits isolées) ; le projet d'août prévoit deux nuits consécutives en deuxième semaine. La circularité du paragraphe 26 est limitée à la fréquence hebdomadaire, la fiche de la requête étant coupée. Le motif financier (débat, section 16) est en réserve, avec les corrections du réviseur. Les communications avec Me Poirier (débat, section 15) ne sont pas citées : secret professionnel. Version antérieure : `archive/2026-12-19_par19_v2/`.
+13. **Annexe des transitions (19 décembre 2026, P603).** Tableau comparatif des quatre régimes de 2015 (`annexes/ann19_transitions.md`). Le nombre de transitions, pris seul, ne départage pas la phase a du projet d'août et la garde partagée ; les nuits chez chaque parent et la durée des séjours le font (annexe, Lecture, point 4). Témoignage sur l'origine des dimanches (`par19-origine-dimanches`) : débat, section 19. Version antérieure : `archive/2026-12-19_par19_v3/`.

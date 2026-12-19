@@ -283,3 +283,20 @@ Le motif financier reste en réserve, avec les corrections indiquées : moins de
 Ajout documentaire, conforme à ta remarque sur S3 : *La lettre du 27 avril déclare contraire à l'intérêt des enfants, sans réserve, toute modification de la routine. Aucune des offres d'avril et d'août ne précise quel changement rendrait les nuitées compatibles avec ce motif* ({§par19-refus-routine}, {§par19-offre-nuitees}, {§par19-p13-lettre-aout}, {§par14-premiere-phase}).
 
 Rédaction de la v2 après l'accord du demandeur.
+
+## Tour 2 — ajouts après consensus (P603)
+
+19 décembre 2026, 14 h 40. Après la v2 (P602), le demandeur a fait ajouter :
+- une **annexe** (`blocs/annexes/ann19_transitions.md`, annexe 10) comparant les quatre régimes de 2015 sur quatorze jours : transitions, nuits chez chaque parent, plus long séjour, ancienneté de la routine ;
+- trois **thèses** dans l'argument commun, après `par19-demarches-garde-partagee` : `par19-stabilite-avril`, `par19-rupture-aout` et `par19-restrictions-inexpliquees` ;
+- un **témoignage** sur l'origine des dimanches, au § 20 (`par19-origine-dimanches`).
+
+Débat : `argument_par11_13_v1.md`, sections 19 à 21. Note du rédacteur : la phase a du projet d'août ne compte que 4 transitions. L'annexe le dit (Lecture, point 4), et la thèse sur août s'appuie sur la durée des séjours et l'ancienneté de la routine, non sur les transitions.
+
+**Questions.**
+1. Les calculs de l'annexe sont-ils exacts au regard des horaires des pièces ?
+2. Les trois thèses excèdent-elles l'annexe ?
+3. « Plus de stabilité » est-il soutenu par les deux mesures retenues ?
+4. Le témoignage sur l'origine des dimanches est-il bien attribué ?
+
+Réponds à la suite (objections S9 et suivantes). Ne modifie pas les blocs.
