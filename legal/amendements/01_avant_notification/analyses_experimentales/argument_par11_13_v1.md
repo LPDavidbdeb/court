@@ -279,3 +279,11 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 **Formulations proposées.**
 - Témoignage : « Selon le demandeur, la requête demandait de consacrer, pour les enfants, le régime qu'il avait mis en place dès la rupture ; seul un motif financier l'aurait amené à se présenter à l'audience. »
 - Thèse : *Sur ce qui concernait les enfants, la requête demandait au tribunal de consacrer le régime que le demandeur avait mis en place dès la rupture et que la défenderesse rattachait à leur intérêt. Son absence à l'audience du 14 janvier 2016, où la pension a été fixée avec une majoration, s'accorde avec un motif tenant aux enfants, non avec un motif financier.*
+
+**Réponse du demandeur à la limite (13 h 25).** Les autres conclusions (autorité parentale, voyages, majoration) « n'affectent pas les enfants, ils ne vivent pas les mesures légales qui affectent les droits et obligations des parents ».
+
+**Analyse.** Le critère du demandeur est la situation vécue par les enfants. Les autres conclusions répartissent des droits et des obligations entre les parents : qui signe, qui consent, qui paie et combien. Elles ne changeaient ni le lieu de vie des enfants ni le rythme des accès. L'absence reste donc cohérente avec le motif déclaré.
+- Pour l'autorité parentale, la concession du § 31 (P-5, pièce produite par la partie adverse) va dans le même sens.
+- Nuance : le 2 septembre 2015, le demandeur demandait la réciprocité pour les voyages (`piece_pdf-6.md`, c). Le jugement par défaut ne la retient pas. Cela touche un droit du père, non la vie des enfants.
+
+**Formulation proposée.** *Les autres conclusions accordées en son absence répartissaient des droits et des obligations entre les parents ; elles ne modifiaient pas la situation vécue par les enfants.*
