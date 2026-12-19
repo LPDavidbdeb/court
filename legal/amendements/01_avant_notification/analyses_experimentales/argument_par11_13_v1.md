@@ -77,3 +77,19 @@ La fiche de la requête ne les marque pas comme contestés. Aucun bloc ne les tr
 **Traitement proposé.**
 - Le § 13 entre au bloc des §§ 19 à 35, sous « Ce que la requête omet ».
 - Le lien avec le § 3 de 2019 (même fait omis) est noté pour l'analyse d'ensemble, comme pont avec `these_2019_saisine_amiable.md`.
+
+## 7. La thèse « L'impossibilité d'une sortie négociée » (19 décembre, 11 h 47)
+
+Source : `legal/these_impossibilite_sortie_negociee.md`, sur le poste du demandeur ; non encore poussée au dépôt.
+
+**Ce qu'elle apporte au § 13.**
+- Le fondement est le type A (27 avril 2015). La même lettre pose la condition (« il n'est pas dans leur intérêt de modifier une routine établie depuis plus deux mois ») et propose des nuitées qui modifient cette routine.
+- Le type B (3 septembre 2015, le terme jugé « prématuré ») corrobore seulement.
+- La thèse de contexte du § 13 s'appuie donc d'abord sur le 27 avril (`par19-refus-routine`, `par19-offre-nuitees`, `par19-contradiction-routine`, `par19-conduite-demandeur`), puis sur le 3 septembre.
+- La concession du 3 septembre (« votre client est tout à fait disposé à établir une progression ») est utile au contexte.
+
+**Hors du récit des faits.** L'art. 51 C.p.c., la disjonction des trois cornes et les art. 2805 C.c.Q. et 19 et 20 C.p.c. appartiennent à la section de droit (convention).
+
+**Deux remarques pour l'auteur de la thèse.**
+- Le projet de consentement du 13 août 2015 a déjà une fiche (`legal/piece_pdf-5.md`, dont C8). La « troisième cellule » peut s'y appuyer.
+- Le tableau du § 3.4 date la DA-2019 du « 4 nov. 2019 » ; sa fiche retient la signature du 21 octobre 2019 (`legal/piece_document-3.md`). Le 4 novembre 2019 est la date de l'audience (`piece_pdf-13.md`).
