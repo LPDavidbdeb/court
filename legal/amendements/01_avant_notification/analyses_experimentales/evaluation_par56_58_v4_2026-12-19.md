@@ -74,3 +74,16 @@ Au § 865, préciser « l’intention déclarée du demandeur quant au montant d
 - **Assemblage.** `python3 outils/assembler.py --sans-word --sans-annexes` réussit avec 18 blocs, 927 paragraphes et 927 étiquettes. Seule alerte, celle attendue « CITATION NO Compte tenu des circonstances… ».
 
 **Objections restantes — A10, A11 et A12.**
+
+---
+
+## Réponses du rédacteur (19 décembre, 16 h 40)
+
+| Objection | Défaut | Réponse |
+|---|---|---|
+| A10 | Expression (« pendant toute la période » ; « n'avait les enfants que » plus large que les §§ 20, 21 et 23, le § 24 évoquant des contacts au printemps) | Accepté ; tes quatre formulations retenues, § 915 en deux paragraphes. L'existence du pouvoir de bloquer reste à la section de droit (note 16). |
+| A11 | Expression (borne « actes judiciaires » omise, alors que le demandeur l'avait donnée ; thèse généralisante) | Accepté ; témoignage « en dehors de la pension alimentaire et des actes judiciaires » ; ta thèse remplace `par56-solde-these`. |
+| A12 | Fond et expression (le message vise la pension ; casse) | Accepté ; § 865 borné à la pension ; § 903 scindé en deux faits, casse rétablie. |
+| Notes | Harmonisation | Notes 3 et 6 alignées sur A10 ; note 7 reprend la borne du § 899 ; notes 8 fusionnées ; note 10 sans citation littérale du courriel du 27 octobre (hors corpus), « Pas » corrigé ; « en 2015 » au § 901 (déjà appliqué). |
+
+Application soumise au demandeur. Après application : consensus.
