@@ -218,3 +218,18 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 **Jeu d'évidence.** Un écrit privé, contemporain, adressé à son propre avocat, est peu susceptible d'avoir été construit pour le litige. Il pèse fortement sur le motif du demandeur (P596), mais n'établit pas que la défenderesse le connaissait (calibration des fiches). Le courriel 401 est à double tranchant : il montre aussi que le demandeur a refusé l'accès progressif proposé par son propre avocat.
 
 **Secret professionnel.** Ces courriels sont des communications avec l'avocat du demandeur dans le dossier même. Règle du projet : pas de citation sans renonciation (P244, P247 à P249, P455). Une renonciation sur ces échanges présente un risque plus grand que celle visant le courriel à Me Pringle de 2013 : elle pourrait ouvrir l'ensemble des communications avec Me Poirier sur le même sujet. Évaluation par un avocat avant toute décision. D'ici là, rien n'est cité ; la conduite reste établie par la requête (§ 20) et par les lettres non privilégiées entre avocats.
+
+**Précision du demandeur (13 h 09) : la volatilité.** « une communication à mon avocat l'informe que mon refus n'est pas lié à mes responsabilités parentales, mais au peu de temps d'adaptation que le régime impose aux enfants ».
+
+**Repérage** (`email_analysis_2009_2015.txt` ; sans fiche).
+- **15 mai 2015, 12 h 00 UTC, LP à Me Poirier** (objet « lettre de Marie Josee ») : « Pour ce qui est de la garde, je ne peux accepter les termes proposés par Élise. La raison principale est que les enfants n'auront pas le temps de s'acclimater a passé seulement une nuit a la maison. Moi je n'aurai pas de fds complet avec eux pour faire des activités. Il faut bien comprendre ici que ce n'est pas parce que je n'accepte pas les termes qui me sont proposés que je ne souhaite pas m'acquitter de mes obligations parentales. » La suite évoque la pension (« différente de si j'avais 30% de la garde ») et un règlement en cour.
+- **Même fil, 21 mai 2015, 14 h 48 UTC, LP à Me Poirier** :
+  - « Je suis à l'aise à voir mes enfants une fois par semaine. » ;
+  - trois options « non négociables » : garde partagée ; une fin de semaine sur deux, du vendredi au lundi matin ; l'arrangement actuel avec transfert de l'autorité parentale ;
+  - « Ma relation avec mon ex est exécrable et en ce moment c'est elle qui exerce toutes les responsabilités parentales. »
+
+**Portée.** Le courriel du 15 mai documente un motif contemporain centré sur les enfants : une seule nuit ne leur laisse pas le temps de s'adapter. Il est cohérent avec l'offre d'avril (une nuit le mercredi, une le samedi) et avec l'option d'une fin de semaine complète du 21 mai.
+
+**Risque.** Le fil du 21 mai contient des phrases que la partie adverse invoquerait aux §§ 20, 26 et 30 (« à l'aise à voir mes enfants une fois par semaine » ; « c'est elle qui exerce toutes les responsabilités parentales »). Le courriel du 15 mai évoque la pension. Renoncer au secret pour le courriel du 15 mai exposerait vraisemblablement le fil entier. Recommandation : ne pas renoncer sans avis d'avocat.
+
+**Voie sans renonciation.** Le témoignage du demandeur sur ses propres raisons, sans référence aux communications avec son avocat : « Selon le demandeur, les nuitées offertes, d'une seule nuit à la fois, ne laissaient pas aux enfants le temps de s'adapter. » À valider par un avocat.
