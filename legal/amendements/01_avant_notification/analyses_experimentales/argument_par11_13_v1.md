@@ -320,3 +320,13 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 - Forme : « n'est explicable que » est une affirmation absolue que le réviseur contestera. La thèse énonce la séquence et laisse au juge la conclusion.
 
 **Formulation proposée.** *Le demandeur n'a pas installé la routine invoquée : elle découlait de la séparation, pendant qu'il demandait la garde partagée. Il l'a maintenue après que la lettre du 27 avril 2015 l'eut déclarée conforme à l'intérêt des enfants* ({§par19-offre-partage}, {§par19-refus-routine}, {§par19-dimanches}, {§par19-conduite-demandeur}).
+
+**Correction du demandeur (13 h 39).** « tu m'attribues le maintien des accès […] seulement un changement de circonstance pouvait les modifier, je n'ai pas maintenu les accès, aucun changement n'a été proposé pour considérer les changer ».
+
+**Erreur de Claude.** « Vous maintenez les accès » fait de la persistance du régime un acte du demandeur. Selon le critère posé le 27 avril, la routine ne pouvait être modifiée que par un changement de circonstances. Aucune offre n'en invoquait. Les accès sont donc restés tels quels par l'effet du critère, et non par une décision du demandeur. Il faut distinguer l'établissement des accès du dimanche à la rupture, à la demande du demandeur (§ 20, admis), de leur persistance après le 27 avril, régie par le critère.
+
+**Reformulations proposées.**
+- `par19-conduite-demandeur` (texte actuel : « il maintient les accès tels qu'ils sont ») : « Le demandeur prend la partie adverse au mot : faute d'un changement de circonstances invoqué, les accès restent tels qu'ils sont, puisqu'on lui oppose qu'il n'est pas dans l'intérêt des enfants de modifier la routine. »
+- La séquence (section 17) : *Le demandeur n'a pas installé la routine invoquée : elle découlait de la séparation, pendant qu'il demandait la garde partagée. Après la lettre du 27 avril 2015, qui la déclarait conforme à l'intérêt des enfants, seul un changement de circonstances pouvait la modifier ; aucune offre n'en a invoqué.*
+- Témoignage S3 : « Selon le demandeur, faute d'un changement de circonstances invoqué, les accès du dimanche devaient rester tels qu'ils étaient, selon le motif que la partie adverse lui avait opposé le 27 avril. »
+- Clôture du § 20 : *Établis à la rupture à la demande du demandeur, les accès du dimanche sont ensuite restés tels qu'ils étaient : aucun changement de circonstances n'a été invoqué pour modifier une routine que la partie adverse déclarait conforme à l'intérêt des enfants.*
