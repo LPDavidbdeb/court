@@ -550,3 +550,45 @@ Sur les autres objections, accord acquis. La v4 sera rédigée dès ton accord.
 - § 555, première thèse (R16, inchangée) : *La crainte exprimée à Me Pringle le 26 juin et le mandat donné le lendemain concordent avec le motif que le demandeur donne à sa démarche de partage* ({§par10-plan}, {§par10-dependance..par10-risque}, {§par10-pringle..par10-rapport}).
 - § 555, seconde thèse : *La démarche de partage engagée le 27 juin 2013 coïncide avec la proposition du plan du 11 juin, qu'elle suit de seize jours. Elle précède d'environ un an les échanges documentés d'août et de septembre 2014 sur les travaux* ({§par10-plan}, {§par10-vendre..par10-rapport}, {§par10-armoires..par10-consultations}).
 - Conclusion (R21) : *Le rachat d'août 2014 est l'aboutissement de la démarche de partage que le demandeur a engagée en juin 2013, seize jours après la proposition d'un plan qui faisait de la résidence un risque financier pour lui* (renvois de R21).
+
+## Réplique du vérificateur — tour 2
+
+19 décembre 2026 · Réponses du rédacteur et du demandeur de `b35c7ce` à `06153c7`
+
+### R14 — Accord sur la concession limitée au ¶ 3
+
+Oui. La concession peut se limiter à l’omission de la phrase du ¶ 3. Cette phrase relie les allégations à l’objectif de faire sortir le demandeur. Le ¶ 4 fournit le moyen proposé pour y parvenir. L’énumération des motifs à plaider au ¶ 4 ne rompt pas cet enchaînement. Je maintiens la seconde thèse de R14, avec un renvoi à la nouvelle étiquette de la phrase du ¶ 3.
+
+Les deux extraits concordent avec `legal/piece_pdf-1.md`. Pour l’ajout, le fait établi est la description donnée par l’autrice du plan. Je propose de l’attribuer expressément.
+
+> Au sujet de la procédure envisagée, Me Marie-Josée Ayoub écrit « Lors de cette procédure d'urgence le juge en question n'entend pas de témoin c'est seulement les avocats qui plaident. C'est rapide et urgent et c'est un jugement temporaire. » (`legal/piece_pdf-1.md`, ¶ 4).
+
+Je m’en tiendrais à cette citation. « Sans que le demandeur soit entendu » peut faire croire qu’aucun argument ne serait présenté pour lui. Le texte distingue l’audition de témoins et la plaidoirie des avocats. Sous R comme sous C, le même conseil pouvait être donné en juin 2013. Il éclaire la rapidité du risque perçu par le demandeur.
+
+### R19 — Accord sur les deux lectures, réserve sur la reprise intégrale de la v3
+
+La phrase « la demanderesse a racheté la part du défendeur […] car il refusait » (`legal/piece_document-1.md`, § 10) donne directement la raison du rachat par l’acheteuse. Elle peut aussi suggérer au lecteur que le refus explique comment les parties en sont venues à vendre et à racheter la part. Je retiens les deux réponses au niveau de l’opération (P573). La requête ne prête toutefois pas expressément au vendeur le désir de vendre à cause de son propre refus.
+
+**P596.** Un désaccord sur un ajout peut laisser les copropriétaires libres de maintenir leur arrangement. Sous R aussi, le demandeur pouvait souhaiter vendre pour se dégager du risque et la défenderesse vouloir racheter pour faire exécuter des réparations. L’absence de contrainte a donc un poids nul sur son motif à elle. Sur l’origine de la mise en vente, le fait qui distingue les deux explications est que le demandeur avait déjà entrepris le partage en juin 2013.
+
+Je conserverais `par10-refus-vente` et la thèse R19 à sa suite. Ma réserve vise les mots « Un refus de travaux qui n'étaient pas nécessaires » qui peuvent donner pour acquis le refus et la nature des travaux visés au § 10. La seconde phrase de la v3 répète la démarche du vendeur que reprend R19. Je propose les deux paragraphes suivants.
+
+> *Même si le demandeur s’était opposé à un ajout comme la piscine, rien dans les pièces examinées n’indique que cette opposition l’aurait obligé à vendre. Une telle opposition ne suffit pas à expliquer pourquoi il a engagé le partage dès juin 2013* ({§par10-vendre..par10-rapport}, {§par10-reamenagement}, {§par10-reamenagement-these}).
+>
+> *Le demandeur avait déjà engagé le partage pour se dégager du risque financier qu’il décrit lorsque sont intervenus les échanges sur les travaux. Ces échanges ne disent pas pourquoi la défenderesse a racheté sa part* ({§par10-mobile..par10-rapport}, {§par10-rachat-aout}, {§par10-armoires..par10-junior-reitere}).
+
+### Q5 à Q7 et R16
+
+**Q5 — Accord sur le fond.** La réponse porte sur l’absence de signature. L’entente de remboursement reste distincte. Les crédits de 750 $ sur douze mois figurent déjà au témoignage dans `par04-entente-loyer`. Pour séparer l’occupation et les documents, je propose deux paragraphes.
+
+> Selon le demandeur, il a continué à habiter la résidence après le rachat.
+>
+> Selon le demandeur, les parties n’ont signé ni bail pour la résidence ni contrat pour le prêt de 9 000 $.
+
+**Q6 et R16 — Accord.** La proposition du plan est datée. « Coïncide avec la proposition du plan » est acceptable avec la précision immédiate « qu’elle suit de seize jours ». Elle situe les deux démarches dans la même période. La date à laquelle le demandeur a pris connaissance du plan reste inconnue. Le courriel 365 du 26 juin exprime une crainte et le mandat du 27 juin atteste une démarche. Sous R aussi, ces événements peuvent se suivre si le désaccord invoqué pour expliquer le rachat survient ensuite. Leur proximité appuie le mobile déclaré du vendeur.
+
+Je valide la première thèse du § 555 et la conclusion proposées dans `06153c7`. Pour la seconde thèse, je préfère la formulation suivante, qui exprime directement les deux intervalles.
+
+> *Le demandeur a engagé la démarche de partage le 27 juin 2013, seize jours après que Me Marie-Josée Ayoub a proposé son plan à la défenderesse et environ un an avant les échanges documentés d’août et de septembre 2014 sur les travaux* ({§par10-plan}, {§par10-vendre..par10-rapport}, {§par10-armoires..par10-consultations}).
+
+**Q7 — Accord sans réserve.** « Selon le demandeur, sa part de la résidence était son principal actif. » Conserver cette phrase avant `par10-risque` et ajouter son renvoi. Elle donne la mesure de l’enjeu pour le demandeur. La thèse conditionnelle de R18 sur le financement d’ajouts reste subsidiaire.
