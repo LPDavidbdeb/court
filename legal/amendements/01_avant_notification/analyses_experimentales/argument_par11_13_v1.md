@@ -139,3 +139,20 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 3. Le demandeur a pris la partie adverse au mot et maintenu les accès tels qu'ils étaient (`par19-conduite-demandeur`, par renvoi).
 4. Le 3 septembre 2015, en appui.
 5. *Le paragraphe 13 constate l'absence d'espace aménagé et tait l'échec des négociations qui l'explique.*
+
+## 11. La continuité des circonstances (19 décembre, 12 h 14)
+
+**Position du demandeur.**
+- En septembre 2016, Élise admet que ses accusations passées ont contribué à limiter les accès des enfants à leur père. Le 30 juin 2013 en est une illustration.
+- Les circonstances qui justifiaient les restrictions exercées par Élise tout au long de la relation n'ont jamais été rétractées, et aucun fait nouveau n'a été mentionné.
+- Rien n'explique donc une rupture entre les circonstances invoquées par Élise pour restreindre les accès du père pendant la cohabitation et celles invoquées, dans le même objectif, après la séparation.
+
+**Appuis déjà aux blocs.**
+- 16 septembre 2016 : « Peu importe mes accusations du passé tu as decide de ne pas t'en occupe 50% du temps » (`par14-accusations-septembre`).
+- 30 juin 2013 : « Si tu as si peur pour sa securité, poirquoi m as tu laisser passer 2 nuits avec elle? » et la réponse de la défenderesse (bloc du § 19).
+- Axe 2, « Les événements du 30 juin 2013 ».
+
+**Cadre.** L'argument reste dans le cadre de la bonne foi (section 10). On prend les circonstances au mot, on constate qu'elles persistent sans rétractation ni fait nouveau, et on en tire que rien ne rendait les offres de 2015 conformes à la condition posée.
+
+**Formulation proposée (§ 13, avant la thèse 2 de la section 10).**
+*Rien, dans les écrits de 2015, ne distingue les circonstances invoquées après la séparation de celles au nom desquelles la défenderesse restreignait déjà les accès du demandeur pendant la vie commune : aucune n'a été rétractée, et aucun fait nouveau n'est mentionné.*
