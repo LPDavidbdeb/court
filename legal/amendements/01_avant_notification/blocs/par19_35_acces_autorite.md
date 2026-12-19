@@ -1,13 +1,13 @@
 ---
 bloc: par19_35_acces_autorite
-requete: [19, 20, 21, 23, 24, 26, 30, 31, 33, 34, 35]
+requete: [13, 19, 20, 21, 23, 24, 26, 30, 31, 33, 34, 35]
 statut: à valider
 depend_de: []
-registre: [P315, P370, P343, P441, P429, P438, P430, P585]
+registre: [P315, P370, P343, P441, P429, P438, P430, P585, P601]
 remplace: "paragraphes correspondants du document de travail du 19 novembre 2026 (commit d27ef4c), à repérer à l’intégration ; sections/proposition_par19_35_acces_autorite.md"
 ---
 
-# Les paragraphes 19 à 26, 30, 31 et 33 à 35 — Les accès et l'autorité parentale
+# Les paragraphes 13, 19 à 26, 30, 31 et 33 à 35 — Les accès et l'autorité parentale
 
 1. Aux paragraphes 19 à 26, 30, 31 et 33 à 35 de la requête, la défenderesse Élise Ayoub affirme solennellement, notamment : {#par19-allegations}
    a) « Il avait été également prévu d'augmenter graduellement les droits d'accès du défendeur au fil du temps. » (paragraphe 19) ;
@@ -20,9 +20,9 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
    h) le défendeur lui aurait demandé de faire le nécessaire afin qu'il soit déchu de certains attributs de l'autorité parentale, selon un courriel du 10 août 2015 produit sous la pièce P-5 (paragraphe 31) ;
    i) Alexia aurait demandé de distancer ses accès « à raison d'un dimanche soir sur deux suite à des mésententes avec son père » ; le défendeur n'aurait pas exercé son accès le 8 novembre 2015 ; Nicolas serait « confus de la présence irrégulière de son père » (paragraphes 33 à 35).
 
-1. Le demandeur ne conteste pas, pour l'essentiel, les faits que rapportent les paragraphes 19 à 26, 30, 31 et 33 à 35 de la requête. Il conteste l'image qu'ils composent : celle d'un père qui s'est désengagé et qui refuse. {#par19-these}
+1. Le demandeur ne conteste pas, pour l'essentiel, les faits que rapportent les paragraphes 13, 19 à 26, 30, 31 et 33 à 35 de la requête. Il conteste l'image qu'ils composent : celle d'un père qui s'est désengagé et qui refuse. {#par19-these}
 
-1. Chacun des faits rapportés s'explique par un contexte que la défenderesse connaissait et que la requête ne rapporte pas ({§par19-omission-progressivite..par19-anteriorite-position}). {#par19-contexte}
+1. Chacun des faits rapportés s'explique par un contexte que la défenderesse connaissait et que la requête ne rapporte pas ({§par19-p13-allegation..par19-anteriorite-position}). {#par19-contexte}
 
 1. L'énoncé « refuse toujours » (paragraphe 23) va plus loin et est inexact au jour du serment ({§par19-position-novembre}). {#par19-inexactitude-acces}
 
@@ -102,6 +102,32 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 1. Le 14 janvier 2016, en l'absence du demandeur, le tribunal retient un calcul de pension majoré « afin de tenir compte des accès limités exercés par le père » (`legal/piece_pdf-14.md`). {#par19-pension-jugement}
 
 #### Ce que la requête omet
+
+#### Paragraphe 13 de la requête
+
+1. Au paragraphe 13, la défenderesse Élise Ayoub affirme : « Bien que le défendeur ait emménagé dans son logement depuis près de neuf (9) mois, à ce jour aucun espace n'a été aménagé pour accueillir les enfants. » (`legal/piece_document-1.md`). {#par19-p13-allegation}
+
+1. Le demandeur admet le paragraphe 13. {#par19-p13-admission}
+
+1. Selon le demandeur, son appartement comptait des chambres pour accueillir les deux enfants. {#par19-p13-chambres}
+
+1. Le 13 août 2015, Me Marie-Josée Ayoub écrit à l'avocat du demandeur : « il semblerait que votre client n'ait pas eu l'opportunité d'aménager un espace pour les enfants dans son nouveau logement. Puisque nous proposons dans notre projet de consentement l'accroissement des droits d'accès de votre client auprès des enfants qui inclura des couchers et ce dès le 29 août prochain, notre cliente offre de contribuer en fonction de son budget à l'achat de meubles nécessaires au confort des enfants. » (`legal/piece_pdf-4.md`). {#par19-p13-lettre-aout}
+
+1. *La lettre du 13 août 2015 lie l'aménagement d'un espace pour les enfants aux couchers que proposait le projet de consentement* ({§par19-p13-lettre-aout}, {§par19-projet-aout}). {#par19-p13-lien-couchers}
+
+1. Le projet de consentement du 13 août 2015 confie la garde à la mère, à son article 6, « Compte tenu des circonstances » (`legal/piece_pdf-5.md`). {#par19-p13-circonstances-aout}
+
+1. *En avril comme en août, la partie adverse invoque les circonstances sans les définir. Prises au mot, ces circonstances commandaient un régime singulier, sans nuitée et limité à quelques heures le dimanche, et le maintien de la routine qu'il avait installée* ({§par19-refus-routine}, {§par19-p13-circonstances-aout}, {§par19-dimanches}, {§par19-regime-sans-nuitee}). {#par19-p13-circonstances}
+
+1. *Rien, dans les écrits de 2015, ne distingue les circonstances invoquées après la séparation de celles au nom desquelles la défenderesse restreignait déjà les accès du demandeur pendant la vie commune : aucune n'a été rétractée, et aucun fait nouveau n'est mentionné* ({§par19-restrictions-vie-commune..par19-cadre-reconduit}, {§par14-accusations-septembre}). {#par19-p13-continuite}
+
+1. *Si ces circonstances commandaient le maintien de la routine, les nuitées offertes le 27 avril et les couchers proposés le 13 août la modifiaient sans qu'aucun changement soit invoqué. Le demandeur ne pouvait les accepter sans aller contre l'intérêt des enfants tel que la partie adverse l'avait elle-même défini* ({§par19-offre-nuitees..par19-contradiction-routine}, {§par19-p13-lettre-aout}, {§par14-premiere-phase}). {#par19-p13-impossibilite}
+
+1. *Le demandeur a pris la partie adverse au mot et maintenu les accès tels qu'ils étaient* ({§par19-conduite-demandeur}). {#par19-p13-conduite}
+
+1. *Le 3 septembre 2015, la partie adverse prend acte de la disposition du demandeur à une progression des accès et juge prématuré le terme qu'il propose* ({§par14-refus-septembre}, {§par19-terme-refuse}). {#par19-p13-septembre}
+
+1. *Le paragraphe 13 constate l'absence d'espace aménagé et tait l'échec des négociations qui l'explique* ({§par19-p13-admission..par19-p13-septembre}). {#par19-p13-omission}
 
 #### Paragraphes 19 et 26 de la requête
 
@@ -225,3 +251,4 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 8. **Vocabulaire.** Aucune qualification (« manipulation », « tromperie », « domination », « parjure », « calomnie », « hostile »). La section décrit et juxtapose.
 9. **Vérifications avant dépôt.** Messages de février 2015 sur l'original (chatsequence-3) ; lettre du 3 septembre 2015 : passage dont l'OCR donne « quatre […] par semaine », non cité ; date de transmission de la lettre du 4 mars ; libellé exact du jugement du 14 janvier 2016 sur les accès.
 10. **Lacunes (registre P430).** Réception de la lettre du 2 septembre par la défenderesse (`par19-connaissance/e`) repose sur la lettre du 3 septembre, qui y répond) ; communication à la défenderesse de la raison de la présence de tiers (`par19-presence-tiers` : seule la raison est au témoignage ; le fait de la présence est concédé par le § 21) ; version du demandeur sur le 8 novembre 2015 ; distance du logement et chambres des enfants, à documenter si on veut les ajouter au `par19-depart`.
+11. **Paragraphe 13 (19 décembre 2026, P601).** Admis par le demandeur ; traité ici parce qu'il est, comme les paragraphes 19 à 26, présenté sans son contexte. Débat : `analyses_experimentales/argument_par11_13_v1.md`, sections 5 à 11. Cadre : présomption de bonne foi (section 10) ; la contradiction du 27 avril porte l'argument, le 3 septembre l'appuie (`legal/these_impossibilite_sortie_negociee.md`, § 3.1, sur le poste du demandeur). Le fondement juridique (art. 51 C.p.c., art. 2805 C.c.Q., art. 19 et 20 C.p.c.) est réservé à la section de droit. Le lien avec le § 3 de la déclaration assermentée du 21 octobre 2019 (même fait omis : l'échec des négociations) est réservé à l'analyse d'ensemble. Version antérieure : `archive/2026-12-19_par19_avant_par13/`.
