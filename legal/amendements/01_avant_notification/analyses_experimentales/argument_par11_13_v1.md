@@ -107,3 +107,22 @@ Source : `legal/these_impossibilite_sortie_negociee.md`, sur le poste du demande
 
 **Proposition pour le § 13.** Une thèse distincte :
 *Le projet du 13 août 2015 propose des couchers dès le 29 août sans invoquer aucun changement dans la situation des enfants depuis le 27 avril. Le seul changement survenu, le temps écoulé, prolongeait la routine que la partie adverse disait devoir maintenir.*
+
+## 9. Les circonstances jamais définies (19 décembre, 11 h 57)
+
+**Correction du demandeur.** « Rien n'a changé dans la situation des enfants » : on ne le sait pas. Aucun changement n'est proposé qui permettrait d'évaluer si la modification répond à un besoin nouveau. En avril comme en août, ce sont « les circonstances » qui sont mobilisées pour justifier, mais elles ne sont jamais définies. Or le régime au nom duquel elles sont mobilisées est singulier, extraordinaire : les circonstances qui le commandent doivent l'être tout autant.
+
+**Pièces.**
+- 27 avril 2015 : « Compte tenu des circonstances, nous considérons qu'il y a contre-indication… » (`piece_pdf-3.md`, C2).
+- Projet du 13 août 2015, art. 6 : « Compte tenu des circonstances […] vu l'âge des enfants […] la mère aura la garde des enfants mineurs » (`piece_pdf-5.md`).
+- Ni l'un ni l'autre ne nomme ces circonstances.
+
+**Jeu d'évidence.**
+- Généralisation invoquée : plus un régime s'écarte de l'ordinaire (aucune nuitée, quelques heures le dimanche), plus on attend que les circonstances qui le commandent soient nommées.
+- Sous l'hypothèse de circonstances réelles et particulières, leur silence répété est peu attendu. Sous son complément, il est attendu.
+
+**Formulations révisées pour le § 13** (« rien n'a changé » est retiré).
+- *Le projet du 13 août 2015 propose des couchers dès le 29 août sans dire ce qui, depuis le 27 avril, rendait cette modification de la routine conforme à l'intérêt des enfants.*
+- *En avril comme en août, la partie adverse invoque « les circonstances » sans les définir. Le régime qu'elles devaient justifier, sans nuitée et limité à quelques heures le dimanche, supposait des circonstances aussi particulières que lui ; aucune n'est nommée.*
+
+Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y être déplacé à l'élagage.
