@@ -82,3 +82,10 @@ Repérage complémentaire dans l'extraction des courriels de 2009 à 2015 : aucu
 **Sur le 16 septembre.** Le demandeur ne se rappelle pas ce qui a changé, mais ce qui a été refusé n'était pas une médiation.
 - Conséquence : on ne présente pas le 3 septembre comme son motif de l'époque. La thèse documentaire seule est conservée : le refus du 3 septembre ne reposait sur aucune raison tirée de la situation des enfants. Cela évite la question de l'acceptation du 16 septembre.
 - Le cœur du § 28 ne dépend pas du motif : la rencontre annulée n'était pas une médiation.
+
+## 9. Rapport du réviseur sur la v2 et réponses du demandeur (19 décembre, 15 h 45 à 15 h 48)
+
+- M1 à M8 acceptées (réponses dans `evaluation_par28_29_v2_2026-12-19.md`). Défaut commun à M2, M4 et M5 : une inférence présentée comme un constat.
+- Demandeur : « oui » au bornage « pour régler ce litige » ; « je suis d'accord » pour la thérapie en note ; il n'a « jamais » rencontré la psychologue.
+- Sur le 3 septembre : « Elise n'a jamais daigné expliciter aucune des circonstances qui justifiaient ses positions, ni en avril ni en août, ni en septembre. » C'est un constat d'absence, non une affirmation sur ses motifs : le paragraphe est gardé sous la forme neutre de M2, avec renvoi à `par19-restrictions-inexpliquees`.
+- Décision : « rédige » (15 h 48). Bloc v3 (P608).
