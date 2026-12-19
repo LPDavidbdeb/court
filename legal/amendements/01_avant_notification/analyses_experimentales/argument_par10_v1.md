@@ -291,3 +291,17 @@ Cette proposition rejoint R13 : le réviseur proposait déjà de supprimer le §
 **Proposition.**
 - Fait : « La requête du 19 novembre 2015 ne demande ni l'usage exclusif de la résidence ni une contribution du demandeur à ses charges. »
 - Thèse : *Lorsque le demandeur quitte la résidence en février 2015, celle-ci n'est plus en jeu ; le volet du plan qui la visait n'a plus d'objet.*
+
+## 24. La source juridique du risque (19 décembre, 10 h 53)
+
+**Position du demandeur.** « le risque financier vient des lois entourant la résidence principale ».
+
+**Recherche (sources publiques ; Claude n'est pas avocat).**
+- Le régime de protection de la résidence familiale vise les époux et les conjoints unis civilement. Pour les époux, le tribunal peut attribuer l'usage de la résidence familiale à celui qui obtient la garde d'un enfant (quebec.ca ; Chambre des notaires).
+- Les conjoints de fait n'en bénéficient pas. Pour un enfant né avant le 29 juin 2025, l'union parentale ne s'applique pas.
+- La doctrine traite cependant de l'attribution d'un droit d'usage exclusif de la « résidence familiale » à un conjoint non marié ayant la garde des enfants (S. Charest, Revue du notariat, 2014).
+- Dans les deux cas, l'usage exclusif est lié à la garde. Le plan combine précisément « garde exclusive d'urgence » et « usage exclusif de la résidence familiale » (alinéa a).
+
+**À établir.** L'état civil des parties en 2013 (mariées, unies civilement ou conjoints de fait). Il détermine le fondement juridique.
+
+**Dans le bloc.** Aucune qualification juridique dans les faits (convention). Le mécanisme y figure par les mots du plan, écrit par une avocate. Le fondement juridique du risque est à réserver pour la section de droit.
