@@ -120,3 +120,8 @@ Captures remises par le demandeur, déposées dans `analyses_experimentales/capt
 - Seconde explication de rechange : un désaccord sur ce qui est « nécessaire ». Elle rejoint la contestation de la nécessité (R10).
 
 **Rôle dans le bloc.** Cet argument relie la réponse sur le refus à la thèse unique du risque financier. Le demandeur a géré ce risque par le partage ; laisser se déprécier l'actif l'aurait aggravé. C'est une présomption de fait (art. 2849 C.c.Q.), et non une preuve. Le mot « illogique » n'est pas repris dans le texte : la thèse énonce l'intérêt.
+
+**Précision du demandeur (19 h 49) : l'absence d'incitatif.** « enlever 50$ de mon compte de banque pour l'ajouter a ma maison ou garder le 50$ et que la maison perde 50$ de valeur devrait me laisser sur la meme courbe d'indiférence ». La généralisation devient plus modeste et plus sûre. Le refus allégué n'est pas nécessairement contraire à son intérêt. Rien ne l'incitait à refuser : la dépense se retrouve dans la valeur de sa part. Sous R, il faudrait donc un motif particulier de refuser, et le paragraphe 10 n'en donne aucun.
+- Thèse proposée : *Pour le demandeur, copropriétaire, le coût d'une réparation nécessaire se retrouvait dans la valeur de sa part de la résidence ; rien ne l'incitait à la refuser.*
+- Objection prévisible : le manque de liquidités. Piste, en une ligne : le prêt de 9 000 $ consenti en 2014 à la défenderesse ({§par04-pret}) répond à cette objection.
+- Piste, en une ligne : une réparation nécessaire différée coûte souvent plus que la réparation elle-même (le dommage s'aggrave), ce qui ferait pencher la courbe vers la réparation. Cet argument n'a pas été soumis par le demandeur.
