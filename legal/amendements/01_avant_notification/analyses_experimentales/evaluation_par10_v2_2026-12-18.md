@@ -299,3 +299,5 @@ La phrase « Le demandeur situe ces travaux avant le rachat » (R4) est retirée
 Sous réserve de l'accord du demandeur sur cette lecture.
 
 **Précision du demandeur (19 h 38) sur `par10-charge`.** Le plan prévoyait aussi qu'il retourne vivre chez ses parents pour s'acquitter de ses obligations financières (alinéas c et d). Proposition révisée : *Le plan prévoyait que la défenderesse obtienne l'usage exclusif de la résidence et que le demandeur se reloge, en continuant d'assumer la moitié des charges et l'hypothèque, au besoin en vivant chez ses parents* ({§par10-plan}).
+
+**Position du demandeur (19 h 44).** « la maison etait un risque financier, point ». La cause du rachat tient en une thèse : avec le plan, la résidence devient un risque financier pour le demandeur, qui engage le partage pour s'en dégager. L'entretien de la maison n'entre pas dans la démonstration de la cause. Il répond seulement au refus que lui prête le paragraphe 10 ; son maintien, réduit ou non, est à trancher par le demandeur.
