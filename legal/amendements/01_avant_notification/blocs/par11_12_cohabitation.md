@@ -1,9 +1,9 @@
 ---
 bloc: par11_12_cohabitation
 requete: [11, 12]
-statut: rédigé le 19 décembre 2026 (P601), à soumettre au réviseur
+statut: v2 du 19 décembre 2026 (P602), consensus avec le réviseur
 depend_de: [par10_rachat, par18_entente, par19_35_acces_autorite]
-registre: [P601]
+registre: [P601, P602]
 remplace: "aucun ; les paragraphes 11 et 12 n'étaient pas traités"
 ---
 
@@ -15,9 +15,11 @@ remplace: "aucun ; les paragraphes 11 et 12 n'étaient pas traités"
 
 1. Le demandeur admet les paragraphes 11 et 12. {#par11-admission}
 
-1. *La cohabitation s'est poursuivie six mois après le rachat d'août 2014* ({§par10-rachat-aout}, {§par10-locataire}). {#par11-cohabitation-rachat}
+1. *La cohabitation s'est poursuivie jusqu'au 23 février 2015, environ six mois après le rachat* ({§par10-rachat-aout}, {§par10-locataire}, {§par11-allegations/a}, {§par11-admission}). {#par11-cohabitation-rachat}
 
-1. *Les conditions dans lesquelles la garde s'exerce depuis le départ sont traitées aux sections des paragraphes 18 et 19* ({§par18-allegation}, {§par19-these}). {#par11-garde}
+1. *Le demandeur admet que la défenderesse a la garde des enfants depuis son départ. Il conteste l'entente alléguée au paragraphe 18* ({§par11-allegations/b}, {§par11-admission}, {§par18-allegation..par18-existence}). {#par11-garde}
+
+1. *Depuis le départ, les accès du dimanche se sont exercés sans nuitée, en présence de tiers* ({§par19-dimanches}, {§par19-regime-sans-nuitee}, {§par19-presence-tiers..par19-tiers-separation}). {#par11-acces}
 
 <!-- fin-du-texte -->
 

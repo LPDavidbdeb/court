@@ -3,7 +3,7 @@ bloc: par19_35_acces_autorite
 requete: [13, 19, 20, 21, 23, 24, 26, 30, 31, 33, 34, 35]
 statut: à valider
 depend_de: []
-registre: [P315, P370, P343, P441, P429, P438, P430, P585, P601]
+registre: [P315, P370, P343, P441, P429, P438, P430, P585, P601, P602]
 remplace: "paragraphes correspondants du document de travail du 19 novembre 2026 (commit d27ef4c), à repérer à l’intégration ; sections/proposition_par19_35_acces_autorite.md"
 ---
 
@@ -20,9 +20,11 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
    h) le défendeur lui aurait demandé de faire le nécessaire afin qu'il soit déchu de certains attributs de l'autorité parentale, selon un courriel du 10 août 2015 produit sous la pièce P-5 (paragraphe 31) ;
    i) Alexia aurait demandé de distancer ses accès « à raison d'un dimanche soir sur deux suite à des mésententes avec son père » ; le défendeur n'aurait pas exercé son accès le 8 novembre 2015 ; Nicolas serait « confus de la présence irrégulière de son père » (paragraphes 33 à 35).
 
-1. Le demandeur ne conteste pas, pour l'essentiel, les faits que rapportent les paragraphes 13, 19 à 26, 30, 31 et 33 à 35 de la requête. Il conteste l'image qu'ils composent : celle d'un père qui s'est désengagé et qui refuse. {#par19-these}
+1. Le demandeur admet le paragraphe 13. Il ne conteste pas, pour l'essentiel, les faits que rapportent les paragraphes 19 à 26, 30, 31 et 33 à 35. {#par19-these}
 
-1. Chacun des faits rapportés s'explique par un contexte que la défenderesse connaissait et que la requête ne rapporte pas ({§par19-p13-allegation..par19-anteriorite-position}). {#par19-contexte}
+1. *Le demandeur conteste l'image que ces faits composent hors de leur contexte : celle d'un père qui s'est désengagé et qui refuse* ({§par19-p13-omission}, {§par19-contexte-connu}). {#par19-these-image}
+
+1. *Chacun des faits rapportés s'explique par un contexte que la défenderesse connaissait et que la requête ne rapporte pas* ({§par19-p13-allegation..par19-anteriorite-position}). {#par19-contexte}
 
 1. L'énoncé « refuse toujours » (paragraphe 23) va plus loin et est inexact au jour du serment ({§par19-position-novembre}). {#par19-inexactitude-acces}
 
@@ -78,13 +80,21 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 
 1. Le mécanisme ainsi invoqué avait été décrit le 11 juin 2013, dans un courriel que Me Ayoub adressait à la défenderesse : « Pendant toute cette procédure les enfants sont avec toi. Donc, cela créé un précédant, c'est à dire une routine s'instaure entre toi et les enfants et souvent ce qui fonctionne bien les juges hésitent à les changer. » (`legal/piece_pdf-1.md`). {#par19-plan-routine}
 
-1. Le demandeur prend la partie adverse au mot : il maintient les accès tels qu'ils sont, puisqu'on lui oppose qu'il n'est pas dans l'intérêt des enfants de modifier la routine. {#par19-conduite-demandeur}
+1. Selon le demandeur, il a compris de la lettre du 27 avril qu'en l'absence d'un changement de circonstances justifiant une modification de la routine, les accès du dimanche devaient rester tels qu'ils étaient. {#par19-conduite-demandeur}
+
+1. Selon le demandeur, il devait pouvoir se fier à ce que la défenderesse lui communiquait au sujet de la sécurité et de l'intérêt des enfants. {#par19-se-fier}
+
+1. Selon le demandeur, il craignait qu'en acceptant des modalités contraires au critère énoncé, les parents ne sachent plus sur quelle base organiser les séjours suivants des enfants. {#par19-crainte-base}
+
+1. Selon le demandeur, les séjours d'une seule nuit proposés le 27 avril ne laissaient pas aux enfants assez de temps pour s'adapter. {#par19-adaptation}
 
 1. En août 2015, la partie adverse transmet un projet de consentement (`legal/piece_pdf-5.md`). {#par19-projet-aout}
 
 1. Le projet de consentement d'août 2015 prévoit une progression des nuitées sur plusieurs années, sans atteindre la garde partagée (`legal/piece_pdf-5.md`). {#par19-progression}
 
 1. Le projet de consentement d'août 2015 prévoit, à son article 3 : « Toutefois, puisque le père refuse de prendre les décisions importantes eu égard aux enfants il consent à ce que la mère prenne seule toutes les décisions les concernant » (`legal/piece_pdf-5.md`). {#par19-decisions}
+
+1. À l'article 6 du projet transmis le 13 août 2015, la partie adverse propose que la mère ait la garde des enfants et invoque les circonstances ainsi que l'âge des enfants (`legal/piece_pdf-5.md`, art. 6). {#par19-circonstances-aout}
 
 1. Le 2 septembre 2015, l'avocat du demandeur répond par écrit (`legal/piece_pdf-6.md`) : {#par19-reponse-septembre}
    a) le paragraphe 3 devra être retiré, « considérant que monsieur David ne consent pas à ce que votre cliente prenne toutes les décisions en ce qui concerne les enfants » ;
@@ -94,6 +104,28 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 1. Le 3 septembre 2015, Me Ayoub répond (`legal/piece_pdf-7.md`) : {#par19-refus-septembre}
    a) « Nous nous réjouissons d'apprendre que votre client est tout à fait disposé à établir une progression dans ses droits d'accès auprès des enfants. Toutefois, notre cliente considère qu'il est prématuré à ce stade-ci d'entrevoir l'aménagement d'une garde partagée dès février 2016. » Aucune raison tirée de la situation des enfants n'accompagne cette conclusion ;
    b) sur les décisions : « Si son désir réel est d'être impliqué dans les décisions concernant les enfants […] nous n'avons absolument aucune objection à modifier l'entente en conséquence puisqu'il en est de l'intérêt des enfants que les parties puissent décider ensemble des décisions importantes les concernant. »
+
+#### Le critère pris au mot
+
+1. *En avril, la routine que la partie adverse disait devoir maintenir comportait des accès le dimanche de 16 h à 20 h, sans nuitée* ({§par19-dimanches}, {§par19-refus-routine}, {§par19-regime-sans-nuitee}). {#par19-routine-pratiquee}
+
+1. *La routine invoquée le 27 avril s'était établie depuis la séparation. Le demandeur avait déjà proposé la garde partagée par lettre datée du 4 mars et transmise le 20 avril* ({§par19-depart}, {§par19-offre-partage}, {§par19-dimanches}, {§par19-refus-routine}). {#par19-sequence}
+
+1. *La lettre du 27 avril déclare contraire à l'intérêt des enfants, sans réserve, toute modification de la routine. Aucune des offres d'avril et d'août ne précise quel changement rendrait les nuitées compatibles avec ce motif* ({§par19-refus-routine}, {§par19-offre-nuitees}, {§par19-p13-lettre-aout}, {§par14-premiere-phase}). {#par19-critere-sans-reserve}
+
+1. *Le 27 avril, la même lettre offrait des nuitées et déclarait contraire à l'intérêt des enfants de modifier la routine. Le demandeur ne pouvait accepter ces nuitées telles quelles sans modifier cette routine* ({§par19-refus-routine}, {§par19-regime-sans-nuitee}, {§par19-offre-nuitees..par19-contradiction-routine}). {#par19-offres-avril}
+
+1. *Dès sa première phase, le projet d'août modifiait lui aussi cette routine. Ni la lettre d'envoi ni l'horaire proposé ne font état d'un changement dans la situation des enfants qui expliquerait cette modification depuis avril* ({§par19-refus-routine}, {§par19-circonstances-aout}, {§par19-p13-lettre-aout}, {§par14-premiere-phase}). {#par19-offres-aout}
+
+1. *Le plan du 11 juin 2013 comptait sur l'installation d'une routine au fil du temps. Le 27 avril 2015, la partie adverse invoque la routine établie depuis la séparation pour écarter la garde partagée* ({§par19-plan-routine}, {§par19-refus-routine}). {#par19-stabilite-plan}
+
+1. *Avant que la routine lui soit opposée, le demandeur avait proposé une alternance de deux, deux et trois jours. Le 2 septembre, il a proposé d'y parvenir progressivement. Ces démarches contredisent l'idée qu'il cherchait à éviter de prendre les enfants* ({§par19-offre-partage}, {§par19-refus-routine}, {§par19-reponse-septembre/c}, {§par19-refus-septembre/a}). {#par19-demarches-garde-partagee}
+
+1. *Le 3 septembre, la partie adverse reconnaît que le demandeur est disposé à une progression des accès, mais juge prématurée la garde partagée qu'il a proposée la veille pour février 2016* ({§par19-reponse-septembre/c}, {§par19-refus-septembre/a}). {#par19-septembre-these}
+
+1. *Le demandeur a pris au mot le critère que la partie adverse rattachait à l'intérêt des enfants. La requête présente comme des refus les conduites qui en découlent* ({§par19-conduite-demandeur..par19-adaptation}, {§par19-critere-sans-reserve..par19-offres-aout}). {#par19-pris-au-mot}
+
+#### Novembre 2015 et janvier 2016
 
 1. Le 19 novembre 2015, la requête demande des accès « à raison d'une (1) fois par semaine » (paragraphe 26). {#par19-jugement}
 
@@ -111,27 +143,15 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 
 1. Selon le demandeur, son appartement comptait des chambres disponibles pour les deux enfants. {#par19-p13-chambres}
 
-1. Selon le demandeur, ces chambres n'ont pas été aménagées tant qu'aucune entente sur les accès n'était conclue. {#par19-p13-amenagement}
-
-1. *Au vu de l'historique des restrictions d'accès et des circonstances invoquées pour les justifier, aucun aménagement n'était nécessaire tant qu'aucune entente ne prévoyait de couchers* ({§par19-restrictions-vie-commune..par19-cadre-reconduit}, {§par19-p13-lettre-aout..par19-p13-circonstances}). {#par19-p13-amenagement-inutile}
+1. Selon le demandeur, au 19 novembre 2015, il n'avait pas aménagé les chambres pour les enfants parce qu'il attendait une entente prévoyant des couchers chez lui. {#par19-p13-amenagement}
 
 1. Le 13 août 2015, Me Marie-Josée Ayoub écrit à l'avocat du demandeur : « il semblerait que votre client n'ait pas eu l'opportunité d'aménager un espace pour les enfants dans son nouveau logement. Puisque nous proposons dans notre projet de consentement l'accroissement des droits d'accès de votre client auprès des enfants qui inclura des couchers et ce dès le 29 août prochain, notre cliente offre de contribuer en fonction de son budget à l'achat de meubles nécessaires au confort des enfants. » (`legal/piece_pdf-4.md`). {#par19-p13-lettre-aout}
 
 1. *La lettre du 13 août 2015 lie l'aménagement d'un espace pour les enfants aux couchers que proposait le projet de consentement* ({§par19-p13-lettre-aout}, {§par19-projet-aout}). {#par19-p13-lien-couchers}
 
-1. Le projet de consentement du 13 août 2015 confie la garde à la mère, à son article 6, « Compte tenu des circonstances » (`legal/piece_pdf-5.md`). {#par19-p13-circonstances-aout}
+1. *Les accès du dimanche avaient lieu chez les parents du demandeur, sans nuitée. L'aménagement des chambres pour y dormir ne répondait à aucun besoin de ces accès* ({§par19-dimanches}, {§par19-regime-sans-nuitee}, {§par19-presence-tiers..par19-tiers-separation}, {§par19-p13-amenagement}). {#par19-p13-amenagement-inutile}
 
-1. *En avril comme en août, la partie adverse invoque les circonstances sans les définir. Prises au mot, ces circonstances commandaient un régime singulier, sans nuitée et limité à quelques heures le dimanche, et le maintien de la routine qu'il avait installée* ({§par19-refus-routine}, {§par19-p13-circonstances-aout}, {§par19-dimanches}, {§par19-regime-sans-nuitee}). {#par19-p13-circonstances}
-
-1. *Rien, dans les écrits de 2015, ne distingue les circonstances invoquées après la séparation de celles au nom desquelles la défenderesse restreignait déjà les accès du demandeur pendant la vie commune : aucune n'a été rétractée, et aucun fait nouveau n'est mentionné* ({§par19-restrictions-vie-commune..par19-cadre-reconduit}, {§par14-accusations-septembre}). {#par19-p13-continuite}
-
-1. *Si ces circonstances commandaient le maintien de la routine, les nuitées offertes le 27 avril et les couchers proposés le 13 août la modifiaient sans qu'aucun changement soit invoqué. Le demandeur ne pouvait les accepter sans aller contre l'intérêt des enfants tel que la partie adverse l'avait elle-même défini* ({§par19-offre-nuitees..par19-contradiction-routine}, {§par19-p13-lettre-aout}, {§par14-premiere-phase}). {#par19-p13-impossibilite}
-
-1. *Le demandeur a pris la partie adverse au mot et maintenu les accès tels qu'ils étaient* ({§par19-conduite-demandeur}). {#par19-p13-conduite}
-
-1. *Le 3 septembre 2015, la partie adverse prend acte de la disposition du demandeur à une progression des accès et juge prématuré le terme qu'il propose* ({§par14-refus-septembre}, {§par19-terme-refuse}). {#par19-p13-septembre}
-
-1. *Le paragraphe 13 constate l'absence d'espace aménagé et tait l'échec des négociations qui l'explique* ({§par19-p13-admission..par19-p13-septembre}). {#par19-p13-omission}
+1. *Le paragraphe 13 souligne que près de neuf mois se sont écoulés sans aménagement. Il omet que les négociations n'avaient pas abouti à une entente prévoyant des couchers chez le demandeur. Celui-ci explique qu'il attendait cette entente pour aménager les chambres* ({§par19-p13-allegation}, {§par19-p13-amenagement}, {§par19-p13-lien-couchers}, {§par19-offres-avril..par19-offres-aout}, {§par19-septembre-these}, {§par18-absence-entente-octobre..par18-reponse}). {#par19-p13-omission}
 
 #### Paragraphes 19 et 26 de la requête
 
@@ -141,21 +161,29 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 
 1. L'augmentation que la requête dit prévue est celle qu'elle ne demande pas ({§par19-omission-progressivite..par19-demande-hebdomadaire}). {#par19-augmentation}
 
+1. *L'augmentation graduelle que le paragraphe 19 dit prévue était offerte dans des termes que le motif de la partie adverse rendait inacceptables tels quels ; la requête offre une fréquence hebdomadaire* ({§par19-augmentation}, {§par19-offres-avril..par19-offres-aout}). {#par19-cloture-19}
+
+1. *Le paragraphe 26 demande au Tribunal de prendre acte d'une offre qui reconduit la fréquence hebdomadaire des accès décrits aux paragraphes 20 et 24* ({§par19-allegations/b}, {§par19-allegations/e}, {§par19-allegations/f}). {#par19-p26-frequence}
+
+1. *Les constats tirés de ce fonctionnement hebdomadaire, dont l'absence d'espace aménagé et les dimanches sans accès lorsque les grands-parents s'absentent, servent ainsi à justifier sa reconduction* ({§par19-p13-allegation}, {§par19-allegations/b}, {§par19-allegations/c}, {§par19-allegations/f}, {§par19-regime-sans-nuitee}). {#par19-p26-circularite}
+
 #### Paragraphe 20 de la requête
 
 1. Le paragraphe 20 dit l'origine des accès du dimanche : la demande du défendeur. {#par19-omission-routine}
 
 1. Depuis le 27 avril 2015, les accès du dimanche sont maintenus parce que la partie adverse oppose à la garde partagée la nécessité de ne pas modifier la routine ({§par19-refus-routine..par19-ecrits-posterieurs}). {#par19-maintien}
 
-1. La requête elle-même demande la reconduction des accès du dimanche ({§par19-jugement..par19-pension-jugement}). {#par19-reconduction}
+1. La requête demande des accès une fois par semaine, la fréquence des accès du dimanche ({§par19-jugement}). {#par19-reconduction}
 
 1. Le paragraphe 20 tait le maintien des accès du dimanche ({§par19-maintien..par19-reconduction}). {#par19-silence-maintien}
 
+1. *Le paragraphe 20 attribue au demandeur l'établissement des accès du dimanche. Il ne dit pas que, lorsque le demandeur a proposé la garde partagée, la partie adverse lui a opposé le maintien de cette routine* ({§par19-allegations/b}, {§par19-offre-partage}, {§par19-refus-routine}). {#par19-cloture-20}
+
 #### Paragraphes 23 et 24 de la requête
 
-1. Les offres ont existé. La requête tait la raison pour laquelle elles ne pouvaient être acceptées telles quelles : elles accompagnaient le refus de la garde partagée, fondé sur la nécessité de maintenir la routine qu'elles modifiaient ({§par19-refus-routine..par19-contradiction-routine}). {#par19-omission-offres}
+1. Les offres ont existé. La requête tait la raison pour laquelle elles ne pouvaient être acceptées telles quelles : elles accompagnaient le refus de la garde partagée, fondé sur la nécessité de maintenir la routine qu'elles modifiaient ({§par19-refus-routine..par19-contradiction-routine}, {§par19-offres-avril..par19-offres-aout}). {#par19-omission-offres}
 
-1. La requête tait aussi la réponse du 2 septembre 2015 : le demandeur s'y déclare « tout à fait disposé » à la progression, pourvu qu'elle mène à la garde partagée ({§par19-reponse-septembre}). {#par19-reponse-omise}
+1. La requête tait aussi la réponse du 2 septembre 2015 : le demandeur s'y déclare « tout à fait disposé » à la progression, pourvu qu'elle mène à la garde partagée ({§par19-reponse-septembre/c}). {#par19-reponse-omise}
 
 1. Au 19 novembre 2015, « refuse toujours de les recevoir à son nouvel appartement » (paragraphe 23) ne correspond pas à la dernière position écrite du demandeur. {#par19-position-novembre}
 
@@ -181,7 +209,7 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 
 1. Le demandeur n'a pas donné à la défenderesse la raison du maintien des accès en présence de tiers. Cette raison tenait toutefois à des restrictions qu'elle imposait elle-même et à des allégations dont elle était la destinataire ({§par19-restrictions-vie-commune}, {§par19-courriel-soeur}). {#par19-raison-non-donnee}
 
-1. La partie adverse a ensuite maintenu le cadre des accès, en associant son maintien à l'intérêt des enfants ({§par19-refus-routine..par19-ecrits-posterieurs}). {#par19-cadre-maintenu}
+1. Après le 27 avril, les accès sont restés dans ce cadre, au titre de la routine que la partie adverse rattachait à l'intérêt des enfants ({§par19-refus-routine}, {§par19-critere-sans-reserve}). {#par19-cadre-maintenu}
 
 #### Paragraphes 30 et 31 de la requête
 
@@ -221,6 +249,8 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 
 1. Les messages d'août 2015 que la défenderesse produit sous la pièce P-5 avaient été joints à la lettre du 3 septembre, qui répondait à la position écrite du 2 septembre. {#par19-messages-joints}
 
+1. *Pour le paragraphe 13, la défenderesse connaissait les offres de nuitées et le désaccord qui persistait sur le projet de convention* ({§par19-connaissance}, {§par19-p13-lettre-aout}, {§par19-septembre-these}, {§par18-absence-entente-octobre..par18-reponse}). {#par19-connaissance-p13}
+
 1. Au 19 novembre 2015, la défenderesse connaissait chacun des éléments omis ({§par19-connaissance..par19-messages-joints}). {#par19-elements-connus}
 
 1. Les éléments retenus et les éléments omis viennent des mêmes échanges ({§par19-omission-offres..par19-terme-refuse}, {§par19-autorite..par19-reponse-decisions}). {#par19-requalification}
@@ -233,13 +263,13 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 
 #### Conclusion
 
-1. Le tribunal pouvait constater l'ampleur de la restriction demandée : aucune nuitée, quatre heures par semaine ({§par19-allegations}, {§par19-horaire-jugement}). {#par19-conclusion}
+1. La requête demandait des accès une fois par semaine ; le tribunal les a fixés au dimanche de 16 h à 20 h, sans nuitée ({§par19-jugement}, {§par19-horaire-jugement}). {#par19-conclusion}
 
 1. Une restriction de cette ampleur appelle une justification à sa mesure. {#par19-justification}
 
 1. La requête fournit la justification par le portrait d'un père désengagé qui refuse ({§par19-allegations}, {§par19-motif-requete}). {#par19-portrait}
 
-1. Le portrait d'un père désengagé qui refuse repose sur des faits vrais, privés du contexte que la défenderesse connaissait : des accès maintenus à sa demande, des offres contraires au motif qu'elle invoquait, la position écrite du demandeur du 2 septembre 2015, et une décision prise seule au sujet des enfants six semaines plus tôt ({§par19-maintien}, {§par19-omission-offres..par19-reponse-omise}, {§par19-bapteme}, {§par19-elements-connus}). {#par19-contexte-connu}
+1. Le portrait d'un père désengagé qui refuse repose sur des faits vrais, privés du contexte que la défenderesse connaissait : des accès établis à sa demande, puis invoqués au titre de la routine, des offres contraires au motif qu'elle invoquait, la position écrite du demandeur du 2 septembre 2015, et une décision prise seule au sujet des enfants six semaines plus tôt ({§par19-maintien}, {§par19-omission-offres..par19-reponse-omise}, {§par19-bapteme}, {§par19-elements-connus}). {#par19-contexte-connu}
 
 <!-- fin-du-texte -->
 
@@ -256,3 +286,4 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 9. **Vérifications avant dépôt.** Messages de février 2015 sur l'original (chatsequence-3) ; lettre du 3 septembre 2015 : passage dont l'OCR donne « quatre […] par semaine », non cité ; date de transmission de la lettre du 4 mars ; libellé exact du jugement du 14 janvier 2016 sur les accès.
 10. **Lacunes (registre P430).** Réception de la lettre du 2 septembre par la défenderesse (`par19-connaissance/e`) repose sur la lettre du 3 septembre, qui y répond) ; communication à la défenderesse de la raison de la présence de tiers (`par19-presence-tiers` : seule la raison est au témoignage ; le fait de la présence est concédé par le § 21) ; version du demandeur sur le 8 novembre 2015 ; distance du logement et chambres des enfants, à documenter si on veut les ajouter au `par19-depart`.
 11. **Paragraphe 13 (19 décembre 2026, P601).** Admis par le demandeur ; traité ici parce qu'il est, comme les paragraphes 19 à 26, présenté sans son contexte. Débat : `analyses_experimentales/argument_par11_13_v1.md`, sections 5 à 11. Cadre : présomption de bonne foi (section 10) ; la contradiction du 27 avril porte l'argument, le 3 septembre l'appuie (`legal/these_impossibilite_sortie_negociee.md`, § 3.1, sur le poste du demandeur). Le fondement juridique (art. 51 C.p.c., art. 2805 C.c.Q., art. 19 et 20 C.p.c.) est réservé à la section de droit. Le lien avec le § 3 de la déclaration assermentée du 21 octobre 2019 (même fait omis : l'échec des négociations) est réservé à l'analyse d'ensemble. Version antérieure : `archive/2026-12-19_par19_avant_par13/`.
+12. **Version 2 de l'argument commun (19 décembre 2026, P602).** Consensus avec le réviseur (`analyses_experimentales/evaluation_par11_13_v1_2026-12-19.md`, S1 à S8, réponses et réplique du tour 1). L'argument commun aux paragraphes 13, 19, 20, 21, 23 et 26 est énoncé une seule fois, sous « Le critère pris au mot », après l'échange du 3 septembre ; chaque section s'y rattache. Le demandeur ne « maintient » pas les accès : selon le critère du 27 avril, la routine ne pouvait être modifiée sans changement de circonstances, et aucune offre n'en indiquait (débat, section 17). L'adaptation vaut pour l'offre d'avril (nuits isolées) ; le projet d'août prévoit deux nuits consécutives en deuxième semaine. La circularité du paragraphe 26 est limitée à la fréquence hebdomadaire, la fiche de la requête étant coupée. Le motif financier (débat, section 16) est en réserve, avec les corrections du réviseur. Les communications avec Me Poirier (débat, section 15) ne sont pas citées : secret professionnel. Version antérieure : `archive/2026-12-19_par19_v2/`.
