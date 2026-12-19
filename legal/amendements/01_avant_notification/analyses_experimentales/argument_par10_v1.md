@@ -125,3 +125,17 @@ Captures remises par le demandeur, déposées dans `analyses_experimentales/capt
 - Thèse proposée : *Pour le demandeur, copropriétaire, le coût d'une réparation nécessaire se retrouvait dans la valeur de sa part de la résidence ; rien ne l'incitait à la refuser.*
 - Objection prévisible : le manque de liquidités. Piste, en une ligne : le prêt de 9 000 $ consenti en 2014 à la défenderesse ({§par04-pret}) répond à cette objection.
 - Piste, en une ligne : une réparation nécessaire différée coûte souvent plus que la réparation elle-même (le dommage s'aggrave), ce qui ferait pencher la courbe vers la réparation. Cet argument n'a pas été soumis par le demandeur.
+
+## 16. Réparations nécessaires et améliorations (18 décembre, 19 h 56)
+
+**Position du demandeur.** « le 80 000$ de renovations n'etait pas des rénovation nécessaire, mais des renovations cosmétiques ». Même vues comme des améliorations, elles augmentaient la valeur de l'actif au lieu de la maintenir. Elles auraient donc accru son risque financier en cas d'expulsion.
+
+**Distinction retenue.** Deux catégories, deux analyses d'incitatif.
+- **Réparation nécessaire** (section 15). Le coût se retrouve dans la valeur de la part : aucun incitatif à refuser.
+- **Amélioration.** Elle ajoute de la valeur et alourdit la dépense. Pour un copropriétaire exposé à l'usage exclusif de l'autre, et tenu des charges et de l'hypothèque, elle accroît la mise engagée dans un actif dont il pourrait perdre l'usage. Une réticence serait rationnelle et cohérente avec la thèse du risque financier. Elle ne serait pas le refus allégué, qui vise des travaux « nécessaires ».
+
+**Portée.** Argument conditionnel : le demandeur n'admet aucun refus. Il répond au cas où le paragraphe 10 viserait les seuls travaux documentés, ceux du réaménagement. Ceux-ci sont postérieurs au rachat ; le demandeur n'en était plus copropriétaire.
+
+**Vocabulaire.** Le déplacement de l'escalier, les chambres reconfigurées, les planchers chauffants et la piscine dépassent le « cosmétique ». « Améliorations » ou « réaménagement » couvre l'ensemble sans prêter le flanc.
+
+**Montant.** La v2 rapporte « près de 100 000 $ » (témoignage) ; le demandeur dit ici 80 000 $ ; le débat (section 10) rapporte « 320 d'hypothèque et 80k de rénovation ». Chiffre à fixer par le demandeur.
