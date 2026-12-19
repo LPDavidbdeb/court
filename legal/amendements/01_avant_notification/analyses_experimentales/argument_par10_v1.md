@@ -139,3 +139,20 @@ Captures remises par le demandeur, déposées dans `analyses_experimentales/capt
 **Vocabulaire.** Le déplacement de l'escalier, les chambres reconfigurées, les planchers chauffants et la piscine dépassent le « cosmétique ». « Améliorations » ou « réaménagement » couvre l'ensemble sans prêter le flanc.
 
 **Montant.** La v2 rapporte « près de 100 000 $ » (témoignage) ; le demandeur dit ici 80 000 $ ; le débat (section 10) rapporte « 320 d'hypothèque et 80k de rénovation ». Chiffre à fixer par le demandeur.
+
+## 17. L'antériorité de la vente sur le projet de rénovation (18 décembre, 19 h 59)
+
+**Position du demandeur.** Les sections 15 et 16 s'ajoutent à l'observation déjà acquise sans la remplacer. Les étapes de la vente, et la connaissance qu'en avait Élise, sont antérieures à son projet de rénovation.
+
+**Chronologie.**
+- Vente et partage : plan (11 juin 2013), annonce de la vente et mandat (27 juin 2013), rapport (11 juillet 2013).
+- Connaissance d'Élise : destinataire du plan, copropriétaire désignée au rapport, réception d'une copie selon le demandeur (juillet 2013).
+- Première trace du projet de rénovation : été 2014 (Junior selon le demandeur ; armoires le 20 août 2014).
+- L'écart est d'environ un an.
+
+**Jeu d'évidence.** Sous R, un différend sur des travaux devrait précéder la démarche de vente, ou à tout le moins l'accompagner. Or la démarche précède d'un an la première trace du projet. Cette observation est peu probable sous R et attendue sous C. Elle répond aussi à l'explication de rechange de R12 (un partage engagé dans une crise, puis un rachat décidé sur un différend de travaux). Aucune trace d'un tel différend n'existe entre juillet 2013 et août 2014.
+
+**Limite (une ligne).** Le sous-sol endommagé lors des inondations régionales de 2012 (La Presse, mai 2012 ; courriel 137) est antérieur au partage. C'est l'explication de rechange la plus sérieuse. La réponse reste le courriel du 19 juillet 2013 : un choix commun d'affecter l'indemnité au chauffage (R5).
+
+**Place dans le bloc.** Thèse de la section sur la connaissance, ou de la conclusion :
+*Les démarches de vente et de partage, que la défenderesse connaissait, précèdent d'environ un an le projet de rénovation qu'elle a confié à Junior.*
