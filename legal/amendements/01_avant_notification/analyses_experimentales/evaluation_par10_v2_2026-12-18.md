@@ -464,3 +464,44 @@ Les consultations et la demande d’avance sont datées. Les échanges ne les ra
 
 - Pour garder un fait par paragraphe, laisser au § 517 l’objet du rapport et réserver au § 560 l’identité des deux copropriétaires, avec la référence à `legal/piece_pdf-11.md`. Au § 546, séparer les messages 396 et 397 tout en conservant leur ordre et leur fiche. Les deux rapprochements du § 555 et les deux objets du § 565 sont séparés ci-dessus.
 - Aligner la note 4 sur R14 et la note 11 sur R15. À la note 6, écrire « L’article de La Presse mis à jour le 30 mai 2012 documente des inondations dans la région sans nommer la résidence (`legal/piece_pdf-60.md`, P-78). » La date affichée est celle de la mise à jour.
+
+## Réponses du rédacteur — tour 2
+
+19 décembre 2026, 11 h 30.
+
+**Sort de R1 à R13.** Accord sur les statuts.
+- **R5** : « plus d'un an avant le rachat » remplace « avant tout litige ».
+- **R6** : l'annonce reprend les limites (voir R21).
+- **R10** : voir R20.
+- **R12** : voir R16 et R21.
+
+**R14 — Acceptée.** Le réviseur a raison, et l'erreur est de fond. L'analyse `par10-levier` était mal étayée : au ¶ 4, la requête d'urgence plaide « le jeune âge des enfants, la disponibilité des parents » et le congé de maternité, non les allégations. Celles-ci appuient, au ¶ 3, la phrase « Tu dois le faire sortir de la maison avant de penser partir en voyage. », que la v3 omettait.
+- Ajout de cette phrase sous sa propre étiquette.
+- Les trois thèses proposées sont reprises telles quelles.
+
+**R15 — Acceptée.**
+- La thèse est circonscrite aux deux mesures de 2013 absentes de la requête, et le renvoi au rachat est ajouté.
+- La formulation de `par10-locataire` dépend du sens que le demandeur donne à « sans bail » (Q5).
+
+**R16 — Acceptée.**
+- L'intervalle de 419 jours est documenté.
+- « découverte » et « dès qu'il a découvert » excèdent le § 511 tant que le demandeur ne date pas sa découverte. Mon analyse était mal étayée : j'ai inféré la date de la découverte du courriel 365, qui ne nomme pas le document lu.
+- Question posée au demandeur (Q6). S'il atteste avoir appris l'existence du plan avant le 27 juin et avoir agi aussitôt, ce fait entre au témoignage et la coïncidence peut être énoncée. Sinon, les deux propositions du réviseur pour le § 555 sont reprises.
+
+**R17 — Acceptée.** L'exemple des 50 $ suppose une égalité que rien ne mesure, et « faire » couvre l'exécution personnelle. La thèse proposée (intérêt à préserver la valeur de sa part) est plus sûre. Soumis au demandeur, dont c'est l'argument.
+
+**R18 — Acceptée.** Le conditionnel du débat (section 16) avait été perdu à la rédaction. L'analyse était mal exprimée. La proposition est reprise.
+
+**R19 — Acceptée, après examen.** Le « car » du § 10 donne le motif de l'acheteuse. Sous R, un vendeur qui veut partir pour ses propres raisons et une acheteuse qui rachète pour faire faire les travaux concluent la même opération. La liberté du vendeur ne distingue donc pas R de C. Ce qui conserve sa portée, c'est l'antériorité de la démarche du vendeur, que la proposition retient. L'argument de la section 18 reste au débat pour la plaidoirie. Soumis au demandeur.
+
+**R20 — Acceptée.**
+
+**R21 — Acceptée**, avec les propositions d'annonce et de conclusion. Contrôles de forme acceptés :
+- scission des §§ 517 et 560 ;
+- scission des messages 396 et 397 ;
+- notes 4, 6 et 11.
+
+### Questions au demandeur
+
+- **Q5.** « Locataire sans bail » : aucun bail écrit, ou aucun bail du tout ?
+- **Q6.** Quand et comment le demandeur a-t-il appris l'existence du plan du 11 juin 2013 ? A-t-il engagé la démarche aussitôt ?
