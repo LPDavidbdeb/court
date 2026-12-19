@@ -174,3 +174,18 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 3. Ajouter une thèse de clôture qui y renvoie à chacune des sections des §§ 19, 20, 21 et 23.
 
 **Suite (12 h 20).** Le demandeur constate que le lien est déjà fait dans la rédaction actuelle. La restructuration proposée n'est pas retenue pour l'instant ; elle pourra être reconsidérée à l'élagage.
+
+## 13. Prendre au mot, envers du respect (19 décembre, 13 h 02)
+
+**Position du demandeur.** « Prendre au mot, c'est l'envers de la médaille du respect de la personne. » Si la mère de son enfant lui dit qu'elle craint pour la sécurité de l'enfant, ou lui communique quelque chose au sujet de l'enfant dans le cadre de leur coparentalité, la conduite attendue est de la prendre au mot. Il ne doit pas présumer qu'elle ne sait pas ce qu'elle dit. (Le demandeur donne aussi l'exemple du consentement sexuel ; il n'est pas destiné au texte.)
+
+**Portée.** La règle ne qualifie plus seulement la méthode d'analyse (présumer la bonne foi). Elle qualifie la conduite du demandeur en 2015. Ce que la requête présente comme des refus (§§ 20, 21 et 23) est la conduite attendue d'un coparent qui respecte ce que l'autre parent affirme de la sécurité et de l'intérêt des enfants.
+
+**Jeu d'évidence.**
+- Explication de rechange de la partie adverse : prendre au mot aurait servi de prétexte pour éviter les enfants.
+- Observation qui départage : le 2 septembre 2015, le demandeur cherche à élargir ses accès dans le cadre posé par la défenderesse (progression graduelle), en y ajoutant seulement un terme.
+- Sous l'hypothèse du prétexte, cette démarche est peu attendue ; sous celle du respect, elle l'est.
+
+**Limite.** Prendre au mot ne veut pas dire tenir les craintes pour fondées. Cela veut dire respecter la position exprimée comme critère de la coparentalité.
+
+**Thèse proposée (argument commun).** *Dans le cadre de la coparentalité, le demandeur a pris la défenderesse au mot sur ce qu'elle affirmait de la sécurité et de l'intérêt des enfants. La requête présente comme des refus les conduites qui en découlent.*
