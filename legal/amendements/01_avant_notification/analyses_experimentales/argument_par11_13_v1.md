@@ -40,3 +40,18 @@ La fiche de la requête ne les marque pas comme contestés. Aucun bloc ne les tr
    - Combien de pièces, et y avait-il un espace pour les enfants (chambre, lits, matelas de votre mère) ?
    - Quand les premiers couchers ont-ils eu lieu, s'il y en a eu avant novembre 2015 ?
    - Avez-vous des photos ou d'autres pièces sur le logement ?
+
+## 5. Position du demandeur (19 décembre, 11 h 36)
+
+« les paragraphes 11, 12 et 13 sont admis ». Le § 13, comme les §§ 19, 20, 21, 23 et 26, « sont présentés sans le contexte qui rend leur interprétation intelligible ».
+
+**Contexte du § 13 déjà établi au bloc des §§ 19 à 35.**
+- Régime sans nuitée depuis la séparation (`par19-regime-sans-nuitee`).
+- Accès du dimanche, de 16 h à 20 h (`par19-dimanches`).
+- Le demandeur maintient les accès tels qu'ils sont, puisqu'on lui oppose la routine (`par19-conduite-demandeur`).
+- La lettre du 13 août 2015 lie l'espace aux couchers proposés pour le 29 août et offre une contribution aux meubles (`piece_pdf-4.md`, C2).
+
+**Proposition.**
+- §§ 11 et 12 : un bloc court d'admission, avec renvoi au § 10 (cohabitation six mois après le rachat) et aux §§ 18 et 19 (régime de garde).
+- § 13 : intégré au bloc des §§ 19 à 35, dans une section propre, avec l'admission et le contexte.
+- Jeu d'évidence : sous un régime sans nuitée, l'absence d'espace pour dormir est attendue, que le demandeur se soucie ou non d'accueillir les enfants. La durée de neuf mois ne mesure donc pas un désintérêt.
