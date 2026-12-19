@@ -55,3 +55,25 @@ La fiche de la requête ne les marque pas comme contestés. Aucun bloc ne les tr
 - §§ 11 et 12 : un bloc court d'admission, avec renvoi au § 10 (cohabitation six mois après le rachat) et aux §§ 18 et 19 (régime de garde).
 - § 13 : intégré au bloc des §§ 19 à 35, dans une section propre, avec l'admission et le contexte.
 - Jeu d'évidence : sous un régime sans nuitée, l'absence d'espace pour dormir est attendue, que le demandeur se soucie ou non d'accueillir les enfants. La durée de neuf mois ne mesure donc pas un désintérêt.
+
+## 6. Le contexte du § 13 : l'échec des négociations (19 décembre, 11 h 44)
+
+**Précision du demandeur.** « mon appartement avait des chambres pour accueillir les 2 enfants ».
+
+**Position du demandeur.** L'argument rejoint le § 3 de la déclaration assermentée du 21 octobre 2019 (`legal/piece_document-3.md`) : « Puisque le défendeur refusait de régler le litige à l'amiable, j'ai été obligée de saisir le Tribunal afin de faire valoir les droits de nos enfants ». Les deux reposent sur le même fait : l'échec des négociations, qui est la cause de la saisine. Ce fait n'est pas mentionné dans la requête, et c'est lui qui explique les constats des paragraphes examinés (§§ 13, 19, 20, 21, 23 et 26).
+
+**Ce que les blocs établissent déjà.**
+- Les offres de nuitées d'avril et d'août 2015 accompagnaient le refus de la garde partagée, fondé sur la routine (`par19-omission-offres`).
+- Le 2 septembre 2015, le demandeur accepte la progression et propose la garde partagée au 7 février 2016 (`par14-…`, `par19-reponse-septembre`).
+- Le 3 septembre, la partie adverse juge ce terme « prématuré » (`par14-refus-septembre`, `par19-terme-refuse`).
+- Le demandeur maintient les accès tels qu'ils sont (`par19-conduite-demandeur`).
+- Le § 23 de la requête affirme que le demandeur « refuse toujours de les recevoir à son nouvel appartement » (`par19-position-novembre`).
+
+**Jeu d'évidence.**
+- R13 : le demandeur ne s'est pas soucié d'aménager un espace.
+- C13 : les couchers dépendaient d'une entente qui a échoué.
+- Sous C13, l'absence de meubles pour dormir est attendue. Sous R13, des chambres existantes et des couchers proposés par la partie adverse elle-même seraient moins attendus. La lettre du 13 août lie elle-même l'espace aux couchers.
+
+**Traitement proposé.**
+- Le § 13 entre au bloc des §§ 19 à 35, sous « Ce que la requête omet ».
+- Le lien avec le § 3 de 2019 (même fait omis) est noté pour l'analyse d'ensemble, comme pont avec `these_2019_saisine_amiable.md`.
