@@ -109,7 +109,11 @@ remplace: "paragraphes correspondants du document de travail du 19 novembre 2026
 
 1. Le demandeur admet le paragraphe 13. {#par19-p13-admission}
 
-1. Selon le demandeur, son appartement comptait des chambres pour accueillir les deux enfants. {#par19-p13-chambres}
+1. Selon le demandeur, son appartement comptait des chambres disponibles pour les deux enfants. {#par19-p13-chambres}
+
+1. Selon le demandeur, ces chambres n'ont pas été aménagées tant qu'aucune entente sur les accès n'était conclue. {#par19-p13-amenagement}
+
+1. *Au vu de l'historique des restrictions d'accès et des circonstances invoquées pour les justifier, aucun aménagement n'était nécessaire tant qu'aucune entente ne prévoyait de couchers* ({§par19-restrictions-vie-commune..par19-cadre-reconduit}, {§par19-p13-lettre-aout..par19-p13-circonstances}). {#par19-p13-amenagement-inutile}
 
 1. Le 13 août 2015, Me Marie-Josée Ayoub écrit à l'avocat du demandeur : « il semblerait que votre client n'ait pas eu l'opportunité d'aménager un espace pour les enfants dans son nouveau logement. Puisque nous proposons dans notre projet de consentement l'accroissement des droits d'accès de votre client auprès des enfants qui inclura des couchers et ce dès le 29 août prochain, notre cliente offre de contribuer en fonction de son budget à l'achat de meubles nécessaires au confort des enfants. » (`legal/piece_pdf-4.md`). {#par19-p13-lettre-aout}
 
