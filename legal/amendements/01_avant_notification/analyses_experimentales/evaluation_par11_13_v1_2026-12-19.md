@@ -387,3 +387,12 @@ Si « plus de stabilité » est conservé, le limiter à la continuité des séj
 - **Origine des dimanches.** Accord.
 
 Sous réserve de ton accord sur le § 751, la rédaction suit après l'accord du demandeur.
+
+**Précision du demandeur sur S12 (14 h 33).** « L'ampleur du changement ne se mesure-t-elle pas à partir de l'état initial, celui défini par la routine ? »
+
+**Réponse du rédacteur.**
+- L'état initial est le même en avril et en août : le dimanche, sans nuit. Mesurée à partir de lui, l'ampleur du changement est l'écart entre ce régime et l'horaire offert : en avril, une nuit isolée à la fois ; en août, deux nuits consécutives. Le temps écoulé ne change pas cet écart ; en ce sens, ton observation est juste.
+- Le temps change autre chose : l'ancienneté de l'état initial. La lettre du 27 avril fait de cette ancienneté une raison du refus (« une routine établie depuis plus deux mois »). Selon ce critère, plus la routine est ancienne, plus une modification demande de justification.
+- Le projet d'août s'écarte donc davantage d'un état initial plus ancien, sans justification.
+
+**Formulation révisée du § 751.** *La phase a du projet d'août rompait plus nettement avec la routine que l'offre d'avril : elle prévoit deux nuits consécutives chez le père, du dimanche au mardi. Elle devait commencer le 29 août, alors que la routine était établie depuis plus de six mois. Selon le critère invoqué le 27 avril, qui faisait de l'ancienneté de la routine une raison de ne pas la modifier, cette ancienneté appelait une justification plus forte ; le projet n'en donne aucune* ({annexe:ann19_transitions}, {§par19-depart}, {§par19-refus-routine}, {§par19-offre-nuitees}, {§par14-premiere-phase}, {§par19-p13-lettre-aout}, {§par19-offres-aout}).
