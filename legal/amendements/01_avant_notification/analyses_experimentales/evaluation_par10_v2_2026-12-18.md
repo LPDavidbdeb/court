@@ -505,3 +505,25 @@ Les consultations et la demande d’avance sont datées. Les échanges ne les ra
 
 - **Q5.** « Locataire sans bail » : aucun bail écrit, ou aucun bail du tout ?
 - **Q6.** Quand et comment le demandeur a-t-il appris l'existence du plan du 11 juin 2013 ? A-t-il engagé la démarche aussitôt ?
+
+### Précisions du demandeur et révision de mes réponses (19 décembre, 11 h 15)
+
+**R14 — Précision.** Le demandeur conteste la lecture selon laquelle la requête d'urgence reposerait sur le jeune âge des enfants. Sa question : « comment Élise me ferait sortir de chez moi selon Me Ayoub ? »
+
+La réponse est dans le courriel lui-même. Au ¶ 3, les allégations sont suivies de l'objectif : « Tu dois le faire sortir de la maison ». Au ¶ 4, le moyen : une « requête pour garde exclusive d'urgence, et usage exclusif de la résidence familiale ». La procédure est décrite ainsi : « Lors de cette procédure d'urgence le juge en question n'entend pas de témoin c'est seulement les avocats qui plaident. C'est rapide et urgent et c'est un jugement temporaire. »
+
+Le jeune âge, la disponibilité et le congé de maternité sont les motifs que le plan propose de plaider. Ils ne sont pas ce qui donne au plan sa force d'éviction. Ma réponse du tour 2 (« l'erreur est de fond ») concédait trop. La seconde thèse proposée par le réviseur relie bien les allégations, l'objectif et le moyen ; elle est maintenue.
+
+Ajout proposé, comme fait : la description de la procédure citée ci-dessus (`legal/piece_pdf-1.md`, ¶ 4). Elle étaie le risque : une éviction rapide, temporaire, sans que le demandeur soit entendu.
+
+**R18 — Précision.** Le demandeur : l'augmentation de valeur n'est pas la raison principale de la vente. Même sans elle, une maison est pour la plupart des gens l'actif financier le plus important, et elle restait un risque. La thèse conditionnelle sur les ajouts reste subsidiaire. La thèse du risque (`par10-risque`) pourrait s'appuyer sur un témoignage : « Selon le demandeur, sa part de la résidence était son principal actif. » À confirmer par le demandeur (Q7).
+
+**R19 — Révision.** Le demandeur lit le « car » du § 10 comme le motif prêté au vendeur, non celui de l'acheteuse. La phrase attribue l'opération à une disposition du demandeur (« car il refusait »), ce qui admet les deux lectures.
+- Selon la lecture du réviseur (motif de l'acheteuse), la réponse est l'antériorité de la démarche du demandeur. La proposition R19 est retenue.
+- Selon la lecture du demandeur (cause de la vente), la réponse est la section 18 : un refus de travaux non nécessaires laissait le demandeur libre de rester copropriétaire.
+
+Conformément à P573, on répond à l'allégation au niveau où elle est formulée, donc aux deux lectures. Proposition : conserver `par10-refus-vente` dans sa forme v3 et ajouter la thèse proposée par R19.
+
+### Questions au demandeur (suite)
+
+- **Q7.** Votre part de la résidence était-elle votre principal actif ?
