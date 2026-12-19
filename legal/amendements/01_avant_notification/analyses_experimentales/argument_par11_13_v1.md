@@ -382,3 +382,27 @@ La question 2 dépasse ces paragraphes ; elle concerne la demande entière (pres
 - **« Le parent principal, c'est qui ? »** Erreur de Claude. La limite formulée plus haut supposait la mère « parent principal ». C'est précisément ce que contestent la demande (§§ 14 à 17 ; axe 4, participation) et le bloc. En 2015, la position de la mère auprès des enfants résulte du régime lui-même : le raisonnement serait circulaire.
 - Les recommandations sur les jeunes enfants visent le maintien d'un contact fréquent avec chaque figure d'attachement. Lues ainsi, elles ne justifient pas le régime du dimanche (un contact de quelques heures par semaine, sans nuit). Elles désavantageraient même ce régime plus que les deux autres.
 - La limite se réduit donc à ceci : la partie adverse peut invoquer ce courant pour préférer des nuits isolées à des blocs de 2 ou 3 jours, mais seulement en supposant acquise la prémisse contestée.
+
+## 20. L'absence de 2016 et la portée de la demande (19 décembre, 14 h 16)
+
+**Position du demandeur.**
+1. **Acquiescement.** « j'aurais eu à contester quoi ? »
+2. **Crédibilité.** Il ne conteste pas le jugement ; il corrige l'image.
+   - Quant à la garde et à la pension, le jugement de 2016 n'était pas problématique, et une rétractation était inutile.
+   - Il ne pouvait prévoir la perte de son emploi deux ans plus tard, ni la difficulté d'en retrouver un aussi bien rémunéré, ni le besoin de faire réduire la pension.
+   - Le portrait de la requête, et l'omission des craintes de la mère pour la sécurité des enfants, invoquées pour restreindre ses accès, se sont alors combinés à un second portrait : un père qui refuserait de payer les assurances, aidé financièrement par ses parents, insouciant dans sa recherche d'emploi, fournissant des informations financières erronées.
+   - Il en est résulté un jugement qui s'écarte du règlement sur la fixation des pensions en lui imputant un salaire, non pas en le justifiant par sa mauvaise foi ou son insouciance, mais sous le couvert d'une entente alléguée.
+3. **Désintérêt.** Le jugement ne modifiait pas une garde établie depuis un an. Sa conclusion se justifie précisément par ce que la requête cache au tribunal. Le point de bascule est le bloc des §§ 14 à 18 : la raison de refus de la garde partagée présentée au tribunal diffère de celle réellement opposée en 2015.
+
+**Analyse.**
+- **Acquiescement.** Sur le fond, rien n'était à contester au regard des enfants : le régime demandé était celui en place. La seule conséquence chiffrée, la pension majorée, était alors supportable. Un jugement par défaut ne vérifie pas les allégations (`p2_axe2_grief`). L'acquiescement porte sur des conséquences, non sur un portrait.
+- **Crédibilité.** La réponse tient au moment où le préjudice se manifeste. Les pièces le situent en 2018 et 2019 :
+  - perte d'emploi le 29 juin 2018 (`piece_document-3.md`) ;
+  - déclaration assermentée du 21 octobre 2019 ;
+  - jugement du 4 novembre 2019, rédigé comme un jugement de consentement sur une entente que ni le demandeur ni son avocate ne reconnaissent (`piece_pdf-13.md`).
+
+  Ce raisonnement porte sur la demande entière. Il relève de l'analyse d'ensemble (`lien_2015_2019_objectif_etranger_v1`, `these_2019_saisine_amiable.md`). La question de la prescription est à faire évaluer par un avocat.
+- **Désintérêt.** L'absence d'un parent à une audience qui reconduit le régime en place, alors que la raison du refus de la garde partagée a été substituée (§§ 14 à 18), ne dit rien de son intérêt pour ses enfants. Elle dit seulement que le débat proposé au tribunal n'était pas celui de 2015.
+- **Vocabulaire.** « Instrumentalisation » est une qualification ; elle reste hors du récit des faits (conventions) et relève de la section de droit et du projet doctrinal.
+
+**Décision proposée.** L'absence de 2016 n'entre pas dans le bloc des §§ 13 à 35. Elle est versée à l'analyse d'ensemble, avec le lien 2015-2019.
