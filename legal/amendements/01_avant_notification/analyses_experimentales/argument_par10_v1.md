@@ -273,3 +273,11 @@ Cette proposition rejoint R13 : le réviseur proposait déjà de supprimer le §
 **Indice secondaire possible (une ligne).** Le demandeur ne quitte la résidence qu'en février 2015, après le rachat. Sous C, partir avant d'être dégagé de l'actif l'aurait exposé au risque même qu'il voulait éviter. Sous R, l'ordre est indifférent. L'écart est modeste : on vend aussi, d'ordinaire, avant de partir.
 
 **Décision proposée.** La piste de 2015 n'entre pas dans le texte comme indice de la cause. Au besoin, une note de bas de bloc peut la mentionner comme concordance du résultat.
+
+**Objection du demandeur (10 h 51).** « la vente est attribuée à quelque chose non? »
+
+**Réponse.** Oui : la cause de la vente est précisément l'objet du litige.
+- Une conséquence commune aux deux causes ne permet pas de choisir entre elles. Seule une observation que l'une des causes prédit et que l'autre ne prédit pas le permet.
+- L'intention se prouve par ce qui précède l'acte (juin 2013), pas par son résultat.
+
+**Piste (une ligne, non soumise).** L'exécution du plan en 2015 suit l'acquisition de la maison par la défenderesse. Cela renseignerait sur la stratégie de la défenderesse, non sur la cause de la vente.
