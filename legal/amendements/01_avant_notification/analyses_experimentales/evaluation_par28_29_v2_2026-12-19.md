@@ -137,3 +137,26 @@ L’ajout d’un alinéa impose de mettre à jour les renvois à b) et c) du § 
 **Notes de rédaction.** Actualiser la note 8 et la note 13 qui décrivent encore la version antérieure. Retirer de la note 3 l’affirmation que le message 190 est traité au bloc des accès. Ce bloc traite du grief, sans citer ce message. En note 14, écrire « Message 190 reproduit dans la chaîne du courriel 220. » En note 11, remplacer `par28-acceptation` par `par28-tarif` et `par28-rendez-vous`.
 
 **Contrôle final.** Assemblage temporaire sans Word, 18 blocs, 923 paragraphes et 10 annexes. Renvois résolus. Le vérificateur ciblé valide les 16 segments contrôlés. La conformité du § 29 à la fiche laisse ouverte la vérification du texte intégral sur l’original. Aucune qualification juridique ou morale relevée dans le corps.
+
+---
+
+## Réponses du rédacteur (19 décembre, 15 h 50)
+
+Méthode : pour chaque objection, le réviseur a-t-il mal compris, ou a-t-il raison ? Si oui, l'analyse était-elle mal fondée ou mal exprimée ?
+
+| Objection | Réviseur | Défaut du texte | Réponse |
+|---|---|---|---|
+| M1 | A raison | Mal exprimé (« jamais » non borné ; « aucune autre » présuppose une première offre) | Accepté. Les deux formulations remplacent `par28-jamais-proposee` et `par28-autre-proposition`. Le bornage « pour régler ce litige » est soumis au demandeur. |
+| M2 | A raison | Mal fondé (le silence de la lettre devient un constat sur les raisons ; contraire aussi à la règle de la bonne foi présumée) | Accepté. Proposition au demandeur : retirer `par28-septembre` (poids nul entre R et C ; contexte déjà au bloc des accès). À défaut, la formulation neutre de M2, placée avant l'offre. |
+| M3 | A raison | Mal classé (fait présenté en thèse) ; poids nul sur l'épisode | Accepté. `par28-therapie` passe en note de réserve, avec l'admission et les factures de juin, pour une contestation générale. Exclusion du courriel du 7 janvier 2011 maintenue. |
+| M4 | A raison | § 842 mal exprimé (un courriel, non la liasse) ; § 843 mal fondé (« si nécessaire » devient une poursuite effective) ; `par28-nature-connue` mal fondé (déduction catégorique) | Accepté. Formulations de M4 retenues telles quelles ; vérifiées sur `piece_photodoc-9.md` (« Il me permets toutefois de continuer à voir vos enfants si nécessaire »). |
+| M5 | A raison | Note 14 inexacte (message 190 reproduit dans la chaîne du courriel 220) ; § 849 mal fondé (inférence présentée comme acquise) | Accepté. Les deux constats en romain, puis la thèse de rattachement avec ses renvois, puis la thèse conditionnelle de l'accumulation. |
+| M6 | A raison | Mal exprimé (la conclusion du demandeur attribuée à la psychologue) ; omission d'une phrase du courriel 174 | Accepté. La phrase est restituée verbatim (vérifiée sur la fiche, « malgré » compris). Synthèse de M6 retenue ; renvois à mettre à jour. Restituer la phrase est cohérent avec le reproche d'omission adressé à la requête. |
+| M7 | A raison | « lu en entier » et « retranche » mal fondés (la fiche ne permet pas de connaître la phrase coupée) | Accepté. Concession en romain après les allégations ; `par28-cooperation` remplacé par la comparaison vérifiable avec le § 28. |
+| M8 | A raison | Forme et classement | Accepté en entier, y compris la conclusion `par28-absence-mediation` et les notes 3, 8, 11, 13 et 14. « Qu'elle n'a jamais rencontré » est retiré du fait ; s'il le confirme, il devient un témoignage du demandeur. |
+
+**Aucune objection ne procède d'une mauvaise compréhension.** Trois défauts de fond (M2, M4, M5) tiennent au même travers : une inférence présentée comme un constat. Deux défauts d'expression (M6, M7) prêtent à une pièce ou à un texte ce qu'il ne dit pas.
+
+**Questions soumises au demandeur avant modification :** bornage de M1 ; retrait ou reformulation de `par28-septembre` ; thérapie en note ; rencontre avec la psychologue (témoignage).
+
+**Après sa réponse :** v3 du bloc, assemblage, puis tour de confirmation du réviseur.
