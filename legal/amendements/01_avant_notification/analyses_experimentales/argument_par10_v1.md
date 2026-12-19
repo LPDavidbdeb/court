@@ -171,3 +171,15 @@ Captures remises par le demandeur, déposées dans `analyses_experimentales/capt
 **Thèse proposée.** *Un refus de travaux qui n'étaient pas nécessaires n'obligeait pas le demandeur à vendre. Le rachat suppose sa décision de vendre, qu'il avait prise en juin 2013 pour se dégager du risque financier.*
 
 **Piste (une ligne, non soumise).** Le droit d'un indivisaire de demander le partage relève de la qualification juridique et reste hors du texte (conventions).
+
+**Question du demandeur (20 h 03).** « si un co-propriétaire veux faire l'installation d'une picine, sa volonté seule oblige t elle l'autre a consentir a la dépense et en assumer les frais? »
+
+**Réponse.** Non.
+- Les décisions d'administration se prennent à la majorité des indivisaires en nombre et en parts (art. 1026 C.c.Q.). À deux copropriétaires à parts égales, aucun ne l'atteint seul.
+- Selon le souvenir de Claude, les modifications substantielles exigent l'unanimité (art. 1026, al. 2). Le texte est à vérifier sur LégisQuébec.
+
+**Conséquence.** Un refus mettait fin au projet ; il ne forçait pas une vente (section 18).
+
+**Dans le bloc.** Le point de droit reste hors du texte (convention : aucune qualification juridique dans les faits). Le texte peut énoncer le fait équivalent : les travaux décrits ont été réalisés après le rachat, lorsque la défenderesse était seule propriétaire.
+
+**Destination du point de droit.** Section de droit ou plaidoirie, à décider plus tard.
