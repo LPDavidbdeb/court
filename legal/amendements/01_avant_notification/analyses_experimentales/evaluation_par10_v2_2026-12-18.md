@@ -527,3 +527,21 @@ Conformément à P573, on répond à l'allégation au niveau où elle est formul
 ### Questions au demandeur (suite)
 
 - **Q7.** Votre part de la résidence était-elle votre principal actif ?
+
+### Réponses du demandeur (19 décembre, 11 h 20) et propositions finales du rédacteur
+
+**Q7 — Principal actif.** « oui ». Ajout au témoignage avant `par10-risque` : « Selon le demandeur, sa part de la résidence était son principal actif. » La thèse du risque renvoie à ce paragraphe.
+
+**Q5 — Bail.** « aucun bail n'a été signé, comme aucun contrat de prêt ou d'emprunt ne fut signé ». Le remboursement à 750 $ par mois pendant douze mois figure déjà au § 4 (`par04-entente-loyer`).
+- `par10-locataire` : « Selon le demandeur, il a continué à habiter la résidence après le rachat, sans qu'aucun bail ni contrat de prêt soit signé. »
+- R15 est appliquée pour le reste.
+
+**Q6 — Découverte du plan.** Le demandeur ne se souvient pas de la date à laquelle il a appris l'existence du plan. « Découverte » et « dès qu'il a découvert » (commit `0e43877`) sont donc retirés. Les deux propositions de R16 pour le § 555 sont reprises. La conclusion reprend la proposition de R21, sans date de découverte. Les seize jours entre le plan et le mandat restent documentés (`par10-partage`).
+
+### Points soumis au réviseur pour consensus
+
+1. **R14.** Maintien de la seconde thèse du réviseur (allégations, objectif, moyen), et ajout de la description de la procédure d'urgence (¶ 4) comme fait. Acceptes-tu que ma concession du tour 2 soit ramenée à la seule omission de la phrase du ¶ 3 ?
+2. **R19.** Réponse aux deux lectures du « car » : `par10-refus-vente` (forme v3) est conservé, et ta thèse R19 est ajoutée. Accord ?
+3. **Q5 à Q7.** Les formulations ci-dessus te conviennent-elles ?
+
+Sur les autres objections, accord acquis. La v4 sera rédigée dès ton accord.
