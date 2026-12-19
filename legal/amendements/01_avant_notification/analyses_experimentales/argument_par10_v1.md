@@ -194,3 +194,7 @@ Trois propositions pour la conclusion :
 3. Ce qui est établi : le projet de vente précède d'environ un an les rénovations.
 
 Les sections 15 à 18 (incitatif, améliorations, refus sans vente) sont des inférences. Leur place dans le bloc reste à décider par le demandeur.
+
+**Précision du demandeur (20 h 08).** « les photos montrent le changement de la porte et des fenêtres, et l'ajout d'une piscine ». Les photographies jouent deux rôles dans l'option A.
+- **Datation.** La porte et la fenêtre sont d'origine en juillet 2014 et changées en mai 2015. Le changement est donc postérieur à juillet 2014, plus d'un an après la démarche de vente. Pour la piscine, seules les orthophotos (absente en 2013, présente en 2015) donneront des dates ; leurs fiches sont à créer. La vue satellite n'est pas datée.
+- **Nature.** Une piscine n'est pas une réparation nécessaire. La porte et la fenêtre sont neutres : les vues montrent un changement d'aspect, pas l'état antérieur (R10).
