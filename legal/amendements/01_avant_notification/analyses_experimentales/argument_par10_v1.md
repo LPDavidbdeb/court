@@ -281,3 +281,13 @@ Cette proposition rejoint R13 : le réviseur proposait déjà de supprimer le §
 - L'intention se prouve par ce qui précède l'acte (juin 2013), pas par son résultat.
 
 **Piste (une ligne, non soumise).** L'exécution du plan en 2015 suit l'acquisition de la maison par la défenderesse. Cela renseignerait sur la stratégie de la défenderesse, non sur la cause de la vente.
+
+**Précision du demandeur (10 h 52).** « à mon départ il n'est plus question de savoir à qui la maison revient et qui en est responsable. »
+
+**Vérification.** La requête du 19 novembre 2015 (`legal/piece_document-1.md`) ne mentionne la résidence qu'aux §§ 4 (départ) et 10 (rachat). Elle ne demande ni l'usage exclusif de la résidence ni la contribution du demandeur à ses charges, alors que le plan de 2013 visait ces deux points (alinéas a à c). Les volets du plan qui ne portaient pas sur la maison (garde exclusive, accès sans coucher) y figurent.
+
+**P596.** Sous R comme sous C, une maison vendue n'est plus en litige : le constat ne distingue pas la cause. Il montre que le résultat de la vente correspond exactement à l'objet déclaré par le demandeur. C'est une concordance, à présenter comme telle.
+
+**Proposition.**
+- Fait : « La requête du 19 novembre 2015 ne demande ni l'usage exclusif de la résidence ni une contribution du demandeur à ses charges. »
+- Thèse : *Lorsque le demandeur quitte la résidence en février 2015, celle-ci n'est plus en jeu ; le volet du plan qui la visait n'a plus d'objet.*
