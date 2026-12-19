@@ -52,3 +52,23 @@ Ouvert le 19 décembre 2026. Rédacteur : Claude. Bloc : `blocs/par56_58_assuran
 3. Savez-vous pourquoi la séance du 15 septembre ne figure pas au relevé ?
 4. Comment se faisaient les réclamations pour les enfants : carte de paiement direct, réclamation en ligne par le participant ?
 5. La défenderesse vous a-t-elle demandé de payer une différence non couverte avant le 19 novembre 2015, de vive voix ou par texto ?
+
+## 7. Réponse du demandeur sur juillet 2015 (19 décembre, 15 h 20)
+
+**Position.** Il ne conteste pas les faits. Le jugement est clair : le paiement est dû au plus tard dix jours après une demande. Le jugement ne l'oblige pas à surveiller son compte pour détecter les remboursements. Ce qui déclenche l'obligation n'est pas le paiement de l'assureur, mais la demande de remboursement de la défenderesse, qu'elle n'a jamais faite. Elle lui a cependant demandé une fois ce qu'elle devait fournir pour un remboursement ; il lui a répondu, et elle n'a jamais donné suite.
+
+**Pièce.** Jugement du 14 janvier 2016 (`legal/piece_pdf-14.md`) :
+- quote-part des frais de santé payable « dans les 10 jours de la demande qui lui sera faite par madame avec pièces justificatives » ;
+- « Ordonne à monsieur de rembourser tout paiement de l'assurance collective sur réclamation de madame ».
+
+**Analyse.**
+- Le jugement est postérieur au serment. Pour le § 57 (19 novembre 2015), il n'existait pas encore d'ordonnance. La question est donc celle d'un refus. Or un refus suppose une demande (`par56-demande-prealable`), et aucune demande n'est documentée avant le serment (repérage complet des courriels de 2015).
+- Le mécanisme retenu par le tribunal (paiement sur demande avec pièces) confirme ce que le demandeur dit du déclenchement. Il vaut pour la période postérieure (2016 et suivantes), dont relève le second portrait de 2019.
+- P596 : sous R, on attend une demande puis un refus. On ne trouve ni l'un ni l'autre avant le serment. La question restée sans suite, si elle est antérieure au serment, est peu attendue sous R et attendue sous C. Il faut la dater.
+
+**Formulations proposées.**
+- Remplacer `par56-remboursements` (« ne vise pas ») par la thèse : *Les remboursements de juillet 2015 ont été versés au compte du demandeur comme participant. Parmi les pièces examinées, aucune ne rapporte une demande de la défenderesse de les lui remettre, ni un refus du demandeur* ({§par56-depenses-juillet}, {§par56-demande-remise}).
+- Témoignage : « Selon le demandeur, la défenderesse ne lui a jamais demandé de lui remettre les sommes remboursées en juillet 2015. »
+- Témoignage, à dater : « Selon le demandeur, la défenderesse lui a demandé quels documents fournir pour obtenir un remboursement ; il lui a répondu, et elle n'a pas donné suite. »
+
+**Questions restantes.** Date et support de la question de la défenderesse ; qui a soumis les réclamations de juillet ; absence de la séance du 15 septembre au relevé.
