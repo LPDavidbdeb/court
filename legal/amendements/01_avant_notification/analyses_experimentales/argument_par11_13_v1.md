@@ -93,3 +93,17 @@ Source : `legal/these_impossibilite_sortie_negociee.md`, sur le poste du demande
 **Deux remarques pour l'auteur de la thèse.**
 - Le projet de consentement du 13 août 2015 a déjà une fiche (`legal/piece_pdf-5.md`, dont C8). La « troisième cellule » peut s'y appuyer.
 - Le tableau du § 3.4 date la DA-2019 du « 4 nov. 2019 » ; sa fiche retient la signature du 21 octobre 2019 (`legal/piece_document-3.md`). Le 4 novembre 2019 est la date de l'audience (`piece_pdf-13.md`).
+
+## 8. Le projet d'août et le temps écoulé (19 décembre, 11 h 53)
+
+**Observation du demandeur.** Le projet d'août succède à la condition selon laquelle la routine doit être maintenue dans l'intérêt des enfants. Entre l'énoncé de la contrainte (27 avril) et l'offre (13 août), aucun changement dans la situation des enfants n'est invoqué. Le seul, évident, est l'écoulement du temps. Ce fait milite en faveur du maintien de la routine, et contre un changement effectif immédiat (couchers « dès le 29 août »).
+
+**Rapport aux blocs.**
+- `par19-maintien-circonstances` fait ce raisonnement pour l'offre d'avril.
+- Le bloc du § 14 constate que la première phase du projet modifie la routine et introduit des nuitées.
+- L'observation l'étend au projet d'août et y ajoute l'argument du temps : la routine invoquée en avril avait six mois de plus, et l'offre la modifie dès le 29 août.
+
+**Pour la thèse de l'impossibilité d'une sortie négociée.** Le projet d'août est la troisième cellule. La condition d'avril n'a pas été retirée, et le temps écoulé la renforce. L'incompatibilité n'est pas interne au même acte (type A) ; elle est plus forte que le type B, puisque le seul changement survenu milite pour la condition.
+
+**Proposition pour le § 13.** Une thèse distincte :
+*Le projet du 13 août 2015 propose des couchers dès le 29 août sans invoquer aucun changement dans la situation des enfants depuis le 27 avril. Le seul changement survenu, le temps écoulé, prolongeait la routine que la partie adverse disait devoir maintenir.*
