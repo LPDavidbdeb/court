@@ -65,3 +65,20 @@ Repérage complémentaire dans l'extraction des courriels de 2009 à 2015 : aucu
   - Double tranchant : la phrase sur le jeune âge d'Alexia peut être retournée par la partie adverse, qui invoque le jeune âge en 2015.
   - Le courriel touche aussi au secret professionnel : il rapporte le conseil d'une avocate. Le demandeur l'a lui-même communiqué à la défenderesse et à un tiers en 2011, mais la question est à faire évaluer.
   - Décision en attente.
+
+## 8. Suite des réponses (19 décembre, 15 h 11)
+
+**Sur la « qualification ».** Le demandeur précise sa méthode. Il prend ce que la défenderesse mobilise comme l'intérêt des enfants, puis il observe le régime qu'elle propose. Il constate une tension constante entre les deux, et un accord avec les bornes du plan de juin 2013.
+- Formulé ainsi, c'est une comparaison de faits, non un jugement sur la personne. Elle est admissible.
+- Elle est déjà établie au bloc des §§ 13 et 19 à 35 : le régime appliqué et le régime demandé (sans nuitée, une fois par semaine) rejoignent le plan (`par19-regime-sans-nuitee`, `par19-p26-frequence`), et le critère invoqué n'est pas expliqué (`par19-restrictions-inexpliquees`).
+- Nuance : les offres d'avril et d'août comportaient des nuits. L'accord avec le plan vaut pour le régime appliqué et demandé, non pour les offres.
+
+**Sur 2011.**
+- Les parties étaient alors en thérapie de couple, avec Marc Pistorio, sur le fond de la médiation.
+- L'avocate consultée était Me Suzanne Pringle, celle que le demandeur recontacte le 26 juin 2013 (« Nous nous sommes parlé il y a 2 ans »).
+- La renonciation au secret professionnel (P455) ne vise que le courriel du 26 juin 2013. Le courriel de 2011 rapporte un conseil de Me Pringle, que le demandeur a lui-même communiqué à la défenderesse et à un tiers. La question reste à faire évaluer.
+- **Meilleur appui, non privilégié et déjà au dossier :** la thérapie de couple elle-même. Treize factures de Marc Pistorio portent sur 39 séances, du 2 février 2011 au 24 janvier 2012 (`par07-therapie`). Le demandeur s'est engagé dans une démarche assistée par un tiers. Sous R (un parent qui refuse les démarches de règlement), cette observation est peu attendue. Écart faible, vu la distance dans le temps.
+
+**Sur le 16 septembre.** Le demandeur ne se rappelle pas ce qui a changé, mais ce qui a été refusé n'était pas une médiation.
+- Conséquence : on ne présente pas le 3 septembre comme son motif de l'époque. La thèse documentaire seule est conservée : le refus du 3 septembre ne reposait sur aucune raison tirée de la situation des enfants. Cela évite la question de l'acceptation du 16 septembre.
+- Le cœur du § 28 ne dépend pas du motif : la rencontre annulée n'était pas une médiation.
