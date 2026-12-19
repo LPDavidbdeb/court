@@ -44,3 +44,15 @@ Repérage complémentaire dans l'extraction des courriels de 2009 à 2015 : aucu
 1. Pourquoi avez-vous annulé, le 7 octobre 2015, la rencontre sur la garde ?
 2. La défenderesse vous a-t-elle proposé une médiation ailleurs, de vive voix ou par texto, en 2015 ?
 3. Garde-t-on la décision de ne pas utiliser le courriel du 7 janvier 2011 ?
+
+## 6. Le motif de l'annulation (19 décembre, 15 h 03)
+
+**Réponse du demandeur.** Il n'a pas annulé une médiation, mais une rencontre avec la psychologue choisie par la mère. Les négociations avaient suivi leur cours le 3 septembre. Leur résultat ne dépendait pas de l'intérêt des enfants, puisque celui-ci n'y avait jamais été explicité. En discuter avec une psychologue était inutile.
+
+**Appui documentaire.** La réponse du 3 septembre juge prématurée la garde partagée « dès février 2016 » sans raison tirée de la situation des enfants (`par19-refus-septembre/a`).
+
+**Tension à résoudre.** Le demandeur accepte la rencontre le 16 septembre, après le 3 septembre, puis l'annule le 7 octobre à 7 h 51. Il répond alors à l'offre de la psychologue, faite la veille au soir, de devancer le rendez-vous. Sous R, la partie adverse dira : s'il jugeait la consultation inutile dès le 3 septembre, pourquoi l'accepter le 16 ? Question au demandeur : qu'est-ce qui a changé entre le 16 septembre et le 7 octobre ?
+
+**Formulations proposées (sous réserve de la réponse).**
+- Témoignage : « Selon le demandeur, il a annulé la rencontre parce que la psychologue avait été choisie par la défenderesse et qu'après l'échange du 3 septembre, où l'intérêt des enfants n'avait été invoqué pour aucune raison précise, une consultation sur la garde ne pouvait rien changer à l'issue de la négociation. »
+- Thèse : *Le refus du 3 septembre ne reposait sur aucune raison tirée de la situation des enfants. Une consultation sur la garde, fondée sur leur bien-être, ne répondait pas à ce qui faisait obstacle* ({§par19-refus-septembre/a}, {§par28-offre-ecrement/b..par28-offre-ecrement/c}).
