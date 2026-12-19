@@ -233,3 +233,24 @@ Le second énoncé vaut pour l'ensemble du bloc des §§ 19 à 35. Il pourra y �
 **Risque.** Le fil du 21 mai contient des phrases que la partie adverse invoquerait aux §§ 20, 26 et 30 (« à l'aise à voir mes enfants une fois par semaine » ; « c'est elle qui exerce toutes les responsabilités parentales »). Le courriel du 15 mai évoque la pension. Renoncer au secret pour le courriel du 15 mai exposerait vraisemblablement le fil entier. Recommandation : ne pas renoncer sans avis d'avocat.
 
 **Voie sans renonciation.** Le témoignage du demandeur sur ses propres raisons, sans référence aux communications avec son avocat : « Selon le demandeur, les nuitées offertes, d'une seule nuit à la fois, ne laissaient pas aux enfants le temps de s'adapter. » À valider par un avocat.
+
+## 16. Le motif financier prêté au demandeur (19 décembre, 13 h 13)
+
+**Position du demandeur.** « je n'ai rien à cacher, je n'avais aucun motif financier, j'étais prêt à la garde exclusive, charge financière maximale, comme à la garde partagée ».
+
+**L'argument adverse, développé.**
+- Il partirait du courriel du 15 mai 2015 (« une pension différente de si j'avais 30% de la garde »), s'il était produit.
+- Il s'appuierait aussi sur la lettre non privilégiée du 2 septembre 2015, point g : la pension ajustée « selon les modalités de garde qui établiront éventuellement la garde partagée ».
+- Thèse adverse : le demandeur refusait les nuits isolées d'avril (environ trois nuits sur quatorze) parce qu'elles ne réduisaient pas assez la pension, et visait la garde partagée pour la réduire.
+
+**Réfutation (P596).**
+- Sous l'hypothèse d'un motif financier, on attend que le demandeur fuie le régime le plus coûteux : garde exclusive à la mère, aucune nuitée, pension maximale. Or il a maintenu exactement ce régime pendant neuf mois, d'avril à novembre 2015, au lieu d'accepter des nuitées qui auraient au moins ouvert la discussion sur la pension.
+- Cette observation est publique, non privilégiée, et établie par la requête elle-même (§§ 20, 24 et 26). Elle est très peu probable sous le motif financier et attendue sous le motif déclaré (l'adaptation des enfants, le critère posé par la défenderesse).
+- Confirmation, au fil privilégié : le 21 mai 2015, parmi les options acceptables, « l'arrangement actuel avec transfert de l'autorité parentale », soit la charge maximale.
+- Le point g du 2 septembre lie la pension aux modalités de garde. C'est l'ajustement ordinaire d'une pension à la garde ; il ne trahit pas un motif. Le projet d'août contient d'ailleurs l'asymétrie inverse : une majoration de 20 % si le père n'exerce pas ses accès (art. 11), reprise sans condition au § 51 de la requête.
+
+**Formulations proposées.**
+- Témoignage : « Selon le demandeur, il était disposé à assumer la charge financière la plus lourde, celle de la garde exclusive par la défenderesse, aussi bien que la garde partagée. »
+- Thèse : *Pendant neuf mois, le demandeur a maintenu le régime le plus coûteux pour lui, sans nuitée, plutôt que d'accepter des nuitées offertes contre le critère que la défenderesse avait posé. Cette conduite exclut que son refus ait obéi à un motif financier.*
+
+**Place.** Dans l'argument commun, en réponse anticipée. Ne pas l'introduire si la partie adverse ne soulève pas le motif financier : à trancher à l'élagage.
