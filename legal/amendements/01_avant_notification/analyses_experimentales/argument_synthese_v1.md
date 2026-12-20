@@ -132,3 +132,19 @@ Demandeur : « refuser une garde partagée n'est pas en soi une faute, puisqu'un
 - Conséquence pour la synthèse : le portrait se lit en deux couches. Couche 1, l'histoire antérieure au refus (§§ 4 à 10, 14 à 18), contestée et contredite par les pièces ; couche 2, des épisodes postérieurs, allégués sans pièce, dans le régime que le refus a créé, que l'histoire de la couche 1 fait lire comme un trait de caractère.
 - Réserve (rédacteur) : le tribunal statue en janvier 2016 sur l'intérêt des enfants à cette date ; des faits postérieurs au refus peuvent peser sur sa décision. C'est pourquoi leur absence de pièce et leur non-admission comptent : ils ne justifient pas le refus d'Élise, et ils n'étaient pas établis devant le juge.
 - À confirmer : position du demandeur sur le § 50 (pension réduite à 101 $), aussi postérieur au refus.
+
+## 11. Le § 50 : réduction admise, contexte omis (20 décembre, 08 h 31 à 08 h 47)
+
+Positions du demandeur :
+- « la réduction est admise » ; la requête omet qu'aucune entente sur le montant n'était atteinte et qu'aucun formulaire n'avait été rempli ;
+- désaccord antérieur au départ : `demonstration_pension_fevrier_2015.md` (messages des 3, 13 et 16 février 2015 ; exigence du revenu de 2014, 74 914,39 $ ; « si tu veux une belle entente avec moi » ; « on en aura pas non plus si tu ne donnes pas les bons chiffres » ; réponse : « je te paye la pleine pension ») ;
+- les 425 $ aux deux semaines étaient son propre estimé : « je préférais payer plus et me faire rembourser que de payer moins et d'avoir à rembourser » ;
+- les 101,38 $ viennent du remboursement du prêt (courriel du 27 octobre 2015 : 4 099 $ dus sur un prêt de 15 000 $ ; options proposées ; « par défaut sans réponses de ta part je choisirais le 101.38 » ; « je suis ouvert a une alternative raisonnable » ; « jusqu'a ce qu'un juge en décide autrement »). Réponse d'Élise le même jour : « je peux également démontrer que tu me dois de l'argent pour les enfants » (hors corpus, à verser).
+
+Faits et témoignages proposés pour le § 50 :
+1. Fait : la requête reconnaît des versements de 425 $ puis de 443 $ aux deux semaines (§ 49) ; le jugement calcule environ 353 $ aux deux semaines (764,87 $ par mois), avec effet au 1er novembre 2015 ; les excédents de février à octobre ne sont pas crédités.
+2. Témoignage : « Selon le demandeur, en l'absence d'entente sur le montant, il a estimé lui-même la pension et a préféré verser davantage, croyant qu'un trop-versé lui serait remboursé. »
+3. Fait : le 27 octobre 2015, le demandeur propose à la défenderesse des options de remboursement d'un prêt, dont une réduction de la pension à 101,38 $ aux deux semaines, retenue par défaut faute de réponse, « jusqu'a ce qu'un juge en décide autrement ». La requête omet la dette, les options et l'ouverture à une alternative.
+4. Corroboration possible : le 11 janvier 2016, Élise écrit « Je n'ai jamais à ce jour ne pas rembourser une dette » (fil « Re: Dépenses »), ce qui situe la dette dans la discussion.
+
+Risque, à exposer sans le résoudre : la compensation n'a pas lieu si la dette a pour objet un bien insaisissable (art. 1676 C.c.Q.) ; les sommes reçues à titre de pension alimentaire pour enfants sont insaisissables. La partie adverse soutiendra que la pension des enfants a été réduite pour rembourser un prêt et que le choix « par défaut » est le geste « unilatéral » du § 50. Le texte ne prétend pas que la compensation était permise ; l'évaluation revient à l'avocat. Le § 50 est postérieur au refus de la garde partagée : il relève du volet financier, non du pivot.
