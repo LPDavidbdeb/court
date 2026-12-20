@@ -162,3 +162,13 @@ Lecture :
 - Erreur du demandeur à signaler : son courriel du 27 octobre parle d'un prêt de 15 000 $ ; Élise le corrige aussitôt (9 000 $). Le solde réclamé (4 099 $ = 3 700 $ + 200 $ + intérêts) correspond au calcul de février sur 9 000 $. Le texte doit retenir 9 000 $ et ne pas reprendre le chiffre de 15 000 $.
 - Portée : la réduction du § 50 repose sur une dette qu'Élise avait elle-même chiffrée ; elle n'est ni arbitraire ni cachée. Cela ne règle pas la question de la compensation avec une pension (art. 1676 C.c.Q.) : réservée à l'avocat.
 - Précision du demandeur (08 h 52) : « mon souvenir est flou, mais je crois lui avoir prêté 15 000 en tout, mais elle m'a remboursé le 6k ; ce qui est en jeu, de toute façon et indépendamment du montant total initialement prêté, est le solde de 3k sur lequel nous nous entendons ». Décision : le texte ne mentionne pas le montant total du prêt (souvenir incertain, pièce contraire d'Élise) ; il s'en tient au solde d'environ 3 700 $ calculé par Élise le 3 février 2015. Les deux versions (15 000 $ dont 6 000 $ remboursés, ou 9 000 $) mènent au même solde.
+
+### 11.2 Montant payé, montant exigé, montant demandé (20 décembre, 09 h 48)
+
+Énoncé du demandeur, vérifié élément par élément :
+- Montant réglementaire : le jugement fixe la contribution de base à 764,87 $ par mois (environ 353 $ aux deux semaines), majorée à 820 $ (environ 378 $) ; la pension de base inclut les frais de garde (`piece_pdf-14.md`). Attesté (« environ 370 $ » : retenir 353 $ selon le barème, 378 $ avec la majoration).
+- Versements supérieurs dès le départ : 425 $ puis 443 $ aux deux semaines (§ 49 de la requête). Attesté par la requête elle-même.
+- « Contre mon intention » : message du 7 avril 2015, « Pas moins et pas plus ». Attesté. « À mon insu » : témoignage.
+- Proposition de 500 $ aux deux semaines : Élise, 8 octobre 2015, « je t'ai offert de me donner 500$ aux deux semaines et qu'on révisé en février » ; « Le 500$ inclut tout aux deux semaines, pension et frais de garde » (`piece_thread-15_email-220.md`). Attesté.
+- « Elle allègue que je ne paie pas assez » : attesté par implication (demande de 500 $ alors que 443 $ sont versés ; projet d'entente d'août avec majoration de 20 % sur le montant total, contesté par le demandeur le 8 octobre). Pas de formule explicite « tu ne paies pas assez » dans les pièces examinées : ne pas lui prêter ces mots.
+- « Elle ne comprend pas pourquoi je veux changer les choses » : non trouvé pour la pension. La phrase la plus proche (« que tu as décidé sans préavis de changer », `piece_thread-15_email-208.md`) vise l'entente d'habitation liée au prêt. Source à fournir par le demandeur.
