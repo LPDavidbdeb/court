@@ -148,3 +148,16 @@ Faits et témoignages proposés pour le § 50 :
 4. Corroboration possible : le 11 janvier 2016, Élise écrit « Je n'ai jamais à ce jour ne pas rembourser une dette » (fil « Re: Dépenses »), ce qui situe la dette dans la discussion.
 
 Risque, à exposer sans le résoudre : la compensation n'a pas lieu si la dette a pour objet un bien insaisissable (art. 1676 C.c.Q.) ; les sommes reçues à titre de pension alimentaire pour enfants sont insaisissables. La partie adverse soutiendra que la pension des enfants a été réduite pour rembourser un prêt et que le choix « par défaut » est le geste « unilatéral » du § 50. Le texte ne prétend pas que la compensation était permise ; l'évaluation revient à l'avocat. Le § 50 est postérieur au refus de la garde partagée : il relève du volet financier, non du pivot.
+
+### 11.1 La dette reconnue (20 décembre, 08 h 50)
+
+Demandeur : « Élise, au moment du départ, admet et calcule le solde de la dette, lié au prêt de 9 000 $ ».
+
+Pièce `legal/piece_chat_pret_9000.md` :
+- 3 février 2015, Élise : « 750*7=5250 », « 9000-5250 », « 3750 », « je te dois 3750 » ; puis « en tout cas je vais demander a mon pere de me donner le 3700 » (messages 736 à 901). Le prêt (août 2014) était remboursable par crédit de loyer ; le demandeur quitte après sept mois.
+- 27 octobre 2015, Élise : « Euh tu ne m'as pas fais un prêt de 15000 », « mais c'était 9000 », « tu m'as prêter 9000 qui devait être payé en un an d'habitation telle était notre entente » (messages 1135 à 1141).
+
+Lecture :
+- L'existence de la dette et son solde (environ 3 700 $) sont calculés par Élise elle-même le 3 février 2015. Le 27 octobre, elle ne nie pas le prêt ; elle soutient qu'il devait être remboursé par un an d'habitation, ce que son propre calcul de février contredit.
+- Erreur du demandeur à signaler : son courriel du 27 octobre parle d'un prêt de 15 000 $ ; Élise le corrige aussitôt (9 000 $). Le solde réclamé (4 099 $ = 3 700 $ + 200 $ + intérêts) correspond au calcul de février sur 9 000 $. Le texte doit retenir 9 000 $ et ne pas reprendre le chiffre de 15 000 $.
+- Portée : la réduction du § 50 repose sur une dette qu'Élise avait elle-même chiffrée ; elle n'est ni arbitraire ni cachée. Cela ne règle pas la question de la compensation avec une pension (art. 1676 C.c.Q.) : réservée à l'avocat.
