@@ -1,0 +1,102 @@
+# Débat — Synthèse d'ensemble de la requête de 2015 (nouvelle partie IV)
+
+Ouvert le 19 décembre 2026, 20 h 25 · Branche `fiches/email-16-portee-retrait` · Registre P612
+
+Fichier de débat : arguments et contre-arguments avant rédaction. Aucun bloc n'est modifié à ce stade.
+
+## 1. La question
+
+Question du demandeur (19 décembre, 20 h 08) : « le portrait offert au juge et la base de refus de la garde partagée sont-ils justifiés par l'intérêt des enfants ? »
+
+La synthèse ne compte pas les paragraphes faux (matrice, P611 : dix unités de preuve orientées, aucune en sens inverse ; appui, non centre). Elle répond à cette question.
+
+## 2. Thèse
+
+*Le régime obtenu le 14 janvier 2016 est celui que décrivait le plan du 11 juin 2013. Le critère invoqué en 2015 pour y parvenir, la stabilité de la routine, est le précédent que ce plan prévoyait de créer. Le motif plaidé devant le juge n'est ni l'un ni l'autre : c'est un désengagement historique que les pièces contredisent et que la défenderesse a elle-même désavoué.*
+
+## 3. Positions du demandeur (verbatim, 19 décembre)
+
+- 20 h 12 : « le jeune âge en soi ne milite en faveur d'aucun parent, la stabilité de l'enfant est un critère reconnu, il a été instrumentalisé, car dès le départ une garde partagée est disponible, le temps fait en sorte que la possibilité s'écarte, mais la stabilité de l'enfant n'est pas ce qui est plaidé, ce qui est plaidé est le désengagement historique du père, plutôt que l'ingénierie judiciaire qui fut planifiée et exécutée ».
+- 20 h 14 : « une intention exprimée le 11 juin 2013, l'intention est documentaire ».
+- 20 h 19 : « pour Élise, elle est aussi directe lorsqu'en avril 2015 elle invoque la routine de 2 mois et qu'ensuite en novembre de la même année elle tente de dissimuler la raison de son refus par un désengagement inventé ; non seulement la substitution est documentaire mais elle prouve une volonté de cacher les traces ».
+- 20 h 20 : « elle se distancie de la caractérisation ».
+- 20 h 23 : « le changement de motif de pas 50 % à désengagé là où ça compte, devant le juge, montre la connaissance de l'insuffisance de la situation ».
+- Antérieur (P611) : les §§ 20 et 24 contrastent avec « les multiples offres d'élargissement et la volonté d'accommoder ».
+
+## 4. Structure retenue (six étapes)
+
+### 4.1 Le plan, dans ses propres mots (11 juin 2013)
+
+Pièce `legal/piece_pdf-1.md`, déjà au bloc de l'axe 1 (`p2_axe1_plan_juin_2013.md`) :
+- régime : « on accorde des droits d'accès sans coucher au père » (`ax1-mesures-proposees/c`) ;
+- mécanisme : « Pendant toute cette procédure les enfants sont avec toi. Donc, cela créé un précédant, c'est à dire une routine s'instaure entre toi et les enfants et souvent ce qui fonctionne bien les juges hésitent à les changer. » (`ax1-routine-judiciaire`) ;
+- objectif : la garde à la mère, des visites plusieurs fois par semaine (`ax1-bornes-regime`), confirmé par Élise le 16 septembre 2016 (`ax1-confirmation-2016`).
+
+Point de méthode (demandeur, 20 h 14) : l'intention n'est pas inférée, elle est écrite. Le texte cite le courriel ; aucune qualification (« instrumentalisation », « ingénierie ») n'est nécessaire dans le récit des faits.
+
+### 4.2 L'exécution en 2015
+
+- Départ du demandeur le 23 février 2015.
+- 27 avril 2015, lettre de Me Ayoub (auteure du plan) : « il n'est pas dans leur intérêt de modifier une routine établie depuis plus deux mois » (`legal/piece_pdf-3.md`, C2). La routine invoquée a l'âge exact de la séparation (`ax1-fonction-precedent`, `par14-prevision-juin`, `par14-fonction-precedent`).
+- Régime du dimanche, de 16 h à 20 h, sans nuitée (§ 20 de la requête).
+- Offres du demandeur : garde partagée dès le départ (§ 14 admis par la requête ; offre transmise le 20 avril) ; alternance 2-2-3 ; progression du 2 septembre jusqu'au 7 février 2016.
+- 3 septembre 2015, Me Ayoub : « prématuré » (`legal/piece_pdf-7.md` ; `par19-refus-septembre`), sans circonstance propre aux enfants (`par19-restrictions-inexpliquees`).
+- Le temps (demandeur, 20 h 12) : chaque mois écoulé éloigne la garde partagée de la routine établie ; le critère s'accomplit sous le contrôle de la partie qui l'invoque.
+
+### 4.3 La substitution du motif (19 novembre 2015)
+
+- Avril : routine et jeune âge. Novembre : désengagement historique (§§ 6, 14 à 17).
+- Le motif de la routine disparaît de la requête ; le motif plaidé n'apparaît dans aucun écrit antérieur adressé au demandeur (`par14-substitution`, `par14-changement-motif`, `par14-raison-novembre`, `par14-difference-motifs`).
+- Le plan prévoyait de plaider la violence et l'urgence (`ax1-allegations-graves`) ; la requête n'en dit rien. Objectif et mécanisme constants, motif présenté au juge changé.
+- Jeune âge (demandeur, 20 h 12) : ne désigne aucun parent ; il oriente la forme de l'horaire, non le choix du gardien.
+
+### 4.4 La fausseté connue
+
+- Unité U1 (répartition des soins) : forte pour C (rapport `evaluation_par04_06` v4 ; matrice P611).
+- 11 janvier 2016, 18 h 02 : « J'ai dit à l'avocat d'enlever cette partie car je ne voulais pas que cela soit écrit comme ça » (`legal/piece_thread-12_email-16.md`, C1 ; `ax2-formulation`, `ax2-demande-rapportee`).
+- La force tient à la distanciation, non à la réalité de la demande faite à l'avocate (`ax2-preuve-retrait`) (demandeur, 20 h 20).
+- 14 janvier 2016 : audience ; jugement « Vu la preuve faite par le biais du témoignage de madame » ; aucune correction n'apparaît au jugement.
+
+### 4.5 L'écart qui révèle la connaissance de l'insuffisance
+
+Trois faits juxtaposés :
+1. reproche propre d'Élise : le père ne s'occupait pas d'Alexia « 50 % du temps » (11 janvier 2016 ; `ax2-stable`) ;
+2. motif d'avril : routine et jeune âge ;
+3. motif plaidé : implication « minimale », père « rarement disponible », qui « aidait lorsque la demanderesse n'était pas disponible ».
+
+Le troisième dépasse les deux autres et n'apparaît que dans le document présenté au juge.
+
+Formulation proposée : « Le demandeur soutient que l'écart entre le reproche qu'Élise Ayoub formule elle-même et la caractérisation présentée au Tribunal montre qu'elle savait la situation réelle insuffisante pour justifier le refus de la garde partagée. »
+
+Extension de la règle de préférence révélée (`ax1-regle-autrice`, jusqu'ici limitée à Me Ayoub) : la défenderesse qui dispose, selon ses propres mots, d'un reproche vrai (« pas 50 % ») et le juge suffisant n'a pas de raison d'en plaider un plus sévère qu'elle désavoue.
+
+### 4.6 Deux démonstrations distinctes
+
+- **Me Marie-Josée Ayoub** : intention directe et écrite (plan de 2013) ; auteure de la lettre du 27 avril qui invoque la routine, de la lettre du 3 septembre, destinataire du transfert du 21 avril (P-2) ; avocate au dossier en 2015 ; conflit d'intérêts reconnu le 27 avril (`piece_pdf-3.md`, C1).
+- **Élise Ayoub** : conformité de ses actes de 2015 au plan ; confirmation de l'objectif en 2016 ; serment du 19 novembre ; distanciation du 11 janvier ; écart « pas 50 % » / désengagement ; présence à l'audience du 14 janvier.
+
+## 5. Contre-arguments et réponses
+
+| Contre-argument | Réponse | Statut |
+|---|---|---|
+| La stabilité est un critère légitime de l'intérêt de l'enfant. | Le critère est reconnu ; la requête ne le plaide pas. Le texte le constate sans contester le critère. | Réglé |
+| Le jeune âge justifiait le refus. | L'âge ne désigne pas le gardien ; il oriente la forme de l'horaire (demandeur). Vérifier en droit. | Section de droit |
+| L'avocate a rédigé la requête et choisi l'argument. | Élise a juré le texte, s'en distancie par écrit, le laisse devant le juge trois jours plus tard ; l'avocate est l'auteure du plan, défenderesse. La parade transfère la responsabilité sans l'effacer. | Réglé |
+| La distanciation n'est pas un aveu de fausseté. | Exact (correction antérieure du réviseur). On s'en tient à la distanciation et à l'écart avec le reproche propre. | Réglé |
+| Le plan de 2013 est un conseil de Me Ayoub, non l'intention d'Élise. | Adhésion d'Élise démontrée séparément : conformité des actes, confirmation de 2016, serment. | À vérifier pièce par pièce |
+| Les faits allégués ont pu déterminer le régime, et non l'inverse. | `ax1-portee-anteriorite` : l'antériorité commande d'examiner si les faits ont déterminé le régime ou ont été invoqués pour le justifier. La substitution de novembre répond. | À formuler |
+| « Volonté de cacher les traces » est une inférence sur l'intention. | Présentée comme prétention du demandeur (« Le demandeur soutient que »), après juxtaposition ; présomptions graves, précises et concordantes (section de droit). | Réglé |
+| Le demandeur admet des faits défavorables (§§ 32, 36, 38 à 40, 50). | Intégrés trait par trait, hors du compte des erreurs (rapport matrice, Q6). Ils touchent l'intérêt de l'enfant et doivent être exposés. | À rédiger |
+| Une participation inférieure à la moitié peut justifier un refus. | Question de droit ouverte, non affirmée sans recherche. | Section de droit |
+
+## 6. Lacunes à combler avant rédaction
+
+1. **Force du bloc des §§ 14 à 17** : le réviseur n'a pas coté `par14_17_motif` (matrice, « non examiné ») alors que la synthèse s'y appuie. Soumettre ce bloc à une cotation P596 avant la synthèse.
+2. **Adhésion d'Élise au plan** : inventaire des actes de 2015 conformes au plan, pièce par pièce.
+3. **§ 52** (« elle doit tout faire seule ») : à examiner, il relie le portrait à la demande financière.
+4. **Admissions défavorables** : rédaction trait par trait.
+5. **Lien avec 2019** et absence de 2016 : hors de cette synthèse, à traiter ensuite (P591).
+
+## 7. Prochaine étape proposée
+
+Soumettre ce fichier au réviseur, avec la cotation du bloc des §§ 14 à 17, avant toute rédaction de la partie IV.
