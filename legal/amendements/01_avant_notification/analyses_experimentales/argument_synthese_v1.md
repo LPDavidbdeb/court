@@ -100,3 +100,26 @@ Extension de la règle de préférence révélée (`ax1-regle-autrice`, jusqu'ic
 ## 7. Prochaine étape proposée
 
 Soumettre ce fichier au réviseur, avec la cotation du bloc des §§ 14 à 17, avant toute rédaction de la partie IV.
+
+## 8. Le refus comme pivot (19 décembre, 20 h 27)
+
+Demandeur : « le bloc 14 à 17 énonce la raison pourquoi la garde partagée a été refusée ; si la garde partagée n'avait pas eu à être refusée et qu'elle ne l'avait pas été, où en serions-nous dans toute cette histoire ? Nulle part. »
+
+Conséquence pour la structure : le refus n'est pas une étape parmi six, il est le centre. Les unités de preuve s'y rattachent :
+- ce qui le prépare : le plan du 11 juin 2013 ;
+- ce qui le met en œuvre : la routine du 27 avril, les offres jugées prématurées le 3 septembre ;
+- ce qui le justifie devant le juge : le désengagement plaidé (§§ 6, 14 à 17) ;
+- ce qui en découle : le régime du dimanche, la majoration pour « accès limités », puis 2019.
+
+Conséquence de méthode : le bloc `par14_17_motif` doit être le mieux vérifié du dossier ; il n'a pas été coté par le réviseur (matrice P611). Sa cotation P596 précède la rédaction.
+
+## 9. Pour la section de droit : le refus n'est pas inconditionnel (19 décembre, 21 h 19 à 21 h 31)
+
+Demandeur : « refuser une garde partagée n'est pas en soi une faute, puisqu'un parent peut s'y opposer, mais seulement si cela est dans l'intérêt de l'enfant, donc oui en principe, mais pas inconditionnellement ».
+
+- Art. 33 C.c.Q. : « Les décisions concernant l'enfant doivent être prises dans son intérêt et dans le respect de ses droits. » Le refus d'une garde partagée est une décision concernant l'enfant.
+- Aucun modèle de garde n'est privilégié au Québec : la démonstration n'a pas à établir que la garde partagée était préférable, seulement que les raisons du refus ne tenaient pas à l'intérêt des enfants.
+- Deux niveaux de faute :
+  1. **le refus lui-même**, s'il a été décidé pour l'objectif fixé en 2013 et non dans l'intérêt des enfants (routine prévue comme précédent ; « prématuré » sans circonstance propre aux enfants ; motif remplacé devant le juge). Rattachement possible à l'abus de droit (art. 7 C.c.Q., cité de mémoire : à vérifier). Plus fort en principe, plus exposé : la défense invoquera la croyance sincère ;
+  2. **la justification sous serment** par un portrait faux et connu comme tel. Plus facile à prouver ; il appuie le premier niveau, puisqu'une raison présentée fausse rend difficile de soutenir la sincérité de la raison réelle.
+- Causalité : ce que le tribunal aurait décidé en entendant les deux parties ne peut être prouvé ; le préjudice tient à ce que le tribunal a statué sur ce portrait. Formulation réservée à l'avocat.
