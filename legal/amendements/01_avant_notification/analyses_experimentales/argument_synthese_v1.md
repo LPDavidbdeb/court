@@ -174,3 +174,12 @@ Lecture :
 - « Elle ne comprend pas pourquoi je veux changer les choses » : non trouvé pour la pension. La phrase la plus proche (« que tu as décidé sans préavis de changer », `piece_thread-15_email-208.md`) vise l'entente d'habitation liée au prêt. Source à fournir par le demandeur.
 - Correction du demandeur (09 h 52) : avant le jugement, c'est le règlement qui s'applique ; la référence est donc 353 $ aux deux semaines (la majoration à 378 $ n'existe que par le jugement).
 - « Elle allègue que je ne paie pas assez » : le courriel d'Élise du 27 octobre 2015 est maintenant versé (`legal/piece_thread-14_emails-18-227.md`) : « je peux également démontrer que tu me dois de l'argent pour les enfants ». Attesté comme affirmation générale, sans dépense ni montant, faite alors que le demandeur versait 443 $ contre 353 $ selon le barème. Juxtaposer sans préciser un objet qu'elle ne nomme pas.
+
+### 11.3 La dette reconnue et la pension, selon Élise (20 décembre, 10 h 01)
+
+Pièce `legal/piece_photodoc-10.md` (iMessage non daté). Élise : « Non j'ai dis a ma sœur que je te devais de largent », « Et que ça comptait pour ca », « Donc pas rétro », « A partir de l'entente ». Selon le demandeur, elle croyait qu'il accumulait une dette de pension vu le montant versé.
+
+- Reconnaît la dette (concorde avec le 3 février 2015).
+- Rapproche elle-même sa dette et la pension (la dette « compte » pour la rétroactivité). La requête (§ 50) présente le rapprochement inverse, fait par le demandeur le 27 octobre, comme une décision unilatérale.
+- Si antérieure au 27 octobre 2015, contredit « je ne te dois rien pour ça ».
+- Limite : non datée, métadonnées non originales ; la datation conditionne la contradiction. Ne chiffre ni la dette ni la prétendue dette de pension.
