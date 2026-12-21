@@ -287,3 +287,17 @@ Pièce `legal/piece_photodoc-10.md` (iMessage non daté). Élise : « Non j'ai d
 - Mixtes (faits exacts pour l'essentiel, un élément inexact au jour du serment) : § 23 (« refuse toujours », `par19-inexactitude-acces`) ; § 30 (préférence prêtée, `par19-inexactitude-preference`).
 - Exclus : § 29 (demandeur, 09 h 51 : le refus de rencontrer la psychologue est exact ; l'allégation contestée est le refus de séances de médiation, fausse qualification, avec le § 28, `par28_29_mediation.md`) ; §§ 33 à 35 (récits non vérifiés).
 - Connaissance du contexte omis : par ses écrits (§§ 19, 20, 50), par son avocate (§ 31, lettre du 2 septembre 2015), par son vécu (§§ 13, 21, 24). « Volontaire » demeure une prétention ; la connaissance se présente comme fait.
+
+## 18. Lecture du réviseur et cause commune omise (21 décembre 2026)
+
+### 18.1 Diagnostic (partagé par le demandeur, 11 h 03)
+Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion de causalité et la thèse de la section 17, mais : (1) il identifie la cause commune omise à « une négociation qui n'a pas abouti », non à la restriction issue du plan ; (2) sa réserve vise une thèse non soutenue (exclusion définitive de toute garde partagée ; responsabilité exclusive de l'échec des négociations) ; (3) le pivot de la connaissance disparaît ; (4) le critère de stabilité devient une affirmation du père, alors qu'il est documentaire (27 avril 2015). Cause : en partie la lecture ; en partie la rédaction — lus seuls, les contre-arguments du bloc 19-35 établissent l'inexactitude du portrait sans porter visiblement la cause commune ni la connaissance, qui y sont dispersées (`par19-stabilite-plan`, « Ce que la défenderesse savait »).
+
+### 18.2 Paragraphe transversal proposé (projet, aucun bloc modifié)
+1. *Pris un à un, les faits rapportés aux paragraphes 13, 19, 20, 21, 24, 31 et 50 de la requête sont exacts. Pris ensemble, ils composent l'image d'un père qui se désengage et refuse* ({§par19-contexte-connu}).
+2. *La requête omet leur cause commune : la restriction des accès du demandeur, décrite le 11 juin 2013 et mise en œuvre à compter de février 2015* ({§par19-stabilite-plan}).
+3. *Les motifs opposés à la garde partagée en 2015, la routine et le jeune âge des enfants, sont ceux qu'annonçait le courriel du 11 juin 2013. Aucune circonstance propre aux enfants n'a été nommée à leur soutien* ({§par19-refus-routine}, {§par19-circonstances-lettre}, {§par19-ecrits-posterieurs}).
+4. *La défenderesse connaissait ce contexte lorsqu'elle a affirmé solennellement la requête* ({§par19-connaissance}, {§par19-elements-connus}, {§par14-raison-sous-serment}).
+5. Le demandeur ne soutient pas que la défenderesse a exclu la garde partagée à toute échéance, ni qu'elle porte seule l'échec des négociations.
+6. Le demandeur soutient que les faits rapportés à ces paragraphes sont les effets de la restriction et non des traits du père, et que la raison présentée au Tribunal pour refuser la garde partagée n'est pas celle qui lui avait été opposée.
+- Place : en tête de la catégorie (section 17) dans la partie IV, ou en ouverture de la section « Ce que la requête omet » du bloc 19-35 (modification de bloc : accord du demandeur requis).
