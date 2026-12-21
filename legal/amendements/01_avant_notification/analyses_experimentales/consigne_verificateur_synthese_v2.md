@@ -48,6 +48,8 @@ Pour chaque thèse en italique, et au moins pour `par14-changement-motif`, `par1
 
 ## Partie C — La catégorie des faits vrais rendus trompeurs (17)
 
+La lecture détaillée des contre-arguments paragraphe par paragraphe fait l'objet d'une consigne distincte, `consigne_verificateur_faits_vrais_v1.md`. Ici, limite-toi au classement d'ensemble.
+
 Pour chacun des §§ 13, 19, 20, 21, 24, 31 et 50, et pour les §§ 23 et 30 (mixtes) : le fait est-il bien admis ? Le contexte omis est-il documenté ? La requérante le connaissait-elle, et par quelle source ? L'omission change-t-elle substantiellement le sens (critère de la thèse 13.1) ? Le classement du § 29 hors de la liste est-il juste ?
 
 ## Partie D — Ce qui relève de la section de droit
