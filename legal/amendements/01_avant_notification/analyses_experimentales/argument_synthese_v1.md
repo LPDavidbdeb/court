@@ -428,3 +428,9 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 ### 18.15 J4 : les « circonstances » du 27 avril (proposition du rédacteur)
 - Objection : usage du précédent, poids fort ; identité exclusive des circonstances avec celles de 2013, poids faible.
 - Classement proposé : partagé. « Ne pouvaient être que » excède la preuve directe (notre rédaction) ; le réviseur n'examine pas l'élimination des autres lectures (P305, P438, section 18.5), que le projet n'exposait pas assez.
+- **J3, correction du demandeur (22 décembre, 12 h 14) :** ce n'est pas Élise qui exige la présence de tiers, ce sont les circonstances des enfants, celles qu'elle a évoquées pour justifier les restrictions avant la séparation, puis la routine. L'exigence est la conséquence des circonstances prises au mot, non une consigne. Remplace « choix du demandeur » dans 18.14. Classement : mauvaise rédaction de notre part (sujet du verbe), l'argument tient. Les offres de nuitées sans tiers relèvent de la contradiction de la partie qui invoque les circonstances (18.3), non du demandeur.
+
+### 18.15 J4 : les « circonstances » du 27 avril 2015 (proposition du rédacteur, 22 décembre 2026)
+- Objection : rapprochement solide avec le précédent de 2013 ; identification exclusive aux craintes de 2013 jugée faible ; la transition récente et l'âge seraient d'autres lectures.
+- Réponse : la lettre nomme à part le jeune âge et la routine (18.5) ; la disponibilité du père n'y figure pas (`par14-absence-explication`) ; les accusations sont les seules circonstances connues au dossier, avant avril 2015, qui visent la conduite du père envers les enfants.
+- Classement proposé : fondée sur la formule « ne pouvaient être que » ; l'inférence demeure, comme prétention.
