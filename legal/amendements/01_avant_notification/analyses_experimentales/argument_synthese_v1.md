@@ -386,3 +386,12 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - Calibrage : seul le refus du 30 juin 2013 est rattaché par écrit à la conduite du père ; 2012 invoque la fièvre, Cape Cod l'âge. Ne pas déduire la nature des accusations de leur effet ; citer le message de 2016. Ne pas nommer cette nature dans la demande (P438, P440).
 - Proposition pour `par19-raison-non-donnee` (bloc consensuel, accord du demandeur requis), à scinder : (a) *La défenderesse connaissait la raison de l'absence de nuitée : elle avait elle-même opposé les refus et formulé les accusations dont elle reprochera au demandeur, en 2016, d'avoir tenu compte.* (b) Selon le demandeur, il n'a pas expliqué à la défenderesse pourquoi il tenait à la présence de ses parents le dimanche.
 - Question de 18.9 (raisons du refus de l'offre d'avril) : la raison de l'adaptation des enfants figure déjà au bloc (`par19-adaptation`). À intégrer à 18.4, où le défaut d'explication ne doit pas être présenté comme la seule raison du refus.
+
+### 18.11 Formulation resserrée (demandeur, 22 décembre 2026, 8 h 58)
+1. Pendant la vie commune, la défenderesse restreint les accès des enfants à leur père. Avant juin 2013, l'âge en est la raison (Cape Cod ; la fièvre pour le chalet en mars 2012).
+2. Le 11 juin 2013, Me Ayoub lui suggère des allégations de violence conjugale et de compromission (`piece_pdf-1.md`).
+3. Dix-neuf jours plus tard, la défenderesse maintient la restriction et l'explique par sa crainte et par la conduite du demandeur (`piece_thread-109.md`). Selon le demandeur, il en est ainsi jusqu'à la séparation.
+4. Le 16 septembre 2016, elle reconnaît ses « accusations du passé » et reproche au demandeur d'en avoir tenu compte (`piece_thread-6_email-8.md`).
+5. Norme : l'argument ne porte pas sur le comportement attendu de la personne qui exprime des craintes, mais sur celui attendu de la personne visée. On attend d'elle qu'elle en tienne compte. Le demandeur l'a fait ; cette conduite ne peut lui être reprochée ni présentée comme un désengagement.
+- Effet : remplace, pour la demande, le recours à la sincérité des accusations (`ax2-dilemme-accusations`, P154) ; répond à la précaution de 18.9 sur le stéréotype ; répond à « tu aurais pu […] le faire ».
+- Rédaction : « la personne qui exprime des craintes », non « la victime » (éviter l'aveu). En 2016, les mots sont « mes accusations » et « ce que je te disais », non « peur » ni « crainte ». Entre le 30 juin 2013 et février 2015, le maintien repose sur le témoignage du demandeur.
