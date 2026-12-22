@@ -421,16 +421,11 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 
 ### 18.14 J3 : la présence de tiers (proposition du rédacteur, 22 décembre 2026)
 - Objection : fait constaté (accès en présence des grands-parents), exigence de tiers et allégation non retirée sont trois choses ; les offres d'avril et d'août n'imposent aucun tiers.
-- Classement proposé : fondée sur un mot (« exigeait »), mauvaise rédaction de notre part ; la présence des grands-parents est le choix du demandeur, dont il a donné la raison (P428, P429).
+- Classement : mauvaise rédaction de notre part (le sujet du verbe « exigeait ») ; l'argument tient. « Choix du demandeur » (P428, P429) est remplacé par la correction ci-dessous.
 - Lien avec J2 : pendant la vie commune, la restriction vise les séjours sans la mère ; après la séparation, tous les accès se déroulent sans elle.
 - **Correction de J3 (demandeur, 12 h 14) :** la présence de tiers n'est ni une exigence d'Élise ni une simple préférence du père. Ce sont les circonstances des enfants qui l'appellent, celles-là mêmes que la mère invoque pour justifier la routine. Thèse : *Le paragraphe 21 reproche au demandeur d'avoir agi selon les circonstances que la partie adverse invoquait pour maintenir la routine.* Rédaction : « les circonstances que la défenderesse invoquait », sans en reconnaître le bien-fondé (P429). Chronologie : avant le 27 avril 2015, accusations non retirées ; à partir du 27 avril, « circonstances » invoquées par écrit. L'offre de nuitées sans tiers dans la même lettre relève de la contradiction de la partie adverse, non du père. Dépend de J4 (identité des circonstances).
 
-### 18.15 J4 : les « circonstances » du 27 avril (proposition du rédacteur)
-- Objection : usage du précédent, poids fort ; identité exclusive des circonstances avec celles de 2013, poids faible.
-- Classement proposé : partagé. « Ne pouvaient être que » excède la preuve directe (notre rédaction) ; le réviseur n'examine pas l'élimination des autres lectures (P305, P438, section 18.5), que le projet n'exposait pas assez.
-- **J3, correction du demandeur (22 décembre, 12 h 14) :** ce n'est pas Élise qui exige la présence de tiers, ce sont les circonstances des enfants, celles qu'elle a évoquées pour justifier les restrictions avant la séparation, puis la routine. L'exigence est la conséquence des circonstances prises au mot, non une consigne. Remplace « choix du demandeur » dans 18.14. Classement : mauvaise rédaction de notre part (sujet du verbe), l'argument tient. Les offres de nuitées sans tiers relèvent de la contradiction de la partie qui invoque les circonstances (18.3), non du demandeur.
-
 ### 18.15 J4 : les « circonstances » du 27 avril 2015 (proposition du rédacteur, 22 décembre 2026)
-- Objection : rapprochement solide avec le précédent de 2013 ; identification exclusive aux craintes de 2013 jugée faible ; la transition récente et l'âge seraient d'autres lectures.
-- Réponse : la lettre nomme à part le jeune âge et la routine (18.5) ; la disponibilité du père n'y figure pas (`par14-absence-explication`) ; les accusations sont les seules circonstances connues au dossier, avant avril 2015, qui visent la conduite du père envers les enfants.
-- Classement proposé : fondée sur la formule « ne pouvaient être que » ; l'inférence demeure, comme prétention.
+- Objection : usage du précédent de 2013, poids fort ; identité exclusive des circonstances avec les craintes de 2013, poids faible ; la transition récente et l'âge seraient d'autres lectures.
+- Réponse : la lettre nomme à part le jeune âge et la routine (18.5) ; la disponibilité du père n'y figure pas (`par14-absence-explication`) ; les accusations sont les seules circonstances connues au dossier, avant avril 2015, qui visent la conduite du père envers les enfants. Élimination des autres lectures : P305, P438.
+- Classement proposé : partagé. « Ne pouvaient être que » excède la preuve directe (notre rédaction) ; le réviseur n'examine pas l'élimination des autres lectures, que le projet n'exposait pas assez. L'inférence demeure, comme prétention.
