@@ -533,3 +533,18 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   - 27 février 2015 : l'objet littéral du courriel est le statut de conjoints de fait ; le demandeur y écrit aussi « Nous vivions chacun de notre côté », à concilier avec la vie commune (§§ 4 à 6).
 - **Texte proposé, second axe, version 2 :** « *Le 11 juin 2013, Me Ayoub décrit à sa sœur un plan de garde exclusive, fondé notamment sur la violence conjugale et la compromission, et créant un « précédant ». Le 27 avril 2015, la garde partagée est refusée au nom de la routine. Le 19 novembre 2015, elle l'est en raison de la faible disponibilité du père. Le jeune âge des enfants est invoqué chaque fois. La garde demandée demeure la même ; l'autre motif change* ({§ax1-motifs-successifs..ax1-fonction-motifs}). Le demandeur soutient que la saisine visait à faire consacrer cette garde, et non à faire valoir les droits des enfants. »
 - **Texte proposé, `port-signal`, ajout :** « *Le 27 février 2015, le demandeur mentionne à la défenderesse « les conseils que ta soeur t a données l'été il y a 2 ans ».* »
+
+### 18.27 J12 : le tableau des motifs, ligne du 16 septembre 2016 (demandeur, 24 décembre 2026, 9 h 18)
+
+| Date | Motif, en plus de l'âge des enfants | Pièce |
+|---|---|---|
+| 11 juin 2013 | Violence conjugale et compromission | `piece_pdf-1.md`, ¶ 3 |
+| 27 avril 2015 | Routine | `piece_pdf-3.md`, C2 |
+| 19 novembre 2015 | Faible disponibilité du père | requête, §§ 15 à 17 |
+| 16 septembre 2016 | « notre incapacité à se comprendre » (12 h 07) ; « leur lien d'attachement » (18 h 25) | `piece_thread-6_email-295.md`, `piece_thread-6_email-6.md` |
+
+- L'âge est encore invoqué en 2016, au sujet des offres de 2015 : « réfléchis et pensés en fonction de leur âge et de leur besoin » (email-295).
+- Déjà au deuxième axe : `ax1-explication-2016`, `ax1-attachement-2016`, `ax1-motifs-requete`, `ax1-causalite-communication`. Y renvoyer.
+- **Nature différente :** explication donnée après le jugement, au demandeur, non un motif avancé pour obtenir la garde. Elle ne prouve pas seule la fin poursuivie en 2015. Son poids : la défenderesse donne à son refus de 2015 des raisons que la requête ne formule pas ainsi, et n'y reprend pas la faible disponibilité comme fondement ; elle écrit aussi « Je ne t'ai jamais traiter d'incapable ».
+- **Réserves :** (1) la même réponse affirme « ta participation n'a jamais été de 50% » ; ne pas écrire qu'elle abandonne toute critique de l'implication du père ; (2) l'incapacité de se comprendre peut fonder un refus de garde partagée : la défense dira que c'était le vrai motif ; réponse, il fallait le soumettre au tribunal (section 16) ; (3) « C'était par rapport à leur besoin » : elle rattache ces raisons à l'intérêt des enfants.
+- **Phrase à ajouter au texte de 18.26, après « l'autre motif change » :** « *Le 16 septembre 2016, après le jugement, la défenderesse explique son refus par « notre incapacité à se comprendre », puis par le « lien d'attachement » des enfants. La requête ne présentait pas ces raisons au Tribunal.* » Vérifier la dernière phrase contre le texte intégral de la requête avant intégration.
