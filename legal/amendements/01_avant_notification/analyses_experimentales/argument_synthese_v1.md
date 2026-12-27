@@ -721,3 +721,8 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Usage retenu :** l'effet sur le demandeur. Un reproche qui n'est pas nommé ne peut être ni vérifié, ni corrigé, et rien ne permet de savoir quand il cesse. Rejoint `port-signal`.
 - **Usage écarté (P505) :** ne pas conclure du caractère vague que le reproche est faux ou insincère ; une personne peut peiner à nommer ce qu'elle vit.
 - **Réserves :** le chalet a aussi une autre raison écrite le même jour, « Le chalet a tes parents me dégoute » (email-448). « Mais tu ne veux pas entendre » : la défense dira que le reproche avait été expliqué de vive voix. Le demandeur en a compris le sens général : « Tu me juge comme inadequat comme parent » (email-447).
+
+### 18.43 Les « choses » n'ont jamais été nommées de vive voix (demandeur, 27 décembre 2026, 12 h 59)
+- **Témoignage :** « non, jamais ». Ajouté : `port-jamais-dit`. `port-ni-verifies` tient tel quel ; répond à l'objection tirée de « mais tu ne veux pas entendre » (18.42).
+- **Réserve à prévoir :** le demandeur a connu le courriel du 11 juin 2013 en juin 2013 (section 15) ; il connaissait donc la qualification employée par Me Ayoub, « violence conjugale ». Réponse : ce courriel nomme une catégorie, non les gestes reprochés, et il ne lui était pas adressé. Écrire « jamais dit ce qu'étaient ces « choses » », non « il ignorait de quoi on l'accusait ».
+- **À concilier :** « ce que je te disais » (16 septembre 2016) : la défenderesse affirme lui avoir dit quelque chose. Le témoignage porte sur le contenu des « choses », non sur l'absence de tout reproche.
