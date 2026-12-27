@@ -208,4 +208,4 @@
 9. **Conduite de la personne qui exprime des craintes (P505).** `port-aucune-conclusion` et `port-gravite` appliquent la règle : aucune inférence n'est tirée d'un comportement. Les offres de nuitées de 2015 ne sont donc présentées ni comme un retrait, ni comme une preuve d'insincérité.
 10. **Portée de la restriction.** Nuitées seul avec les enfants, à la maison comme ailleurs ; les deux nuits de février 2013 sont l'exception (demandeur, 27 décembre, 12 h 46) ; les journées et les soirées seul sont documentées (17 janvier 2014 ; annexe A-1, soirs de danse). La présence de témoins, après la séparation, répond aux accusations, non à cette restriction.
 11. **Message de Me Ayoub du 20 avril 2020** (« t'accrocher à un courriel », `legal/piece_thread-4_email-4.md`) : en note seulement, selon la règle P358 (écrits de 2016 et de 2020).
-12. **À harmoniser, accord requis :** `par19-restrictions-vie-commune` (bloc 19-35) parle encore de « la présence du demandeur seul avec les enfants ».
+12. **Harmonisé le 27 décembre 2026 :** `par19-restrictions-vie-commune` et `par19-echange-chalet`. Reste à décider : `par19-continuite-cadre` et `par19-cadre-reconduit`.
