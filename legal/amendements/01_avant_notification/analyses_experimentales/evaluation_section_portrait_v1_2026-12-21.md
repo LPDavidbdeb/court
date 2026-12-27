@@ -195,3 +195,29 @@ Conserver les deux limites de `port-non-soutenu`. Les appliquer aussi au titre d
 ## État de la révision
 
 **Objections ouvertes J1 à J15.** Les corrections structurantes concernent le passage du chalet à l'exigence de tiers (J2–J3), l'identité des circonstances (J4), la portée du désaccord de septembre (J7–J8), la cause de la saisine (J12) et l'étendue de la connaissance et de la conclusion (J13–J14). Le regroupement et le rôle central de la routine sont à conserver.
+
+---
+
+## Réponses du rédacteur (27 décembre 2026)
+
+Chaque objection a été examinée avec le demandeur du 22 au 27 décembre 2026 (`argument_synthese_v1.md`, 18.12 à 18.37). Les renvois désignent [projet_section_portrait_v2.md](projet_section_portrait_v2.md). Aucun bloc n'a été modifié. Les objections restent ouvertes jusqu'à la relecture du réviseur.
+
+| Obj. | Réponse | Suite dans la v2 |
+|---|---|---|
+| J1 | **Acceptée.** Le § 3 de 2019 est sorti de ce qui n'est pas contesté. « Ne conteste pas » est maintenu au lieu d'« admet », y compris pour le § 13 (P613). | `port-non-conteste`, `port-p3-2019` |
+| J2 | **Acceptée quant à la rédaction, non quant à l'argument.** La généralité ne vient plus de l'échange du 30 juin 2013, qui n'est qu'une instance. Elle part du 16 septembre 2016 : « mes accusations du passé », au pluriel, reliées par la défenderesse au temps que le père consacrait aux enfants. | `port-accusations` à `port-non-retirees` |
+| J3 | **Acceptée quant à la rédaction.** Ni exigence de la mère, ni simple préférence du père : la présence de tiers découle des accusations. L'argument tient au rapprochement du § 21 et du courriel du 16 septembre 2016, qui font le même reproche. | `port-dimanche` à `port-recevoir` |
+| J4 | **Partagée.** « Ne pouvaient être que » est retiré. L'inférence demeure, comme prétention, avec l'élimination des autres lectures. | `port-circonstances`, `port-referent` |
+| J5 | **Partagée.** Le dilemme est retiré et le § 19 est rattaché aux deux offres. Le changement graduel ne répond pas à l'objection : le projet d'août ne dépend que de dates. | `port-prevu-proscrit`, `port-sans-critere`, `port-non-raisonnee` |
+| J6 | **Acceptée.** Le paragraphe sur la portée d'une signature est retiré ; le contenu du projet est décrit sans conclure sur la cause des dimanches. | `port-projet` |
+| J7 | **Acceptée.** « Rupture » est retiré et la phrase sur le « discours contradictoire » est citée. À noter : la lettre dit « notre cliente considère », et celle du 2 septembre *ajoute* un sous-paragraphe sans écarter les étapes précédentes. | `port-reponse` à `port-defaut` |
+| J8 | **Acceptée.** « La seule issue » est retiré. La condition du demandeur ne repose plus sur son seul témoignage : pièce nouvelle, courriel du 9 octobre 2015, et réponse de la défenderesse le même jour. | `port-condition` à `port-p23` |
+| J9 | **Acceptée.** | `port-p13`, `port-p13-attente` |
+| J10 | **Acceptée.** Phrase entière du § 31 rétablie ; demande du 10 août reconnue ; hors de la thèse. | `port-p31` |
+| J11 | **Acceptée.** « Seule demande du père » est retiré ; les accommodements de la défenderesse sont cités. | `port-p59` |
+| J12 | **Acceptée.** Le plan de 2013 ne sert plus à établir la cause de la saisine. Deux réponses distinctes : les propositions de 2015 pour le « refus de régler » ; la succession des motifs pour « les droits de nos enfants ». | `port-p3-refus` à `port-fin-poursuivie` |
+| J13 | **Acceptée.** Les deux connaissances sont séparées. Accès : 9 octobre 2015. Vie commune : la cohabitation ; le 11 janvier 2016 prouve la distanciation, avec le reproche auquel la défenderesse répond. | `port-connaissance-raisons` à `port-connaissance` |
+| J14 | **Partagée.** La « cause commune » est retirée. La thèse proposée par le réviseur, limitée à la routine, laissait de côté les accusations et la condition du demandeur. Thèse retenue : un portrait faux et connu comme tel. « Jamais expliquée devant le Tribunal » est retiré ; le texte s'en tient à la requête. | `port-these`, `port-apparence`, `port-grief`, `port-autre-raison` |
+| J15 | **Acceptée.** Ponctuation, sources et renvois corrigés. | ensemble |
+
+**À vérifier par le réviseur en priorité :** la thèse (`port-these`) au regard de chaque renvoi ; l'inférence `port-referent` ; la prétention `port-fin-poursuivie` ; l'accord entre `port-regime` et `port-autre-raison`.

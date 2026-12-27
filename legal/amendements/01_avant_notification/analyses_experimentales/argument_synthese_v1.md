@@ -670,3 +670,8 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **À distinguer :** le grief (« pas 50% ») porte sur les soins passés ; « notre incapacité à se comprendre » explique le refus de la garde partagée (18.27). Ni l'un ni l'autre n'est présenté comme tel.
 - **Réserve :** reconnaître la sincérité du grief n'est pas en admettre l'exactitude ni l'ampleur (P613) ; « pas 50% » reste compatible avec un écart faible.
 - **Texte à ajouter après la thèse :** « *Le grief que la défenderesse exprime elle-même, avant et après l'audience, est autre : le demandeur ne s'occupait pas des enfants « 50% du temps » ({§ax2-grief-reel}, {§ax2-stable}). La requête ne présente pas ce grief au Tribunal.* Le demandeur soutient que, si ce grief fondait la demande, c'est lui qu'il fallait soumettre au Tribunal, qui aurait pu en apprécier l'exactitude et la suffisance. »
+
+### 18.38 Version 2 de la section (demandeur, 27 décembre 2026, 11 h 53 : « procède »)
+- `projet_section_portrait_v2.md` intègre J1 à J15 ; la v1 est conservée. Réponses du rédacteur ajoutées à `evaluation_section_portrait_v1_2026-12-21.md`. Aucun bloc modifié.
+- Écarts avec les textes discutés : « Le Tribunal ne pouvait apprécier cette raison » devient « La requête n'exposait pas cette raison au Tribunal » (J14, objection 2) ; `port-raison-tiers` reprend `par19-raison-non-donnee`, qui réglait déjà la question posée en 18.36.
+- En attente : correction de `par14-dementi`.
