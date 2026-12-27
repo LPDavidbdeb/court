@@ -32,13 +32,17 @@
 
 1. Le 11 juin 2013, Me Marie-Josée Ayoub, avocate, avait écrit à la défenderesse, sa sœur : « Alexia vie dans la violence conjugale depuis sa naissance. » (`legal/piece_pdf-1.md`, ¶ 3). {#port-violence-2013}
 
-1. Selon le demandeur, pendant toute la vie commune, la défenderesse n'acceptait pas qu'il passe la nuit seul avec les enfants hors de la maison ({§ax2-restriction-nuits}). {#port-restrictions}
+1. Selon le demandeur, pendant toute la vie commune, la défenderesse n'acceptait pas qu'il passe la nuit seul avec les enfants ({§ax2-restriction-nuits}). {#port-restrictions}
 
-1. Les seules nuits documentées où le demandeur est seul avec un enfant sont deux nuits de février 2013, à la maison, pendant l'accouchement de Nicolas ({annexe:annA5_sorties}). {#port-nuits-fevrier}
+1. Selon le demandeur, les deux nuits de février 2013 passées seul avec Alexia, à la maison, pendant l'accouchement de Nicolas, ont été la seule exception ({annexe:annA5_sorties}, {§ax2-exception-nuits}). {#port-nuits-fevrier}
 
 1. Selon le demandeur, avant la naissance de Nicolas, la raison principale de cette restriction était l'âge d'Alexia. À compter du courriel du 11 juin 2013, ce furent des accusations ({§ax2-raison-age..ax2-raison-accusations}). {#port-raisons-restriction}
 
-1. Le 30 juin 2013, par exemple, dans un échange sur un séjour du demandeur au chalet avec Alexia, la défenderesse écrit au sujet de deux nuits où elle les avait laissés ensemble : « Je l'ai fait...mais a la maison dans sa sécurité c'était au moins rassurant » (`legal/piece_thread-109.md`, email-444). {#port-instance-2013}
+1. Le 30 juin 2013, dans un échange sur un séjour du demandeur au chalet avec Alexia, la défenderesse écrit au sujet de ces deux nuits : « Je l'ai fait...mais a la maison dans sa sécurité c'était au moins rassurant...mais quand j'ai su qu'elle c'était pissé dessus je me suis dis quelle a du t'appeler et que tu ne lui as pas répondu toute de suite et j'ai trouve ça triste » (`legal/piece_thread-109.md`, email-444). {#port-instance-2013}
+
+1. Le demandeur lui répond : « Pendant ces 2 nuit Alexia n eatit pas inquiete etait tres heureuse. » (`legal/piece_thread-109.md`, email-445). {#port-instance-reponse}
+
+1. *Dans ce message, la défenderesse, qui était à l'hôpital, ne rapporte pas un manque de soins qu'elle aurait constaté : elle le suppose. Elle ne tire pas de ces deux nuits une raison d'en accepter d'autres* ({§port-instance-2013}). {#port-instance-portee}
 
 1. *La défenderesse date la fin de ses accusations du départ du demandeur, non d'un changement dans sa conduite. Aucun écrit au dossier ne les retire en 2015* ({§port-fin-accusations}, {§par19-sort-allegations}). {#port-non-retirees}
 
@@ -194,6 +198,6 @@
 7. **Paragraphe 59.** P605 l'admet et l'écarte ; la section ne porte que sur sa portée. Décision du demandeur requise.
 8. **Paragraphe 28 (médiation).** Contesté ; traité au bloc `par28_29_mediation.md`, non repris ici.
 9. **Conduite de la personne qui exprime des craintes (P505).** `port-aucune-conclusion` et `port-gravite` appliquent la règle : aucune inférence n'est tirée d'un comportement. Les offres de nuitées de 2015 ne sont donc présentées ni comme un retrait, ni comme une preuve d'insincérité.
-10. **Portée de la restriction.** Nuitées seul hors de la maison ; les journées et les soirées seul sont documentées (17 janvier 2014 ; annexe A-1, soirs de danse). La présence de témoins, après la séparation, répond aux accusations, non à cette restriction.
+10. **Portée de la restriction.** Nuitées seul avec les enfants, à la maison comme ailleurs ; les deux nuits de février 2013 sont l'exception (demandeur, 27 décembre, 12 h 46) ; les journées et les soirées seul sont documentées (17 janvier 2014 ; annexe A-1, soirs de danse). La présence de témoins, après la séparation, répond aux accusations, non à cette restriction.
 11. **Message de Me Ayoub du 20 avril 2020** (« t'accrocher à un courriel », `legal/piece_thread-4_email-4.md`) : en note seulement, selon la règle P358 (écrits de 2016 et de 2020).
 12. **À harmoniser, accord requis :** `par19-restrictions-vie-commune` (bloc 19-35) parle encore de « la présence du demandeur seul avec les enfants ».

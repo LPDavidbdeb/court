@@ -706,3 +706,11 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Principe (demandeur) :** on ne tire pas de conclusion des comportements d'une victime ; il n'existe pas de bonne façon de se comporter. Règle déjà adoptée (P505, `conventions.md`). Corrige la formulation de 18.39, 3 : les offres de nuitées de 2015 ne sont lues ni comme un retrait, ni comme un indice d'insincérité. L'argument de J5 et de J8 reste intact : il porte sur la *justification écrite* des horaires, non sur un comportement.
 - **Limite signalée :** une restriction des nuitées n'explique pas à elle seule un écart dans les soins quotidiens ; le lien vient des mots d'Élise (« ne pas t'en occupe 50% du temps »).
 - **À harmoniser, accord requis :** `par19-restrictions-vie-commune`.
+
+### 18.41 Les deux nuits de février 2013, l'exception qui confirme la règle (demandeur, 27 décembre 2026, 12 h 46)
+- **Position :** la règle est « pas de nuitée seul avec les enfants » ; « hors de la maison » est retiré de l'axe 1 et de la section v3. Les deux nuits tiennent à l'accouchement (`piece_thread-109.md`, C1 et C2).
+- **Le compte rendu d'Élise (email-444), cité jusqu'ici à moitié :** après « c'était au moins rassurant » vient « mais quand j'ai su qu'elle c'était pissé dessus je me suis dis quelle a du t'appeler et que tu ne lui as pas répondu toute de suite et j'ai trouve ça triste ». Non, selon elle, ce ne fut pas une expérience à recommencer. Elle était à l'hôpital ; le manque de réponse est supposé (« je me suis dis », « a du »), non constaté. Le demandeur répond : « Alexia n eatit pas inquiete etait tres heureuse » (email-445).
+- **Usage :** un fait ordinaire chez une enfant de trois ans devient un reproche au père. Présenter les mots, sans qualifier la mère ni tirer de conclusion de sa conduite (P505).
+- **Lien avec 2015 :** en avril et en août, des nuitées chez le père sont offertes sans que les écrits disent ce qui a changé depuis ce compte rendu.
+- **Réserves :** elle n'écrit pas qu'elle refuse d'autres nuits ; c'est une lecture. Le demandeur ne conteste pas l'incident dans sa réponse. La suite (« elle me demandait toujours si j'allais repartir a l'hôpital ») relève de l'ennui de l'enfant.
+- **À compléter, accord requis :** la citation tronquée figure aussi à `par19-echange-chalet` et à l'annexe A-5.
