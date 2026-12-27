@@ -699,3 +699,10 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   4. « Le demandeur soutient que des accusations assez graves pour restreindre les soins d'un parent ne pouvaient être ignorées, ni tenues pour levées sans que leur autrice le dise. »
   5. « Le 20 avril 2020, Me Ayoub écrit au demandeur : « Dommage tout ce temps perdu! Tes enfants ont besoin que tu sois dans leur vie et toi tu préfères t'accrocher à un courriel qui date d'environ 5 ans… » (`legal/piece_thread-4_email-4.md`). »
   6. « Le demandeur soutient que ce n'est pas ce courriel qui a limité son temps avec les enfants, mais les actes qui l'ont suivi : les accusations et la restriction que la défenderesse a maintenue, puis le refus de la garde partagée que Me Ayoub a écrit en son nom. »
+
+### 18.40 « Applique » (demandeur, 27 décembre 2026, 12 h 42)
+- **Axe 1 corrigé** (`p2_axe2_grief.md`, archive `blocs/archive/2026-12-27_avant_restriction_nuitees/`) : la *restriction* dure toute la vie commune ; les *accusations* la justifient à compter du 11 juin 2013 et au-delà du départ, puisqu'elles n'ont jamais été retirées. Ajouts : `ax2-restriction-nuits`, `ax2-raison-age`, `ax2-raison-accusations`, `ax2-restriction-justifiee`.
+- **Section, version 3** (`projet_section_portrait_v3.md`) : « La restriction et ses raisons ».
+- **Principe (demandeur) :** on ne tire pas de conclusion des comportements d'une victime ; il n'existe pas de bonne façon de se comporter. Règle déjà adoptée (P505, `conventions.md`). Corrige la formulation de 18.39, 3 : les offres de nuitées de 2015 ne sont lues ni comme un retrait, ni comme un indice d'insincérité. L'argument de J5 et de J8 reste intact : il porte sur la *justification écrite* des horaires, non sur un comportement.
+- **Limite signalée :** une restriction des nuitées n'explique pas à elle seule un écart dans les soins quotidiens ; le lien vient des mots d'Élise (« ne pas t'en occupe 50% du temps »).
+- **À harmoniser, accord requis :** `par19-restrictions-vie-commune`.

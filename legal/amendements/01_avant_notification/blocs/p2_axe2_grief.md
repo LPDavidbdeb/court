@@ -87,7 +87,15 @@ remplace: "axe 2 de la v1 (versions/v1/blocs/p2_axe2_grief.md, 81 paragraphes)"
 
 1. À 16 h 07, Élise Ayoub rattache l'écart à ses propres accusations : « Peu importe mes accusations du passé […] tu aurais pu decide de te foutre de moi et ce que je te disais et le faire tu as decide que non » ({§ax2-seuil-16h07}). {#ax2-cause-accusations}
 
-1. *Élise Ayoub attribue ainsi à ses accusations un effet sur la répartition des soins pendant toute la vie commune* ({§ax2-cause-accusations}). {#ax2-effet-attribue}
+1. *Élise Ayoub attribue ainsi à ses accusations un effet sur la répartition des soins* ({§ax2-cause-accusations}). {#ax2-effet-attribue}
+
+1. Selon le demandeur, pendant toute la vie commune, la défenderesse n'acceptait pas qu'il passe la nuit seul avec les enfants hors de la maison. {#ax2-restriction-nuits}
+
+1. Selon le demandeur, avant la naissance de Nicolas, la raison principale de cette restriction était l'âge d'Alexia. {#ax2-raison-age}
+
+1. Selon le demandeur, à compter du courriel du 11 juin 2013, ce sont des accusations qui ont justifié cette restriction. {#ax2-raison-accusations}
+
+1. *Les accusations n'ont pas créé la restriction : elles en ont remplacé la raison. N'ayant jamais été retirées, elles la justifiaient encore après le départ du demandeur* ({§ax2-restriction-nuits..ax2-raison-accusations}, {§par19-sort-allegations}). {#ax2-restriction-justifiee}
 
 1. *Un effet durable sur la répartition des soins suppose des accusations répétées, ce que marquent le pluriel « mes accusations », l'expression « du passé » et l'imparfait « ce que je te disais »* ({§ax2-cause-accusations..ax2-effet-attribue}). {#ax2-tradition}
 
@@ -160,3 +168,4 @@ remplace: "axe 2 de la v1 (versions/v1/blocs/p2_axe2_grief.md, 81 paragraphes)"
 1. **Nom du fichier et étiquettes.** Le fichier et les étiquettes `ax2-` sont conservés, bien que l'axe soit devenu l'axe 1 : ce sont des identifiants internes, et les renvois de l'axe 3 (`ax2-reformulation`, `ax2-portee-cumulative`) en dépendent.
 2. **Retirés de l'axe.** La section sur le portrait de la requête (couverte par la partie I) ; la section sur les lettres de mars et d'avril 2015 (bloc des paragraphes 14 à 17, auquel renvoie `ax2-renvoi-par14`) ; le lien affectif reconnu à 13 h 56 (« les enfants t'aiment beaucoup et je sais que tu les aimes », courriel 299) et l'ennui des enfants à 17 h 27 (« Ils s'ennuient de toi. », courriel 276), à placer dans le bloc du paragraphe 7 lors de sa révision.
 3. **Correction par rapport au texte soumis.** Au § 7 (`ax2-limite-seuil`), « l'implication « minimale » » est devenu « le père qui ne s'impliquait que « minimalement » », pour citer exactement le paragraphe 6 de la requête.
+4. **Restriction et accusations (27 décembre 2026, demandeur, 12 h 42 : « applique »).** `ax2-effet-attribue` n'étend plus l'effet des accusations à toute la vie commune : c'est la restriction (pas de nuitée seul avec les enfants hors de la maison) qui dure toute la vie commune ; les accusations la justifient à compter du 11 juin 2013 et au-delà du départ. Quatre paragraphes ajoutés (`ax2-restriction-nuits` à `ax2-restriction-justifiee`). Témoignage, sauf le refus du 30 juin 2013 (`ax2-chalet`) et l'annexe A-5. Limite : une restriction portant sur les nuitées n'explique pas à elle seule un écart dans les soins quotidiens ; le lien avec cet écart vient des mots d'Élise Ayoub (`ax2-cause-accusations`).
