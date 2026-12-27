@@ -774,3 +774,7 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Parallèle avec 2015 :** deux séparations de résidence, un même résultat, aucune nuit de l'enfant chez le père ; dans les deux cas, il la voit ailleurs. En 2011, aucune accusation ne l'explique.
 - **À double tranchant :** la défense y verra une habitude du père, qui n'accueille pas l'enfant chez lui. Tout dépend de la cause : refus de la défenderesse, ou logement que le demandeur tenait pour temporaire, en vue du retour (`par07-retour-vise`). Non intégré à la section avant que la cause soit connue.
 - **Cause, tranchée (demandeur, 27 décembre 2026, 13 h 22) :** le départ de 2011 était temporaire et compris comme tel par tous ; Alexia n'avait pas à venir à ce logement. Le fait est donc neutre : ni exemple de la restriction, ni habitude du père. **Non utilisé dans la section ; parallèle avec 2015 retiré.** En réserve, si la défense invoque 2011 : logement temporaire en vue du retour (`par07-retour-vise`), soins donnés ailleurs pendant ces mois ; en 2015, le départ était définitif et le demandeur a demandé une garde partagée dès le 20 avril.
+
+### 18.50 « Applique » (demandeur, 27 décembre 2026, 13 h 25) ; envoi au réviseur
+- Bloc 19-35 : l'absence de nuitée vient de la restriction, la présence de tiers des accusations (`par19-continuite-cadre`, `par19-cadre-reconduit`). Archive : `blocs/archive/2026-12-27_avant_nuitee_et_tiers/`.
+- Section v3 remise au réviseur : `consigne_verificateur_portrait_v3.md`.

@@ -74,7 +74,7 @@
 
 1. Selon le demandeur, il a demandé les accès du dimanche chez ses parents en tenant compte de cette restriction et de ces accusations ({§par19-origine-dimanches}). {#port-dimanche}
 
-1. Selon le demandeur, lorsque ses parents s'absentaient, il n'exerçait pas son accès parce qu'il ne voulait pas être seul avec les enfants, sans témoins, après ces accusations ({§par19-presence-tiers}, {§par19-cadre-reconduit}). {#port-p21}
+1. Selon le demandeur, lorsque ses parents s'absentaient, il n'exerçait pas son accès parce qu'il ne voulait pas être seul avec les enfants, sans témoins, après ces accusations ({§par19-presence-tiers}, {§par19-continuite-cadre}). {#port-p21}
 
 1. *Le paragraphe 21 reproche au demandeur d'avoir tenu compte des accusations de la défenderesse. Le courriel du 16 septembre 2016 lui adresse le même reproche* ({§port-allegations/d}, {§port-accusations}). {#port-meme-reproche}
 
@@ -217,4 +217,4 @@
 10. **Portée de la restriction.** Nuitées seul avec les enfants, à la maison comme ailleurs ; les deux nuits de février 2013 sont l'exception (demandeur, 27 décembre, 12 h 46) ; les journées et les soirées seul sont documentées (17 janvier 2014 ; annexe A-1, soirs de danse). La présence de témoins, après la séparation, répond aux accusations, non à cette restriction.
 11. **Message de Me Ayoub du 20 avril 2020** (« t'accrocher à un courriel », `legal/piece_thread-4_email-4.md`) : en note seulement, selon la règle P358 (écrits de 2016 et de 2020).
 12. **Clavardage du 3 mars 2012.** La transcription comporte des passages incertains ; vérifier le message 13 sur la capture (Photo id=4530) avant le dépôt.
-13. **Harmonisé le 27 décembre 2026 :** `par19-restrictions-vie-commune` et `par19-echange-chalet`. Reste à décider : `par19-continuite-cadre` et `par19-cadre-reconduit`.
+13. **Harmonisé le 27 décembre 2026 :** `par19-restrictions-vie-commune` et `par19-echange-chalet`. Aussi `par19-continuite-cadre` et `par19-cadre-reconduit` (« applique », 13 h 25).
