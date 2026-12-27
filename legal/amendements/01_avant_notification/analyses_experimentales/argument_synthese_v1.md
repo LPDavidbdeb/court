@@ -623,3 +623,16 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Date de la demande :** non donnée. Le passé composé et la question de l'avocate (« elle m'a seulement demandé ») évoquent la préparation du texte, sans l'établir.
 - **Texte de 18.32, second paragraphe, remplacé :** « *Le 11 janvier 2016, le demandeur écrit : « Dans ta requête, tu dis que j'ai été un père qui n'était pas impliqué avec Alexia quand j'étais à la maison ». La défenderesse répond à chacun de ses reproches. À celui-ci, elle répond : « J'ai dit à l'avocat d'enlever cette partie car je ne voulais pas que cela soit écrit comme ça elle m'a seulement demandé si tu t'en occupais 50% du temps et si tu es honnête tu saurais que non ». Elle ne soutient pas que le portrait est exact. Dans le même message, elle maintient son reproche sur les accès.* »
 
+
+### 18.34 J13 fermée (demandeur, 27 décembre 2026, 11 h 35) ; J14, la thèse et la conclusion (proposition du rédacteur)
+- **J13, bilan révisé après 18.33 :** « cette partie » : la pièce est claire, seule notre citation était incomplète. Portée limitée à la vie commune : fondée. Date de la demande de retrait : fondée, sans effet sur la connaissance avant l'audience. Connaissance du contexte des accès : 9 octobre 2015.
+- **J14, objections et avis :**
+  1. « Cause commune » de tous les faits : fondée. La demande du 10 août 2015 (§ 31) et l'absence d'aménagement (§ 13) ne sont pas des effets d'une restriction posée par la défenderesse. Remplacer la cause unique par un contexte omis en trois éléments.
+  2. « Jamais expliquée devant le Tribunal » : fondée. S'en tenir au texte de la requête ; la défenderesse a témoigné le 14 janvier 2016, enregistrement à obtenir.
+  3. La thèse proposée par le réviseur part de la routine d'avril : incomplète. Elle laisse de côté les accusations, dont découlent l'horaire du dimanche et la présence des tiers (18.9, 18.13, 18.14).
+  4. Conserver de sa conclusion : ces omissions donnent aux conduites du père « le sens d'une préférence personnelle ».
+- **Thèse proposée (`port-these`) :** « *Ce portrait présente comme les préférences du père des conduites dont il omet le contexte : les accusations par lesquelles la défenderesse avait restreint l'accès des enfants à leur père, la routine que la partie adverse demandait ensuite de ne pas modifier, et la condition à laquelle le demandeur acceptait de l'élargir.* »
+- **Conclusion proposée (`port-conclusion`) :** « Le demandeur soutient que ces omissions donnent à ses conduites le sens d'un désintérêt, et au désaccord celui d'un refus de régler. » Suivie du texte de 18.30 (même régime, autre raison) et de 18.31, fin.
+- **§ 31 :** traité à part, par la chronologie : demande du 10 août, position du 2 septembre (décisions partagées), omise par la requête (J10).
+- **`port-non-soutenu` :** conservé.
+- **J6, J9, J10, J11, J15 :** acceptation en bloc recommandée ; confirmation du demandeur attendue.
