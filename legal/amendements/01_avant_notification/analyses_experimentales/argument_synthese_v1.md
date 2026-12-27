@@ -778,3 +778,21 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 ### 18.50 « Applique » (demandeur, 27 décembre 2026, 13 h 25) ; envoi au réviseur
 - Bloc 19-35 : l'absence de nuitée vient de la restriction, la présence de tiers des accusations (`par19-continuite-cadre`, `par19-cadre-reconduit`). Archive : `blocs/archive/2026-12-27_avant_nuitee_et_tiers/`.
 - Section v3 remise au réviseur : `consigne_verificateur_portrait_v3.md`.
+
+### 18.51 L'ordre des preuves sur les accusations (demandeur, 27 décembre 2026, 15 h)
+- **Position :** (1) la preuve la plus forte est l'admission d'Élise du 16 septembre 2016 ; (2) l'origine des accusations est le courriel du 11 juin 2013, dont Me Ayoub reconnaît l'existence ; (3) les instances concrètes sont peu nombreuses au dossier et n'expliquent pas seules l'inégalité ; il y en a eu beaucoup d'autres, que le contexte du 16 septembre permet de situer : vacances, chalet, intervention dans la relation.
+- **Retenu.** L'admission porte sur l'effet ; les instances l'illustrent et n'ont pas à le mesurer. Répond à K2 (deux épisodes ne prouvent pas une règle) et rejoint 18.47.
+- **Contexte du 16 septembre, relu en entier (`piece_thread-6_reconstruction.md`, heure locale) :**
+  - 14 h 05, le demandeur (email-297) : « cette réflection tu devais l'avoir quand je voulais amener Alexia au Chalet et encore une fois quand je voulais avoir une garde partagée ».
+  - 14 h 09, la défenderesse (email-289) : « (ça ne veut pas dire non plus qu'à cet époque je ne prenais pas la bonne décision) ». **Elle parle de la décision comme de la sienne**, et la défend.
+  - 15 h 28, le demandeur (email-270) : « je n'ai jamais dit que tu n'etais pas apte a t'occuper de tes enfants, je ne t,ai jamais empêcher d'aller en vacances avaec ».
+  - 16 h 07, la défenderesse (email-8) : « Peu importe mes accusations du passé […] ».
+  - 16 h 39, le demandeur (email-7) : « Je n'ai jamais interferer dans ta relations avec tes enfants ».
+- **Calibrage :** les trois catégories (vacances, chalet, intervention) sont nommées par le demandeur ; la défenderesse ne les conteste pas une à une, ce qui n'est pas un aveu (`ax2-non-aveu`). Elle ne lie pas expressément ses accusations au chalet ni à la garde partagée ; le lien vient du fil.
+- **Me Ayoub, 20 avril 2020 :** elle reconnaît l'existence du courriel et reproche au demandeur de s'y « accrocher ». Elle ne dit pas qu'il est l'origine des accusations d'Élise. L'origine repose sur la chronologie (11 juin, puis 30 juin 2013) et le témoignage.
+- **« Beaucoup d'autres » :** témoignage à préciser (exemples, dates approximatives, ce qui était refusé ou dit).
+
+### 18.52 Rapport du réviseur sur la v3 (commit `55646ed`) : première lecture du rédacteur
+- Onze objections fermées ; ouvertes : J4, J5, J7, J13. Douze nouvelles, K1 à K12.
+- **À accepter, avis du rédacteur :** K1 (nommer les §§ 19 à 21 et 23 ; trois raisons connues ; « rapproche » au lieu du « même reproche »), K2 (contexte de santé de 2012 ; « près de seize mois »), K3 (les offres de nuitées empêchent de dire la restriction imposée sans interruption), K4 (`port-aucune-conclusion` en note), K6, K8 (la connaissance vient surtout des tâches organisées ensemble : preuve plus forte), K9 (le procès-verbal ne rapporte pas le témoignage), K12 (rétablir les passages défavorables).
+- **À discuter avec le demandeur :** K10 (finalité de la saisine), K7 (§ 23, vrai à la lettre, trompeur dans son sens), K5 (âge, routine, disponibilité ; deux portraits), K11 (régime de janvier 2016 : témoignage à dater).
