@@ -164,7 +164,7 @@ remplace: "§§ 136 à 145 du document de travail du 19 novembre 2026 (commit d2
 
 1. La raison donnée au tribunal est contredite par les faits établis aux quatre axes de la partie II (axe 2, {§ax4-portrait..ax4-frictions}). {#par14-contradiction}
 
-1. La raison donnée au tribunal est celle dont son autrice dit avoir demandé le retrait trois jours avant l'audience ({§par14-demande-retrait}, {§par14-raison-autrice} ; axe 1). {#par14-dementi}
+1. La raison donnée au tribunal est celle dont son autrice dit, trois jours avant l'audience, avoir demandé le retrait ({§par14-demande-retrait}, {§par14-raison-autrice} ; axe 1). {#par14-dementi}
 
 1. Une erreur de perception n'explique pas cet ensemble de faits : la perception que la défenderesse exprime est autre ({§par14-conclusion..par14-dementi}). {#par14-perception}
 
