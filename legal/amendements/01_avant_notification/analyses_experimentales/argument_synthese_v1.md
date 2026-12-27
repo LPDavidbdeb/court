@@ -714,3 +714,10 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Lien avec 2015 :** en avril et en août, des nuitées chez le père sont offertes sans que les écrits disent ce qui a changé depuis ce compte rendu.
 - **Réserves :** elle n'écrit pas qu'elle refuse d'autres nuits ; c'est une lecture. Le demandeur ne conteste pas l'incident dans sa réponse. La suite (« elle me demandait toujours si j'allais repartir a l'hôpital ») relève de l'ennui de l'enfant.
 - **À compléter, accord requis :** la citation tronquée figure aussi à `par19-echange-chalet` et à l'annexe A-5.
+
+### 18.42 Précise sur ce qu'elle suppose, vague sur ce qu'elle reproche (demandeur, 27 décembre 2026, 12 h 50)
+- **Deux observations, exactes (email-444) :** (1) l'incident des deux nuits, supposé, n'est pas la raison qu'elle donne pour s'opposer au séjour au chalet ; (2) cette raison est « Tu m'as fais sentir des choses en 11 ans par ta façon d'agir […] et je te voir le faire a Alexia ». Les « choses » ne sont pas nommées, ni ce qu'elle voit faire à Alexia. Corrige 18.41, qui tirait l'exemple de l'incident seulement.
+- **Continuité :** 30 juin 2013, « des choses » ; 27 avril et 13 août 2015, « Compte tenu des circonstances » ; 16 septembre 2016, « mes accusations du passé », « ce que je te disais ». Dans les écrits cités, seule Me Ayoub emploie un nom : « violence conjugale » (11 juin 2013), dans un courriel adressé à sa sœur.
+- **Usage retenu :** l'effet sur le demandeur. Un reproche qui n'est pas nommé ne peut être ni vérifié, ni corrigé, et rien ne permet de savoir quand il cesse. Rejoint `port-signal`.
+- **Usage écarté (P505) :** ne pas conclure du caractère vague que le reproche est faux ou insincère ; une personne peut peiner à nommer ce qu'elle vit.
+- **Réserves :** le chalet a aussi une autre raison écrite le même jour, « Le chalet a tes parents me dégoute » (email-448). « Mais tu ne veux pas entendre » : la défense dira que le reproche avait été expliqué de vive voix. Le demandeur en a compris le sens général : « Tu me juge comme inadequat comme parent » (email-447).

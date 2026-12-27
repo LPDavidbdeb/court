@@ -44,11 +44,17 @@
 
 1. *Dans ce message, la défenderesse, qui était à l'hôpital, ne rapporte pas un manque de soins qu'elle aurait constaté : elle le suppose. Elle ne tire pas de ces deux nuits une raison d'en accepter d'autres* ({§port-instance-2013}). {#port-instance-portee}
 
+1. Dans le même message, elle rattache son opposition au séjour à un autre reproche : « Tu m'as fais sentir des choses en 11 ans par ta façon d'agir que jamais je ne m'étais faire faire par personne et je te voir le faire a Alexia » (`legal/piece_thread-109.md`, email-444 ; {§ax1-opposition-chalet}). {#port-raison-chalet}
+
+1. *Elle précise ce qu'elle suppose des deux nuits. Elle ne nomme ni les « choses » qu'elle reproche au demandeur, ni ce qu'elle dit le voir faire à Alexia* ({§port-instance-2013}, {§port-raison-chalet}). {#port-non-nomme}
+
 1. *La défenderesse date la fin de ses accusations du départ du demandeur, non d'un changement dans sa conduite. Aucun écrit au dossier ne les retire en 2015* ({§port-fin-accusations}, {§par19-sort-allegations}). {#port-non-retirees}
 
 1. *La restriction précède les accusations et demeure après elles. Seule sa raison change* ({§port-restrictions}, {§port-raisons-restriction}, {§port-non-retirees}). {#port-restriction-constante}
 
 1. Selon le demandeur, il n'a tiré aucune conclusion du comportement de la défenderesse : aucune conduite particulière n'est attendue de la personne qui exprime des craintes. {#port-aucune-conclusion}
+
+1. Le demandeur soutient que des reproches qui ne sont pas nommés, en 2013 comme dans la lettre du 27 avril 2015, ne pouvaient être ni vérifiés, ni corrigés ({§port-non-nomme}, {§port-circonstances}). {#port-ni-verifies}
 
 1. Le demandeur soutient que des accusations assez graves pour restreindre les soins d'un parent ne pouvaient être ignorées, ni tenues pour levées sans que leur autrice le dise ({§port-accusations}, {§port-non-retirees}). {#port-gravite}
 
