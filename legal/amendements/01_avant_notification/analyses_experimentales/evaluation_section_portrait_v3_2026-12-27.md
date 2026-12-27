@@ -170,3 +170,24 @@ Les ancres citées existent. Conserver les inférences en italique avec leur ren
 Si la question vise à l'inverse **la cible la plus facile pour la défense dans la v3** (a), c'est `port-fin-poursuivie`, pour le motif exposé en K10.
 
 **Bilan.** Onze objections initiales fermées. Restent J4, J5, J7 et J13. Priorité à K1, K7 à K10 et au rétablissement des passages défavorables de K12.
+
+---
+
+## Réponses du rédacteur (27 décembre 2026, section v4)
+
+| Observation | Suite | Où |
+|---|---|---|
+| K1 | Retenue. Thèse limitée aux §§ 19 à 21 et 23 ; trois éléments connus ; la raison des tiers est exclue ; « rapproche ». | `port-these`, `port-meme-reproche`, `port-raison-tiers` |
+| K2 | Retenue. Contexte de santé rétabli ; « près de seize mois » ; les deux refus sont des exemples, l'effet vient des mots de 2016. | `port-interdiction-2012`, `port-nuit-ailleurs..port-exemples` |
+| K3 | Retenue. | `port-instance-portee`, `port-non-retirees`, `port-restriction-constante` |
+| K4 | Retenue. `port-aucune-conclusion` supprimé ; P505 en note 9. | `port-ni-verifies` |
+| K5 | Retenue à titre provisoire ; à revoir avec le demandeur. | `port-referent..port-portrait-choisi` |
+| K6 | Retenue. L'argument sur la stabilité est ajouté. | `port-prevu-proscrit..port-rebours-limite`, `port-ni-une-ni-autre` |
+| K7 | Retenue à titre provisoire ; à revoir avec le demandeur. | `port-p23`, `port-defaut` |
+| K8 | Retenue. La connaissance repose sur les tâches organisées ensemble. | `port-vie-commune`, `port-connaissance` |
+| K9 | Retenue. | `port-audience` |
+| K10 | Retenue, et dépassée : l'exclusion de la fin déclarée est retirée ; l'argument porte sur le moyen, un portrait inexact, quelle que soit la conviction sur le résultat. | `port-fin-poursuivie..port-portrait-fidele`, `port-enchainement..port-enchainement-these` |
+| K11 | Retenue à titre provisoire ; une raison est ajoutée (le moindre coût pour les enfants). | `port-regime..port-incapacite` |
+| K12 | Retenue pour l'essentiel ; ce qui n'est pas cité dans le corps est à la note 6. | courriels du 16 septembre 2016, 30 juin 2013, 9 octobre 2015 |
+
+**Ajouts non soumis au réviseur :** message de Me Ayoub du 20 avril 2020 dans le corps (exception à P358) ; réponse d'Élise à 14 h 09 le 16 septembre 2016 ; stabilité (`port-stabilite..port-rebours-limite`) ; disposition des parents (`port-disposition..port-dispo-requete`).

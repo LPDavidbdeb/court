@@ -910,3 +910,15 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   2. « *La lettre transmise le 20 avril 2015 propose une garde partagée « afin de favoriser un contact optimal entre l'enfant et les deux (2) parents »* » (`legal/piece_pdf-2.md`).
   3. « *Le 27 avril, Me Ayoub répond qu'il n'est pas dans l'intérêt des enfants « de modifier une routine établie depuis plus deux mois »* » (`legal/piece_pdf-3.md`).
   4. « *Le demandeur soutient que la stabilité des enfants devait se mesurer à leur vie avant le départ, et non à la routine qui l'a suivi. La garde partagée réduisait le changement ; la lettre invoque la stabilité pour le maintenir. Ce que le courriel de 2013 suggérait est ainsi mis en œuvre en 2015.* » ({§ax1-routine-judiciaire}, {§par14-fonction-avril})
+
+### 18.61 La disposition de chaque parent envers l'autre (demandeur, 27 décembre 2026, 16 h 08)
+- **Position :** outre la confiance, la disposition de chaque parent envers l'autre détermine le régime de garde qui convient aux enfants ; l'enchaînement des actes montre que celle de la partie adverse était hostile.
+- **Retenu ; déjà posé en P360 et P383 à P385.** La conduite des parents fait partie de la situation des enfants. La requête omet celle de la partie adverse et ne décrit celle du demandeur que par ses refus.
+- **Mot écarté :** « hostile » figure parmi les qualifications exclues des blocs (`conventions.md`). On écrit les actes ; la thèse se lit : ces actes ne montrent pas une partie adverse disposée à partager la garde.
+- **Preuve la plus forte :** 11 juin 2013, ¶¶ 2 et 7 (« l'utiliser contre lui dans une future procédure » ; « tu lui gâche ses vacances comme il te le fait toujours »). Ces mots sont de Me Ayoub ; ils ne prouvent pas la disposition d'Élise.
+- **Contre-appuis :** nuitées offertes en avril et en août 2015 ; premier choix des vacances en septembre ; messages conciliants de 2016. La défense retournera l'argument : refus de médiation (§ 28), « envois moi ton huissier », ton du 16 septembre 2016. L'argument doit donc rester limité à la garde partagée en 2015.
+- **Lien avec K11 :** deuxième raison, à côté de la confiance, pour laquelle le régime de janvier 2016 convenait alors. Droit : la volonté de favoriser la relation avec l'autre parent est un facteur de la Loi sur le divorce (al. 16(3)c)) ; équivalent sous le C.c.Q. à vérifier par l'avocat (P341).
+
+### 18.62 Section v4 (demandeur, 27 décembre 2026, 16 h 08 : « oui procède »)
+- `projet_section_portrait_v4.md` : 110 paragraphes, 13 pages. Intègre 18.51 à 18.61 et les observations K1 à K12. K5, K7 et K11 restent provisoires.
+- Longueur : la v3 comptait 82 paragraphes. Un resserrement est à prévoir une fois le fond arrêté.

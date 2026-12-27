@@ -1,0 +1,277 @@
+# Projet de section — Le portrait du père après la séparation
+
+27 décembre 2026 · Projet v4 · Destination proposée : partie IV · Remplace `projet_section_portrait_v3.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.12 à 18.61 · Rapport traité : `evaluation_section_portrait_v3_2026-12-27.md`
+
+---
+
+#### Ce que la requête affirme
+
+1. Le 19 novembre 2015, la défenderesse Élise Ayoub affirme solennellement : « Tous les faits allégués dans ma requête et au présent affidavit sont vrais » (`legal/piece_document-1.md`). {#port-serment}
+
+1. Au sujet de la période qui suit la séparation, la requête énonce notamment (`legal/piece_document-1.md`) : {#port-allegations}
+   a) « Bien que le défendeur ait emménagé dans son logement depuis près de neuf (9) mois, à ce jour aucun espace n'a été aménagé pour accueillir les enfants. » (paragraphe 13)
+   b) « Il avait été également prévu d'augmenter graduellement les droits d'accès du défendeur au fil du temps. » (paragraphe 19)
+   c) « À la demande du défendeur, des droits d'accès du dimanche entre 16h00 et 20h00 ont été établis coïncidant ainsi avec ses visites hebdomadaires chez ses parents. » (paragraphe 20)
+   d) « Lorsque les parents du défendeur s'absentent pour la fin de semaine, ce dernier refuse d'exercer son droit d'accès auprès des enfants. » (paragraphe 21)
+   e) « Bien que la demanderesse ait à plusieurs reprises offert au défendeur de prendre les enfants sur une base plus régulière et lui a proposé plus d'un scénario de garde, il a refusé et refuse toujours de les recevoir à son nouvel appartement. » (paragraphe 23)
+   f) « Le défendeur a demandé à la demanderesse de faire le nécessaire afin qu'il soit déchu de certains attributs de l'autorité parentale, le tout tel qu'il appert du courriel daté du 10 août 2015, produit en liasse au soutien des présentes sous la pièce P-5. » (paragraphe 31)
+   g) « La demanderesse a toujours essayé d'accommoder le défendeur dans ses demandes. » (paragraphe 59)
+   h) « La présente requête est formulée dans le meilleur intérêt des enfants et est bien fondée en faits et en droit. » (paragraphe 66)
+
+1. Le demandeur ne conteste pas que des accès ont eu lieu le dimanche, que des offres ont été faites, ni les faits matériels rapportés aux paragraphes 13, 20, 21 et 31. Il conteste les mots « refuse toujours » du paragraphe 23, le portrait que composent ces paragraphes et l'explication qu'en donne la déclaration de 2019 ({§par19-position-novembre}, {§port-p3-2019}). {#port-non-conteste}
+
+1. *Le demandeur soutient que la requête donne de lui un portrait faux. Pour la vie commune, elle décrit un rôle qui n'était pas le sien, et la défenderesse le savait pour avoir organisé avec lui les soins des enfants. Pour la période qui suit la séparation, les paragraphes 19 à 21 et 23 rapportent des gestes réels, mais omettent ce qu'elle connaissait : ses propres accusations, le motif opposé à la garde partagée et la condition qu'il lui avait écrite le 9 octobre 2015* ({§port-accusations}, {§port-refus}, {§port-condition..port-reponse-octobre}, {§port-vie-commune..port-connaissance}). {#port-these}
+
+1. *Ainsi présentés, ces gestes prennent l'apparence d'un désintérêt, et le désaccord celle d'un refus de régler* ({§port-allegations}, {§port-p3-2019}). {#port-apparence}
+
+#### La restriction et ses raisons
+
+1. Le 16 septembre 2016, la défenderesse écrit au demandeur : « Peu importe mes accusations du passé tu as decide de ne pas t'en occupe 50% du temps, tu aurais pu decide de te foutre de moi et ce que je te disais et le faire tu as decide que non. » (`legal/piece_thread-6_email-8.md`). {#port-accusations}
+
+1. Dans le même message, elle met en doute sa capacité : « Et de toute façon qu'est Ce qui te fais croire que tu en serais capable? » (`legal/piece_thread-6_email-8.md`). À 18 h 25, elle écrit : « Je ne t'ai jamais traiter d'incapable je t'ai parlé de leur lien d'attachement » (`legal/piece_thread-6_email-6.md`). {#port-capacite}
+
+1. À 18 h 25, le 16 septembre 2016, la défenderesse écrit aussi : « je ne t'ai jamais accusé de rien depuis que tu es parti » (`legal/piece_thread-6_email-6.md`). {#port-fin-accusations}
+
+1. Plus tôt le même jour, à 14 h 05, le demandeur lui avait écrit : « cette réflection tu devais l'avoir quand je voulais amener Alexia au Chalet et encore une fois quand je voulais avoir une garde partagée » (`legal/piece_thread-6_reconstruction.md`, email-297). {#port-chalet-2016}
+
+1. À 14 h 09, elle lui répond : « ça ne veut pas dire non plus qu'à cet époque je ne prenais pas la bonne décision » (`legal/piece_thread-6_reconstruction.md`, email-289). {#port-decision-assumee}
+
+1. *La défenderesse parle de l'opposition au chalet et à la garde partagée comme de sa propre décision. Elle reconnaît ses accusations, et que ce qu'elle disait a pesé sur le temps que le demandeur consacrait aux enfants. Elle lui reproche de ne pas avoir passé outre* ({§port-accusations}, {§port-chalet-2016..port-decision-assumee}). {#port-effet-reconnu}
+
+1. Le 11 juin 2013, Me Marie-Josée Ayoub, avocate, écrit à la défenderesse, sa sœur : « Alexia vie dans la violence conjugale depuis sa naissance. » (`legal/piece_pdf-1.md`, ¶ 3). Elle y propose, pour le père, des « droits d'accès sans coucher » (¶ 4). {#port-violence-2013}
+
+1. Le 20 avril 2020, Me Ayoub écrit au demandeur : « Dommage tout ce temps perdu! Tes enfants ont besoin que tu sois dans leur vie et toi tu préfères t'accrocher à un courriel qui date d'environ 5 ans… » (`legal/piece_thread-4_email-4.md`). {#port-2020}
+
+1. Selon le demandeur, ce courriel est celui du 11 juin 2013. {#port-2020-courriel}
+
+1. *Me Ayoub rattache ainsi le temps perdu à ce courriel, par l'importance que le demandeur lui accorde. La défenderesse rattache de même la répartition des soins à ce qu'elle disait, dont il aurait pu ne pas tenir compte* ({§port-2020..port-2020-courriel}, {§port-accusations}). {#port-2020-portee}
+
+1. Selon le demandeur, pendant toute la vie commune, la défenderesse n'acceptait pas qu'il passe la nuit seul avec les enfants ({§ax2-restriction-nuits}). {#port-restrictions}
+
+1. Le 3 mars 2012, alors qu'Alexia a de la fièvre et prend des antibiotiques, la défenderesse écrit à une amie que le demandeur « voulait aller chez vincent et dormir au chalet avec alexia », et qu'« il n'avait pas le droit de l'emmener ». Elle invoque aussi l'avis de la garderie (`legal/piece_chat_caroline_chalet_3mars2012.md`, messages 3, 4 et 10). {#port-interdiction-2012}
+
+1. Dans le même échange, elle écrit : « que je ne sois pas rassurée qu'elle ne dorme pas ici » (`legal/piece_chat_caroline_chalet_3mars2012.md`, message 13). {#port-rassuree-2012}
+
+1. Selon le demandeur, les deux nuits de février 2013 passées seul avec Alexia, à la maison, pendant l'accouchement de Nicolas, ont été la seule exception ({annexe:annA5_sorties}, {§ax2-exception-nuits}). {#port-nuits-fevrier}
+
+1. Selon le demandeur, avant la naissance de Nicolas, la raison principale de cette restriction était l'âge d'Alexia. À compter du courriel du 11 juin 2013, ce furent des accusations ({§ax2-raison-age..ax2-raison-accusations}). {#port-raisons-restriction}
+
+1. Le 30 juin 2013, dans un échange sur un séjour du demandeur au chalet avec Alexia, la défenderesse écrit au sujet de ces deux nuits : « Je l'ai fait...mais a la maison dans sa sécurité c'était au moins rassurant...mais quand j'ai su qu'elle c'était pissé dessus je me suis dis quelle a du t'appeler et que tu ne lui as pas répondu toute de suite et j'ai trouve ça triste » (`legal/piece_thread-109.md`, email-444). {#port-instance-2013}
+
+1. Le demandeur lui répond : « Pendant ces 2 nuit Alexia n eatit pas inquiete etait tres heureuse. » (`legal/piece_thread-109.md`, email-445). {#port-instance-reponse}
+
+1. *Dans son message du 30 juin 2013, la défenderesse, qui était à l'hôpital pendant ces deux nuits, ne rapporte pas un manque de soins qu'elle aurait constaté : elle le suppose* ({§port-instance-2013}). {#port-instance-portee}
+
+1. Dans le même message, elle rattache son opposition au séjour à un autre reproche : « Tu m'as fais sentir des choses en 11 ans par ta façon d'agir que jamais je ne m'étais faire faire par personne et je te voir le faire a Alexia...mais tu ne veux pas entendre » (`legal/piece_thread-109.md`, email-444 ; {§ax1-opposition-chalet}). {#port-raison-chalet}
+
+1. Dans le même échange, elle écrit : « Le chalet a tes parents me dégoute », et propose d'y aller « tout le monde ensemble » (`legal/piece_thread-109.md`, email-448). {#port-autre-offre}
+
+1. *Elle précise ce qu'elle suppose des deux nuits. Elle ne nomme ni les « choses » qu'elle reproche au demandeur, ni ce qu'elle dit le voir faire à Alexia* ({§port-instance-2013}, {§port-raison-chalet}). {#port-non-nomme}
+
+1. Selon le demandeur, la défenderesse ne lui a jamais dit, de vive voix, ce qu'étaient ces « choses ». {#port-jamais-dit}
+
+1. *En mars 2012 et en juin 2013, à près de seize mois d'écart, la défenderesse s'oppose à un séjour du demandeur seul avec Alexia au chalet. En 2012, elle n'est « pas rassurée » qu'Alexia ne dorme pas à la maison ; en 2013, elle écrit que les nuits à la maison étaient « au moins rassurant »* ({§port-interdiction-2012..port-rassuree-2012}, {§port-instance-2013}, {§par19-refus-chalet}). {#port-nuit-ailleurs}
+
+1. Selon le demandeur, il y a eu d'autres refus. {#port-autres-refus}
+
+1. *Ces deux refus sont des exemples de la restriction. Ils n'en mesurent pas l'effet : c'est la défenderesse qui le décrit en 2016* ({§port-nuit-ailleurs}, {§port-effet-reconnu}). {#port-exemples}
+
+1. *Pendant la vie commune, la restriction des nuits laissait au demandeur les soins quotidiens. Après son départ, une nuit chez lui aurait aussi été une nuit hors de la maison familiale* ({§port-restrictions}, {§ax4-vie-quotidienne}, {§port-nuit-ailleurs}). {#port-effet-depart}
+
+1. *En 2016, la défenderesse écrit ne plus avoir accusé le demandeur depuis son départ. Aucun des écrits de 2015 examinés ne retire ses accusations* ({§port-fin-accusations}, {§par19-sort-allegations}). {#port-non-retirees}
+
+1. Selon le demandeur, il a continué de tenir compte de ces accusations. Les accès pratiqués sont demeurés sans nuitée, y compris après les offres de couchers ({§par19-continuite-cadre..par19-cadre-reconduit}). {#port-restriction-constante}
+
+1. Selon le demandeur, il ne savait pas quels gestes désignaient les « choses » évoquées le 30 juin 2013 ; il ne pouvait ni vérifier ce reproche, ni savoir ce qu'il devait corriger ({§port-non-nomme..port-jamais-dit}). {#port-ni-verifies}
+
+1. Le demandeur soutient que de telles accusations ne pouvaient être ignorées, ni tenues pour levées sans que leur autrice le dise ({§port-accusations}, {§port-violence-2013}, {§port-non-retirees}). {#port-gravite}
+
+1. Le demandeur soutient que son temps avec les enfants a été limité par les actes qui ont suivi le courriel du 11 juin 2013 : les accusations et la restriction que la défenderesse a maintenue, puis le refus de la garde partagée que Me Ayoub a écrit en son nom ({§port-raisons-restriction}, {§port-instance-2013}, {§port-refus}). {#port-actes}
+
+#### Les dimanches chez les grands-parents (paragraphes 20, 21 et 23)
+
+1. Selon le demandeur, il a demandé les accès du dimanche chez ses parents en tenant compte de cette restriction et de ces accusations ({§par19-origine-dimanches}). {#port-dimanche}
+
+1. Selon le demandeur, lorsque ses parents s'absentaient, il n'exerçait pas son accès parce qu'il ne voulait pas être seul avec les enfants, sans témoins, après ces accusations ({§par19-presence-tiers}, {§par19-continuite-cadre}). {#port-p21}
+
+1. *Le demandeur rapproche le reproche du paragraphe 21 de celui que la défenderesse formule en 2016 au sujet de la répartition des soins : dans les deux cas, il lui est reproché d'avoir tenu compte de ses accusations* ({§port-allegations/d}, {§port-p21}, {§port-accusations}). {#port-meme-reproche}
+
+1. *Le paragraphe 23 vise l'accueil des enfants « à son nouvel appartement ». Le paragraphe 20 situe les accès du dimanche lors des visites du demandeur chez ses parents* ({§port-allegations/c}, {§port-allegations/e}). {#port-lieu}
+
+1. Selon le demandeur, il ne refusait pas de recevoir les enfants, mais de les recevoir seul, sans témoins, après les accusations. {#port-recevoir}
+
+#### La garde partagée et la routine (paragraphe 19)
+
+1. La requête énonce que le demandeur s'est logé « dans un appartement à proximité » (paragraphe 4) et que, « Dès la rupture, le défendeur voulait instaurer une garde partagée, que la demanderesse a refusé puisque contraire à l'intérêt des enfants » (paragraphe 14) (`legal/piece_document-1.md`). {#port-des-le-depart}
+
+1. Par une lettre transmise le 20 avril 2015, l'avocat du demandeur propose une garde partagée 2-2-3, « afin de favoriser un contact optimal entre l'enfant et les deux (2) parents » et « Compte tenu du jeune âge des enfants » (`legal/piece_pdf-2.md`). {#port-demande}
+
+1. Le 27 avril 2015, Me Ayoub répond : « Compte tenu des circonstances, nous considérons qu'il y a contre-indication à l'établissement de la garde partagée des deux (2) enfants mineurs vu leur jeune âge et qu'il n'est pas dans leur intérêt de modifier une routine établie depuis plus deux mois. » (`legal/piece_pdf-3.md`). {#port-refus}
+
+1. Dans la même lettre, elle écrit que « notre cliente réitère son offre à l'élargissement des droits d'accès du père auprès de leurs enfants », et propose des nuitées ({§par19-offre-nuitees}). {#port-offre-avril}
+
+1. *La lettre du 27 avril déclare contraire à l'intérêt des enfants de modifier la routine, et propose des nuitées qui la modifient. L'élargissement que le paragraphe 19 dit « prévu » est offert dans cette même lettre ; le projet du 13 août l'organise ensuite* ({§port-refus}, {§port-offre-avril}, {§par19-critere-sans-reserve}, {§par19-offres-aout}). {#port-prevu-proscrit}
+
+1. *Jusqu'au 27 avril 2015, l'horaire du dimanche est celui que le demandeur a demandé. À compter de cette lettre, la partie adverse invoque le maintien de la routine pour refuser la garde partagée. Le paragraphe 20 rapporte la demande et omet cette réponse* ({§port-dimanche}, {§port-refus}, {§par19-dimanches}, {§par19-maintien}, {§port-allegations/c}). {#port-imputation}
+
+1. Le demandeur soutient que la stabilité est protégée parce qu'un changement dans leur vie a un coût pour les enfants. Au moment d'une séparation, elle se mesure à la vie qu'ils menaient avec leurs deux parents, et non à la routine qui a suivi le départ de l'un d'eux. {#port-stabilite}
+
+1. Dans le courriel du 11 juin 2013, Me Ayoub écrivait : « cela créé un précédant, c'est à dire une routine s'instaure entre toi et les enfants et souvent ce qui fonctionne bien les juges hésitent à les changer » (`legal/piece_pdf-1.md`, ¶ 4 ; {§ax1-routine-judiciaire}). {#port-precedent}
+
+1. Le demandeur soutient qu'en comptant sur cette hésitation, Me Ayoub en connaissait la raison : un changement a un coût pour les enfants ({§port-stabilite..port-precedent}). {#port-stabilite-connue}
+
+1. *La garde partagée proposée réduisait, pour les enfants, le changement causé par la séparation. La lettre du 27 avril invoque la stabilité pour maintenir ce changement. L'usage de la routine que le courriel de 2013 suggérait est ainsi mis en œuvre en 2015* ({§port-des-le-depart..port-refus}, {§port-stabilite..port-precedent}, {§par14-fonction-avril}). {#port-rebours}
+
+1. *Le reste du plan n'a pas été suivi à la lettre : la procédure d'urgence n'a pas été intentée et le demandeur a quitté lui-même la résidence* ({§par14-fonction-routine..par14-depart}). {#port-rebours-limite}
+
+1. La lettre du 27 avril ne nomme pas les circonstances qu'elle invoque. La formule « Compte tenu des circonstances » revient à l'article 6 du projet de consentement du 13 août 2015, sans autre précision dans l'extrait reproduit ({§par19-circonstances-lettre}, `legal/piece_pdf-5.md`). {#port-circonstances}
+
+1. Le demandeur rapproche ces circonstances des accusations antérieures. La lettre ne les identifie pas. Elle nomme l'âge et la routine ; elle ne donne pas la rare disponibilité du père comme raison du refus ({§port-refus}, {§port-accusations}, {§par14-absence-explication..par14-lettre-septembre}). {#port-referent}
+
+1. *Les deux lettres d'avril invoquent le même jeune âge, l'une pour proposer la garde partagée, l'autre pour la refuser* ({§port-demande}, {§port-refus}). {#port-age}
+
+1. *Deux caractérisations du demandeur figurent dans les écrits : celle d'un père violent, dans le courriel du 11 juin 2013, et celle d'un père peu impliqué, dans la requête du 19 novembre 2015* ({§port-violence-2013}, {§p1-declarations}). {#port-deux-portraits}
+
+1. *La première ne figure ni dans les lettres de la partie adverse de 2015 versées au dossier, ni dans la requête. La seconde ne figure pas dans ces lettres ; elle apparaît dans la requête* ({§ax1-requete-2015}, {§par14-absence-explication..par14-lettre-septembre}). {#port-portrait-choisi}
+
+#### La transition proposée et la condition du demandeur (paragraphe 23)
+
+1. Le projet de consentement du 13 août 2015 prévoit trois nuits par quinzaine chez le père, puis quatre, cinq et six, la dernière étape commençant le 26 août 2018. La garde y demeure confiée à la mère (`legal/piece_pdf-5.md`, articles 6 et 7). {#port-projet}
+
+1. *Le passage d'une étape à l'autre y dépend uniquement de dates ; aucun autre critère n'est énoncé* ({§ax1-progression-nuitees..ax1-conditions-progression}). {#port-sans-critere}
+
+1. *La partie adverse a donné des motifs pour refuser la garde partagée. Les textes examinés n'expliquent ni le nombre de nuits proposé, ni la durée de trois ans, ni les intervalles entre les étapes* ({§port-refus}, {§port-sans-critere}, {§par19-restrictions-inexpliquees}). {#port-non-raisonnee}
+
+1. Selon le demandeur, les séjours d'une seule nuit proposés le 27 avril ne laissaient pas aux enfants assez de temps pour s'adapter ({§par19-adaptation}). {#port-adaptation}
+
+1. Le 2 septembre 2015, l'avocat du demandeur écrit que « notre client est tout à fait disposé à établir une progression dans les droits d'accès auprès des enfants ». Il demande d'ajouter à cette progression une garde en alternance 2-2-3 à compter du 7 février 2016 (`legal/piece_pdf-6.md`, d). {#port-reponse}
+
+1. Le 3 septembre 2015, Me Ayoub se réjouit que le demandeur soit disposé à une progression, puis écrit : « Toutefois, notre cliente considère qu'il est prématuré à ce stade-ci d'entrevoir l'aménagement d'une garde partagée dès février 2016. » (`legal/piece_pdf-7.md`). Elle ne propose aucune autre date. {#port-premature}
+
+1. Dans la même lettre, elle voit dans la position du demandeur « un discours contradictoire » (`legal/piece_pdf-7.md`). {#port-contradictoire}
+
+1. Le 9 octobre 2015, le demandeur écrit à la défenderesse : « je te le répète Élise, je suis prêt a n'importe quel arrangement pour la garde des enfants dans la mesure ou cet arrangement fasse parti d'une transition vers une garde partagée. » (`legal/piece_thread-15_courriels_8-9-octobre-2015.md`, C1). {#port-condition}
+
+1. Vingt-trois minutes plus tard, la défenderesse lui répond : « je t'ai proposé une transition, tu l'as refusé car elle n'était pas raisonnable pour toi dans le temps ». Elle ajoute : « tu ne les prends jamais » (`legal/piece_thread-15_courriels_8-9-octobre-2015.md`, C2). {#port-reponse-octobre}
+
+1. *Le demandeur conteste le sens général que prennent les mots « refuse toujours » sans cette condition, que la défenderesse connaissait. Quarante et un jours après cet échange, le paragraphe 23 rapporte le refus et omet la condition* ({§port-condition..port-reponse-octobre}, {§port-allegations/e}). {#port-p23}
+
+1. *Les positions sur la garde ne se rejoignent pas : le 2 septembre, le demandeur propose une date pour la garde partagée ; la partie adverse l'écarte et n'en propose aucune autre. En l'absence d'entente, les enfants demeurent sous la garde de leur mère, et les accès du dimanche se poursuivent sans nuitée* ({§port-reponse..port-reponse-octobre}, {§par19-regime-sans-nuitee}, {§par19-dimanches}). {#port-defaut}
+
+#### Ce que le demandeur cherchait
+
+1. Le 27 février 2015, quatre jours après son départ, dans un échange sur le statut du couple, le demandeur mentionne à la défenderesse « les conseils que ta soeur t a données l'été il y a 2 ans » (`legal/piece_thread-18_email-163.md`). {#port-conseils}
+
+1. Selon le demandeur, il cherchait moins un calendrier qu'une confirmation de la bonne foi de la partie adverse. Les circonstances invoquées ne lui étaient pas nommées ; il ne pouvait ni les vérifier, ni prévoir ce qu'elles justifieraient ensuite. Il craignait aussi que le temps passé seul avec les enfants suscite de nouvelles accusations. {#port-signal}
+
+1. Selon le demandeur, cette confirmation pouvait prendre deux formes : une explication fondée sur l'intérêt des enfants, ou l'abandon d'une position qui ne pouvait être expliquée. {#port-deux-formes}
+
+1. Selon le demandeur, il n'a reçu ni l'une ni l'autre. {#port-ni-une-ni-autre}
+
+1. *Le 19 novembre 2015, la requête avance un motif nouveau, la rare disponibilité du père* ({§par14-ecrits-2015}, {§par14-repartition-soins}). {#port-motif-nouveau}
+
+#### Les paragraphes 13, 31 et 59
+
+1. *Paragraphe 13 : les accès pratiqués chez les grands-parents, sans nuitée, ne demandaient aucun aménagement dans le logement du demandeur. La lettre du 13 août rattachait l'offre d'aide à l'aménagement aux couchers proposés* ({§par19-p13-lien-couchers}, {§par19-p13-amenagement-inutile}). {#port-p13}
+
+1. Selon le demandeur, il n'avait pas aménagé les chambres parce qu'il attendait une entente prévoyant des couchers chez lui ({§par19-p13-amenagement}). {#port-p13-attente}
+
+1. *Paragraphe 31 : la demande du 10 août 2015 a été faite. Le 2 septembre, l'avocat du demandeur écrit que « monsieur David ne consent pas à ce que votre cliente prenne toutes les décisions en ce qui concerne les enfants ». La requête rapporte la première position et omet la seconde* (`legal/piece_pdf-6.md`, b ; {§port-allegations/f}, {§par19-messages-joints}, {§par19-position-decisions}). {#port-p31}
+
+1. *Paragraphe 59 : le 3 septembre, la défenderesse consent à ce que le demandeur ait le premier choix des vacances de l'été 2016, et son avocate se dit ouverte aux décisions conjointes. Ces accommodements laissent entier le désaccord sur la garde partagée* (`legal/piece_pdf-7.md` ; {§port-premature}). {#port-p59}
+
+#### Ce que la défenderesse savait
+
+1. *Les accusations sont les siennes ; la lettre du 27 avril est écrite en son nom et lui est transmise en copie ; elle a répondu elle-même à la condition du demandeur* (`legal/piece_pdf-3.md` ; {§port-accusations}, {§par19-connaissance}, {§port-reponse-octobre}). {#port-connaissance-raisons}
+
+1. Selon le demandeur, il ne lui a pas expliqué pourquoi il tenait à la présence de tiers ({§par19-raison-non-donnee}). {#port-raison-tiers}
+
+1. *La requête décrit aussi le rôle du demandeur pendant la vie commune, aux paragraphes 6 et 15 à 17. La défenderesse connaissait ce rôle : elle organisait et exerçait avec lui les soins des enfants* ({§ax4-coordination-quotidienne}, {§ax4-participation..ax4-portrait-vie-commune}, {§par04-connaissance}). *Le constat du paragraphe 7 est examiné séparément* ({§par07r-these-generale}). {#port-vie-commune}
+
+1. *La requête fait de ce portrait l'explication de la séparation (paragraphe 6 : « ce qui causait de grandes frictions dans le couple »), du refus de la garde partagée (paragraphes 14 à 17) et de l'entente alléguée (paragraphe 18 : « Les parties ont donc convenu »)* (`legal/piece_document-1.md`). {#port-portrait-fonction}
+
+1. Le 11 janvier 2016, le demandeur lui écrit : « Dans ta requête, tu dis que j'ai été un père qui n'était pas impliqué avec Alexia quand j'étais à la maison […] ». La défenderesse répond : « J'ai dit à l'avocat d'enlever cette partie car je ne voulais pas que cela soit écrit comme ça elle m'a seulement demandé si tu t'en occupais 50% du temps et si tu es honnête tu saurais que non. » (`legal/piece_thread-12_email-16.md`). {#port-retrait}
+
+1. Dans la même réponse, elle ne soutient pas que le portrait est exact et ne dit pas quand elle a demandé ce retrait. Elle maintient son reproche sur les accès (`legal/piece_thread-12_email-16.md`). {#port-retrait-portee}
+
+1. Le 14 janvier 2016, trois jours après cette réponse, la requête est présentée au Tribunal en présence de la défenderesse. Dans la version examinée, le portrait demeure. Le procès-verbal ne rapporte pas le contenu de son témoignage ({§ax2-audience-14-janvier..ax2-presence}, {§ax2-temoignage-contenu..ax2-version-examinee}). {#port-audience}
+
+1. Le demandeur soutient qu'au 19 novembre 2015, la défenderesse savait, pour avoir organisé et exercé avec lui les responsabilités décrites à l'axe de la participation, que les paragraphes 6 et 15 à 17 donnaient de son rôle un portrait inexact. Il invoque aussi la distinction qu'elle fait le 11 janvier 2016 entre ce portrait et son grief sur le temps de soins ({§port-serment}, {§port-vie-commune}, {§port-retrait..port-retrait-portee}). {#port-connaissance}
+
+1. *Le grief que la défenderesse exprime elle-même, avant et après l'audience, est autre : le demandeur ne s'occupait pas des enfants « 50% du temps ». La requête ne présente pas ce grief au Tribunal* ({§ax2-grief-reel}, {§ax2-stable}, {§ax2-requete-presentee}). {#port-grief}
+
+1. Le demandeur soutient que, si ce grief fondait la demande, c'est lui qu'il fallait soumettre au Tribunal, qui aurait pu en apprécier l'exactitude et la suffisance ({§ax2-juge-insuffisant}). {#port-grief-soumettre}
+
+#### La cause de la saisine, selon la déclaration de 2019
+
+1. Le 21 octobre 2019, dans une déclaration assermentée rédigée par Me Ayoub, la défenderesse affirme : « Puisque le défendeur refusait de régler le litige à l'amiable, j'ai été obligée de saisir le Tribunal afin de faire valoir les droits de nos enfants; » (pièce P-42, paragraphe 3 ; `legal/piece_document-3.md`). {#port-p3-2019}
+
+1. *Le demandeur propose une garde partagée par une lettre transmise le 20 avril, une progression datée le 2 septembre, puis, le 9 octobre, « n'importe quel arrangement » y menant. La partie adverse refuse la garde partagée en avril, juge prématurée l'échéance de février 2016 et n'en propose aucune autre. Le paragraphe 3 attribue la saisine au refus du demandeur, sans mentionner ces propositions* ({§port-demande..port-refus}, {§port-reponse..port-premature}, {§port-condition}). {#port-p3-refus}
+
+1. Quant aux « droits de nos enfants », les raisons opposées à la garde partagée ont changé, en plus de l'âge des enfants : {#port-motifs}
+   a) le 11 juin 2013, dans le courriel de Me Ayoub à la défenderesse, la violence conjugale et la compromission ({§port-violence-2013}, {§ax1-allegations-graves}) ;
+   b) le 27 avril 2015, la routine ({§port-refus}) ;
+   c) le 19 novembre 2015, la rare disponibilité du père (requête, paragraphe 15).
+
+1. Le 16 septembre 2016, après le jugement, la défenderesse explique son refus par « leur besoin et le passé que nous avions vécus », « EN PLUS de notre incapacité à se comprendre », puis évoque le « lien d'attachement » des enfants (`legal/piece_thread-6_email-295.md` ; `legal/piece_thread-6_email-6.md`). {#port-raisons-2016}
+
+1. *L'incapacité à se comprendre et le lien d'attachement ne figurent ni dans la lettre du 27 avril 2015, ni parmi les motifs que le courriel du 11 juin 2013 propose de plaider, ni aux paragraphes 14 à 17 de la requête* ({§port-refus}, {§port-raisons-2016}, {§ax1-motifs-requete}). {#port-raisons-absentes}
+
+1. Elle écrit aussi : « Ma vie aurait été bien plus simple en garde partagée, je le sais. Mais je savais qu'on ne se comprendrait pas plus et que c'est eux qui en paieraient le prix. » (`legal/piece_thread-6_email-295.md`). {#port-savais}
+
+1. *La garde demandée demeure la même ; le motif change* ({§port-motifs..port-raisons-absentes}, {§ax1-motifs-successifs..ax1-fonction-motifs}). {#port-constance}
+
+1. *Le 11 juin 2013, Me Ayoub propose une garde exclusive et des accès sans coucher. Le 27 avril 2015, la garde partagée est refusée ; le 3 septembre, l'échéance de février 2016 l'est à son tour. Le 19 novembre 2015, la défenderesse demande la garde et affirme vrai un portrait du demandeur dont elle se distancie le 11 janvier 2016. Le 14 janvier 2016, la requête est présentée, et ce portrait y demeure* ({§port-violence-2013}, {§port-refus}, {§port-premature}, {§port-serment}, {§port-retrait..port-audience}). {#port-enchainement}
+
+1. Le demandeur soutient que cette suite ne s'explique pas par une erreur isolée : les motifs changent, la garde recherchée demeure, et l'intérêt des enfants est invoqué au soutien de motifs qui ne décrivent pas leur situation ({§port-constance..port-enchainement}). {#port-enchainement-these}
+
+1. Le demandeur soutient que la requête cherchait à faire consacrer la garde maternelle déjà recherchée ({§port-constance}). {#port-fin-poursuivie}
+
+1. Le demandeur soutient qu'une demande qui limite la place d'un parent auprès de ses enfants doit présenter fidèlement leur situation. Un portrait inexact ne fait pas valoir leurs droits, quelle que soit la conviction de la personne qui le présente. Il fait de leur intérêt un argument ({§port-portrait-fonction}, {§port-connaissance}). {#port-portrait-fidele}
+
+#### La disposition de chaque parent envers l'autre
+
+1. Le demandeur soutient que la disposition de chaque parent à faire une place à l'autre fait partie de la situation des enfants. Une garde partagée la suppose des deux côtés. {#port-disposition}
+
+1. Dans le courriel du 11 juin 2013, Me Ayoub conseille à la défenderesse de retenir un fait pour « l'utiliser contre lui dans une future procédure ». Au sujet de la date de celle-ci, elle écrit : « Une pierre deux coups. La procédure et tu lui gâche ses vacances comme il te le fait toujours. » (`legal/piece_pdf-1.md`, ¶¶ 2 et 7 ; {§ax1-utilite-procedurale}). {#port-dispo-2013}
+
+1. En 2015, le demandeur propose « un contact optimal entre l'enfant et les deux (2) parents », puis, le 2 septembre, une progression où la défenderesse choisirait ses jours selon ses cours de danse (`legal/piece_pdf-2.md` ; {§par14-proposition-septembre}). {#port-dispo-demandeur}
+
+1. *La partie adverse fait aussi des offres : des nuitées en avril et en août ; en septembre, le premier choix des vacances de l'été 2016* ({§port-offre-avril}, {§port-projet}, {§port-p59}). {#port-dispo-offres}
+
+1. *Ces offres laissent la garde à la mère. Aux demandes de garde partagée, la partie adverse répond par des motifs qui changent, puis par une requête qui décrit le demandeur comme un père peu impliqué* ({§port-dispo-offres}, {§port-constance}, {§port-portrait-choisi}). {#port-dispo-reponses}
+
+1. Le demandeur soutient que, pris ensemble, ces actes ne montrent pas une partie adverse disposée à partager la garde avec lui ({§port-dispo-2013..port-dispo-reponses}, {§port-enchainement}). {#port-dispo-these}
+
+1. *La requête décrit la disposition du demandeur par ses refus (paragraphes 23, 28 et 30) et celle de la défenderesse par ses accommodements (paragraphe 59)* (`legal/piece_document-1.md`). {#port-dispo-requete}
+
+#### Un même régime, une autre raison
+
+1. Selon le demandeur, au moment de l'audience du 14 janvier 2016, il estimait que la confiance nécessaire à une garde partagée n'existait plus. Il ne conteste pas le régime fixé alors. {#port-regime}
+
+1. Selon le demandeur, il a accepté ce régime parce qu'il jugeait la perte de temps avec ses enfants moins lourde, pour eux, qu'un affrontement prolongé entre leurs parents. {#port-moindre-cout}
+
+1. Le demandeur soutient que ce régime convenait alors pour une autre raison que celles des paragraphes 14 à 17 : la confiance entre les parents était perdue, et la partie adverse n'était pas disposée à partager la garde. La requête n'expose pas cette raison ({§port-regime}, {§port-dispo-these}, {§port-signal..port-motif-nouveau}). {#port-autre-raison}
+
+1. Le demandeur soutient que des horaires proposés sans explication ont contribué à cette perte de confiance, et que la requête l'a confirmée ({§port-non-raisonnee}, {§port-ni-une-ni-autre..port-motif-nouveau}). {#port-incapacite}
+
+#### Ce que le demandeur ne soutient pas
+
+1. Le demandeur ne soutient pas que la défenderesse a exclu la garde partagée à toute échéance, ni qu'elle porte seule l'échec des négociations, ni que le jugement aurait été différent. {#port-non-soutenu}
+
+---
+
+## Notes de rédaction
+
+1. **Provisoire, à revoir avec le demandeur :** K5 (`port-referent` à `port-portrait-choisi`), K7 (`port-p23`) et K11 (`port-regime` à `port-incapacite`). Le texte suit de près la proposition du réviseur.
+2. **Écrits de 2020 (P358).** `port-2020` est placé dans le corps par exception : il sert à établir la reconnaissance d'un effet, comme le message de 2016, non les faits de 2015. « Environ 5 ans » ne correspond pas exactement à 2013 ; l'identification du courriel repose sur le témoignage.
+3. **Disposition des parents (18.61).** Le mot « hostile » est exclu des blocs (`conventions.md`, P363 à P386) : le texte décrit les actes. Les phrases de `port-dispo-2013` sont de Me Ayoub, non de la défenderesse. À double tranchant : le ton du demandeur le 8 octobre 2015 (« envois moi ton huissier ») et le 16 septembre 2016 ; les messages conciliants de la défenderesse en 2016.
+4. **Qualification.** Abus, détournement des fins de la justice, instrumentalisation de l'intérêt de l'enfant, mauvaise foi et norme de faute (« savait ou devait savoir ») relèvent de la section de droit. Au dépôt de la requête, l'article 54.1 de l'ancien C.p.c. s'appliquait (18.25). Les comparaisons avec la maltraitance sont écartées (18.55 à 18.57).
+5. **« La requête n'expose pas ».** Le texte s'en tient à la requête. La défenderesse a témoigné le 14 janvier 2016 ; l'enregistrement est à obtenir.
+6. **Pièces à double tranchant non citées dans le corps.** 8 octobre 2015 : « Nous avons notre entente a l amiable » (demandeur) ; « tu refuses tout ce qui ta ete suggere » (défenderesse). 9 octobre : « mais tu refuses » ; offre d'un samedi sur deux (C4). 27 février 2015 : « Nous vivions chacun de notre côté ». 16 septembre 2016 : les reproches de la défenderesse sur la réduction des visites (« ça leur brise le cœur »), à n'employer qu'avec les raisons du demandeur.
+7. **Courriel du 11 juin 2013.** Recevabilité : `these_recevabilite_p1.md` (secret professionnel). Sans lui tombent `port-violence-2013`, `port-precedent` à `port-rebours`, `port-dispo-2013` et le premier terme de `port-enchainement` ; le reste tient.
+8. **Stabilité.** L'analyse complète du plan (18.59) est réservée à l'axe du plan de juin 2013. Il manque une source québécoise sur le fondement de la règle.
+9. **Conduite de la personne qui exprime des craintes (P505).** Aucune inférence n'est tirée d'un comportement. Les offres de nuitées de 2015 ne sont présentées ni comme un retrait, ni comme une preuve d'insincérité.
+10. **`port-autres-refus`.** À préciser par le témoignage : exemples, dates approximatives, ce qui a été dit.
+11. **Clavardage du 3 mars 2012.** Transcription à vérifier sur la capture (Photo id=4530), messages 4 et 13.
+12. **Paragraphe 59.** P605 l'admet et l'écarte ; décision du demandeur requise. **Paragraphe 28 :** traité au bloc `par28_29_mediation.md`.
