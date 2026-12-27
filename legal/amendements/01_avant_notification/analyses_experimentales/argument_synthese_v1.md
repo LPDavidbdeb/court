@@ -767,3 +767,9 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Antériorité :** quinze mois avant le courriel du 11 juin 2013, sans accusation.
 - **Réserves :** l'enfant était malade ; le message exprime une inquiétude, l'interdiction vient du message 4 ; deux occasions ne prouvent pas « toujours ». Transcription à vérifier sur la capture.
 - **Section v3 :** ajoutés `port-interdiction-2012`, `port-rassuree-2012`, `port-nuit-ailleurs`, `port-effet-depart`.
+
+### 18.49 Le logement distinct de 2011 (demandeur, 27 décembre 2026, 13 h 20)
+- **Fait (témoignage) :** ni la défenderesse ni Alexia n'ont mis le pied dans ce logement. Déjà au bloc du § 7 (`par07-riverside`, P593) ; ne plus le redemander. « La seule exception » (`ax2-exception-nuits`, `port-nuits-fevrier`) tient.
+- **Portée :** quatre mois au plus (`par07-hydro`), Alexia ayant de 16 à 19 mois, sans nuitée ni visite chez son père, deux ans avant les accusations. Pendant ces mois, il s'occupe d'elle ailleurs : routine du soir à la maison familiale les 9 et 16 février 2011 (E-46, E-52), journée avec elle le 7 mars 2011 (courriel à Catherine Liepins), médecin le 2 mai, piscine le 7 mai (E-62).
+- **Parallèle avec 2015 :** deux séparations de résidence, un même résultat, aucune nuit de l'enfant chez le père ; dans les deux cas, il la voit ailleurs. En 2011, aucune accusation ne l'explique.
+- **À double tranchant :** la défense y verra une habitude du père, qui n'accueille pas l'enfant chez lui. Tout dépend de la cause : refus de la défenderesse, ou logement que le demandeur tenait pour temporaire, en vue du retour (`par07-retour-vise`). Non intégré à la section avant que la cause soit connue.
