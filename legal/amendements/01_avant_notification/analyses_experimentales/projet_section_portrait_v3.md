@@ -34,6 +34,10 @@
 
 1. Selon le demandeur, pendant toute la vie commune, la défenderesse n'acceptait pas qu'il passe la nuit seul avec les enfants ({§ax2-restriction-nuits}). {#port-restrictions}
 
+1. Le 3 mars 2012, alors que le demandeur voulait dormir au chalet avec Alexia, malade, la défenderesse écrit à une amie qu'« il n'avait pas le droit de l'emmener » (`legal/piece_chat_caroline_chalet_3mars2012.md`, message 4). {#port-interdiction-2012}
+
+1. Dans le même échange, elle écrit : « que je ne sois pas rassurée qu'elle ne dorme pas ici » (`legal/piece_chat_caroline_chalet_3mars2012.md`, message 13). {#port-rassuree-2012}
+
 1. Selon le demandeur, les deux nuits de février 2013 passées seul avec Alexia, à la maison, pendant l'accouchement de Nicolas, ont été la seule exception ({annexe:annA5_sorties}, {§ax2-exception-nuits}). {#port-nuits-fevrier}
 
 1. Selon le demandeur, avant la naissance de Nicolas, la raison principale de cette restriction était l'âge d'Alexia. À compter du courriel du 11 juin 2013, ce furent des accusations ({§ax2-raison-age..ax2-raison-accusations}). {#port-raisons-restriction}
@@ -49,6 +53,10 @@
 1. *Elle précise ce qu'elle suppose des deux nuits. Elle ne nomme ni les « choses » qu'elle reproche au demandeur, ni ce qu'elle dit le voir faire à Alexia* ({§port-instance-2013}, {§port-raison-chalet}). {#port-non-nomme}
 
 1. Selon le demandeur, la défenderesse ne lui a jamais dit, de vive voix, ce qu'étaient ces « choses ». {#port-jamais-dit}
+
+1. *À seize mois d'écart, la défenderesse emploie le même mot. En 2012, elle n'est « pas rassurée » qu'Alexia ne dorme pas à la maison ; en 2013, la nuit à la maison était « au moins rassurant ». Dans les deux cas, elle refuse que l'enfant dorme ailleurs avec son père, sans elle* ({§port-interdiction-2012..port-rassuree-2012}, {§port-instance-2013}, {§par19-refus-chalet}). {#port-nuit-ailleurs}
+
+1. *Pendant la vie commune, cette restriction laissait au demandeur les soins quotidiens, puisqu'il vivait avec les enfants. Après son départ, toute nuit chez lui était une nuit ailleurs* ({§port-nuit-ailleurs}). {#port-effet-depart}
 
 1. *La défenderesse date la fin de ses accusations du départ du demandeur, non d'un changement dans sa conduite. Aucun écrit au dossier ne les retire en 2015* ({§port-fin-accusations}, {§par19-sort-allegations}). {#port-non-retirees}
 
@@ -208,4 +216,5 @@
 9. **Conduite de la personne qui exprime des craintes (P505).** `port-aucune-conclusion` et `port-gravite` appliquent la règle : aucune inférence n'est tirée d'un comportement. Les offres de nuitées de 2015 ne sont donc présentées ni comme un retrait, ni comme une preuve d'insincérité.
 10. **Portée de la restriction.** Nuitées seul avec les enfants, à la maison comme ailleurs ; les deux nuits de février 2013 sont l'exception (demandeur, 27 décembre, 12 h 46) ; les journées et les soirées seul sont documentées (17 janvier 2014 ; annexe A-1, soirs de danse). La présence de témoins, après la séparation, répond aux accusations, non à cette restriction.
 11. **Message de Me Ayoub du 20 avril 2020** (« t'accrocher à un courriel », `legal/piece_thread-4_email-4.md`) : en note seulement, selon la règle P358 (écrits de 2016 et de 2020).
-12. **Harmonisé le 27 décembre 2026 :** `par19-restrictions-vie-commune` et `par19-echange-chalet`. Reste à décider : `par19-continuite-cadre` et `par19-cadre-reconduit`.
+12. **Clavardage du 3 mars 2012.** La transcription comporte des passages incertains ; vérifier le message 13 sur la capture (Photo id=4530) avant le dépôt.
+13. **Harmonisé le 27 décembre 2026 :** `par19-restrictions-vie-commune` et `par19-echange-chalet`. Reste à décider : `par19-continuite-cadre` et `par19-cadre-reconduit`.
