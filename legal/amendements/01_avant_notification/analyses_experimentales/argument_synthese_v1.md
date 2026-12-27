@@ -604,3 +604,22 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **À corriger au bloc 14-17, avec son accord :** `par14-dementi`, « dit avoir demandé le retrait trois jours avant l'audience » date la demande ; c'est le courriel qui est daté. Lire « dit, trois jours avant l'audience, avoir demandé le retrait ».
 - **Apport pour J8 :** dans le même courriel (C2), le demandeur rappelle avoir proposé une transition vers la garde partagée « sur une période de 6 a 8 mois ». À opposer aux trois ans du projet d'août. Rappel écrit en janvier 2016, non pièce contemporaine de l'offre.
 - **Texte proposé :** « *Le 9 octobre 2015, la défenderesse écrit au demandeur qu'il a refusé la transition proposée « car elle n'était pas raisonnable pour toi dans le temps ». Quarante et un jours plus tard, elle affirme solennellement qu'il « refuse toujours de les recevoir à son nouvel appartement ».* / *Le 11 janvier 2016, le demandeur lui reproche d'être décrit comme « un père qui n'était pas impliqué avec Alexia quand j'étais à la maison ». Elle répond : « J'ai dit à l'avocat d'enlever cette partie car je ne voulais pas que cela soit écrit comme ça ». Elle maintient qu'il ne s'occupait pas de l'enfant « 50% du temps ».* / Le demandeur soutient qu'elle connaissait le contexte omis lorsqu'elle a affirmé la requête, et qu'elle savait, avant l'audience, que ce portrait n'était pas celui qu'elle voulait présenter. »
+
+### 18.33 J13 : à quoi répond la défenderesse le 11 janvier 2016 (demandeur, 27 décembre 2026, 11 h 32 ; fil relu en entier dans Gmail, `15231cda884c814c`)
+- **Elle répond point par point, dans l'ordre du message du demandeur (17 h 39 → 18 h 02) :**
+
+| Le demandeur | La défenderesse |
+|---|---|
+| Revenu de 74 000 $ | « J'étais en arrêt de travail » |
+| Tarif de la garderie d'Alexia | « c'est quasi le même prix par jour » |
+| Majoration de 20 % | « Je t'ai offert de les prendre une fin de semaine sur deux ce que tu refuses de faire donc le 20% je n'ai pas le choix d'engager de l'aide. » |
+| Portrait du père non impliqué, « pour arriver a ses fins why not !! » | « J'ai dit à l'avocat d'enlever cette partie car je ne voulais pas que cela soit écrit comme ça […] » |
+| Dépenses de plus de 23 000 $ | « Oui ça coûte plus de 23k$ par année que tu le crois ou non. » |
+
+- **Effets :**
+  1. « Cette partie » est sans équivoque : quatrième réponse au quatrième reproche. L'objection ne vise que notre citation incomplète, non la pièce.
+  2. Elle conteste les autres reproches ; sur le portrait, elle ne le défend pas comme vrai. Elle dit ne pas en vouloir, puis maintient un grief plus étroit (« 50% du temps »).
+  3. La distinction est délibérée : dans le même message, elle *maintient* le reproche sur les accès (« une fin de semaine sur deux ce que tu refuses ») et *se distancie* du portrait. Confirme que ce courriel ne vaut pas pour les §§ 19 à 24 ; à citer, défavorable sur ce point.
+- **Date de la demande :** non donnée. Le passé composé et la question de l'avocate (« elle m'a seulement demandé ») évoquent la préparation du texte, sans l'établir.
+- **Texte de 18.32, second paragraphe, remplacé :** « *Le 11 janvier 2016, le demandeur écrit : « Dans ta requête, tu dis que j'ai été un père qui n'était pas impliqué avec Alexia quand j'étais à la maison ». La défenderesse répond à chacun de ses reproches. À celui-ci, elle répond : « J'ai dit à l'avocat d'enlever cette partie car je ne voulais pas que cela soit écrit comme ça elle m'a seulement demandé si tu t'en occupais 50% du temps et si tu es honnête tu saurais que non ». Elle ne soutient pas que le portrait est exact. Dans le même message, elle maintient son reproche sur les accès.* »
+
