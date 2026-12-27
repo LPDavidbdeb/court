@@ -890,3 +890,23 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   2. « *Le plan impose pourtant d'abord aux enfants un tel changement : leur père relogé et des accès sans coucher. Il compte ensuite sur la stabilité pour que cette situation demeure.* » ({§ax1-etapes-plan})
   3. « *Le 27 avril 2015, la même avocate oppose à la garde partagée « une routine établie depuis plus deux mois », sans mentionner que les enfants vivaient auparavant chaque jour avec leurs deux parents.* » (`legal/piece_pdf-3.md` ; à vérifier sur la lettre entière)
 - **Sources pour l'avocat :** Éducaloi, « La garde des enfants à la rupture » (la stabilité, facteur important parmi d'autres ; le temps joue contre le parent qui n'a pas les enfants). Doctrine ou arrêt québécois sur le fondement de la stabilité : **à trouver**.
+
+### 18.60 De la suggestion à l'exécution : la stabilité à rebours (demandeur, 27 décembre 2026, 16 h 03)
+- **Position :** la suggestion de 2013 devient exécution en 2015. Dès le départ du demandeur, les enfants pouvaient retrouver avec chacun de leurs parents un contact proche de celui d'avant, ce qui aurait réduit le coût du départ. Me Ayoub associe plutôt leur intérêt au maintien de la routine nouvelle. Elle applique le principe à rebours, comme prévu.
+- **Retenu ; c'est l'énoncé le plus clair de l'argument sur la stabilité.** La question que pose la règle au moment d'une séparation est : quel régime réduit le plus le changement pour les enfants ? Le point de comparaison est leur vie d'avant, non les deux mois qui suivent.
+- **Appuis, dont deux affirmés sous serment par la défenderesse :**
+  - requête, § 14 : « Dès la rupture, le défendeur voulait instaurer une garde partagée, que la demanderesse a refusé » ;
+  - requête, § 4 : il loge « dans un appartement à proximité » ;
+  - lettre transmise le 20 avril 2015 (`piece_pdf-2.md`) : garde partagée 2-2-3 « afin de favoriser un contact optimal entre l'enfant et les deux (2) parents ». L'objectif que décrit le demandeur est écrit dans son offre ;
+  - 27 avril 2015 : il n'est « pas dans leur intérêt de modifier une routine établie depuis plus deux mois » ;
+  - 11 juin 2013 : même auteure, même mécanisme. Déjà retenu : `par14-fonction-avril`, `par14-maintien-transitoire`, `par18-routine-refus`.
+- **Calibrage :**
+  - « le même contact » : non, un départ le change toujours ; « un contact proche de celui d'avant ».
+  - « exécution du plan » : partielle. Pas de procédure d'urgence ; le départ est volontaire ; la lettre d'avril offre trois nuits sur quatorze. Ce qui est exécuté est le mécanisme : opposer la routine née de la séparation à la garde partagée.
+  - Le dimanche de 16 h à 20 h vient du demandeur jusqu'au 27 avril ; sa lettre, datée du 4 mars, n'est transmise que le 20 avril. La défense dira qu'il a laissé la routine s'installer. Réponse : § 14, la garde partagée était demandée et refusée dès la rupture.
+  - « contre les enfants, pour le bénéfice de la mère » : conclusion. Le constat suffit : la règle a servi à maintenir le changement et la garde maternelle recherchée depuis 2013.
+- **Texte proposé (remplace le troisième paragraphe de 18.59) :**
+  1. « *Le demandeur quitte la résidence le 23 février 2015 et s'installe à proximité. La requête reconnaît que, dès la rupture, il voulait une garde partagée et que la défenderesse l'a refusée* (requête, paragraphes 4 et 14). »
+  2. « *La lettre transmise le 20 avril 2015 propose une garde partagée « afin de favoriser un contact optimal entre l'enfant et les deux (2) parents »* » (`legal/piece_pdf-2.md`).
+  3. « *Le 27 avril, Me Ayoub répond qu'il n'est pas dans l'intérêt des enfants « de modifier une routine établie depuis plus deux mois »* » (`legal/piece_pdf-3.md`).
+  4. « *Le demandeur soutient que la stabilité des enfants devait se mesurer à leur vie avant le départ, et non à la routine qui l'a suivi. La garde partagée réduisait le changement ; la lettre invoque la stabilité pour le maintenir. Ce que le courriel de 2013 suggérait est ainsi mis en œuvre en 2015.* » ({§ax1-routine-judiciaire}, {§par14-fonction-avril})
