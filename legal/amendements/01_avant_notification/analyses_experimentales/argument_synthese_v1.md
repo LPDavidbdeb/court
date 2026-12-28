@@ -1000,3 +1000,16 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   1. *« Il n'a pas demandé. »* Aucun écrit retrouvé où le demandeur ou son avocat demande à la partie adverse de nommer les contre-indications ; la lettre du 2 septembre n'en demande pas. **À compléter par le demandeur.** Réponse possible : la charge de nommer une contre-indication revient à qui l'invoque.
   2. *Mme Écrement* offre le 16 septembre 2015 « un point de vue neutre quant au bien-être des enfants » ; la rencontre n'a pas eu lieu. La défense dira qu'il a écarté une source d'information. Réponse : les deux refus lui sont antérieurs et n'invoquent aucun avis professionnel.
 - **Section v4 :** `port-objet-debat`, `port-raisons-ecrites`, `port-evaluation`.
+
+### 18.69 Pourquoi le demandeur refusait (demandeur, 28 décembre 2026, 10 h 01 ; complète 18.68)
+- **Position :** il refusait parce qu'aucune base ne lui était fournie pour décider. La seule raison accessible était le maintien de la routine, au nom de la stabilité des enfants. Il l'a appliquée.
+- **Retenu.** « Tu refuses tout » (8 octobre) est donc l'effet de l'absence d'explication, non une raison du refus de la garde partagée. Répond aussi à l'objection « il n'a pas demandé » (18.68) : il a pris la partie adverse au mot (P392).
+- **Preuve contemporaine, protégée :** courriels du demandeur à Me Poirier. 27 avril 2015, le jour de la lettre (email-399) ; 8 mai 2015 (email-401). La raison n'est donc pas reconstruite après coup (P368). Le secret appartient au demandeur ; y renoncer est une décision à prendre avec son avocat, car la renonciation peut s'étendre au reste du fil :
+  - 8 mai : « malgré l'entente déjà intervenue entre les parties » ; « une discussion couteuse et qui n'aboutira à rien » ;
+  - 12 mai (email-404) : ne plus avoir à donner son consentement ;
+  - 15 mai (email-475) : « raison principale », l'acclimatation des enfants ; transmission du courriel de 2013 ;
+  - 21 mai (email-476) : trois options « non négociables ».
+- **Calibrage :**
+  1. Ne pas dire « je refuse tout » : le 2 septembre, il accepte la progression ; le 9 octobre, « n'importe quel arrangement » menant à la garde partagée. Le reproche du 8 octobre vise aussi la pension, la médiation et l'entente.
+  2. **Plusieurs raisons coexistent dans la section** : routine, présence de tiers, acclimatation, confiance. La défense dira que ses motifs changent, comme il le reproche à l'autre partie. Les ordonner : (a) raison centrale, aucune explication ne permettait d'évaluer un changement, donc la routine ; (b) les accusations expliquent la forme des accès (tiers, sans nuitée) ; (c) l'acclimatation vise la seule offre d'avril ; (d) la confiance est la condition du passage à la garde partagée.
+- **Section v4 :** `port-routine-appliquee`, `port-routine-progression`, `port-refus-application`.

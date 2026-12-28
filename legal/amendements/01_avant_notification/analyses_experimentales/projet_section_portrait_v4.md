@@ -152,6 +152,12 @@
 
 1. Le demandeur soutient qu'il ne pouvait, à partir de ces raisons, ni vérifier que le refus répondait à la situation des enfants, ni y consentir en connaissance de cause ({§port-contre-indication}, {§port-raisons-ecrites}). {#port-evaluation}
 
+1. Selon le demandeur, la seule raison qu'on lui avait donnée et qu'il pouvait appliquer était le maintien de la routine, au nom de la stabilité des enfants. Sans explication lui permettant d'évaluer les changements proposés, il a gardé les accès tels qu'ils étaient ({§port-refus}, {§port-evaluation}, {§par19-maintien}). {#port-routine-appliquee}
+
+1. *Le 2 septembre 2015, il accepte de modifier cette routine, si la progression mène à la garde partagée* ({§port-reponse}). {#port-routine-progression}
+
+1. Le demandeur soutient que les refus que la requête lui reproche au paragraphe 23 appliquent la raison que la partie adverse lui avait opposée le 27 avril ({§port-allegations/e}, {§port-routine-appliquee}). {#port-refus-application}
+
 1. *La requête demande au Tribunal de confier la garde à la mère, chez qui les enfants vivent depuis la séparation. Elle explique cette situation par la rare disponibilité du père et par une entente (paragraphes 15 à 18). Elle ne mentionne pas la routine que la partie adverse avait opposée à la garde partagée en avril* ({§par14-raison-requete..par14-repartition-soins}, {§par14-origine-routine}, {§par14-substitution}). {#port-cause-omise}
 
 #### La transition proposée et la condition du demandeur (paragraphe 23)
@@ -296,3 +302,4 @@
 11. **Clavardage du 3 mars 2012.** Transcription à vérifier sur la capture (Photo id=4530), messages 4 et 13.
 12. **Paragraphe 59.** P605 l'admet et l'écarte ; décision du demandeur requise. **Paragraphe 28 :** traité au bloc `par28_29_mediation.md`.
 13. **Rétabli le 28 décembre 2026 :** `port-criteres-neutres`, thèse du demandeur (v3, `port-deux-portraits`) retirée à tort de la v4 en réponse à K5. Réserve du réviseur : la disponibilité comparée peut distinguer les parents ; « en eux-mêmes » y répond. Réserve de droit sur l'âge : 18.65.
+14. **`port-routine-appliquee` :** raison écrite le jour même (27 avril 2015) et le 8 mai 2015, dans des courriels du demandeur à Me Poirier (`piece_thread-100_email-399.md`, `piece_thread-100_email-401.md`). Secret professionnel du demandeur : non cités dans le corps ; renonciation à évaluer avec son avocat (18.69).
