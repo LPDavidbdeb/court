@@ -166,7 +166,15 @@
 
 1. Selon le demandeur, il ne connaissait aucune contre-indication à la garde partagée. Il n'a pas demandé de nouveau à la partie adverse d'en nommer une ; il a attendu qu'elle le fasse. {#port-attente}
 
-1. Le demandeur soutient que la requête était l'occasion de la nommer, puisque les raisons du refus y étaient exposées au Tribunal. Les paragraphes 14 à 17 n'en donnent pas d'autre que l'âge des enfants et une rare disponibilité du père, qu'il conteste ({§port-aucune-vue}, {§port-cause-omise}, {§port-age-contexte}). {#port-requete-reponse}
+1. *Les paragraphes 14 à 17 situent le refus « Dès la rupture » et l'expliquent par l'âge des enfants et la rare disponibilité du père. Cette seconde raison ne figure dans aucune lettre de 2015 versée au dossier* ({§par14-allegations}, {§par14-absence-explication..par14-lettre-septembre}). {#port-raison-anterieure}
+
+1. Le demandeur soutient que la requête donne ainsi, après coup, un contenu aux circonstances que la lettre du 27 avril ne nommait pas ({§port-circonstances}, {§port-raison-anterieure}, {§par14-substitution}). {#port-contenu-apres-coup}
+
+1. Selon le demandeur, les seules préoccupations qu'il connaissait au moment de son départ concernaient la sécurité des enfants. Rien ne lui indiquait que sa participation à leurs soins serait remise en question ({§port-violence-2013}, {§port-raisons-restriction}). {#port-preoccupations-connues}
+
+1. Le demandeur soutient que, dans les deux cas, la raison du refus ne lui a pas été donnée. Si les circonstances visaient les accusations, la requête ne les mentionne pas et leur substitue une autre raison. Si elles visaient sa disponibilité, la lettre du 27 avril ne le lui disait pas ({§port-circonstances}, {§ax1-requete-2015}, {§port-raison-anterieure}). {#port-alternative}
+
+1. Le demandeur soutient que les enfants et lui avaient intérêt à ce que cette question soit éclaircie : les accusations étaient-elles retirées ou maintenues ? Ni la lettre du 27 avril ni la requête ne le disent ({§port-non-retirees}, {§port-circonstances}, {§ax1-requete-2015}). {#port-eclaircir}
 
 #### La transition proposée et la condition du demandeur (paragraphe 23)
 

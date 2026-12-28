@@ -1031,3 +1031,17 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Avantage :** une seule raison et ses conséquences ; répond d'avance à « ses motifs changent ».
 - **Limites :** en 2015, la disposition de la partie adverse est une question ouverte pour lui, non une certitude (20 décembre : « un choix à confirmer »). Il ne l'a pas écrit à la défenderesse. La défense dira que la méfiance venait de lui ; réponse : 2 septembre et 9 octobre 2015.
 - **Section v4 :** `port-raisons-liees`, à confirmer.
+
+### 18.72 La requête définit après coup les « circonstances » (demandeur, 28 décembre 2026, 10 h 13 ; corrige 18.70)
+- **Position :** les §§ 14 à 17 se replacent au moment de la séparation. Les raisons données au Tribunal y sont présentées comme celles d'alors ; elles définissent les « circonstances » du 27 avril et comblent l'absence documentaire. Avant le départ, les restrictions étaient justifiées par la sécurité ; après, cette préoccupation disparaît, remplacée par l'engagement historique du père. Il connaissait la première, non la seconde. Les enfants et lui avaient intérêt à ce que la sécurité soit éclaircie. La lettre du 27 avril maintient les accusations sans les nommer.
+- **Retenu ; corrige 18.70.** J'écrivais que la requête « n'en nomme pas d'autre ». Elle en nomme une nouvelle et la date de la séparation (« Dès la rupture […] a refusé puisque […] En effet »). Complète `par14-substitution` : la raison n'est pas seulement remplacée, elle est antidatée.
+- **Règle K5 par une alternative.** Il n'est plus nécessaire de prouver ce que visaient les « circonstances » :
+  - les accusations : la requête les tait et leur substitue autre chose ;
+  - la disponibilité : la lettre d'avril ne la nommait pas au père.
+  Dans les deux cas, la raison du refus ne lui a pas été donnée. La défense dira qu'il existe une troisième lecture (âge, routine, séparation récente) ; réponse : ces raisons étaient nommées à part, et la requête n'invoque plus la routine.
+- **Calibrage :**
+  1. Sécurité « avant la séparation » : à partir de juin 2013. Avant, la raison principale était l'âge (`ax2-raison-age`).
+  2. « La lettre maintient les accusations » : inférence. Écrire qu'elle ne dit pas si elles sont retirées ou maintenues.
+  3. **Le 11 janvier 2016 : indignation, oui ; surprise, non.** Son message : « c est assez bas, mais c'est drôle, mais ça m'étonne comme pu tan que ça de ta pars... pour arriver a ses fins why not !! » (`piece_thread-12_email-16.md`). « Surprise » serait contredit par ses propres mots. Ce que le message établit : il conteste le portrait dès qu'il en parle, et la défenderesse ne le défend pas.
+  4. Reproches antérieurs sur sa participation : recherche dans la boîte Gmail du demandeur, courriels d'Élise antérieurs au 23 février 2015 (« occupe », « aides », « disponible », « responsabilité », « seule avec »). Les seuls résultats datent de 2006 et 2007, avant la naissance des enfants. Aucun reproche trouvé de 2009 à 2015. Limites : recherche par mots ; peu de courriels d'Élise dans cette boîte pour ces années ; textos et autres boîtes non couverts. Écrire « aucun n'a été relevé dans les courriels consultés », non « aucun n'existe ».
+- **Section v4 :** `port-requete-reponse` retiré ; ajoutés : `port-raison-anterieure`, `port-contenu-apres-coup`, `port-preoccupations-connues`, `port-alternative`, `port-eclaircir`.
