@@ -140,6 +140,8 @@
 
 1. Le demandeur soutient que l'âge, la routine et la disponibilité ne désignent, en eux-mêmes, aucun parent. {#port-criteres-neutres}
 
+1. *L'âge ne prend un sens qu'avec un contexte. La lettre du 27 avril n'en nomme aucun. La requête en ajoute un : « les enfants sont jeunes et de plus, le défendeur était rarement disponible pour prendre soins d'eux » (paragraphe 15). C'est ce contexte que le demandeur conteste* (`legal/piece_document-1.md` ; {§port-circonstances}, {§ax4-termes-contestes..ax4-portrait-vie-commune}). {#port-age-contexte}
+
 1. *Deux caractérisations du demandeur figurent dans les écrits : celle d'un père violent, dans le courriel du 11 juin 2013, et celle d'un père peu impliqué, dans la requête du 19 novembre 2015* ({§port-violence-2013}, {§p1-declarations}). {#port-deux-portraits}
 
 1. *La première ne figure ni dans les lettres de la partie adverse de 2015 versées au dossier, ni dans la requête. La seconde ne figure pas dans ces lettres ; elle apparaît dans la requête* ({§ax1-requete-2015}, {§par14-absence-explication..par14-lettre-septembre}). {#port-portrait-choisi}
