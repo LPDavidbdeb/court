@@ -202,6 +202,8 @@
 
 1. Selon le demandeur, il n'a reçu ni l'une ni l'autre. {#port-ni-une-ni-autre}
 
+1. Selon le demandeur, ses raisons se tiennent. Une garde partagée demande que chaque parent soit disposé à faire une place à l'autre, et c'est cette disposition qu'il cherchait à vérifier. En attendant, il a gardé la routine qu'on lui opposait et, après les accusations, la présence de tiers ({§port-disposition}, {§port-routine-appliquee}, {§port-p21}, {§port-signal}). {#port-raisons-liees}
+
 1. *Le 19 novembre 2015, la requête avance un motif nouveau, la rare disponibilité du père* ({§par14-ecrits-2015}, {§par14-repartition-soins}). {#port-motif-nouveau}
 
 #### Les paragraphes 13, 31 et 59
@@ -311,3 +313,4 @@
 12. **Paragraphe 59.** P605 l'admet et l'écarte ; décision du demandeur requise. **Paragraphe 28 :** traité au bloc `par28_29_mediation.md`.
 13. **Rétabli le 28 décembre 2026 :** `port-criteres-neutres`, thèse du demandeur (v3, `port-deux-portraits`) retirée à tort de la v4 en réponse à K5. Réserve du réviseur : la disponibilité comparée peut distinguer les parents ; « en eux-mêmes » y répond. Réserve de droit sur l'âge : 18.65.
 14. **`port-routine-appliquee` :** raison écrite le jour même (27 avril 2015) et le 8 mai 2015, dans des courriels du demandeur à Me Poirier (`piece_thread-100_email-399.md`, `piece_thread-100_email-401.md`). Secret professionnel du demandeur : non cités dans le corps ; renonciation à évaluer avec son avocat (18.69).
+15. **`port-raisons-liees` :** témoignage à confirmer par le demandeur (18.71).

@@ -1023,3 +1023,11 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   2. « La requête confirme qu'il n'en existait pas » : inférence tirée d'un silence. Écrire qu'elle n'en nomme pas d'autre.
   3. Limiter aux §§ 14 à 17. La défense invoquera ailleurs dans la requête le défaut de communication et le refus de médiation (§§ 28 et 57), critère distinct de la contre-indication (2009 QCCA 1268, par. 67).
 - **Section v4 :** `port-aucune-vue`, `port-question-posee`, `port-attente`, `port-requete-reponse`.
+
+### 18.71 La disposition des parents, raison qui relie les autres (demandeur, 28 décembre 2026, 10 h 05 ; corrige l'ordre de 18.69)
+- **Position :** la liste de 18.69 (routine, tiers, acclimatation, confiance) en oublie une, la disposition des parents l'un envers l'autre.
+- **Retenu.** La v4 ne l'employait que pour janvier 2016 (`port-dispo-these`, `port-autre-raison`), non pour les refus de 2015. Elle n'est pas une cinquième raison : elle relie les autres. La confiance porte sur cette disposition ; l'explication demandée en était le signe ; la routine et les tiers sont ce qui restait en attendant.
+- **Nouvel ordre :** (1) la garde partagée suppose deux parents disposés à se faire une place ; (2) il cherche à savoir si la partie adverse l'est, et l'explication attendue en est le signe (18.21) ; (3) en attendant, la routine opposée le 27 avril ; (4) les tiers, à cause des accusations ; (5) l'acclimatation, pour la seule offre d'avril. En novembre, la requête répond à (2).
+- **Avantage :** une seule raison et ses conséquences ; répond d'avance à « ses motifs changent ».
+- **Limites :** en 2015, la disposition de la partie adverse est une question ouverte pour lui, non une certitude (20 décembre : « un choix à confirmer »). Il ne l'a pas écrit à la défenderesse. La défense dira que la méfiance venait de lui ; réponse : 2 septembre et 9 octobre 2015.
+- **Section v4 :** `port-raisons-liees`, à confirmer.
