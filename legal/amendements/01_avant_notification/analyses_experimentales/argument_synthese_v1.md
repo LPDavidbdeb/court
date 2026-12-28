@@ -922,3 +922,15 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 ### 18.62 Section v4 (demandeur, 27 décembre 2026, 16 h 08 : « oui procède »)
 - `projet_section_portrait_v4.md` : 110 paragraphes, 13 pages. Intègre 18.51 à 18.61 et les observations K1 à K12. K5, K7 et K11 restent provisoires.
 - Longueur : la v3 comptait 82 paragraphes. Un resserrement est à prévoir une fois le fond arrêté.
+
+### 18.63 Texte sur la turpitude et l'instrumentalisation (transmis par le demandeur, 28 décembre 2026, 9 h 07)
+- **Contenu :** instrumentaliser consciemment l'intérêt de son enfant devant le tribunal détourne deux confiances, celle de l'enfant et celle de l'institution. Le texte réserve lui-même « turpitude » à la réflexion morale ou doctrinale.
+- **Déjà acquis :** la fin devenue moyen (`these_substitution_selon_auditoire.md`, I ; 18.55 à 18.57) ; l'indifférence du résultat (18.55, 18.58).
+- **Apport nouveau, retenu :** le procédé tire son efficacité d'une qualité du système. Plus le Tribunal est attentif à la protection des enfants, plus un portrait inexact peut peser. L'argument défend la norme au lieu de la critiquer (réserve « ne jamais plaider la mort de la norme »).
+- **Ce que le texte suppose sans le prouver :**
+  1. la *conscience* : à démontrer ; la plus forte pour les §§ 6 et 15 à 17 (soins organisés ensemble ; K8) ;
+  2. la *finalité personnelle étrangère* à l'intérêt des enfants : condition la plus disputée (C6 ; K10 ; email-295). La définition du demandeur et le texte de la v4 (`port-portrait-fidele`) n'en dépendent pas ; ne pas la réintroduire dans la demande.
+- **Droit :** le texte cite l'art. 51 C.p.c., en vigueur le 1er janvier 2016. La requête est du 19 novembre 2015 : ancien art. 54.1 (18.25). À trancher par l'avocat.
+- **« Turpitude » :** hors de la demande. Jugement moral, et rappel de la maxime « nul ne peut invoquer sa propre turpitude », que la défense pourrait retourner (section 16).
+- **Destination :** la doctrine pour le texte entier ; pour la demande, une phrase à la section de droit :
+  « *Le demandeur soutient que le Tribunal, tenu de décider dans l'intérêt des enfants, dépend de la fidélité du portrait qui lui est présenté. Plus il est attentif à leur protection, plus un portrait inexact peut peser sur sa décision. Que le régime fixé ait pu leur convenir pour une autre raison ne rend pas ce portrait exact.* »
