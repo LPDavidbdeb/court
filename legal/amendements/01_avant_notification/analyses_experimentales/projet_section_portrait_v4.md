@@ -108,7 +108,11 @@
 
 1. Par une lettre transmise le 20 avril 2015, l'avocat du demandeur propose une garde partagée 2-2-3, « afin de favoriser un contact optimal entre l'enfant et les deux (2) parents » et « Compte tenu du jeune âge des enfants » (`legal/piece_pdf-2.md`). {#port-demande}
 
+1. La même lettre énonce : « nous ne voyons aucune contre-indication à l'établissement d'une garde partagée » (`legal/piece_pdf-2.md`). {#port-aucune-vue}
+
 1. Le 27 avril 2015, Me Ayoub répond : « Compte tenu des circonstances, nous considérons qu'il y a contre-indication à l'établissement de la garde partagée des deux (2) enfants mineurs vu leur jeune âge et qu'il n'est pas dans leur intérêt de modifier une routine établie depuis plus deux mois. » (`legal/piece_pdf-3.md`). {#port-refus}
+
+1. *La question des contre-indications est ainsi posée par le demandeur le 20 avril. La réponse du 27 avril emploie le même mot, et lui oppose des circonstances non nommées, l'âge et la routine* ({§port-aucune-vue}, {§port-refus}). {#port-question-posee}
 
 1. Dans la même lettre, elle écrit que « notre cliente réitère son offre à l'élargissement des droits d'accès du père auprès de leurs enfants », et propose des nuitées ({§par19-offre-nuitees}). {#port-offre-avril}
 
@@ -159,6 +163,10 @@
 1. Le demandeur soutient que les refus que la requête lui reproche au paragraphe 23 appliquent la raison que la partie adverse lui avait opposée le 27 avril ({§port-allegations/e}, {§port-routine-appliquee}). {#port-refus-application}
 
 1. *La requête demande au Tribunal de confier la garde à la mère, chez qui les enfants vivent depuis la séparation. Elle explique cette situation par la rare disponibilité du père et par une entente (paragraphes 15 à 18). Elle ne mentionne pas la routine que la partie adverse avait opposée à la garde partagée en avril* ({§par14-raison-requete..par14-repartition-soins}, {§par14-origine-routine}, {§par14-substitution}). {#port-cause-omise}
+
+1. Selon le demandeur, il ne connaissait aucune contre-indication à la garde partagée. Il n'a pas demandé de nouveau à la partie adverse d'en nommer une ; il a attendu qu'elle le fasse. {#port-attente}
+
+1. Le demandeur soutient que la requête était l'occasion de la nommer, puisque les raisons du refus y étaient exposées au Tribunal. Les paragraphes 14 à 17 n'en donnent pas d'autre que l'âge des enfants et une rare disponibilité du père, qu'il conteste ({§port-aucune-vue}, {§port-cause-omise}, {§port-age-contexte}). {#port-requete-reponse}
 
 #### La transition proposée et la condition du demandeur (paragraphe 23)
 

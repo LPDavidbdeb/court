@@ -1013,3 +1013,13 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   1. Ne pas dire « je refuse tout » : le 2 septembre, il accepte la progression ; le 9 octobre, « n'importe quel arrangement » menant à la garde partagée. Le reproche du 8 octobre vise aussi la pension, la médiation et l'entente.
   2. **Plusieurs raisons coexistent dans la section** : routine, présence de tiers, acclimatation, confiance. La défense dira que ses motifs changent, comme il le reproche à l'autre partie. Les ordonner : (a) raison centrale, aucune explication ne permettait d'évaluer un changement, donc la routine ; (b) les accusations expliquent la forme des accès (tiers, sans nuitée) ; (c) l'acclimatation vise la seule offre d'avril ; (d) la confiance est la condition du passage à la garde partagée.
 - **Section v4 :** `port-routine-appliquee`, `port-routine-progression`, `port-refus-application`.
+
+### 18.70 « On ne demande pas ce que l'on sait ne pas exister » (demandeur, 28 décembre 2026, 10 h 04 ; corrige 18.68, objection 1)
+- **Position :** il n'a pas demandé quelles étaient les contre-indications, parce qu'il savait qu'il n'y en avait pas. Il a attendu la requête, qui le confirme : ce qu'elle avance est faux.
+- **Correction de 18.68.** La question avait été posée. La lettre transmise le 20 avril énonce : « nous ne voyons aucune contre-indication à l'établissement d'une garde partagée ». La réponse du 27 avril reprend le mot et devait en nommer une. L'objection « il n'a jamais demandé » perd l'essentiel de sa force.
+- **La requête comme réponse.** Les raisons du refus y sont exposées sous serment (§§ 14 à 17). Une contre-indication connue de la défenderesse y avait sa place. Il n'y a que l'âge et la disponibilité, contestée.
+- **Calibrage :**
+  1. « Savait qu'il n'en existait pas » : écrire « n'en connaissait aucune ». C'est ce que dit la lettre du 20 avril. « Savait » se heurterait à deux passages de la section (il ne pouvait ni vérifier les circonstances, ni évaluer le refus : `port-signal`, `port-evaluation`) et à sa position du 20 décembre (« un choix à confirmer »).
+  2. « La requête confirme qu'il n'en existait pas » : inférence tirée d'un silence. Écrire qu'elle n'en nomme pas d'autre.
+  3. Limiter aux §§ 14 à 17. La défense invoquera ailleurs dans la requête le défaut de communication et le refus de médiation (§§ 28 et 57), critère distinct de la contre-indication (2009 QCCA 1268, par. 67).
+- **Section v4 :** `port-aucune-vue`, `port-question-posee`, `port-attente`, `port-requete-reponse`.
