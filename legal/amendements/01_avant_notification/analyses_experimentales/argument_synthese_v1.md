@@ -983,3 +983,20 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Ce que l'âge peut déterminer :** le rythme des contacts, non le parent. C'est l'usage qu'en faisait la lettre du 20 avril (alternance 2-2-3 « Compte tenu du jeune âge »).
 - **Conséquence pour la requête, nouveau :** le § 15 reconnaît lui-même que l'âge ne suffit pas : « les enfants sont jeunes **et de plus**, le défendeur était rarement disponible ». Le portrait du père est le contexte qui fait pencher l'âge vers la garde exclusive. En avril, aucun contexte n'est nommé ; en novembre, celui qui est fourni est contesté. Le portrait est donc déterminant, non accessoire.
 - **Section v4 :** `port-age-contexte` ajouté après `port-criteres-neutres`.
+
+### 18.68 Le centre du débat : le déroulement des négociations (demandeur, 28 décembre 2026, 9 h 58)
+- **Recadrage :** la question n'est pas de savoir si la garde partagée était dans l'intérêt des enfants. Quelles contre-indications ont été données ? Le refus reposait-il sur une preuve ? Le débat a-t-il été écarté au profit d'une conclusion déjà recherchée ? Le père pouvait-il évaluer et décider avec ce qu'on lui fournissait ?
+- **Inventaire des raisons écrites par la partie adverse en 2015 :**
+  | Date | Raison | Ce qui manque |
+  |---|---|---|
+  | 27 avril | « circonstances », jeune âge, routine, entente alléguée | les circonstances ; un besoin propre aux enfants |
+  | 13 août | « circonstances », âge ; *de facto* la garde ; le père « visite les enfants uniquement quelques heures les dimanches » | en quoi trois nuits, puis quatre, cinq, six |
+  | 3 septembre | « prématuré » ; le père refuserait de les voir davantage | prématuré par rapport à quoi ; quelle échéance |
+  | 8 et 9 octobre | « tu refuses tout » ; transition « pas raisonnable pour toi dans le temps » | aucune raison tirée des enfants |
+  | 19 novembre | rare disponibilité du père | absente de toutes les lettres précédentes |
+- **Réponse :** aucune contre-indication propre à ces enfants, aucune évaluation, aucune incapacité du père n'est invoquée dans les extraits examinés. Le débat a été affirmé, non tenu.
+- **La conclusion précède-t-elle le débat ?** Établi : la garde à la mère est proposée le 11 juin 2013 et demeure ; les motifs changent. « Sans égard à la situation des enfants » dépasse la preuve : offres de nuitées, aide pour les meubles, art. 5 du projet d'août (liens « préservés et renforcés »).
+- **Objections à prévoir :**
+  1. *« Il n'a pas demandé. »* Aucun écrit retrouvé où le demandeur ou son avocat demande à la partie adverse de nommer les contre-indications ; la lettre du 2 septembre n'en demande pas. **À compléter par le demandeur.** Réponse possible : la charge de nommer une contre-indication revient à qui l'invoque.
+  2. *Mme Écrement* offre le 16 septembre 2015 « un point de vue neutre quant au bien-être des enfants » ; la rencontre n'a pas eu lieu. La défense dira qu'il a écarté une source d'information. Réponse : les deux refus lui sont antérieurs et n'invoquent aucun avis professionnel.
+- **Section v4 :** `port-objet-debat`, `port-raisons-ecrites`, `port-evaluation`.

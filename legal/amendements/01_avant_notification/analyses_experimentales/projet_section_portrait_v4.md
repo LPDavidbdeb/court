@@ -102,6 +102,8 @@
 
 #### La garde partagée et la routine (paragraphe 19)
 
+1. Le débat ne porte pas sur le régime de garde qui convenait le mieux aux enfants. Il porte sur les raisons données au demandeur pour refuser la garde partagée, et sur ce qu'elles lui permettaient d'évaluer. {#port-objet-debat}
+
 1. La requête énonce que le demandeur s'est logé « dans un appartement à proximité » (paragraphe 4) et que, « Dès la rupture, le défendeur voulait instaurer une garde partagée, que la demanderesse a refusé puisque contraire à l'intérêt des enfants » (paragraphe 14) (`legal/piece_document-1.md`). {#port-des-le-depart}
 
 1. Par une lettre transmise le 20 avril 2015, l'avocat du demandeur propose une garde partagée 2-2-3, « afin de favoriser un contact optimal entre l'enfant et les deux (2) parents » et « Compte tenu du jeune âge des enfants » (`legal/piece_pdf-2.md`). {#port-demande}
@@ -145,6 +147,10 @@
 1. *Deux caractérisations du demandeur figurent dans les écrits : celle d'un père violent, dans le courriel du 11 juin 2013, et celle d'un père peu impliqué, dans la requête du 19 novembre 2015* ({§port-violence-2013}, {§p1-declarations}). {#port-deux-portraits}
 
 1. *La première ne figure ni dans les lettres de la partie adverse de 2015 versées au dossier, ni dans la requête. La seconde ne figure pas dans ces lettres ; elle apparaît dans la requête* ({§ax1-requete-2015}, {§par14-absence-explication..par14-lettre-septembre}). {#port-portrait-choisi}
+
+1. *Pour refuser la garde partagée, les lettres de 2015 invoquent des circonstances qu'elles ne nomment pas, le jeune âge des enfants, la routine, puis une échéance jugée prématurée. Dans les extraits examinés, elles ne font état ni d'un besoin particulier des enfants, ni d'une évaluation, ni d'une incapacité du père* ({§port-refus}, {§port-circonstances}, {§port-premature}). {#port-raisons-ecrites}
+
+1. Le demandeur soutient qu'il ne pouvait, à partir de ces raisons, ni vérifier que le refus répondait à la situation des enfants, ni y consentir en connaissance de cause ({§port-contre-indication}, {§port-raisons-ecrites}). {#port-evaluation}
 
 1. *La requête demande au Tribunal de confier la garde à la mère, chez qui les enfants vivent depuis la séparation. Elle explique cette situation par la rare disponibilité du père et par une entente (paragraphes 15 à 18). Elle ne mentionne pas la routine que la partie adverse avait opposée à la garde partagée en avril* ({§par14-raison-requete..par14-repartition-soins}, {§par14-origine-routine}, {§par14-substitution}). {#port-cause-omise}
 
