@@ -934,3 +934,24 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **« Turpitude » :** hors de la demande. Jugement moral, et rappel de la maxime « nul ne peut invoquer sa propre turpitude », que la défense pourrait retourner (section 16).
 - **Destination :** la doctrine pour le texte entier ; pour la demande, une phrase à la section de droit :
   « *Le demandeur soutient que le Tribunal, tenu de décider dans l'intérêt des enfants, dépend de la fidélité du portrait qui lui est présenté. Plus il est attentif à leur protection, plus un portrait inexact peut peser sur sa décision. Que le régime fixé ait pu leur convenir pour une autre raison ne rend pas ce portrait exact.* »
+
+### 18.64 La situation créée puis invoquée (texte transmis par le demandeur, 28 décembre 2026, 9 h 11)
+- **Contenu :** le régime est choisi d'abord ; les circonstances qui le justifieront sont ensuite établies et consolidées par le temps. Prolonge 18.59, 18.60 et `these_situation_creee_non_constatee.md`.
+- **Retenu :**
+  1. l'existence d'une routine et son bien-fondé sont deux propositions distinctes ;
+  2. le refus prolonge la routine qu'il invoque (déjà : `par14-maintien-transitoire`, `par18-routine-refus`) ;
+  3. l'argument n'exige pas de prouver que la garde partagée était le meilleur régime ;
+  4. l'origine d'un statu quo est pertinente pour en apprécier la valeur : son omission dans la requête porte donc sur un fait utile au Tribunal.
+- **Erreurs du texte, à ne pas reprendre :**
+  1. *« Aucune contre-indication n'est identifiée dans les trois communications »* : inexact. La lettre du 27 avril écrit « il y a contre-indication » et nomme le jeune âge et la routine ; le courriel de 2013 allègue la violence conjugale et la compromission. Exact : aucune contre-indication propre à la situation de ces enfants n'est expliquée en 2015.
+  2. *« Novembre 2015 : invocation de la garde de fait »* : inexact. La requête n'invoque plus la routine (`par14-raison-requete`) ; elle invoque la disponibilité du père et une entente (§ 18). La consolidation par le temps vaut pour avril, non pour la requête, où le grief est l'omission.
+  3. *« Contribue délibérément à transformer la situation de l'enfant »* : non établi. Le demandeur est parti de lui-même, a établi le dimanche et a transmis son offre écrite le 20 avril ; la partie adverse a offert des nuitées. Le grief porte sur l'usage de la situation. Le texte l'admet lui-même.
+  4. Les cotes P-1, P-3 et P-5 du texte ne sont pas celles de la requête.
+- **Jurisprudence, vérification du 28 décembre 2026 :**
+  - *Droit de la famille — 181334*, 2018 QCCA 1045 : **NON VÉRIFIÉ.** Aucune trace dans cinq recherches ; CanLII non accessible d'ici. Le texte dit l'avoir lu en extraits sur lespapas.org ; non retrouvé. Existence et contenu à confirmer. Ne pas citer. Même statut : 1468 (1991), 2085 (1994), 10285 (2010 QCCS 530).
+  - *B.J.T. c. J.D.*, 2022 CSC 24, par. 69 et 73 : **existe ; contenu confirmé par deux sources** (motifs publiés par la Cour, version anglaise ; commentaire Osgoode). Un tribunal peut examiner comment un statu quo a été créé et la conduite des parties, pour décider s'il sert l'intérêt de l'enfant. Limites : protection de l'enfance, Île-du-Prince-Édouard ; statu quo créé par un organisme public ; postérieur aux faits. Texte français et paragraphes à relire.
+  - *V.P. c. C.F.*, 2009 QCCA 1268, par. 71 : **confirmé par citation** dans 2017 QCCS 29, par. 44. L'intérêt de l'enfant commande les rapports les plus étroits possibles avec les deux parents ; la stabilité est celle du rapport avec chacun d'eux. Québécois et antérieur à 2015 : comble la lacune notée en 18.59. Arrêt à relire.
+  - *Droit de la famille — 1718*, 2017 QCCS 29 : la mère invoquait le statu quo d'une garde exclusive ; la garde partagée est accordée. Le tribunal n'examine pas l'origine du statu quo.
+- **Texte proposé, après `port-rebours` :**
+  1. « *L'existence d'une routine n'établit pas qu'elle convient mieux aux enfants qu'un autre régime. Le refus du 27 avril prolonge la routine qu'il invoque* » ({§port-refus}, {§par14-maintien-transitoire}).
+  2. « *La requête présente la garde de la mère comme le fruit d'une entente (paragraphe 18). Elle ne mentionne ni la routine opposée au demandeur en avril, ni son origine* » ({§par14-raison-requete}, {§par14-origine-routine}).
