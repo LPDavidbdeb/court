@@ -110,6 +110,10 @@
 
 1. Dans la même lettre, elle écrit que « notre cliente réitère son offre à l'élargissement des droits d'accès du père auprès de leurs enfants », et propose des nuitées ({§par19-offre-nuitees}). {#port-offre-avril}
 
+1. Le demandeur soutient que cette lettre affirme une contre-indication sans en identifier une. L'âge des enfants, sans autre explication, ne désigne aucun régime de garde : son avocat l'invoquait pour proposer l'alternance. La routine est un moyen de répondre à un besoin des enfants ; la lettre ne dit pas lequel. Une contre-indication pouvait justifier le maintien de la routine ; la routine n'en est pas une ({§port-demande}, {§port-refus}). {#port-contre-indication}
+
+1. *La routine est opposée à la garde partagée, mais non aux nuitées que la même lettre propose et qui la modifient elles aussi* ({§port-refus..port-offre-avril}, {§ax1-routine-modifiee}). {#port-routine-selective}
+
 1. *La lettre du 27 avril déclare contraire à l'intérêt des enfants de modifier la routine, et propose des nuitées qui la modifient. L'élargissement que le paragraphe 19 dit « prévu » est offert dans cette même lettre ; le projet du 13 août l'organise ensuite* ({§port-refus}, {§port-offre-avril}, {§par19-critere-sans-reserve}, {§par19-offres-aout}). {#port-prevu-proscrit}
 
 1. *Jusqu'au 27 avril 2015, l'horaire du dimanche est celui que le demandeur a demandé. À compter de cette lettre, la partie adverse invoque le maintien de la routine pour refuser la garde partagée. Le paragraphe 20 rapporte la demande et omet cette réponse* ({§port-dimanche}, {§port-refus}, {§par19-dimanches}, {§par19-maintien}, {§port-allegations/c}). {#port-imputation}
@@ -122,6 +126,10 @@
 
 1. *La garde partagée proposée réduisait, pour les enfants, le changement causé par la séparation. La lettre du 27 avril invoque la stabilité pour maintenir ce changement. L'usage de la routine que le courriel de 2013 suggérait est ainsi mis en œuvre en 2015* ({§port-des-le-depart..port-refus}, {§port-stabilite..port-precedent}, {§par14-fonction-avril}). {#port-rebours}
 
+1. *L'existence d'une routine n'établit pas qu'elle convient mieux aux enfants qu'un autre régime. Le refus du 27 avril prolonge la routine qu'il invoque* ({§port-refus}, {§par14-maintien-transitoire}). {#port-routine-valeur}
+
+1. Le demandeur soutient que la situation née de son départ a ensuite été maintenue par la partie adverse, dans le sens que décrivait le courriel du 11 juin 2013 : une routine établie, que l'on demande de ne plus changer ({§port-precedent}, {§port-refus}, {§par14-fonction-avril}). {#port-maintien}
+
 1. *Le reste du plan n'a pas été suivi à la lettre : la procédure d'urgence n'a pas été intentée et le demandeur a quitté lui-même la résidence* ({§par14-fonction-routine..par14-depart}). {#port-rebours-limite}
 
 1. La lettre du 27 avril ne nomme pas les circonstances qu'elle invoque. La formule « Compte tenu des circonstances » revient à l'article 6 du projet de consentement du 13 août 2015, sans autre précision dans l'extrait reproduit ({§par19-circonstances-lettre}, `legal/piece_pdf-5.md`). {#port-circonstances}
@@ -130,9 +138,13 @@
 
 1. *Les deux lettres d'avril invoquent le même jeune âge, l'une pour proposer la garde partagée, l'autre pour la refuser* ({§port-demande}, {§port-refus}). {#port-age}
 
+1. Le demandeur soutient que l'âge, la routine et la disponibilité ne désignent, en eux-mêmes, aucun parent. {#port-criteres-neutres}
+
 1. *Deux caractérisations du demandeur figurent dans les écrits : celle d'un père violent, dans le courriel du 11 juin 2013, et celle d'un père peu impliqué, dans la requête du 19 novembre 2015* ({§port-violence-2013}, {§p1-declarations}). {#port-deux-portraits}
 
 1. *La première ne figure ni dans les lettres de la partie adverse de 2015 versées au dossier, ni dans la requête. La seconde ne figure pas dans ces lettres ; elle apparaît dans la requête* ({§ax1-requete-2015}, {§par14-absence-explication..par14-lettre-septembre}). {#port-portrait-choisi}
+
+1. *La requête demande au Tribunal de confier la garde à la mère, chez qui les enfants vivent depuis la séparation. Elle explique cette situation par la rare disponibilité du père et par une entente (paragraphes 15 à 18). Elle ne mentionne pas la routine que la partie adverse avait opposée à la garde partagée en avril* ({§par14-raison-requete..par14-repartition-soins}, {§par14-origine-routine}, {§par14-substitution}). {#port-cause-omise}
 
 #### La transition proposée et la condition du demandeur (paragraphe 23)
 
@@ -263,7 +275,7 @@
 
 ## Notes de rédaction
 
-1. **Provisoire, à revoir avec le demandeur :** K5 (`port-referent` à `port-portrait-choisi`), K7 (`port-p23`) et K11 (`port-regime` à `port-incapacite`). Le texte suit de près la proposition du réviseur.
+1. **Provisoire, à revoir avec le demandeur :** K5 (`port-contre-indication`, `port-referent` à `port-cause-omise`), K7 (`port-p23`) et K11 (`port-regime` à `port-incapacite`). Le texte suit de près la proposition du réviseur.
 2. **Écrits de 2020 (P358).** `port-2020` est placé dans le corps par exception : il sert à établir la reconnaissance d'un effet, comme le message de 2016, non les faits de 2015. « Environ 5 ans » ne correspond pas exactement à 2013 ; l'identification du courriel repose sur le témoignage.
 3. **Disposition des parents (18.61).** Le mot « hostile » est exclu des blocs (`conventions.md`, P363 à P386) : le texte décrit les actes. Les phrases de `port-dispo-2013` sont de Me Ayoub, non de la défenderesse. À double tranchant : le ton du demandeur le 8 octobre 2015 (« envois moi ton huissier ») et le 16 septembre 2016 ; les messages conciliants de la défenderesse en 2016.
 4. **Qualification.** Abus, détournement des fins de la justice, instrumentalisation de l'intérêt de l'enfant, mauvaise foi et norme de faute (« savait ou devait savoir ») relèvent de la section de droit. Au dépôt de la requête, l'article 54.1 de l'ancien C.p.c. s'appliquait (18.25). Les comparaisons avec la maltraitance sont écartées (18.55 à 18.57).
@@ -275,3 +287,4 @@
 10. **`port-autres-refus`.** À préciser par le témoignage : exemples, dates approximatives, ce qui a été dit.
 11. **Clavardage du 3 mars 2012.** Transcription à vérifier sur la capture (Photo id=4530), messages 4 et 13.
 12. **Paragraphe 59.** P605 l'admet et l'écarte ; décision du demandeur requise. **Paragraphe 28 :** traité au bloc `par28_29_mediation.md`.
+13. **Rétabli le 28 décembre 2026 :** `port-criteres-neutres`, thèse du demandeur (v3, `port-deux-portraits`) retirée à tort de la v4 en réponse à K5. Réserve du réviseur : la disponibilité comparée peut distinguer les parents ; « en eux-mêmes » y répond. Réserve de droit sur l'âge : 18.65.
