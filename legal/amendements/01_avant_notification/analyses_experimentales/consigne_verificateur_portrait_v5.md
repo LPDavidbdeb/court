@@ -13,7 +13,7 @@ Tu as évalué la version 3 (`analyses_experimentales/evaluation_section_portrai
 3. `analyses_experimentales/fin_et_moyen_v1.md` : l'argument isolé et les réponses attendues de la défense.
 4. Les réponses du rédacteur, à la fin de ton rapport du 27 décembre.
 5. `legal/dossier_plaidoirie/02_inventaire_contradictions.md` (sections 0, D et D-ter) et `legal/dossier_plaidoirie/01_arc_garde_2013-2016.md` (« La mesure de l'insincérité », partie IV).
-6. `analyses_experimentales/argument_synthese_v1.md`, 18.51 à 18.106, au besoin.
+6. `analyses_experimentales/argument_synthese_v1.md`, 18.51 à 18.107, au besoin.
 
 Pièces au centre de l'argument : `legal/piece_pdf-1.md` à `piece_pdf-7.md`, `legal/piece_document-1.md`, `legal/piece_document-3.md`, `legal/piece_thread-6_email-295.md`.
 

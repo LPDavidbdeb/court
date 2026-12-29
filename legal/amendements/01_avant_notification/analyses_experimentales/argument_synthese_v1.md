@@ -1412,4 +1412,11 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 | Fixé le 14 janvier 2016 | environ 378 $ | 820 $ |
 
 - **Conséquence :** la réponse à « n'est-elle pas dédommagée ? » est plus forte. En octobre 2015, elle recevait déjà environ 65 $ de plus aux deux semaines que le montant fixé en janvier, supplément pour accès limités compris (environ 90 $ de plus que le calcul).
-- **Calibrage :** (1) le jugement est rendu par défaut, avec effet au 1er novembre 2015 ; (2) selon le § 50 (contesté), les versements tombent à 101 $ en novembre ; l'argument vaut donc pour octobre 2015 ; explication du demandeur à 11.1 ; (3) vérifier ce que couvraient les 443 $.
+- **Calibrage :** (1) le jugement est rendu par défaut, avec effet au 1er novembre 2015 ; (2) novembre 2015 : voir 18.107 ; (3) vérifier ce que couvraient les 443 $.
+
+### 18.107 La pension et la dette (demandeur, 29 décembre 2026, 12 h 39 ; corrige 18.106)
+- **Position :** il est parti en février 2015. La raison de la diminution du montant versé a déjà été traitée. La pension est demeurée la même ; la différence était appliquée à la dette due.
+- **Exact, et déjà établi (11 à 11.2).** Deux erreurs du rédacteur : l'argument ne vaut pas « pour octobre seulement », car le demandeur verse 425 $ dès le départ ; et la réduction du montant versé n'est pas contestée, elle est expliquée.
+- **Appui dans le courriel du 27 octobre 2015.** Il propose un remboursement « de façons graduelles en payant aux enfants ma partie de la pension alimentaire », soit que la défenderesse assume « le montant total (443$) pour les 9 prochains pmt », soit qu'il verse 101,38 $. La pension de référence y demeure 443 $.
+- **Calcul :** 443 $ − 101,38 $ = 341,62 $ ; 341,62 $ × 12 = 4 099 $, le montant réclamé dans le même courriel. Le chiffre de 101,38 $ vient donc de la dette, non d'une nouvelle évaluation de la pension.
+- **Usage :** hors du corps de la section. Le sujet relève du volet financier, et le demandeur a déjà reconnu que ce transfert n'est pas admis en droit (art. 1676 C.c.Q.) et qu'il a payé les arrérages (11.3). La défenderesse contestait devoir ce solde le 27 octobre ; elle l'avait calculé elle-même le 3 février (environ 3 700 $).
