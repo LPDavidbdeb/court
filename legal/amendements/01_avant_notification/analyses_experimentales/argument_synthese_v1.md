@@ -1321,3 +1321,15 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   4. **Ce qui sauve le lien :** sa réponse de 18 h 05 UTC (email-297), neuf minutes après, rattache déjà la perte au refus du chalet et de la garde partagée : « les domages ont été fait et comme tu le dis, ne se reprennent pas ». La thèse d'aujourd'hui est donc écrite dès 2016. Ajoutée : `port-dim-reponse`.
   5. `port-dim-2016` (18.97) omettait l'annonce de l'espacement et ne respectait pas la réserve de 18.56 (n'employer ces phrases qu'avec les raisons du demandeur) ; corrigé. Une section qui reproche des omissions ne peut en contenir une.
   6. Retiré : « et non l'effet de sa volonté ». Le demandeur assume ses propres décisions (18.74).
+
+### 18.100 Leurs restrictions, son caractère (demandeur, 29 décembre 2026, 12 h 22)
+- **Position :** les défenderesses ne peuvent invoquer leur propre turpitude pour justifier le régime de garde. Elles exagèrent donc l'effet de leurs propres restrictions et l'attribuent au caractère du demandeur plutôt qu'au leur.
+- **Retenu.** Complète P325 (20 novembre : « attribué par la requête à un problème de caractère du père »). Suite de 18.98 (l'effet) et de 18.99 (l'effet nommé, attribué à sa volonté).
+- **Trois éléments, trois niveaux de preuve :**
+  1. *Attribution : écrite.* Requête, §§ 6, 15, 23 ; déclaration de 2019, § 3 ; écrit du 20 avril 2020.
+  2. *Exagération : par comparaison.* « 50% du temps » (11 janvier et 16 septembre 2016) contre « toute la responsabilité à la demanderesse » (§ 6) ; condition du 9 octobre contre « refuse toujours » (§ 23). Appui : « je ne voulais pas que cela soit écrit comme ça ».
+  3. *Raison de la substitution (« ne peuvent… donc ») : inférence.* Forme retenue : la requête ne pouvait dire la cause sans exposer les accusations et la routine. Vérifiable dans le texte, sans affirmer le mobile.
+- **À distinguer par personne :** la requête est rédigée par Me Ferreira et affirmée par Élise. Me Ayoub est visée pour la déclaration de 2019 et l'écrit de 2020, non pour le portrait de la requête.
+- **Le refus lui-même n'est pas caché :** le § 14 dit que la demanderesse a refusé la garde partagée. Ce qui manque est la raison donnée en avril. Le texte n'écrit donc pas que la requête cachait le refus.
+- **« Turpitude » (pour l'avocat) :** la maxime *nemo auditur* relève du droit ; sa portée hors de la restitution des prestations est à vérifier. Elle peut aussi être opposée au demandeur (`prejudice_inventaire.md`, R7). Dans le corps : « ses propres actes ».
+- **Défense prévisible :** Élise le croyait réellement peu impliqué. Réponse : sa phrase du 11 janvier 2016 et son grief réel, plus étroit.

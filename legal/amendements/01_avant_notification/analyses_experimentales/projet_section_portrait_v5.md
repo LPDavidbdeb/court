@@ -1,6 +1,6 @@
 # Projet de section — Le portrait du père après la séparation
 
-29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.99 · Index : `index_incoherences.md`
+29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.100 · Index : `index_incoherences.md`
 
 ---
 
@@ -320,6 +320,21 @@
 
 1. *La requête demande au Tribunal de confier la garde à la mère, chez qui les enfants vivent depuis la séparation. Elle explique cette situation par la rare disponibilité du père et par une entente (paragraphes 15 à 18). Elle ne mentionne pas la routine que la partie adverse avait opposée à la garde partagée en avril* ({§par14-raison-requete..par14-repartition-soins}, {§par14-origine-routine}, {§par14-substitution}). {#port-cause-omise}
 
+1. Le demandeur soutient que la requête ne pouvait dire d'où venait le temps réduit des enfants avec leur père sans exposer au Tribunal les accusations et la routine opposée à la garde partagée ({§port-cause-omise}, {§port-dim-effet}). {#port-cause-exposer}
+
+1. *Elle le rattache à la conduite du demandeur :* {#port-attribution}
+   a) il « ne s'impliquait que minimalement » (paragraphe 6) ;
+   b) il « était rarement disponible » (paragraphe 15) ;
+   c) il « a refusé et refuse toujours » de recevoir les enfants à son appartement (paragraphe 23) (`legal/piece_document-1.md`).
+
+1. *Elle va plus loin que ce que la défenderesse écrivait ou savait :* {#port-exageration}
+   a) son grief est que le demandeur ne s'occupait pas des enfants « 50% du temps » ; le paragraphe 6 affirme qu'il laissait « toute la responsabilité à la demanderesse » ({§port-grief}) ;
+   b) elle connaissait la condition du 9 octobre 2015 ; le paragraphe 23 affirme un refus sans condition ({§port-p23}).
+
+1. Le demandeur soutient que la requête exagère ainsi l'effet des restrictions et l'attribue à son caractère, plutôt qu'aux actes de la partie adverse ({§port-cause-exposer..port-exageration}, {§port-dim-manifestation}). {#port-attribution-these}
+
+1. *La déclaration de 2019, rédigée par Me Ayoub, suit la même voie : elle attribue la saisine du Tribunal au refus du demandeur* ({§port-p3-2019..port-p3-refus}). {#port-attribution-2019}
+
 1. Selon le demandeur, les seules préoccupations qu'il connaissait au moment de son départ concernaient la sécurité des enfants. Rien ne lui indiquait que sa participation à leurs soins serait remise en question ({§port-violence-2013}, {§port-raisons-restriction}). {#port-preoccupations-connues}
 
 1. Le demandeur soutient que, dans les deux cas, la raison du refus ne lui a pas été donnée. Si les circonstances visaient les accusations, la requête ne les mentionne pas et leur substitue une autre raison. Si elles visaient sa disponibilité, la lettre du 27 avril ne le lui disait pas ({§port-circonstances}, {§ax1-requete-2015}, {§port-raison-anterieure}). {#port-alternative}
@@ -478,3 +493,4 @@
 20. **Autorité parentale.** La clause des décisions prises par la mère n'est pas dans la liste de `port-dim-liste` : la lettre du 3 septembre 2015 l'attribue à une demande du demandeur (`piece_pdf-7.md`).
 21. **Continuité de l'effet (P636).** `port-dim-continuite` constate un effet et ne suppose aucune intention. `port-dim-service` limite l'insincérité aux motifs invoqués depuis 2013, les seuls que mesurent `port-dim-test` à `port-dim-these` ; rien n'est affirmé de la sincérité des accusations de la vie commune (P505). En sens contraire : les offres de 2015 augmentaient le temps du père par rapport au dimanche. L'accès d'une fois par semaine (§ 26) n'est pas compté dans `port-dim-effet`, car la requête en attribue l'origine au demandeur (§§ 20 et 24).
 22. **Temps perdu (P637).** L'expression est celle de Me Ayoub. Limite importante : le courriel de 13 h 56 (`port-dim-mots`, b) répond à l'annonce, par le demandeur, d'une « transition vers 1 dimache sur 2 » (email-307), et la défenderesse y offre plus de visites. Il ne prouve donc pas, seul, une restriction imposée ; `port-dim-2016` mentionne cette annonce pour ne pas l'omettre. Le lien avec les restrictions antérieures vient de `port-dim-reponse`. À décider avec l'avocat : garder ou retirer ce courriel, dont le fil complet contient aussi, à 14 h 33, « mon attachement n'est plus le meme ».
+23. **Substitution de cause (P325, P638).** `port-cause-exposer` dit ce que la requête aurait dû révéler ; il n'affirme pas le mobile. La requête est rédigée par Me Ferreira et affirmée par la défenderesse : l'exagération du portrait n'est pas attribuée à Me Ayoub, visée seulement pour la déclaration de 2019 et l'écrit de 2020. La maxime sur la turpitude est réservée à la section de droit.

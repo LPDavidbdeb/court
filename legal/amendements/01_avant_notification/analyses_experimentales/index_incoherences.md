@@ -86,6 +86,7 @@
 | A27 | **On lui reproche d'avoir considéré leurs motifs.** Ce reproche est verbalisé par Élise le 16 septembre 2016 (accusations de la vie commune, puis visites) et repris par Me Ayoub le 20 avril 2020. Ce n'est pas un résumé du demandeur : citer les pièces. | P635 ; `piece_thread-6_email-8.md`, `piece_thread-6_email-299.md`, `piece_thread-4_email-4.md` ; `port-dim-reproche` à `port-dim-principe` |
 | A28 | **C'est la continuation du même exercice : restreindre les accès des enfants à leur père.** Le motif change (accusations, allégations, circonstances et routine, disponibilité), l'effet demeure : moins de temps qu'en garde partagée. Les motifs insincères servent à cet exercice. | P636 ; `port-dim-effet` à `port-dim-service` |
 | A29 | **Le temps perdu, les journées qui ne se reprennent pas, le « pas 50 % » : ce sont les manifestations des restrictions.** Les mots sont ceux des défenderesses ; elles attribuent chaque fois ce temps à la volonté du demandeur. | P637 ; A28 ; synthèse 18.54 et 18.75 ; `port-dim-mots` à `port-dim-manifestation` |
+| A30 | **Substitution de cause.** Le temps réduit vient des restrictions de la partie adverse. Faute de pouvoir invoquer ses propres actes, elle en exagère l'effet et l'attribue au caractère du père. | P325 (20 novembre), P638 ; `port-cause-exposer` à `port-attribution-2019` |
 
 ## D. Tenue
 
