@@ -75,6 +75,7 @@
 | A17 | **Les enfants vivent un horaire, non un statut légal.** Dans son organisation, l'offre d'avril modifie la routine plus que le 2-2-3 ; elle ne la modifie moins que par la quantité de temps avec le père. | P623 ; inventaire, LP-15 |
 | A18 | **Le point de référence.** L'offre n'est plus proche que des deux mois de dimanches ; la garde partagée est plus proche de la vie des enfants avant la séparation, quant aux nuits et au temps avec leur père. | P624 ; `port-stabilite`, `port-rebours` |
 | A19 | **Parents indifférenciés.** La plus longue absence d'un parent est de 6,8 jours (dimanche), 3,3 (offre) et 3 (2-2-3). Préférer la routine exige une raison de distinguer les parents ; la lettre d'avril n'en donne pas. | P625 ; A8 ; *V.P. c. C.F.*, 2009 QCCA 1268, par. 56, 57 (synthèse 18.87) |
+| A20 | **Le parent et le juge sont soumis au même art. 33.** Le parent exerce un pouvoir dans l'intérêt de l'enfant et lui doit loyauté. *Fiduciaire* est le terme de common law (*M.(K.) c. M.(H.)* ; *K.L.B.*) ; attention à *Frame c. Smith*. | Synthèse 18.88 |
 
 ## D. Tenue
 

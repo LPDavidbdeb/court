@@ -1173,3 +1173,15 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   2. La lettre d'avril ne dit pas que la mère est plus apte. Elle présente le jeune âge comme une contre-indication : ce sont les par. 57 et 72 qui y répondent d'abord. Le par. 56 répond à ce que l'âge laisserait supposer (A8, A19).
   3. L'arrêt s'adresse à un juge qui statue, non à une partie qui négocie. L'usage : la lettre fait ce que la Cour reproche à la juge, écarter la garde partagée sans examiner le cas précis.
 - **Reste à faire :** lire l'arrêt au complet.
+
+### 18.88 Le parent est-il fiduciaire de l'enfant ? (demandeur, 29 décembre 2026, 11 h 03 ; corrige 18.87, point 3)
+- **Position :** le juge et le parent sont soumis au même art. 33 ; la Cour suprême a statué que le parent est fiduciaire de l'enfant.
+- **Retenu sur l'art. 33.** Le texte vise « les décisions concernant l'enfant », sans distinguer qui décide. La limite de 18.87 (« un juge qui tranche, non un parent qui négocie ») est retirée.
+- **Exact sur la Cour suprême, avec trois précisions :**
+  1. *M.(K.) c. M.(H.)*, [1992] 3 R.C.S. 6 (inceste) : la relation parent-enfant est de nature fiduciaire.
+  2. *K.L.B. c. Colombie-Britannique*, 2003 CSC 51 (familles d'accueil), par. 41 à 50 environ : confirme l'obligation. Contenu : agir loyalement, ne pas faire passer ses intérêts avant ceux de l'enfant en abusant de sa confiance. **La Cour refuse d'y inclure un devoir général d'agir dans l'intérêt supérieur de l'enfant**, qui ne donnerait pas une norme applicable pour une condamnation en dommages.
+  3. *Frame c. Smith*, [1987] 2 R.C.S. 99 : la majorité rejette l'action en dommages d'un père contre la mère qui entravait ses accès. Seule la juge Wilson, dissidente, retenait un devoir fiduciaire entre parents. **La défense peut l'invoquer.**
+- **Ce sont des arrêts de common law.** M. Cantin Cumyn, « Le pouvoir juridique », (2007) 52 R.D. McGill 215 : en droit civil, l'obligation de loyauté découle de la notion de pouvoir (celui qui agit dans un autre intérêt que le sien) ; il faut éviter de l'assimiler au *fiduciary duty*.
+- **Voie proposée pour la section de droit :** art. 33, 599 à 605 C.c.Q. ; l'autorité parentale comme pouvoir exercé dans l'intérêt de l'enfant ; la loyauté qui en découle. Les arrêts de la Cour suprême en appui, non en fondement. Rejoint la section 13 (loyauté) et `instance/principes_independants_du_dossier.md`, n° 8 : un parent peut défendre ouvertement sa préférence, non la présenter comme l'intérêt de l'enfant.
+- **À qui l'obligation est due :** à l'enfant. L'action est celle du père ; le lien avec son propre préjudice relève de l'art. 1457 C.c.Q.
+- **Vérification :** arrêts lus en extraits (site de la Cour, CanLII) ; numéros de paragraphe à relever au texte.
