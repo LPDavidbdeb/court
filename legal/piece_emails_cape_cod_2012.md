@@ -15,6 +15,8 @@
 
 **Fait établi :** Alexia n'est pas venue à Cape Cod en 2012.
 
+> ⚠️ **À corriger (29 décembre 2026).** Les Events 191 à 197 situent le demandeur à Cape Cod sans Alexia du 21 au 25 juillet 2012 ; les Events 198 à 204 l'y situent avec Alexia et Élise du 29 juillet au 3 août. Le demandeur confirme (P669). Exact : Alexia n'est pas partie avec lui le 21 juillet ; elle l'a rejoint ensuite.
+
 ---
 
 ## Thread 39 — 13 janvier 2012 (id=49)

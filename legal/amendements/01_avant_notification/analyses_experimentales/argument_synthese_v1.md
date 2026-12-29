@@ -1611,3 +1611,15 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - *Ne pas écrire « fabriquer des preuves » :* accusation grave, qui suppose établi que l'événement n'avait pas eu lieu.
 - *Texte proposé (axe 2) :* « Le demandeur devait s'absenter une semaine à compter du 15 juin 2013. Le courriel, écrit quatre jours plus tôt, ne précise ni la semaine visée, ni qui aurait observé ces effets. Selon le demandeur, la défenderesse ne lui en a jamais parlé. »
 - *Discordance à corriger :* `piece_emails_cape_cod_2012.md` dit qu'Alexia n'est pas venue à Cape Cod en 2012 ; les Events 198 à 204 l'y situent du 29 juillet au 3 août.
+
+### 18.122 La garde devenue indiquée, et la semaine de 2012 (demandeur, 29 décembre 2026, 17 h 02 ; corrige 18.121)
+**1. La garde devenue indiquée (P668).** *Erreur du rédacteur :* 18.121 traitait cette position comme un aveu à éviter ; elle est acquise depuis P383 et P384 et figure en v6 (`port-regime`, `port-moindre-cout`, `port-autre-raison`).
+- *Deux dates à ne pas confondre :* 20 avril 2015, « aucune contre-indication » ; 14 janvier 2016, garde devenue indiquée. La précaution ne vaut que pour la première.
+- *Ce qui manque à la v6 :* le coût pour les enfants et son origine. *Texte proposé, après `port-autre-raison` :* « Le demandeur soutient que la garde à la mère était devenue indiquée par les actes de la partie adverse, non par les motifs de la requête. Ce régime conservait un coût pour les enfants : moins de temps avec leur père. La requête attribue ce régime au père et tait ces actes. »
+- *Objection à prévoir :* « si le régime convenait, où est le préjudice ? » Réponse acquise (synthèse, section 15 ; P383) : la perte des conditions d'une garde partagée, le portrait et ses suites, non le jugement lui-même. Le lien causal est à travailler avec l'avocat.
+- *Calibrage :* « la mère retire les bénéfices de ses agissements » : raisonnement réservé à la section de droit (P638).
+
+**2. La semaine visée par le courriel (P669).** Juillet 2012 est confirmé. La lecture prospective est plus vraisemblable : la semaine de 2012 remonte à onze mois ; celle de 2013 commence quatre jours plus tard et le courriel en parle ; selon le demandeur, aucun effet de son absence sur Alexia ne lui a jamais été signalé.
+- *Limites :* Me Ayoub n'avait pas à s'en souvenir si sa sœur le lui rappelait ; les temps du verbe sont au passé ; l'audience proposée précède le départ.
+- *Texte proposé (axe 2), à la place de celui de 18.121 :* « Le demandeur devait s'absenter une semaine à compter du 15 juin 2013. Le courriel, écrit quatre jours plus tôt, ne précise pas la semaine visée. Le demandeur soutient qu'il s'agit vraisemblablement de celle qui venait, et que les effets sur Alexia y sont donc décrits avant d'avoir pu être observés. Selon lui, la défenderesse ne lui a jamais parlé de tels effets. »
+- « Fabriquer » demeure exclu : le texte énonce le fait qui permettrait au tribunal de conclure. La semaine de 2012 doit être connue de l'avocat.
