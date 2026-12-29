@@ -1119,3 +1119,9 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Appui postérieur :** Élise, 16 septembre 2016 : « tu aurais pu decide de te foutre de moi et ce que je te disais et le faire ». Elle lui reproche de ne pas être passé outre à ses raisons.
 - **Calibrage :** ne pas écrire que la partie adverse *voulait* une contravention à la loi ; écrire ce que l'accord *supposait*. La bonne foi se présume, et l'argument n'a pas besoin de l'intention.
 - La forme « accord ou non, la garde demeurait à la mère » est conservée ; elle s'ajoute, elle ne remplace plus.
+
+### 18.83 Ce que les circonstances commandent (demandeur, 29 décembre 2026, 10 h 48 ; corrige 18.82, branche 2)
+- **Position :** les circonstances non nommées appuient le maintien de la routine, non son élargissement.
+- **Retenu.** 18.82 en faisait ce qui sépare l'offre de la garde partagée. Selon la lettre, elles excluent les deux. **Rien, dans la lettre, ne les distingue.**
+- **Effet sur l'alternative :** « plus de temps avec le père » mène à la garde partagée ; « les circonstances » mènent au dimanche. **Aucune des deux raisons ne mène à l'offre.** Le régime offert n'a pas de raison énoncée (P526).
+- **Objection restante :** le degré. La lettre ne l'énonce pas (`piece_pdf-3.md`, C2) ; huit changements de foyer contre six ; mais trois nuitées contre sept.

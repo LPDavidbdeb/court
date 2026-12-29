@@ -71,6 +71,7 @@
 | A13 | **Lié lui-même par l'art. 33, il ne pouvait accepter une proposition sans lien énoncé avec l'intérêt des enfants.** Il ne prétend pas que la partie adverse avait l'obligation expresse d'expliquer. | P547, P619 ; `fin_et_moyen_v1.md` |
 | A14 | **Savoir commun.** La partie adverse savait qu'il était lié par l'art. 33 et que le temps donnerait du poids à la situation existante. Accord ou non, la garde demeurait à la mère. | P525, P620 ; note fin et moyens, 5.3 à 5.5 ; `fin_et_moyen_v1.md` |
 | A15 | **Espérer son accord sans lui donner le lien, c'était espérer qu'il ne respecte pas l'art. 33.** Et si le lien était « plus de temps avec leur père », il appuyait aussi la garde partagée. | P621, P254 ; `fin_et_moyen_v1.md` |
+| A16 | **Les circonstances non nommées commandent le maintien de la routine, non son élargissement.** Elles excluent donc l'offre autant que la garde partagée, et ne distinguent pas l'une de l'autre. | P254, P516, P622 |
 
 ## D. Tenue
 
