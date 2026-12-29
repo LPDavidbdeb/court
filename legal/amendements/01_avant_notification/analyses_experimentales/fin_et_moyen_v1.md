@@ -15,7 +15,7 @@
 
 La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les circonstances, non nommées, et l'âge qui commanderaient de la maintenir (P254, P516).
 
-**À quoi sert l'art. 33 ici (P627).** Il n'est pas le fondement d'une réclamation en dommages. Il sert à deux choses : fixer la limite de ce qui était acceptable dans la négociation, et appuyer le constat que les deux parties étaient en mesure de le savoir.
+**À quoi sert l'art. 33 ici (P627).** Il n'est pas, à lui seul, le fondement d'une réclamation en dommages. Il sert à deux choses : fixer la limite de ce qui était acceptable dans la négociation, et appuyer le constat que les deux parties étaient en mesure de le savoir. **La faute se plaide à deux endroits (P629) :** dans les actes du 27 avril, du 13 août et du 3 septembre 2015 ; puis dans leur présentation au Tribunal, où l'échec et la saisine sont attribués au demandeur (requête, §§ 23 et 28 ; déclaration de 2019, § 3).
 
 ## 2. Les dix incohérences retenues
 
@@ -72,6 +72,10 @@ La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les 
 13. *Consentir à un régime de garde est aussi une décision concernant l'enfant. Le demandeur était donc tenu, comme l'autre parent, de la prendre dans l'intérêt de ses enfants* ({§fm-regle}). {#fm-propre-obligation}
 14. Le demandeur soutient qu'il ne pouvait accepter une proposition dont rien ne lui disait en quoi elle servait cet intérêt ({§fm-propre-obligation}, {§fm-avril..fm-septembre}). {#fm-consentement}
 15. *Le paragraphe 23 de la requête et le paragraphe 3 de la déclaration de 2019 présentent cette conduite comme un refus. Ils n'en donnent pas la raison* (`legal/piece_document-1.md`, `legal/piece_document-3.md`). {#fm-refus}
+15 bis. Le demandeur soutient que l'échec des négociations ne tient pas à un refus de régler de sa part, mais à trois actes de la partie adverse ({§fm-avril..fm-septembre}) : {#fm-echec}
+   a) le 27 avril 2015, un refus et une offre sans lien énoncé avec l'intérêt des enfants ;
+   b) le 13 août 2015, un projet dont les étapes suivent des dates, sans dire ce qu'elles attendent des enfants ;
+   c) le 3 septembre 2015, le rejet de l'échéance proposée, sans dire ce qui la rendrait opportune.
 
 ### Ce que chacun savait (P620)
 

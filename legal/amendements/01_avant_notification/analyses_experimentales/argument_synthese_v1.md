@@ -1198,3 +1198,17 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Retenu ; ordre de la preuve :** (1) la lettre du 27 avril ; (2) le texte de loi ; (3) les avocats. Pour le critère, « savait » est établi par l'écrit. « En mesure de savoir » demeure pour l'effet du temps, sauf pour Me Ayoub (courriel de 2013).
 - **Portée :** la lettre prouve la connaissance du *critère*. Que l'offre n'y répondait pas se lit dans la même lettre : elle modifie la routine que le critère protège (A16).
 - **Élise :** la lettre est écrite pour elle par son avocate ; rien au dossier ne montre qu'elle l'a lue. Autre appui : le § 14 de la requête, affirmée sous serment, invoque le même critère.
+
+### 18.91 La faute en avril, en août et en septembre (demandeur, 29 décembre 2026, 11 h 10 ; corrige 18.89)
+- **Position :** l'échec des négociations et la saisine lui sont attribués. La faute se plaide donc aussi sur les actes d'avril, d'août et de septembre 2015.
+- **Retenu.** 18.89 écrivait « la faute se plaide ailleurs ». La demande déposée dit le contraire : § 194 (lettres et projet de Me Ayoub, P-9, P-16 et P-18), § 192 (présentation de l'échec des négociations), § 199 (concert).
+- **Pourquoi c'est important pour Me Ayoub :** la requête de 2015 a été rédigée par Me Adelia Ferreira. Les actes propres de Me Ayoub en 2015 sont justement ces trois écrits.
+- **Deux étages :**
+  1. les actes : refus et propositions sans lien énoncé avec l'intérêt des enfants ;
+  2. l'attribution : requête, §§ 23 et 28 ; déclaration de 2019, § 3 (« refusait de régler le litige à l'amiable », « obligée de saisir le Tribunal »).
+  Le second étage donne au premier sa portée : ces écrits montrent que l'affirmation était inexacte, et qu'on pouvait le savoir.
+- **Obstacles, pour l'avocat :**
+  1. Prescription : trois ans pour les actes de 2015 et de 2019 ; art. 2904 et 2926 invoqués (§ 235) ; à défaut, faits de contexte (§ 236).
+  2. Privilège des pourparlers : l'attribution de l'échec est ce qui permet d'examiner les lettres (§ 237).
+  3. Refuser une offre, ou ne pas s'expliquer, n'est pas fautif en soi ; il faut le rattacher à la bonne foi (art. 6 et 7 C.c.Q.), aux devoirs de l'avocate et à l'attribution qui a suivi.
+- **Section v4 :** retiré de `port-non-soutenu` : « ni qu'elle porte seule l'échec des négociations ».

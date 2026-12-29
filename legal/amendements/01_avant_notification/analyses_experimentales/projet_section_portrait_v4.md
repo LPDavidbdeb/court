@@ -325,7 +325,7 @@
 
 #### Ce que le demandeur ne soutient pas
 
-1. Le demandeur ne soutient pas que la défenderesse a exclu la garde partagée à toute échéance, ni qu'elle porte seule l'échec des négociations, ni que le jugement aurait été différent. {#port-non-soutenu}
+1. Le demandeur ne soutient pas que la défenderesse a exclu la garde partagée à toute échéance, ni que le jugement aurait été différent. {#port-non-soutenu}
 
 ---
 
