@@ -301,11 +301,27 @@
 
 1. Le demandeur soutient que des horaires proposés sans explication ont contribué à cette perte de confiance, et que la requête l'a confirmée ({§port-non-raisonnee}, {§port-ni-une-ni-autre..port-motif-nouveau}). {#port-incapacite}
 
+1. Le demandeur soutient qu'une garde partagée suppose que chaque parent puisse se fier aux mots de l'autre. Des motifs non expliqués, puis remplacés, lui donnaient une raison de douter qu'elle soit viable ({§port-circonstances}, {§port-contenu-apres-coup}, {§port-constance}). {#port-viabilite}
+
 #### De quoi chacun répond
 
 1. Le demandeur soutient qu'il n'est pas responsable des actes de la partie adverse, ni de leurs conséquences : les accusations, le refus fondé sur des circonstances non nommées et le portrait donné dans la requête ({§port-accusations}, {§port-circonstances}, {§port-serment}). {#port-actes-autrui}
 
 1. Le demandeur répond de ses propres décisions. Il soutient qu'elles doivent être appréciées selon l'information qui lui avait alors été donnée ({§port-evaluation}, {§port-routine-appliquee}). {#port-propres-decisions}
+
+#### Le résultat souhaité et le résultat obtenu
+
+1. *La partie adverse envisageait pour le père des accès plus larges que le dimanche : « plusieurs fois par semaine » dans le courriel du 11 juin 2013, des nuitées en avril et en août 2015* ({§ax1-bornes-regime}, {§port-offre-avril}, {§port-projet}). {#port-resultat-souhaite}
+
+1. Le demandeur soutient que les raisons qu'elle invoquait ne menaient pas à ces accès. Le courriel de 2013 associait la violence qu'il allègue à des accès « sans coucher ». La lettre du 27 avril 2015 opposait la routine à la garde partagée ; appliquée, cette raison maintenait le dimanche ({§port-violence-2013}, {§port-refus}, {§port-routine-appliquee}). {#port-raisons-resultat}
+
+1. La requête demande au Tribunal de confier la garde à la mère et de prendre acte d'accès « à raison d'une (1) fois par semaine » (paragraphe 26) (`legal/piece_document-1.md`). {#port-p26}
+
+1. Le demandeur soutient que le temps que Me Ayoub dit perdu en 2020 mesure l'écart entre le résultat souhaité par la partie adverse et celui auquel menaient ses propres raisons ({§port-2020}, {§port-resultat-souhaite..port-p26}). {#port-ecart}
+
+1. Le demandeur soutient que, pour combler cet écart, il aurait dû modifier les accès sans savoir en quoi ce changement servait les enfants, et ne pas donner aux mots de la partie adverse le sens qu'ils avaient ({§port-evaluation}, {§port-ecart}). {#port-deux-exigences}
+
+1. *En 2016, la défenderesse lui reproche de ne pas l'avoir fait : « tu aurais pu decide de te foutre de moi et ce que je te disais et le faire »* ({§port-accusations}). {#port-reproche-mots}
 
 #### Ce que le demandeur ne soutient pas
 
