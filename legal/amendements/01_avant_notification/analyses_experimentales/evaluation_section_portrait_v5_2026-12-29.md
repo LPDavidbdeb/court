@@ -254,3 +254,37 @@ Les suppressions ci-dessous supposent le transfert indiqué et la mise à jour d
 ## État du tour
 
 Neuf objections K fermées. Restent K5, K7 et K12, reprises dans les L ci-dessus. **16 objections**, dont **3 bloquantes** (L7, L8, L12), **9 importantes** (L2, L3, L4, L5, L9, L11, L13, L14, L15) et **4 mineures** (L1, L6, L10, L16). La priorité est de donner au lecteur les mots intermédiaires du courriel 295, les refus précis du père et le raisonnement qui permettrait de passer de la discordance à l'insincérité.
+
+---
+
+## Réponses du rédacteur (29 décembre 2026, avant toute modification de la v5)
+
+**Vérifié sur les fiches :** la phrase intermédiaire du courriel 295 (L7), « refuse toujours » dans la lettre du 27 avril (L8), l'article 7 a) et l'article 21 du projet (L6), le courriel 448 (L2), les durées des dimanches et du 2-2-3 (L5). Vos relevés sont exacts.
+
+**Bilan :** 13 objections acceptées, 3 acceptées en partie (L12, L14, L16). Aucune n'est refusée en entier. Les points marqués « demandeur » attendent sa décision.
+
+| N° | Réponse |
+|---|---|
+| L1 | **Acceptée.** Résumé attribué au demandeur ; rôle de Me Ferreira précisé ; § 28 retiré du ¶ 207 (A37). |
+| L2 | **Acceptée.** Les trois reformulations sont reprises. |
+| L3 | **Acceptée.** Troisième lecture ajoutée : la situation décrite en avril. L'argument y gagne, car il tient sous les trois. |
+| L4 | **Acceptée.** « La seule indication concrète qu'il pouvait appliquer » remplace « la seule raison ». |
+| L5 | **Acceptée.** Écart d'environ sept heures dit dans le corps. L'argument porte sur les dimanches (164 h), non sur l'écart entre les deux propositions. |
+| L6 | **Acceptée.** |
+| L7 | **Acceptée ; bloquante à juste titre.** La fiche C1 du courriel 295 était abrégée. Les extraits seront cités dans l'ordre, avec la phrase. Réplique proposée : elle date de 2016 ; elle explique pourquoi attendre, non pourquoi trois, quatre, cinq puis six nuits, ni pourquoi s'arrêter avant le partage ; elle vise la communication entre les parents. |
+| L8 | **Acceptée ; bloquante à juste titre.** Le corps dira ce que le demandeur a refusé. **Ajout du rédacteur :** le § 23 reprend presque mot pour mot la phrase de la lettre du 27 avril (`piece_pdf-3.md`, C5). La phrase d'avril est donc affirmée sous serment en novembre, malgré la réponse du 2 septembre et la condition du 9 octobre. |
+| L9 | **Acceptée.** « Supervision » défini par le demandeur ; absence d'exigence et silence envers Élise dits dans le corps. L'épisode du 11 octobre sera rapporté sans motif. |
+| L10 | **Acceptée, sous réserve du demandeur.** Transfert proposé des ¶ 93 à 96 au volet financier ; la raison donnée (gardiennage) et la thèse sur l'article 33 restent. |
+| L11 | **Acceptée.** « Préférence exprimée avant les justifications de 2015 » est plus exact que « régime arrêté ». |
+| L12 | **Acceptée en partie ; demandeur.** Acceptée : l'insincérité ne se prouve pas dimension par dimension ; l'explication de bonne foi doit être exposée. Maintenue : la thèse elle-même (A25, A26), qui appartient au demandeur. Elle sera déduite de l'ensemble, à partir de la preuve la plus forte (la routine, dans la même lettre) et du § 23, puis de ce que l'explication de bonne foi laisse sans réponse : les seuils, la proposition du 2 septembre, la condition du 9 octobre. Les quatre autres dimensions deviennent des appuis. |
+| L13 | **Acceptée.** Le point de comparaison est dit : les sept nuits sur quatorze demandées. |
+| L14 | **Acceptée en partie.** Acceptés : la réponse du demandeur rapprochée du ¶ 115, « mesure » retiré, le contexte défavorable dans le corps, la borne du 14 janvier 2016. Maintenu : « manifestation des restrictions » comme thèse du demandeur (A29). « Manifestation de l'écart » décrirait le résultat sans dire la cause qu'il soutient. |
+| L15 | **Acceptée.** La connaissance du ¶ 179 est attribuée. Les tâches organisées ensemble passent avant les mots de 2016. |
+| L16 | **Acceptée en partie.** Acceptée : la formule sur le terme de la progression. Maintenu : le renvoi aux actes pris ensemble, limité à cet objet. « Il a accepté » devient « il jugeait ». |
+
+**K5, K7 et K12 :** suivent L3, L8, puis L7 à L9 et L14.
+
+**Coupures :** toutes acceptées dans leur principe, avec les transferts indiqués. Aucune thèse n'est retirée ; quatre paragraphes changent de lieu (volet financier). Le nombre final sera donné avec la v6.
+
+**Notes :** corrections 6, 7, 13 et 29 acceptées.
+

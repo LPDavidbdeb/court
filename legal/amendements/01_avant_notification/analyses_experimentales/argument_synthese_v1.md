@@ -1462,3 +1462,10 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Ce qui demeure :** un renvoi, car la phrase de 2019 (« refusait de régler le litige à l'amiable ») couvre aussi ce refus allégué. Sans renvoi, la défense dirait que la section l'évite.
 - **Nuance :** « vrais sur le fond » vaut pour les faits matériels des §§ 13, 19 à 21, 23 et 31. Les mots « refuse toujours » (§ 23) et « toujours essayé d'accommoder » (§ 59) sont des appréciations que le contexte contredit ; le § 66 est une conclusion.
 - **Formulation :** « aucune médiation ne lui a été offerte » est écrit « Selon le demandeur ». L'annulation de la consultation avec la psychologue demeure concédée au bloc.
+
+### 18.113 Rapport du réviseur sur la v5 (29 décembre 2026, commit `be4acec`)
+- **Résultat :** 16 objections (3 bloquantes, 9 importantes, 4 mineures) ; 9 objections K fermées sur 12 ; citations exactes.
+- **Réponses du rédacteur :** à la fin du rapport. 13 acceptées, 3 en partie (L12, L14, L16).
+- **Trouvaille à retenir :** le § 23 de la requête reprend presque mot pour mot une phrase de la lettre du 27 avril 2015, écrite avant la réponse du 2 septembre et la condition du 9 octobre.
+- **Décisions attendues du demandeur :** la forme de la thèse d'insincérité (L12) ; le transfert des chiffres de la pension au volet financier (L10).
+- **La v5 n'est pas modifiée.** Les changements iront dans une v6.
