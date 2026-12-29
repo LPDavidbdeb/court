@@ -1,6 +1,6 @@
 # Projet de section — Le portrait du père après la séparation
 
-29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.98 · Index : `index_incoherences.md`
+29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.99 · Index : `index_incoherences.md`
 
 ---
 
@@ -227,7 +227,7 @@
 
 1. Le 16 septembre 2016, la défenderesse reproche au demandeur d'avoir tenu compte de ce qu'elle lui disait : « tu aurais pu decide de te foutre de moi et ce que je te disais et le faire tu as decide que non » (`legal/piece_thread-6_email-8.md`). Elle vise ses accusations pendant la vie commune ({§port-accusations}). {#port-dim-reproche}
 
-1. Le même jour, au sujet des visites, elle lui demande de « te foutre totalement de moi et notre mésentente » (`legal/piece_thread-6_email-299.md`). {#port-dim-2016}
+1. Le même jour, alors qu'il annonce passer à un dimanche sur deux, elle lui demande de « te foutre totalement de moi et notre mésentente » (`legal/piece_thread-6_email-299.md`). Il lui répond en donnant sa raison ({§port-dim-reponse}). {#port-dim-2016}
 
 1. *Me Ayoub reprend le même reproche le 20 avril 2020 : elle attribue le temps perdu à l'importance que le demandeur accorde à son courriel* ({§port-2020..port-2020-portee}). {#port-dim-reprise}
 
@@ -245,6 +245,20 @@
 1. Le demandeur soutient qu'il s'agit de la continuation du même exercice : restreindre les accès des enfants à leur père ({§port-dim-effet..port-dim-continuite}). {#port-dim-exercice}
 
 1. Il soutient que les motifs invoqués par les défenderesses depuis 2013, qui ne l'ont pas été sincèrement, servent à cet exercice ({§port-dim-these}, {§port-dim-exercice}). {#port-dim-service}
+
+1. *Les défenderesses nomment elles-mêmes le temps que les enfants n'ont pas eu avec leur père :* {#port-dim-mots}
+   a) pour la vie commune, la défenderesse écrit en 2016 : « ne pas t'en occupe 50% du temps » ({§port-accusations}) ;
+   b) le même jour, au sujet des visites, elle écrit : « les journées ne se reprennent pas » (`legal/piece_thread-6_email-299.md`) ;
+   c) en 2020, Me Ayoub écrit : « tout ce temps perdu » ({§port-2020}).
+
+1. *Chaque fois, elles l'attribuent à la volonté du demandeur :* {#port-dim-choix}
+   a) « tu as decide que non » ({§port-accusations}) ;
+   b) « je ne vois pas ce qui t'empêche de vouloir que ce soit différent » (`legal/piece_thread-6_email-299.md`) ;
+   c) « tu préfères t'accrocher à un courriel » ({§port-2020}).
+
+1. Neuf minutes après ce courriel de 13 h 56, le demandeur rattache la perte de ces journées au refus de la garde partagée : « quand je voulais avoir une garde partagée, Aujourd'hui, pour moi, il est trop tard. Désolé, les domages ont été fait et comme tu le dis, ne se reprennent pas » (`legal/piece_thread-6_reconstruction.md`, email-297). {#port-dim-reponse}
+
+1. Le demandeur soutient que ce temps perdu est la manifestation des restrictions mises en place en raison des motifs invoqués ({§port-dim-effet..port-dim-service}, {§port-dim-mots..port-dim-reponse}). {#port-dim-manifestation}
 
 1. *Un parent peut défendre ouvertement sa préférence.* Le demandeur soutient qu'il ne peut la présenter comme l'intérêt des enfants sans dire en quoi elle le sert ({§fm-subordination}, {§port-preference}). {#port-preference-ouverte}
 
@@ -448,7 +462,7 @@
 4. **Intention.** `fm-espoir-accord` dit ce qu'un accord *supposait*, non ce que la partie adverse voulait. La bonne foi se présume.
 5. **Échec des négociations (P629).** « Ni qu'elle porte seule l'échec des négociations » est retiré de `port-non-soutenu`. Cette phrase du rédacteur contredisait la position du demandeur, conforme aux §§ 192 et 194 de la demande déposée.
 6. **Pièces défavorables exposées dans le corps.** « Un discours contradictoire » et les refus de la semaine (3 septembre 2015) ; « tu ne les prends jamais » (9 octobre 2015) ; les offres « réfléchis et pensés en fonction de leur âge et de leur besoin » (16 septembre 2016).
-7. **Pièces défavorables non citées dans le corps.** 8 octobre 2015 : « Nous avons notre entente a l amiable » (demandeur) ; « tu refuses tout ce qui ta ete suggere » (défenderesse). 9 octobre : offre d'un samedi sur deux (C4). 27 février 2015 : « Nous vivions chacun de notre côté ». 16 septembre 2016 : les reproches de la défenderesse sur la réduction des visites, à n'employer qu'avec les raisons du demandeur. La lettre du 2 septembre 2015 propose le 7 février 2016 sans expliquer cette date.
+7. **Pièces défavorables non citées dans le corps.** 8 octobre 2015 : « Nous avons notre entente a l amiable » (demandeur) ; « tu refuses tout ce qui ta ete suggere » (défenderesse). 9 octobre : offre d'un samedi sur deux (C4). 27 février 2015 : « Nous vivions chacun de notre côté ». 16 septembre 2016 : les reproches de la défenderesse sur la réduction des visites, à n'employer qu'avec les raisons du demandeur (18.56) : `port-dim-2016` et `port-dim-mots`, b), renvoient donc à `port-dim-reponse`. La lettre du 2 septembre 2015 propose le 7 février 2016 sans expliquer cette date.
 8. **Portée dans le temps.** L'argument vaut jusqu'au jugement du 14 janvier 2016. Il ne couvre pas la réduction des visites à partir de septembre 2016.
 9. **« Avant février 2015 » (`fm-reference-nuits`).** Décrit la vie courante, non chaque nuit : logement distinct en 2011, absences et voyages.
 10. **Durées (`fm-absence-parent`).** Dimanche : 6 jours et 20 heures. Offre du 27 avril : 3 jours et 7 heures. 2-2-3 : 3 jours. Calcul à la synthèse 18.84 à 18.86.
@@ -463,3 +477,4 @@
 19. **Préférence sincère, raisons non sincères (P633, P634).** La sincérité de la préférence est concédée. `port-dim-these` soutient que les dimensions de l'intérêt des enfants n'ont pas été invoquées sincèrement ; c'est une inférence, tirée de la discordance entre chaque raison et ce qui en a été fait (inventaire, D-4 ; dossier de plaidoirie, « La mesure de l'insincérité »). Pour la sécurité, l'appui vient des seuls écrits de Me Ayoub ; rien n'est tiré de la conduite d'Élise (P505). En sens contraire : « C'était par rapport à leur besoin et le passé que nous avions vécus » (`port-raisons-2016`).
 20. **Autorité parentale.** La clause des décisions prises par la mère n'est pas dans la liste de `port-dim-liste` : la lettre du 3 septembre 2015 l'attribue à une demande du demandeur (`piece_pdf-7.md`).
 21. **Continuité de l'effet (P636).** `port-dim-continuite` constate un effet et ne suppose aucune intention. `port-dim-service` limite l'insincérité aux motifs invoqués depuis 2013, les seuls que mesurent `port-dim-test` à `port-dim-these` ; rien n'est affirmé de la sincérité des accusations de la vie commune (P505). En sens contraire : les offres de 2015 augmentaient le temps du père par rapport au dimanche. L'accès d'une fois par semaine (§ 26) n'est pas compté dans `port-dim-effet`, car la requête en attribue l'origine au demandeur (§§ 20 et 24).
+22. **Temps perdu (P637).** L'expression est celle de Me Ayoub. Limite importante : le courriel de 13 h 56 (`port-dim-mots`, b) répond à l'annonce, par le demandeur, d'une « transition vers 1 dimache sur 2 » (email-307), et la défenderesse y offre plus de visites. Il ne prouve donc pas, seul, une restriction imposée ; `port-dim-2016` mentionne cette annonce pour ne pas l'omettre. Le lien avec les restrictions antérieures vient de `port-dim-reponse`. À décider avec l'avocat : garder ou retirer ce courriel, dont le fil complet contient aussi, à 14 h 33, « mon attachement n'est plus le meme ».

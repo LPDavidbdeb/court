@@ -1302,3 +1302,22 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   2. L'insincérité n'est affirmée que depuis 2013, période où elle est mesurée. Pour la vie commune, le texte retient l'effet qu'Élise attribue elle-même à ses accusations, sans rien dire de leur sincérité (P505).
   3. Réponse prévisible : les offres de 2015 augmentaient son temps. Réplique : elles l'augmentaient par rapport au dimanche, et restaient en deçà de la garde partagée (`port-memes-bornes`).
   4. L'accès d'une fois par semaine n'est pas utilisé : la requête l'offre (§ 26), mais en attribue l'origine au demandeur (§§ 20 et 24).
+
+### 18.99 Le temps perdu, manifestation des restrictions (demandeur, 29 décembre 2026, 12 h 20)
+- **Position :** le temps perdu, les jours qui ne se retrouvent pas et le « pas 50 % » sont la manifestation des restrictions mises en place en raison des motifs insincères.
+- **Retenu.** Complète 18.98 : l'effet constaté par le demandeur est nommé par les défenderesses elles-mêmes.
+
+| Écrit | Le temps, dans leurs mots | À quoi elles l'attribuent |
+|---|---|---|
+| Élise, 16 septembre 2016 (email-8) | « ne pas t'en occupe 50% du temps » | « tu as decide que non » |
+| Élise, même jour (email-299) | « les journées ne se reprennent pas » | « je ne vois pas ce qui t'empêche de vouloir que ce soit différent » |
+| Me Ayoub, 20 avril 2020 (email-4) | « tout ce temps perdu » | « tu préfères t'accrocher à un courriel » |
+
+- **Force :** le désaccord ne porte pas sur l'existence de ce temps, mais sur sa cause. Les trois écrits nomment l'effet et l'attribuent à sa volonté ; deux d'entre eux nomment aussi le motif (les accusations, le courriel). Rejoint `port-actes-autrui`.
+- **Calibrage :**
+  1. « Temps perdu » reste le mot de Me Ayoub (18.75).
+  2. Le texte écrit « en raison des motifs invoqués » ; l'insincérité vient par renvoi à `port-dim-service`, pour les motifs invoqués depuis 2013. Le « 50% » vise la vie commune.
+  3. **Point le plus exposé, vérifié dans le fil complet.** Email-299 répond à l'annonce du demandeur (13 h 58 UTC, email-307) : « une transition vers 1 dimache sur 2 ». Élise y demande plus de visites ; elle n'en restreint pas. À 18 h 33 UTC, le demandeur écrit aussi : « ce que j'ai perdu ne se récupère pas […] mon attachement n'est plus le meme […] je ne retournerai pas en arriere » (email-288). La défense citera ce fil.
+  4. **Ce qui sauve le lien :** sa réponse de 18 h 05 UTC (email-297), neuf minutes après, rattache déjà la perte au refus du chalet et de la garde partagée : « les domages ont été fait et comme tu le dis, ne se reprennent pas ». La thèse d'aujourd'hui est donc écrite dès 2016. Ajoutée : `port-dim-reponse`.
+  5. `port-dim-2016` (18.97) omettait l'annonce de l'espacement et ne respectait pas la réserve de 18.56 (n'employer ces phrases qu'avec les raisons du demandeur) ; corrigé. Une section qui reproche des omissions ne peut en contenir une.
+  6. Retiré : « et non l'effet de sa volonté ». Le demandeur assume ses propres décisions (18.74).
