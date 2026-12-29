@@ -1,0 +1,79 @@
+# La fin et le moyen : les incohérences d'articulation
+
+> Demande du demandeur, 29 décembre 2026, 10 h 31 (P618) : isoler, parmi les incohérences de la partie adverse, celles qui touchent l'absence d'articulation entre la fin et le moyen. « l'argument repose sur le fait que le moyen est toujours subordoné à la fin ».
+>
+> Sources : `index_incoherences.md` ; `legal/dossier_plaidoirie/02_inventaire_contradictions.md` ; `legal/analyse/Responsabilité civile/requete 21 octobre 2019/note_fin_moyens_stabilite.md` (11 décembre). Aucun bloc modifié.
+
+## 1. La règle
+
+- **La fin :** l'intérêt des enfants (art. 33 C.c.Q.). Dans un cas précis, elle prend la forme d'un besoin : sécurité, stabilité, lien avec chaque parent.
+- **Le moyen :** la garde, les accès, la routine, le calendrier.
+- **La subordination :** un moyen se justifie par le besoin auquel il répond. Il change quand ce besoin, ou la situation des enfants, change.
+- **L'articulation :** dire quel besoin, en quoi la mesure y répond, et ce qui la ferait changer.
+
+La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les circonstances, non nommées, et l'âge qui commanderaient de la maintenir (P254, P516).
+
+## 2. Les dix incohérences retenues
+
+### Forme 1 : le moyen est proposé sans dire à quel besoin il répond
+
+| N° | Acte | Moyen | Ce que l'acte ne dit pas | Renvois |
+|---|---|---|---|---|
+| FM1 | Courriel du 11 juin 2013 | Garde à la mère, père présent « plusieurs fois par semaine » | En quoi ce régime répond au danger que le même courriel affirme | T1, T2 ; LP-1, LP-5 |
+| FM2 | Lettre du 27 avril 2015 | Maintien de la routine de deux mois | Quelles circonstances l'exigent, et quel besoin elle protège | L1 ; synthèse 18.65 |
+| FM3 | Projet du 13 août 2015 | Garde à la mère, accès limités à six nuitées par quinzaine au terme | Ce que les enfants gagnent à cette limite, alors que l'article 5 veut leurs liens « préservés et renforcés » | T8 ; LP-21 |
+
+### Forme 2 : le moyen change sans que rien ne change pour les enfants
+
+| N° | Acte | Changement | Ce que l'acte ne dit pas | Renvois |
+|---|---|---|---|---|
+| FM4 | Lettre du 27 avril 2015 | La routine ne doit pas être modifiée ; trois nuitées par quinzaine sont offertes | Pourquoi ces nuitées sont compatibles avec ce que la garde partagée menacerait | T5 ; LP-11 |
+| FM5 | D'avril à août 2015 | La routine, plus ancienne, est modifiée d'emblée : de zéro à trois nuitées | Ce qui, depuis avril, permet ce changement | L6 ; LP-12, LP-18, LP-20 |
+| FM6 | Projet du 13 août 2015 | Quatre étapes, déclenchées par des dates | Ce qui est attendu, chez les enfants, à chacune de ces dates | T8 ; LP-19 ; P549 |
+| FM7 | Lettre du 3 septembre 2015 | La garde partagée est « prématurée » pour février 2016 | Ce qui la rendrait opportune | T9 ; CC-9 |
+| FM8 | D'août à novembre 2015 | De trois à six nuitées par quinzaine, puis une fois par semaine (§ 26) | Pourquoi les nuitées ne sont plus proposées | L5 ; CC-20 |
+
+### Forme 3 : le moyen demeure, et c'est sa raison qui change
+
+| N° | Actes | Constat | Renvois |
+|---|---|---|---|
+| FM9 | De 2013 à 2016 | La garde à la mère demeure. Les raisons se succèdent : danger ; circonstances et âge ; échéance prématurée ; rare disponibilité ; incapacité à se comprendre | L1 ; test de sincérité, IV.4 |
+| FM10 | Courriel du 11 juin 2013 | La routine est recherchée pour son effet sur le juge (« les juges hésitent à les changer »), non pour un besoin des enfants. Le moyen produit sa propre justification | T3 ; LP-2 |
+
+**La plus forte est FM9.** Les formes 1 et 2 montrent un lien manquant. La forme 3 montre l'inversion : quand la raison et le régime ne concordent plus, c'est la raison qui est abandonnée.
+
+## 3. Ce qui n'est pas retenu ici
+
+- **Contradictions de fait :** T6, T10, T13, L2, L3, L7, L8, L10, L13, L14. Elles touchent la fiabilité de ce qui est affirmé, non le lien entre une mesure et un besoin.
+- **Règle à sens unique :** T7, T12, L9, L11. Elles relèvent de l'asymétrie (A3).
+- **T4 (calendrier et vacances) :** le courriel y nomme une fin étrangère aux enfants. Appui utile, mais distinct : ce n'est pas un lien manquant.
+- **L12 (« temps perdu ») :** appui en conclusion seulement ; l'écrit est de 2020.
+- **T11 :** absorbée par FM8.
+
+## 4. Texte proposé
+
+1. *Une modalité de garde ou d'accès est un moyen. Sa fin est l'intérêt des enfants.* {#fm-regle}
+2. Le demandeur soutient que le moyen est toujours subordonné à la fin : il se justifie par le besoin des enfants auquel il répond, et il change lorsque ce besoin ou leur situation change. {#fm-subordination}
+3. *Le courriel du 11 juin 2013 affirme que la sécurité et le développement d'Alexia sont compromis. Il ne dit pas en quoi le régime souhaité, où le père verrait les enfants « plusieurs fois par semaine », y répond* (`legal/piece_pdf-1.md`, ¶¶ 3 et 5). {#fm-2013}
+4. *La lettre du 27 avril 2015 veut maintenir la routine en raison de circonstances qu'elle ne nomme pas et de l'âge des enfants. Elle ne dit pas quel besoin cette routine protège* (`legal/piece_pdf-3.md`). {#fm-avril}
+5. *La même lettre offre des nuitées qui modifient cette routine, sans dire pourquoi elles le peuvent* (`legal/piece_pdf-3.md`). {#fm-avril-offre}
+6. *Le projet du 13 août 2015 augmente les nuitées à des dates fixées d'avance. Il ne dit pas ce qui, dans la situation des enfants, est attendu à chacune* (`legal/piece_pdf-5.md`, article 7). {#fm-aout}
+7. *Le changement le plus important, de zéro à trois nuitées par quinzaine, y prend effet immédiatement* (`legal/piece_pdf-5.md`, article 7 a)). {#fm-aout-premier}
+8. *La lettre du 3 septembre 2015 juge « prématuré » d'aménager une garde partagée dès février 2016. Elle ne dit pas ce qui la rendrait opportune* (`legal/piece_pdf-7.md`). {#fm-septembre}
+9. *La requête du 19 novembre 2015 propose des accès « à raison d'une (1) fois par semaine » (paragraphe 26). Elle n'explique pas l'abandon des nuitées offertes en août* (`legal/piece_document-1.md`). {#fm-novembre}
+10. *De juin 2013 à novembre 2015, la garde à la mère demeure ; les raisons et les accès varient* ({§fm-2013..fm-novembre}). {#fm-constante}
+11. Le demandeur soutient qu'un régime qui demeure lorsque ses raisons changent n'est pas subordonné à ces raisons. Il est traité comme la fin, et l'intérêt des enfants comme le moyen de l'obtenir ({§fm-subordination}, {§fm-constante}). {#fm-inversion}
+12. *La lettre du demandeur du 20 avril 2015 nomme une fin, « un contact optimal entre l'enfant et les deux (2) parents », et rattache à l'âge des enfants le moyen proposé, l'alternance 2-2-3* (`legal/piece_pdf-2.md`). {#fm-contraste}
+13. Le demandeur soutient qu'il ne pouvait consentir à un régime sans savoir en quoi il servait ses enfants ({§fm-subordination}). {#fm-consentement}
+
+## 5. Ce que la défense répondra
+
+| Réponse prévisible | Réplique | Force de l'objection |
+|---|---|---|
+| **La mère a toujours cru que sa garde servait les enfants ; ses raisons s'additionnent.** | Elles ne s'additionnent pas : la requête n'invoque plus la routine et ne mentionne pas le danger. La dernière, la rare disponibilité, est contestée par la preuve de la participation. | **Forte.** FM9 dépend de l'axe de la participation. |
+| **La progression d'août suit l'âge des enfants.** | Le projet ne le dit pas de chaque étape. L'étape la plus importante arrive au plus jeune âge (cinq ans et dix mois ; deux ans et six mois). Le bloc `ax3-temps-age` reconnaît toutefois que l'âge avance avec les dates. | Moyenne |
+| **Le danger de 2013 tenait à la cohabitation ; la séparation y répondait.** | Le plan restreint aussi les accès du père aux enfants (« sans coucher »). Ne rien inférer de la conduite de la mère (P505) ; s'en tenir aux écrits de Me Ayoub. | Moyenne |
+| **Une lettre de négociation n'a pas à tout expliquer.** | L'argument ne porte pas sur la forme : sans raison, il n'y avait rien à quoi consentir (P547). À valider par l'avocat. | Moyenne |
+| **Le demandeur a aussi fixé une date, le 7 février 2016, sans l'expliquer.** | La fin était nommée depuis le 20 avril. Mais sa lettre du 2 septembre n'explique pas le choix de la date. | À préparer |
+
+**Limite générale.** L'argument constate une absence dans les écrits versés. Il ne prouve pas qu'aucune raison n'existait, ni qu'aucune n'a été donnée de vive voix. La subordination est une déduction de l'article 33, qui commande que les décisions soient prises dans l'intérêt de l'enfant ; son usage en droit revient à l'avocat.

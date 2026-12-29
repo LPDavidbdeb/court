@@ -31,7 +31,7 @@
 
 | N° | Objet | Premier état | État suivant | Inventaire | Section v4 |
 |---|---|---|---|---|---|
-| L1 | Raison du refus | Avril 2015 : circonstances non nommées, âge, routine. Septembre : échéance prématurée | Novembre 2015 : rare disponibilité du père. Septembre 2016 : incapacité à se comprendre, lien d'attachement | CC-17, CC-18 ; test de sincérité, IV.4 | `port-raison-anterieure`, `port-contenu-apres-coup`, `port-constance` |
+| L1 | Raison du refus | Avril 2015 : circonstances non nommées et âge, qui commanderaient de maintenir la routine (P516). Septembre : échéance prématurée | Novembre 2015 : rare disponibilité du père. Septembre 2016 : incapacité à se comprendre, lien d'attachement | CC-17, CC-18 ; test de sincérité, IV.4 | `port-raison-anterieure`, `port-contenu-apres-coup`, `port-constance` |
 | L2 | Routine | 2013 : elle « s'instaure » par la procédure. Avril 2015 : elle a deux mois | Novembre 2015 : la requête ne la mentionne plus et décrit une répartition ancienne des soins | CC-17, CC-18 | `port-cause-omise` |
 | L3 | Portrait du père | 2013 : un père violent | 2015 : un père peu impliqué ; la violence n'est pas mentionnée, ni retirée | LP-7, CC-16 | `port-deux-portraits`, `port-portrait-choisi`, `port-alternative` |
 | L4 | Nuitées | 2013 : accès « sans coucher » | Avril et août 2015 : nuitées offertes, sans explication du changement. **P505 : constater, ne rien en inférer** | LP-8, LP-9, CC-15 | `port-non-raisonnee` |
@@ -45,6 +45,10 @@
 | L12 | Intérêt des enfants | 2015 : la garde partagée lui est contraire | 2020 : « Tes enfants ont besoin que tu sois dans leur vie », « temps perdu » | test de sincérité, IV.6 | `port-ecart` |
 | L13 | Cause de la saisine | 2015 : garde partagée proposée par le père et refusée | 2019, § 3 : le père « refusait de régler le litige à l'amiable » | inventaire, D-quater ; synthèse des trois documents | `port-p3-2019`, `port-p3-refus` |
 | L14 | Emploi (hors garde) | 2019, § 17 : le père a trouvé un emploi | 2023, § 8 : il a choisi de ne pas travailler | synthèse des trois documents | hors section |
+
+**Contre-pièces pour T7 et L9.** La lettre du 3 septembre 2015 dit que la clause des décisions prises par la mère seule a été ajoutée à la demande du demandeur, et accepte de la retirer (`piece_pdf-7.md`). Ses messages d'août (P-5) vont dans ce sens. Lire P392 avant de les employer.
+
+**Série « fin et moyen ».** T1, T2, T3, T5, T8, T9, L1, L5, L6, isolées et ordonnées dans `fin_et_moyen_v1.md` (FM1 à FM10).
 
 ## C. Positions acquises du demandeur
 
@@ -60,7 +64,7 @@
 | A6 | Ne pas contester n'est pas admettre. | P613 |
 | A7 | Le débat porte sur les raisons données, non sur le meilleur régime de garde. | Synthèse 18.68 |
 | A8 | L'âge et la routine ne sont pas des contre-indications ; ils ne désignent aucun parent. | Synthèse 18.65, 18.67 |
-| A9 | La routine est un moyen ; l'intérêt des enfants est la fin. | `note_fin_moyens_stabilite.md` (projet) ; synthèse 18.59 |
+| A9 | La routine est un moyen ; l'intérêt des enfants est la fin. | `note_fin_moyens_stabilite.md` ; `fin_et_moyen_v1.md` ; synthèse 18.59 |
 | A10 | La requête donne après coup un contenu aux « circonstances » d'avril. | Synthèse 18.72 |
 | A11 | La disposition de chaque parent envers l'autre compte dans la viabilité d'une garde partagée. | Synthèse 18.61, 18.71, 18.76 |
 | A12 | « Temps perdu » est le mot de la partie adverse, non le sien. | Synthèse 18.75 |

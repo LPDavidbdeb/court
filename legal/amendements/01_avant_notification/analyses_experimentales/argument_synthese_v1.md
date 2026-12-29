@@ -1083,3 +1083,8 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 ### 18.77 Index des incohérences (demandeur, 29 décembre 2026, 10 h 27)
 - L'inventaire existait depuis l'été ; il n'a pas été consulté pendant la rédaction de la section v4. L'argument de 18.76 y figurait déjà (D-quater : les raisons non retirées proscrivaient les offres).
 - **Index :** 13 incohérences dans un même acte, 14 entre les actes, 12 positions acquises, avec renvois. Absentes de la section v4 : T2, T6, T7, L9 (T4 en partie).
+
+### 18.78 La fin et le moyen (demandeur, 29 décembre 2026, 10 h 31)
+- Série isolée dans `fin_et_moyen_v1.md` : lien manquant (FM1 à FM3), changement sans explication (FM4 à FM8), régime constant et raisons changeantes (FM9, FM10).
+- **À concilier :** P516 (la routine n'est pas le motif du refus ; elle est ce que les circonstances commanderaient) et `port-raisons-ecrites`, `port-routine-appliquee`, qui la présentent comme une raison donnée. Le demandeur l'a décrite le 28 décembre comme la seule raison accessible (18.69) : elle est ce qu'on lui a dit de respecter, non ce qui justifiait le refus.
+- Correction de 18.77 : T7 et L9 ont des contre-pièces (lettre du 3 septembre, messages d'août) ; ne pas les intégrer sans elles.
