@@ -1354,7 +1354,7 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   2. *Au sens probable (« pas davantage »), il décrit la routine.* C'est ce que la lettre du 27 avril disait contraire à l'intérêt des enfants de modifier.
 - **Rattachement :** même mécanisme que T12 (s'y tenir devient un refus) et A27 (lui reprocher d'avoir tenu compte de la raison donnée). La phrase devient un exemple de l'exagération, non une pièce contre elle.
 - **Défense prévisible :** en août et en octobre, la partie adverse proposait elle-même plus de temps ; la routine n'était donc plus sa raison. Réponse : aucune lettre ne dit que la raison d'avril était retirée, ni en quoi le changement servait les enfants. Le 8 octobre, le samedi sur deux est proposé en échange du retrait de la majoration de 20 % de la pension.
-- **Limites :** le 8 octobre, il écrit « Je les prends pas » pour le dimanche suivant, puis offre le lundi ; il s'abstenait aussi en l'absence de ses parents (§ 21). La routine n'a donc pas été suivie sans exception.
+- **Limites :** remplacées par 18.105.
 
 ### 18.103 Le coût du gardiennage et l'article 33 (demandeur, 29 décembre 2026, 12 h 32 ; complète 18.102)
 - **Questions :** les prendre davantage pour la soulager financièrement ? Est-ce un critère de l'article 33 ? N'est-elle pas dédommagée pour les accès restreints ?
@@ -1391,3 +1391,11 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 | 16 septembre 2016 | « leur âge » et « leur besoin », après coup, sans précision |
 
 - **Le piège à éviter :** la défense répondra « parce que les enfants ont besoin de leur père ». Le demandeur en convient ; c'est la raison de sa demande de garde partagée (`fm-lien-evident`). Si c'est la raison, elle ne s'arrête pas à un samedi sur deux sans explication.
+
+### 18.105 La routine et la supervision (demandeur, 29 décembre 2026, 12 h 34 ; corrige 18.102)
+- **Position :** la routine était déterminée par la disponibilité de la supervision des accès.
+- **Retenu.** Le rédacteur traitait l'absence des parents comme une exception à la routine. Elle en est la règle : pas de supervision, pas d'accès.
+- **Appuis venant de la partie adverse :** requête, § 20 (accès « coïncidant ainsi avec ses visites hebdomadaires chez ses parents ») et § 21 (pas d'accès lorsqu'ils s'absentent) ; déclaration de 2019, § 6 b) (« lorsque la grand-mère est disponible »).
+- **Conséquence :** le § 21 décrit le fonctionnement de la routine et l'appelle un refus. Même mécanisme que T12.
+- **Le dimanche 11 octobre 2015 :** « Je les prends pas » ne donne pas de raison. L'accès est déplacé au lundi, aux mêmes heures. Erreur du rédacteur : c'est la défenderesse qui propose le lundi ; le demandeur l'accepte. Si ses parents étaient absents ce dimanche-là, il faut son témoignage pour le dire.
+- **Le mot « supervision » (P506, maintenu) :** la défense dira que personne ne l'exigeait et que les offres de 2015 n'en prévoyaient pas. Réponse : elle répondait à des accusations ni étayées ni retirées (`port-non-retirees`). Le texte ne dit pas qu'elle était nécessaire.

@@ -38,6 +38,18 @@ Même courriel, défavorable : « tu ne les prends jamais » ; « si tu les pren
 
 Réponse du demandeur, 15:41 (`1504d4378673ec66`) : « Elise, fait ce que tu as faire. »
 
+## C6 — Le dimanche 11 et le lundi 12 octobre 2015 (8 octobre, heures UTC)
+
+*Ajouté le 29 décembre 2026, relevé dans `email_analysis_2009_2015.txt`.*
+
+- Demandeur, 10:48 : « Je les prends pas »
+- Défenderesse, 11:00 : « Les prends tu lundi? »
+- Demandeur, 11:01 : « Je peux »
+- Défenderesse, 11:02 : « Le jour ou le soir? »
+- Demandeur, 11:04 : « Le soir 16h a 20h »
+
+*Portée :* l'accès est déplacé du dimanche au lundi, aux mêmes heures. *Limites :* le demandeur ne donne pas de raison ; c'est la défenderesse qui propose le lundi ; le fil ne dit pas si l'accès a eu lieu.
+
 ## Portée
 
 - C1 énonce par écrit, un peu plus de cinq semaines avant la requête du 19 novembre 2015, la condition du demandeur : tout arrangement qui s'inscrit dans une transition vers une garde partagée. « je te le répète » : il ne l'énonce pas pour la première fois.
@@ -45,6 +57,6 @@ Réponse du demandeur, 15:41 (`1504d4378673ec66`) : « Elise, fait ce que tu as 
 
 ## Limites
 
-- C2 dit aussi qu'une transition a été proposée et refusée : la défenderesse peut soutenir que l'offre était raisonnable. Le 8 octobre, le demandeur écrit « Je les prends pas » pour le dimanche suivant, puis offre le lundi.
+- C2 dit aussi qu'une transition a été proposée et refusée : la défenderesse peut soutenir que l'offre était raisonnable. Le 8 octobre, le demandeur écrit « Je les prends pas » pour le dimanche suivant, puis accepte le lundi, que la défenderesse propose (C6).
 - C5 vise l'argent **et** le temps passé avec les enfants : la saisine ne se réduit pas à la pension.
 - C1 donne une condition de calendrier. Elle ne mentionne ni les accusations ni la confiance entre les parents.

@@ -1,6 +1,6 @@
 # Projet de section — Le portrait du père après la séparation
 
-29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.104 · Index : `index_incoherences.md`
+29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.105 · Index : `index_incoherences.md`
 
 ---
 
@@ -191,6 +191,12 @@
 1. *Le mot « jamais » ne peut viser les dimanches. La veille, la défenderesse demandait au demandeur d'ajouter un samedi sur deux et « que tu continues les dimanche soir ». La requête les dit réguliers depuis la période estivale 2015 (paragraphe 24)* (`legal/piece_thread-15_courriels_8-9-octobre-2015.md`, C4 ; `legal/piece_document-1.md`). {#port-jamais-dimanches}
 
 1. Le demandeur soutient qu'en s'en tenant aux dimanches, il respectait la routine que la partie adverse lui avait opposée le 27 avril, à défaut d'une transition vers la garde partagée ({§port-refus}, {§port-routine-appliquee}, {§port-condition}). {#port-jamais-routine}
+
+1. Selon le demandeur, cette routine dépendait de la disponibilité de ses parents, dont la présence assurait la supervision des accès ({§port-dimanche}, {§port-p21}). {#port-routine-supervision}
+
+1. *Les écrits de la défenderesse décrivent le même lien. Selon la requête, les accès coïncident avec les visites du demandeur chez ses parents (paragraphe 20) et n'ont pas lieu lorsque ceux-ci s'absentent (paragraphe 21). Sa déclaration de 2019 les situe encore chez les grands-parents, « lorsque la grand-mère est disponible pour un souper de famille »* (`legal/piece_document-1.md` ; `legal/piece_document-3.md`, paragraphe 6 b)). {#port-routine-requete}
+
+1. Le demandeur soutient qu'un dimanche sans accès, lorsque ses parents n'étaient pas disponibles, faisait partie de cette routine et n'était pas un refus de voir ses enfants ({§port-routine-supervision..port-routine-requete}, {§port-allegations/d}). {#port-routine-absence}
 
 1. La phrase entière porte sur la majoration de 20 % de la pension : « je dois encourir des frais supplémentaires de gardiennage car tu ne les prends jamais » (`legal/piece_thread-15_courriels_8-9-octobre-2015.md`, C2). {#port-jamais-cout}
 
@@ -513,5 +519,6 @@
 22. **Temps perdu (P637).** L'expression est celle de Me Ayoub. Limite importante : le courriel de 13 h 56 (`port-dim-mots`, b) répond à l'annonce, par le demandeur, d'une « transition vers 1 dimache sur 2 » (email-307), et la défenderesse y offre plus de visites. Il ne prouve donc pas, seul, une restriction imposée ; `port-dim-2016` mentionne cette annonce pour ne pas l'omettre. Le lien avec les restrictions antérieures vient de `port-dim-reponse`. À décider avec l'avocat : garder ou retirer ce courriel, dont le fil complet contient aussi, à 14 h 33, « mon attachement n'est plus le meme ».
 23. **Substitution de cause (P325, P638).** `port-cause-exposer` dit ce que la requête aurait dû révéler ; il n'affirme pas le mobile. La requête est rédigée par Me Ferreira et affirmée par la défenderesse : l'exagération du portrait n'est pas attribuée à Me Ayoub, visée seulement pour la déclaration de 2019 et l'écrit de 2020. La maxime sur la turpitude est réservée à la section de droit.
 24. **Constance du « pas 50 % » (P639).** `port-exageration-constance` se limite à la vie commune et aux écrits du 11 janvier et du 16 septembre 2016 examinés à l'axe de la distanciation. En sens contraire : le 9 octobre 2015, « tu ne les prends jamais » (après la séparation ; `port-reponse-octobre`) ; le 16 septembre 2016, « Ce qui te fais croire que tu en serais capable? » (`port-capacite`), suivi à 18 h 25 de « Je ne t'ai jamais traiter d'incapable ».
-25. **« Tu ne les prends jamais » (P640).** Le reproche vise ce qui dépasse la routine. En sens contraire : le 8 octobre 2015, le demandeur écrit « Je les prends pas » pour le dimanche suivant, puis offre le lundi ; il n'exerçait pas l'accès en l'absence de ses parents (`port-p21`) ; en août et en octobre, la partie adverse proposait elle-même de modifier la routine. La réponse est à `port-raisons-ecrites` et `port-evaluation`.
+25. **« Tu ne les prends jamais » (P640).** Le reproche vise ce qui dépasse la routine. En sens contraire : le 8 octobre 2015, le demandeur écrit « Je les prends pas » pour le dimanche suivant, sans donner de raison, puis accepte le lundi, de 16 h à 20 h (C6) ; en août et en octobre, la partie adverse proposait elle-même de modifier la routine. La réponse est à `port-raisons-ecrites` et `port-evaluation`.
 26. **Le coût du gardiennage (P641).** En sens contraire : le 8 octobre 2015, « la pension n'était pas ma priorité mais les enfants » ; la requête (§ 50, contesté) reproche au demandeur d'avoir réduit ses versements en novembre 2015. La majoration de janvier 2016 figure au formulaire retenu par le Tribunal ; elle est postérieure aux courriels d'octobre. La pension appartient aux enfants : ne pas écrire que la mère était « payée » pour les accès restreints.
+27. **La supervision (P643 ; mot maintenu par le demandeur, P506).** Elle n'est ni ordonnée ni demandée dans les offres de 2015 (`ax3-sans-tiers`), et le demandeur n'en a pas donné la raison à la défenderesse (`port-raison-tiers`). Elle répond aux accusations, ni étayées ni retirées ; elle n'admet pas qu'elle était nécessaire. La déclaration de 2019 (§ 6 b) vise la période qui suit le jugement.
