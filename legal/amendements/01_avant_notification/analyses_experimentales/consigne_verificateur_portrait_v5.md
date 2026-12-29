@@ -27,6 +27,12 @@ Pièces au centre de l'argument : `legal/piece_pdf-1.md` à `piece_pdf-7.md`, `l
 - **L'échec des négociations et l'inversion** (`fm-echec`, `fm-inversion`).
 - **Le résultat souhaité et le résultat obtenu** (`port-resultat-souhaite` à `port-reproche-mots`).
 - **La disposition des parents et ce dont chacun répond** (`port-disposition` à `port-propres-decisions`).
+- **L'insincérité, dimension par dimension, et la continuité de l'effet** (`port-dim-test` à `port-dim-service`), puis le temps perdu (`port-dim-mots` à `port-dim-manifestation`).
+- **La cause du temps réduit, attribuée au caractère du père** (`port-cause-exposer` à `port-attribution-2019`).
+- **« Tu ne les prends jamais » :** la routine, la supervision et le coût du gardiennage (`port-jamais-dimanches` à `port-cout-partage`).
+- **L'ouverture :** le paragraphe 3 de la déclaration de 2019 y résume les allégations de 2015 (`port-p3-2019`, `port-p3-resume`) ; le paragraphe 28 reste hors du regroupement (`port-p28-renvoi`).
+
+**Version à relire : 215 paragraphes.** Un paquet de 212 paragraphes, tiré du commit `a322e01`, est périmé.
 
 ## Questions précises
 
