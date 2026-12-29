@@ -331,7 +331,7 @@
    a) son grief est que le demandeur ne s'occupait pas des enfants « 50% du temps » ; le paragraphe 6 affirme qu'il laissait « toute la responsabilité à la demanderesse » ({§port-grief}) ;
    b) elle connaissait la condition du 9 octobre 2015 ; le paragraphe 23 affirme un refus sans condition ({§port-p23}).
 
-1. *Confrontée à ce portrait le 11 janvier 2016, la défenderesse ne le justifie pas ; elle s'en distancie* ({§port-retrait..port-retrait-portee}, {§ax2-confrontation}). {#port-exageration-distance}
+1. *Confrontée à ce portrait le 11 janvier 2016, la défenderesse ne le justifie pas ; elle s'en distancie* ({§port-retrait..port-retrait-portee}, {§ax2-formulation}, {§ax2-stable}). {#port-exageration-distance}
 
 1. *Ce jour-là, puis trois fois le 16 septembre 2016, elle exprime le même grief sur la vie commune : le demandeur ne s'occupait pas des enfants la moitié du temps. Elle n'y reprend ni l'implication minimale, ni la rare disponibilité, ni la difficulté à assumer son rôle de père* ({§ax2-grief-reel}, {§ax2-seuil-50..ax2-seuil-16h07}, {§ax2-citation-16h50}, {§ax2-qualifications}). {#port-exageration-constance}
 

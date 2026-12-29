@@ -1341,7 +1341,7 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 | Preuve | Appui | Défense écartée |
 |---|---|---|
 | Comparaison | requête contre grief (`port-exageration`) | « c'est la même chose dite autrement » |
-| Distanciation | 11 janvier 2016 (`ax2-confrontation`) | « elle y croyait » |
+| Distanciation | 11 janvier 2016 (`ax2-formulation`, `ax2-stable`) | « elle y croyait » |
 | Constance | 11 janvier ; 16 septembre, 12 h 07, 16 h 07 et 16 h 50 | « c'était une réponse de circonstance » |
 
 - **Force de la constance :** à 16 h 39, le demandeur énumère repas, bains, couchers, activités et garderie. À 16 h 50, elle n'allègue ni absence ni rare disponibilité ; elle répond par une proportion (sans que ce silence vaille aveu, `ax2-non-aveu`).
