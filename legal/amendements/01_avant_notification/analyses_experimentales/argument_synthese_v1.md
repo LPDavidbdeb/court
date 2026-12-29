@@ -1110,3 +1110,12 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   4. Le 2 septembre montre qu'une autre issue était possible ; elle est écartée le 3. Cela renforce l'argument, mais contredit « un seul résultat possible » pris à la lettre.
 - **Objection la plus forte :** le lien était évident, plus de temps avec le père ; réponse : la lettre elle-même le nie (P527).
 - **À documenter :** aucun échange entre avocats n'est recensé entre le 27 avril et le 13 août 2015 (`faits_negociation_2015.md`).
+
+### 18.82 « Elles espéraient votre accord » (demandeur, 29 décembre 2026, 10 h 46 ; corrige 18.81, point 1)
+- **Position :** espérer son accord, c'est espérer qu'il ne respecte pas l'art. 33.
+- **Retenu.** L'objection se retourne. Deux branches :
+  1. la partie adverse savait que le lien manquait : attendre un accord supposait que le demandeur décide sans égard à l'intérêt des enfants ;
+  2. elle croyait le lien évident (plus de temps avec le père) : la même raison appuyait alors la garde partagée, qu'elle refuse dans la même lettre pour des circonstances non nommées (P254).
+- **Appui postérieur :** Élise, 16 septembre 2016 : « tu aurais pu decide de te foutre de moi et ce que je te disais et le faire ». Elle lui reproche de ne pas être passé outre à ses raisons.
+- **Calibrage :** ne pas écrire que la partie adverse *voulait* une contravention à la loi ; écrire ce que l'accord *supposait*. La bonne foi se présume, et l'argument n'a pas besoin de l'intention.
+- La forme « accord ou non, la garde demeurait à la mère » est conservée ; elle s'ajoute, elle ne remplace plus.
