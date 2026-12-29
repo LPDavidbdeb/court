@@ -1,6 +1,6 @@
 # Projet de section — Le portrait du père après la séparation
 
-29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.93 · Index : `index_incoherences.md`
+29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.94 · Index : `index_incoherences.md`
 
 ---
 
@@ -191,6 +191,22 @@
 1. *Le demandeur conteste le sens général que prennent les mots « refuse toujours » sans cette condition, que la défenderesse connaissait. Quarante et un jours après cet échange, le paragraphe 23 rapporte le refus et omet la condition* ({§port-condition..port-reponse-octobre}, {§port-allegations/e}). {#port-p23}
 
 1. *Les positions sur la garde ne se rejoignent pas : le 2 septembre, le demandeur propose une date pour la garde partagée ; la partie adverse l'écarte et n'en propose aucune autre. En l'absence d'entente, les enfants demeurent sous la garde de leur mère, et les accès du dimanche se poursuivent sans nuitée* ({§port-reponse..port-reponse-octobre}, {§par19-regime-sans-nuitee}, {§par19-dimanches}). {#port-defaut}
+
+#### Le régime souhaité en 2013 et les propositions de 2015
+
+1. Le courriel du 11 juin 2013 décrit le régime souhaité par la défenderesse : « Tu veux avoir la garde et lui puisse voir les enfants plusieurs fois par semaine » (`legal/piece_pdf-1.md`, ¶ 5 ; {§ax1-bornes-regime}). {#port-regime-2013}
+
+1. Le 16 septembre 2016, la défenderesse écrit avoir demandé « une garde avec visites multiples par semaine » (`legal/piece_thread-6_email-267.md`). {#port-regime-2016}
+
+1. *Les propositions d'avril et d'août 2015 demeurent dans ce régime : plus qu'une fin de semaine sur deux pour le père, et la garde à la mère* ({§ax1-offre-dans-bornes}, {§ax1-bornes-propositions}). {#port-memes-bornes}
+
+1. *Dans le courriel de 2013, les allégations de violence conjugale et de compromission appuient une procédure d'urgence et des accès sans coucher. La routine qui en résulte forme un précédent. C'est ce précédent, et non les allégations, qui mène au régime souhaité* ({§ax1-mesures-proposees}, {§ax1-etapes-plan}, {§ax1-discordance}). {#port-chemin-2013}
+
+1. *En 2015, des circonstances non nommées appuient le maintien d'une routine sans nuitée, qui sert à refuser la garde partagée. Elles n'appuient pas les nuitées offertes* ({§port-circonstances}, {§fm-circonstances-portee}). {#port-chemin-2015}
+
+1. *Ni le courriel de 2013 ni les écrits de 2015 examinés ne disent sur quelle preuve on passerait des accès restreints au régime souhaité, ni en quoi ce passage servirait les enfants* ({§ax1-aucune-condition-securite}, {§port-besoin}, {§port-sans-critere}). {#port-meme-omission}
+
+1. Le demandeur soutient que cette ressemblance montre un régime arrêté avant les raisons données pour le justifier ({§port-regime-2013..port-meme-omission}, {§ax1-anteriorite}). {#port-regime-anterieur}
 
 #### Pourquoi le demandeur n'a pas accepté ces propositions
 
@@ -386,7 +402,7 @@
 
 ## Notes de rédaction
 
-1. **Structure.** La v5 garde le texte de la v4 et y intègre l'argument de la fin et du moyen (`fin_et_moyen_v1.md`). Étiquettes nouvelles : `fm-…`, `port-these-negociation`, `port-besoin`, `port-options-2016`, `port-options-portee`. Trois paragraphes sont absorbés : `port-routine-selective` (dans `fm-circonstances-portee`), `port-maintien` (dans `port-rebours`), `port-motif-nouveau` (dans `port-raison-anterieure`). Aucune thèse n'est retirée.
+1. **Structure.** La v5 garde le texte de la v4 et y intègre l'argument de la fin et du moyen (`fin_et_moyen_v1.md`). Étiquettes nouvelles : `fm-…`, `port-these-negociation`, `port-besoin`, `port-options-2016`, `port-options-portee`, `port-regime-2013` à `port-regime-anterieur`. Trois paragraphes sont absorbés : `port-routine-selective` (dans `fm-circonstances-portee`), `port-maintien` (dans `port-rebours`), `port-motif-nouveau` (dans `port-raison-anterieure`). Aucune thèse n'est retirée.
 2. **La routine est un moyen (P254, P516).** Elle est ce que les circonstances commanderaient de maintenir, non la raison du refus. `port-routine-appliquee` rapporte ce que le demandeur a appliqué ; il ne dit pas que la routine justifiait le refus.
 3. **Art. 33 C.c.Q. (P627).** Il sert à délimiter ce qui était acceptable et à appuyer le constat que les deux parties le savaient. Il n'est pas invoqué comme fondement d'une réclamation en dommages. Le texte de l'article et la jurisprudence iront dans la section de droit (synthèse 18.86 à 18.92).
 4. **Intention.** `fm-espoir-accord` dit ce qu'un accord *supposait*, non ce que la partie adverse voulait. La bonne foi se présume.
@@ -403,3 +419,4 @@
 15. **Témoignage à préciser ou à confirmer.** `port-autres-refus` (exemples, dates) ; `port-raisons-liees` ; `port-moindre-cout`. Clavardage du 3 mars 2012 : à vérifier sur la capture (Photo id=4530).
 16. **« La requête n'expose pas ».** Le texte s'en tient à la requête. La défenderesse a témoigné le 14 janvier 2016 ; l'enregistrement est à obtenir.
 17. **Paragraphe 59.** P605 l'admet et l'écarte ; décision du demandeur requise. **Paragraphe 28 :** traité au bloc `par28_29_mediation.md`.
+18. **2013 et 2015 (P632).** La comparaison est brève : l'analyse du plan reste à l'axe 1 (`ax1-bornes-regime` à `ax1-bornes-propositions`). Le courriel de 2013 invoque aussi le jeune âge, la disponibilité et le congé de maternité (¶ 4), et il suggère une preuve du danger (¶ 3) ; il n'en suggère aucune pour la levée des restrictions. Différences : la procédure n'a pas été intentée (`port-rebours-limite`) et les dimanches ont été demandés par le demandeur (`port-dimanche`).

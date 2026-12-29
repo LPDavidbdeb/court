@@ -1228,3 +1228,19 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Absorbés :** `port-routine-selective`, `port-maintien`, `port-motif-nouveau`. Aucune thèse retirée.
 - **Consigne :** `consigne_verificateur_portrait_v5.md`, onze questions ; objections attendues L1 et suivantes.
 - **Écarté par le demandeur :** les deux réserves de 18.92 sur la copie des lettres. Le texte ne mentionne la copie que pour les lettres du 27 avril et du 13 août.
+
+### 18.94 Le plan de 2013 et les propositions de 2015 (demandeur, 29 décembre 2026, 11 h 25)
+
+| | 11 juin 2013 | 2015 |
+|---|---|---|
+| Accès restreints | sans coucher | dimanche, sans nuitée |
+| Ce qui les appuie | violence conjugale et compromission ; aussi âge, disponibilité, congé de maternité | circonstances non nommées et âge |
+| Leur effet | une routine, puis un précédent | une routine opposée à la garde partagée |
+| Régime souhaité | garde à la mère, père « plusieurs fois par semaine » | garde à la mère, nuitées offertes |
+| Preuve qui justifierait le passage de l'un à l'autre | non mentionnée | non mentionnée |
+
+- **Retenu.** La première moitié est à l'axe 1 (`ax1-discordance`). L'apport : l'omission est la même dans les deux écrits, et elle porte au même endroit.
+- **Appui :** Élise, 16 septembre 2016 : « une garde avec visites multiples par semaine » (`piece_thread-6_email-267.md`).
+- **Calibrage :** « la seule chose que le plan ne mentionnait pas » est trop fort. Le plan suggère une preuve du danger (¶ 3), non une preuve pour lever les restrictions.
+- **Différences :** procédure non intentée ; départ volontaire ; dimanches demandés par le demandeur. La ressemblance porte sur la structure, non sur chaque étape.
+- **Objection :** une préférence constante peut être sincère. Réponse : le constat porte sur l'ordre (le régime d'abord, les raisons ensuite), non sur la sincérité.
