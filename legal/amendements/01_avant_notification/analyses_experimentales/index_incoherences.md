@@ -46,6 +46,7 @@
 | L12 | Intérêt des enfants | 2015 : la garde partagée lui est contraire | 2020 : « Tes enfants ont besoin que tu sois dans leur vie », « temps perdu » | test de sincérité, IV.6 | `port-ecart` |
 | L13 | Cause de la saisine | 2015 : garde partagée proposée par le père et refusée | 2019, § 3 : le père « refusait de régler le litige à l'amiable » | inventaire, D-quater ; synthèse des trois documents | `port-p3-2019`, `port-p3-refus` |
 | L14 | Emploi (hors garde) | 2019, § 17 : le père a trouvé un emploi | 2023, § 8 : il a choisi de ne pas travailler | synthèse des trois documents | hors section |
+| L15 | Accès exercés | 27 avril 2015 : la routine ne doit pas être modifiée. 8 octobre : « que tu continues les dimanche soir » | 9 octobre 2015 : « tu ne les prends jamais ». 19 novembre, § 24 : « régulièrement les dimanches soirs » | nouveau (P640) | `port-jamais-dimanches`, `port-jamais-routine` |
 
 **Contre-pièces pour T7 et L9.** La lettre du 3 septembre 2015 dit que la clause des décisions prises par la mère seule a été ajoutée à la demande du demandeur, et accepte de la retirer (`piece_pdf-7.md`). Ses messages d'août (P-5) vont dans ce sens. Lire P392 avant de les employer.
 
@@ -88,6 +89,7 @@
 | A29 | **Le temps perdu, les journées qui ne se reprennent pas, le « pas 50 % » : ce sont les manifestations des restrictions.** Les mots sont ceux des défenderesses ; elles attribuent chaque fois ce temps à la volonté du demandeur. | P637 ; A28 ; synthèse 18.54 et 18.75 ; `port-dim-mots` à `port-dim-manifestation` |
 | A30 | **Substitution de cause.** Le temps réduit vient des restrictions de la partie adverse. Faute de pouvoir invoquer ses propres actes, elle en exagère l'effet et l'attribue au caractère du père. | P325 (20 novembre), P638 ; `port-cause-exposer` à `port-attribution-2019` |
 | A31 | **L'exagération a trois preuves :** la comparaison avec la requête, la distanciation du 11 janvier 2016 (axe 1), et la constance du « pas 50 % ». Dans ses écrits de 2016 sur la vie commune, Élise ne reprend jamais l'implication minimale, la rare disponibilité ni la difficulté à assumer le rôle de père. | P639 ; axe 1 (`ax2-formulation`, `ax2-qualifications`) ; `piece_thread-6_registre_repartition.md`, 3.1 ; `port-exageration` à `port-exageration-constance` |
+| A32 | **« Tu ne les prends jamais » : il respectait la routine.** Le reproche vise ce qui dépasse les dimanches, donc la routine opposée le 27 avril. Même mécanisme que T12 et A27 : on lui reproche d'avoir tenu compte de la raison donnée. | P640 ; L15 ; `port-jamais-dimanches`, `port-jamais-routine` |
 
 ## D. Tenue
 

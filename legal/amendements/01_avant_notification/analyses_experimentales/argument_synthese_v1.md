@@ -1346,3 +1346,12 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 
 - **Force de la constance :** à 16 h 39, le demandeur énumère repas, bains, couchers, activités et garderie. À 16 h 50, elle n'allègue ni absence ni rare disponibilité ; elle répond par une proportion (sans que ce silence vaille aveu, `ax2-non-aveu`).
 - **Calibrage :** « jamais » est exact pour la vie commune, dans ses écrits de 2016 examinés. Deux passages à connaître : « tu ne les prends jamais » (9 octobre 2015, après la séparation) et « Ce qui te fais croire que tu en serais capable? » (16 h 07). Le second vise la capacité de tenir la moitié du temps, et elle écrit à 18 h 25 : « Je ne t'ai jamais traiter d'incapable ».
+
+### 18.102 « Tu ne les prends jamais » (demandeur, 29 décembre 2026, 12 h 30 ; complète 18.101)
+- **Position :** s'il ne les prenait « jamais », c'est conformément au respect de la routine établie.
+- **Retenu, en deux temps.**
+  1. *Au sens littéral, « jamais » est inexact.* La veille (8 octobre 2015, 17 h 31), Élise écrit : « que tu continues les dimanche soir » (`piece_thread-15_courriels_8-9-octobre-2015.md`, C4). Le 19 novembre, la requête dit : « régulièrement les dimanches soirs depuis la période estivale 2015 » (§ 24).
+  2. *Au sens probable (« pas davantage »), il décrit la routine.* C'est ce que la lettre du 27 avril disait contraire à l'intérêt des enfants de modifier.
+- **Rattachement :** même mécanisme que T12 (s'y tenir devient un refus) et A27 (lui reprocher d'avoir tenu compte de la raison donnée). La phrase devient un exemple de l'exagération, non une pièce contre elle.
+- **Défense prévisible :** en août et en octobre, la partie adverse proposait elle-même plus de temps ; la routine n'était donc plus sa raison. Réponse : aucune lettre ne dit que la raison d'avril était retirée, ni en quoi le changement servait les enfants. Le 8 octobre, le samedi sur deux est proposé en échange du retrait de la majoration de 20 % de la pension.
+- **Limites :** le 8 octobre, il écrit « Je les prends pas » pour le dimanche suivant, puis offre le lundi ; il s'abstenait aussi en l'absence de ses parents (§ 21). La routine n'a donc pas été suivie sans exception.
