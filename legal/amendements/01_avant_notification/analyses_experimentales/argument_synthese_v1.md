@@ -1367,14 +1367,14 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 | 13 août 2015 | projet, art. 11 | 20 % si le père n'exerce pas régulièrement ses accès |
 | 8 et 9 octobre 2015 | courriels | maintenue, ou retirée contre un samedi sur deux |
 | 19 novembre 2015 | requête, § 51 | 20 %, sans cette condition |
-| 14 janvier 2016 | formulaire retenu par le Tribunal | 764,87 $ à 820 $ par mois (environ 7 %) |
+| 14 janvier 2016 | formulaire retenu par le Tribunal | 820 $ par mois au lieu des 764,87 $ du calcul (environ 7 %). **La pension versée, elle, diminue : voir 18.106** |
 
   Le jugement précise que les frais de garde sont déjà inclus dans la pension de base.
 - **Argument le plus fort :** la garde partagée qu'il demandait aurait aussi réduit ces frais. Le coût n'est donc pas une raison de préférer l'offre d'un samedi sur deux.
 - **Calibrage :**
   1. Ne pas plaider « pour la soulager » : isolée, la phrase se lirait comme une rancune contre la mère. Son motif est qu'on ne lui disait pas en quoi cela servait les enfants, et il demandait plus de temps, non moins.
   2. La pension est destinée aux enfants ; « dédommagée » convient à la majoration, dont le motif écrit vise « la mère », non à la pension de base.
-  3. En octobre 2015, la majoration était demandée, non encore accordée.
+  3. En octobre 2015, la majoration était demandée, mais les versements dépassaient déjà la pension fixée ensuite (18.106).
   4. En sens contraire : 8 octobre, « la pension n'était pas ma priorité mais les enfants » ; requête, § 50, versements réduits en novembre 2015 (contesté).
 
 ### 18.104 « Pourquoi ? » (demandeur, 29 décembre 2026, 12 h 33 ; complète 18.102 et 18.103)
@@ -1399,3 +1399,17 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Conséquence :** le § 21 décrit le fonctionnement de la routine et l'appelle un refus. Même mécanisme que T12.
 - **Le dimanche 11 octobre 2015 :** « Je les prends pas » ne donne pas de raison. L'accès est déplacé au lundi, aux mêmes heures. Erreur du rédacteur : c'est la défenderesse qui propose le lundi ; le demandeur l'accepte. Si ses parents étaient absents ce dimanche-là, il faut son témoignage pour le dire.
 - **Le mot « supervision » (P506, maintenu) :** la défense dira que personne ne l'exigeait et que les offres de 2015 n'en prévoyaient pas. Réponse : elle répondait à des accusations ni étayées ni retirées (`port-non-retirees`). Le texte ne dit pas qu'elle était nécessaire.
+
+### 18.106 La pension diminue en janvier 2016 (demandeur, 29 décembre 2026, 12 h 35 ; corrige 18.103)
+- **Position :** à compter de janvier, la pension est diminuée, non majorée.
+- **Exact.** Le rédacteur écrivait que la pension « passe de 764,87 $ à 820 $ ». Ces deux montants sont ceux du formulaire (calcul et montant retenu), non deux moments. La comparaison était pourtant déjà faite à 11.2.
+
+| Moment | Aux deux semaines | Par mois |
+|---|---|---|
+| Versé, à compter d'octobre 2015 (requête, § 49) | 443 $ | environ 960 $ |
+| Projet d'août, sans majoration / avec 20 % | 387,84 $ / 465,41 $ | environ 840 $ / 1 008 $ |
+| Calcul du formulaire de janvier 2016 | environ 353 $ | 764,87 $ |
+| Fixé le 14 janvier 2016 | environ 378 $ | 820 $ |
+
+- **Conséquence :** la réponse à « n'est-elle pas dédommagée ? » est plus forte. En octobre 2015, elle recevait déjà environ 65 $ de plus aux deux semaines que le montant fixé en janvier, supplément pour accès limités compris (environ 90 $ de plus que le calcul).
+- **Calibrage :** (1) le jugement est rendu par défaut, avec effet au 1er novembre 2015 ; (2) selon le § 50 (contesté), les versements tombent à 101 $ en novembre ; l'argument vaut donc pour octobre 2015 ; explication du demandeur à 11.1 ; (3) vérifier ce que couvraient les 443 $.
