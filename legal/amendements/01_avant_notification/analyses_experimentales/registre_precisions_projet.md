@@ -525,6 +525,10 @@
 | P651 | 29 déc., 13 h 46 | **Ce que la section affirme sur les raisons d'Élise.** « est ce que nous affirmons qu'Élise n'a jamais donné aucune raison pour les accès, est ce que nous contestons devant le tribunal » | **Non.** La thèse vise les lettres de 2015 et ce qui était dit au demandeur. L7 devient une correction de citation. |
 | P652 | 29 déc., 13 h 46 | **Le motif du refus d'avril.** « J'ai refusé les offre qui ne maintenait pas la routine établit depuis 2 mois, tu peux valider avec un courriel contenporain » | **Confirmé** (27 avril 2015, 15 h 12, à Me Poirier ; repris le 8 mai) ; déjà consigné à P368. Privilégié : non cité sans renonciation. |
 | P653 | 29 déc., 13 h 46 | **Évaluation globale de l'insincérité.** « justifie ton choix de ne le évaluer qu'une a une et de ne pas le faire globalement, leurs successions dans le temps n'est pas un enchainement neutre ou aléatoire » | **Retenu ; corrige la réponse à L12.** |
+| P654 | 29 déc., 13 h 53 | **Incompréhension et justification.** « il est diffcile de séparer le manque de compréhension de l'absence de justifications » | **Retenu** (A40). |
+| P655 | 29 déc., 13 h 53 | **Le point de départ est juin 2013.** « tu débute ton analyse avec mon offre et décide d'occulté les courriel du 11 et du 30 juin 2013 et le reproche d'avoir considéré les craintes d'Élise en regard à la sécurité des enfants […] particulierement comme point de départ? » | **Exact ; corrige 18.114,** qui réduisait 2013 à une ligne et omettait le 30 juin et le reproche de 2016. |
+| P656 | 29 déc., 13 h 53 | **L'âge scolaire de Nicolas.** « est ce une explication? » | **Non** (A41). |
+| P657 | 29 déc., 13 h 53 | **La comparaison des versements.** « ne le soulevons pas » | **Retenu.** Retrait de `port-cout-verse`, `port-cout-ecart` et `port-cout-deja` à la v6. L'écart entre les montants reste noté à 18.114 pour l'avocat. |
 
 ---
 

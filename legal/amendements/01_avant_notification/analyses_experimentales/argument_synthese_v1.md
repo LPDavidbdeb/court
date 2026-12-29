@@ -1494,3 +1494,26 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   - 14 août 2015 : son avocat dit ne pas avoir relancé la partie adverse. La raison du refus d'avril ne semble donc pas lui avoir été écrite (répond à P368, mesure 3).
   - 18 août 2015 : le montant versé depuis février y est différent des 425 $ de la requête (§ 49). À concilier avant de garder `port-cout-verse` et `port-cout-deja`.
   - Une renonciation limitée au courriel du 27 avril pourrait s'étendre au fil entier. Décision à prendre avec l'avocat.
+
+### 18.115 Le point de départ : juin 2013 (demandeur, 29 décembre 2026, 13 h 53 ; corrige 18.114)
+**1. La suite complète des raisons**
+
+| Date | Raison ou position | Suite |
+|---|---|---|
+| 11 juin 2013 | Me Ayoub à Élise : la sécurité et le développement d'Alexia seraient compromis | même courriel : accès sans coucher, puis un régime plus large sans condition |
+| 30 juin 2013 | interrogée par le demandeur sur la sécurité, Élise répond : « a la maison dans sa sécurité c'était au moins rassurant » (`piece_thread-109.md`, 444) | la nuit au chalet n'est pas acceptée |
+| 2013 à 2015 | selon le demandeur, il en tient compte : pas de nuit seul avec les enfants, puis des accès en présence de ses parents | la raison n'est ni étayée ni retirée |
+| 27 avril 2015 | circonstances, jeune âge, routine | la sécurité n'est pas nommée |
+| 13 août et 3 septembre 2015 | circonstances, âge ; « prématuré » | la routine est modifiée |
+| 19 novembre 2015 | rare disponibilité | ni la sécurité ni la routine ne sont mentionnées |
+| 16 septembre 2016 | « tu aurais pu decide de te foutre de moi et ce que je te disais » | il aurait dû passer outre |
+
+- **Ce que juin 2013 ajoute :** la première raison est la plus grave, la seule à laquelle le demandeur a conformé toute sa conduite, et celle qu'on lui reproche ensuite d'avoir crue. La concordance se mesure d'un bout à l'autre.
+- **Thèse proposée :** « Le demandeur soutient qu'une raison invoquée pour protéger les enfants ne peut devenir, une fois la garde obtenue, une raison qu'il aurait dû ignorer. » Appui existant : `ax2-dilemme-accusations`.
+- **Calibrage (P505) :** ne rien conclure de la conduite d'Élise en juin 2013. L'inférence s'appuie sur les écrits de Me Ayoub et sur ce qu'Élise écrit elle-même en 2016. Le 11 juin, le demandeur n'est pas le destinataire ; il lit le courriel le 26 juin.
+
+**2. Incompréhension et justification.** L'incapacité à se comprendre, invoquée en 2016, suit des raisons non expliquées. Limite : le demandeur non plus n'a pas expliqué la présence de tiers (`port-raison-tiers`) et son motif d'avril ne semble pas avoir été transmis.
+
+**3. L'âge scolaire.** Un moment, non une raison. Trois appuis : rien ne dit ce que l'école changerait ; Alexia, née en octobre 2009, est déjà à l'école à l'automne 2015 ; la dernière étape du projet, à compter du 26 août 2018, laisse la garde à la mère. La défense dira que c'est le « jeune âge » d'avril précisé : le demandeur doit pouvoir dire qu'on le lui avait mentionné.
+
+**4. Les versements.** Comparaison retirée (P657).

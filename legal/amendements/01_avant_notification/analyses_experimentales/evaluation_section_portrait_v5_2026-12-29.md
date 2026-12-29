@@ -294,3 +294,9 @@ Neuf objections K fermées. Restent K5, K7 et K12, reprises dans les L ci-dessus
 - **L8 : la formulation du rédacteur était inexacte pour avril.** En avril 2015, le demandeur refuse l'offre parce qu'elle modifie la routine qu'on lui oppose, et conserve les accès tels quels (P368). En septembre, il accepte de modifier la routine, avec un terme. En octobre, il pose la condition d'une transition vers la garde partagée. Le corps distinguera ces trois moments.
 - **L12 : l'évaluation est globale.** L'examen dimension par dimension sert à vérifier chaque fait. La conclusion se tire de l'ensemble et de l'ordre des raisons : chacune apparaît en réponse à la position que le demandeur vient de prendre. L'explication de bonne foi doit donc rendre compte de la suite entière, non de chaque ligne prise seule.
 
+### Compléments aux réponses (demandeur, 29 décembre 2026, 13 h 53)
+
+- **L7 :** l'incompréhension invoquée en 2016 ne se sépare pas de l'absence de justification. La phrase ajoutée sera suivie de cette thèse.
+- **L10 :** la comparaison des versements (`port-cout-verse`, `port-cout-ecart`, `port-cout-deja`) est retirée de la section et n'est pas plaidée.
+- **L12 :** la suite des raisons commence en juin 2013, non en avril 2015, et se termine par le reproche de 2016 d'avoir tenu compte des accusations. L'appui sur la sécurité vient des écrits de Me Ayoub et de ce que la défenderesse écrit en 2016 de ses propres accusations, non de sa conduite (P505).
+
