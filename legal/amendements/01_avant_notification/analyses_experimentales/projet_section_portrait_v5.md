@@ -1,10 +1,10 @@
 # Projet de section — Le portrait du père après la séparation
 
-29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.109 · Index : `index_incoherences.md`
+29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.110 · Index : `index_incoherences.md`
 
 ---
 
-#### Ce que la requête affirme
+#### Ce que la défenderesse affirme
 
 1. Le 19 novembre 2015, la défenderesse Élise Ayoub affirme solennellement : « Tous les faits allégués dans ma requête et au présent affidavit sont vrais » (`legal/piece_document-1.md`). {#port-serment}
 
@@ -17,6 +17,13 @@
    f) « Le défendeur a demandé à la demanderesse de faire le nécessaire afin qu'il soit déchu de certains attributs de l'autorité parentale, le tout tel qu'il appert du courriel daté du 10 août 2015, produit en liasse au soutien des présentes sous la pièce P-5. » (paragraphe 31)
    g) « La demanderesse a toujours essayé d'accommoder le défendeur dans ses demandes. » (paragraphe 59)
    h) « La présente requête est formulée dans le meilleur intérêt des enfants et est bien fondée en faits et en droit. » (paragraphe 66)
+
+1. Le 21 octobre 2019, dans une déclaration assermentée rédigée par Me Ayoub, la défenderesse affirme : « Puisque le défendeur refusait de régler le litige à l'amiable, j'ai été obligée de saisir le Tribunal afin de faire valoir les droits de nos enfants; » (pièce P-42, paragraphe 3 ; `legal/piece_document-3.md`). {#port-p3-2019}
+
+1. *Cette phrase reprend, en résumé, ce que la requête énonçait en 2015 :* {#port-p3-resume}
+   a) les efforts de la défenderesse pour régler : une augmentation graduelle des accès, plus d'un scénario de garde, des accommodements constants ({§port-allegations/b}, {§port-allegations/e}, {§port-allegations/g}) ;
+   b) la disposition du demandeur : aucun espace aménagé, un horaire calqué sur ses visites chez ses parents, des refus, une demande de renoncer à certains attributs de l'autorité parentale ({§port-allegations/a}, {§port-allegations/c}, {§port-allegations/d}, {§port-allegations/e}, {§port-allegations/f}) ;
+   c) la fin invoquée : le meilleur intérêt des enfants en 2015, leurs « droits » en 2019 ({§port-allegations/h}).
 
 1. Le demandeur ne conteste pas que des accès ont eu lieu le dimanche, que des offres ont été faites, ni les faits matériels rapportés aux paragraphes 13, 20, 21 et 31. Il conteste les mots « refuse toujours » du paragraphe 23, le portrait que composent ces paragraphes et l'explication qu'en donne la déclaration de 2019 ({§par19-position-novembre}, {§port-p3-2019}). {#port-non-conteste}
 
@@ -367,7 +374,7 @@
 
 1. Le demandeur soutient que la requête exagère ainsi l'effet des restrictions et l'attribue à son caractère, plutôt qu'aux actes de la partie adverse ({§port-cause-exposer..port-exageration-constance}, {§port-dim-manifestation}). {#port-attribution-these}
 
-1. *La déclaration de 2019, rédigée par Me Ayoub, suit la même voie : elle attribue la saisine du Tribunal au refus du demandeur* ({§port-p3-2019..port-p3-refus}). {#port-attribution-2019}
+1. *La déclaration de 2019, rédigée par Me Ayoub, suit la même voie : elle attribue la saisine du Tribunal au refus du demandeur* ({§port-p3-2019}, {§port-p3-refus}). {#port-attribution-2019}
 
 1. Selon le demandeur, les seules préoccupations qu'il connaissait au moment de son départ concernaient la sécurité des enfants. Rien ne lui indiquait que sa participation à leurs soins serait remise en question ({§port-violence-2013}, {§port-raisons-restriction}). {#port-preoccupations-connues}
 
@@ -415,9 +422,7 @@
 
 #### La cause de la saisine, selon la déclaration de 2019
 
-1. Le 21 octobre 2019, dans une déclaration assermentée rédigée par Me Ayoub, la défenderesse affirme : « Puisque le défendeur refusait de régler le litige à l'amiable, j'ai été obligée de saisir le Tribunal afin de faire valoir les droits de nos enfants; » (pièce P-42, paragraphe 3 ; `legal/piece_document-3.md`). {#port-p3-2019}
-
-1. *Le demandeur propose une garde partagée par une lettre transmise le 20 avril, une progression datée le 2 septembre, puis, le 9 octobre, « n'importe quel arrangement » y menant. La partie adverse refuse la garde partagée en avril, juge prématurée l'échéance de février 2016 et n'en propose aucune autre. Le paragraphe 3 attribue la saisine au refus du demandeur, sans mentionner ces propositions* ({§port-demande..port-refus}, {§port-reponse..port-premature}, {§port-condition}). {#port-p3-refus}
+1. *Le demandeur propose une garde partagée par une lettre transmise le 20 avril, une progression datée le 2 septembre, puis, le 9 octobre, « n'importe quel arrangement » y menant. La partie adverse refuse la garde partagée en avril, juge prématurée l'échéance de février 2016 et n'en propose aucune autre. Le paragraphe 3 de la déclaration de 2019 attribue la saisine au refus du demandeur, sans mentionner ces propositions* ({§port-demande..port-refus}, {§port-reponse..port-premature}, {§port-condition}). {#port-p3-refus}
 
 1. Le demandeur soutient que l'échec des négociations ne tient pas à un refus de régler de sa part, mais à trois actes de la partie adverse : {#fm-echec}
    a) le 27 avril 2015, un refus et une offre sans lien énoncé avec l'intérêt des enfants ({§port-besoin}, {§fm-circonstances-portee}) ;
@@ -533,3 +538,4 @@
 26. **Le coût du gardiennage (P641).** En sens contraire : le 8 octobre 2015, « la pension n'était pas ma priorité mais les enfants » ; la requête (§ 50) reproche au demandeur de n'avoir versé que 101 $ à compter de novembre 2015. Position du demandeur (P645) : la pension demeurait de 443 $ et la différence était appliquée à la dette de la défenderesse (courriel du 27 octobre 2015). Ce point relève du volet financier et n'est pas repris dans le corps (synthèse, 11 ; art. 1676 C.c.Q.). La pension fixée en janvier 2016 est plus basse que les versements d'octobre 2015 (P644) ; le supplément de 55 $ se mesure au calcul du formulaire, non à ces versements. Les 443 $ peuvent couvrir d'autres frais que la pension de base ; à vérifier. La pension appartient aux enfants : ne pas écrire que la mère était « payée » pour les accès restreints.
 27. **La supervision (P643 ; mot maintenu par le demandeur, P506).** Elle n'est ni ordonnée ni demandée dans les offres de 2015 (`ax3-sans-tiers`), et le demandeur n'en a pas donné la raison à la défenderesse (`port-raison-tiers`). Elle répond aux accusations, ni étayées ni retirées ; elle n'admet pas qu'elle était nécessaire. La déclaration de 2019 (§ 6 b) vise la période qui suit le jugement.
 28. **Un dimanche sur deux (P646).** `port-dim-mere` repose sur le témoignage du demandeur ; sa mère peut le confirmer. En sens contraire : le 16 septembre 2016, il écrit à la défenderesse « ca avoir avec moi, ce que je veux et mes limites », sans mentionner sa mère (`piece_thread-6_reconstruction.md`, email-286). Réponse : `port-dim-mere-silence` (P647) ; ne pas écrire qu'il ne lui devait « aucune honnêteté », car la section s'appuie sur ses propres messages de 2016 (`port-dim-reponse`). La réserve de 18.56 est satisfaite : la raison du demandeur accompagne désormais les phrases de 2016 sur les visites.
+29. **Le paragraphe 3 de 2019 en ouverture (P648).** Il est déplacé de la section sur la saisine à l'ouverture, après les allégations de 2015. `port-p3-resume` est une lecture : la déclaration de 2019 ne renvoie pas à ces paragraphes. Me Ayoub la rédige ; la requête de 2015 est rédigée par Me Ferreira. Le paragraphe 28 (médiation) relève du même thème et est traité au bloc des §§ 28 et 29.

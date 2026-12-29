@@ -1433,3 +1433,17 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Retenu.** Son silence sur sa mère ne contredit pas son témoignage : ne pas donner une raison n'est pas la nier. « Mes limites » n'exclut pas celles de sa mère. L'hypothèse du rédacteur (ne pas mêler sa mère au conflit) est retirée.
 - **Non repris :** « aucune honnêteté ». La section s'appuie sur ses messages du même jour (`port-dim-reponse`, 14 h 05) ; dire qu'il ne lui devait pas d'être honnête affaiblirait ces messages et son témoignage.
 - **Précisions :** message du 16 septembre, huit mois après le jugement du 14 janvier. La majoration de 20 % était demandée (§ 51) ; le supplément retenu est de 55 $ par mois, environ 7 % (18.106).
+
+### 18.110 Le § 3 de 2019 en ouverture (demandeur, 29 décembre 2026, 12 h 57 ; reprend 18.3)
+- **Constat du demandeur :** le document s'ouvre sans le paragraphe 3 de la déclaration de 2019, alors que cette phrase résume les allégations a) à h).
+- **Exact.** La trame de 18.3 se terminait par ce paragraphe. La v5 ne le citait qu'à la section sur la saisine, près de la fin ; l'ouverture y renvoyait sans le reproduire.
+- **Correspondance :**
+
+| Dans la phrase de 2019 | Allégations de 2015 |
+|---|---|
+| « régler le litige à l'amiable » : les efforts de la défenderesse | b) § 19 ; e) § 23, offres ; g) § 59 |
+| « le défendeur refusait » : sa disposition | a) § 13 ; c) § 20 ; d) § 21 ; e) § 23, refus ; f) § 31 |
+| « les droits de nos enfants » : la fin | h) § 66 |
+
+- **Effet :** la section conteste une seule histoire, écrite deux fois. L'ordre devient : l'histoire (2015), son résumé (2019), puis la réponse.
+- **Calibrage :** c'est une lecture ; le texte de 2019 ne renvoie pas aux paragraphes de 2015.
