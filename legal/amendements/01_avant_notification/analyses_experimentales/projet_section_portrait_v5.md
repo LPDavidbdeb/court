@@ -1,6 +1,6 @@
 # Projet de section — Le portrait du père après la séparation
 
-29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.100 · Index : `index_incoherences.md`
+29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.101 · Index : `index_incoherences.md`
 
 ---
 
@@ -331,7 +331,11 @@
    a) son grief est que le demandeur ne s'occupait pas des enfants « 50% du temps » ; le paragraphe 6 affirme qu'il laissait « toute la responsabilité à la demanderesse » ({§port-grief}) ;
    b) elle connaissait la condition du 9 octobre 2015 ; le paragraphe 23 affirme un refus sans condition ({§port-p23}).
 
-1. Le demandeur soutient que la requête exagère ainsi l'effet des restrictions et l'attribue à son caractère, plutôt qu'aux actes de la partie adverse ({§port-cause-exposer..port-exageration}, {§port-dim-manifestation}). {#port-attribution-these}
+1. *Confrontée à ce portrait le 11 janvier 2016, la défenderesse ne le justifie pas ; elle s'en distancie* ({§port-retrait..port-retrait-portee}, {§ax2-confrontation}). {#port-exageration-distance}
+
+1. *Ce jour-là, puis trois fois le 16 septembre 2016, elle exprime le même grief sur la vie commune : le demandeur ne s'occupait pas des enfants la moitié du temps. Elle n'y reprend ni l'implication minimale, ni la rare disponibilité, ni la difficulté à assumer son rôle de père* ({§ax2-grief-reel}, {§ax2-seuil-50..ax2-seuil-16h07}, {§ax2-citation-16h50}, {§ax2-qualifications}). {#port-exageration-constance}
+
+1. Le demandeur soutient que la requête exagère ainsi l'effet des restrictions et l'attribue à son caractère, plutôt qu'aux actes de la partie adverse ({§port-cause-exposer..port-exageration-constance}, {§port-dim-manifestation}). {#port-attribution-these}
 
 1. *La déclaration de 2019, rédigée par Me Ayoub, suit la même voie : elle attribue la saisine du Tribunal au refus du demandeur* ({§port-p3-2019..port-p3-refus}). {#port-attribution-2019}
 
@@ -494,3 +498,4 @@
 21. **Continuité de l'effet (P636).** `port-dim-continuite` constate un effet et ne suppose aucune intention. `port-dim-service` limite l'insincérité aux motifs invoqués depuis 2013, les seuls que mesurent `port-dim-test` à `port-dim-these` ; rien n'est affirmé de la sincérité des accusations de la vie commune (P505). En sens contraire : les offres de 2015 augmentaient le temps du père par rapport au dimanche. L'accès d'une fois par semaine (§ 26) n'est pas compté dans `port-dim-effet`, car la requête en attribue l'origine au demandeur (§§ 20 et 24).
 22. **Temps perdu (P637).** L'expression est celle de Me Ayoub. Limite importante : le courriel de 13 h 56 (`port-dim-mots`, b) répond à l'annonce, par le demandeur, d'une « transition vers 1 dimache sur 2 » (email-307), et la défenderesse y offre plus de visites. Il ne prouve donc pas, seul, une restriction imposée ; `port-dim-2016` mentionne cette annonce pour ne pas l'omettre. Le lien avec les restrictions antérieures vient de `port-dim-reponse`. À décider avec l'avocat : garder ou retirer ce courriel, dont le fil complet contient aussi, à 14 h 33, « mon attachement n'est plus le meme ».
 23. **Substitution de cause (P325, P638).** `port-cause-exposer` dit ce que la requête aurait dû révéler ; il n'affirme pas le mobile. La requête est rédigée par Me Ferreira et affirmée par la défenderesse : l'exagération du portrait n'est pas attribuée à Me Ayoub, visée seulement pour la déclaration de 2019 et l'écrit de 2020. La maxime sur la turpitude est réservée à la section de droit.
+24. **Constance du « pas 50 % » (P639).** `port-exageration-constance` se limite à la vie commune et aux écrits du 11 janvier et du 16 septembre 2016 examinés à l'axe de la distanciation. En sens contraire : le 9 octobre 2015, « tu ne les prends jamais » (après la séparation ; `port-reponse-octobre`) ; le 16 septembre 2016, « Ce qui te fais croire que tu en serais capable? » (`port-capacite`), suivi à 18 h 25 de « Je ne t'ai jamais traiter d'incapable ».
