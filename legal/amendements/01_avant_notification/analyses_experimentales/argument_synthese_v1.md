@@ -1092,3 +1092,10 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 ### 18.79 À qui est la règle ? (demandeur, 29 décembre 2026, 10 h 34)
 - « la regle est elle la mienne? » **Non.** Erreur du rédacteur : l'avoir appelée « la vôtre », et avoir écrit « Le demandeur soutient que le moyen est toujours subordonné à la fin ». La note du 11 décembre disait déjà : « Ce n'est pas une préférence du demandeur. »
 - La règle vient de l'art. 33 C.c.Q. et lie les deux parents. La partie adverse l'invoque en avril, en août et en novembre 2015. Le demandeur n'a donc pas à la faire accepter ; il montre qu'elle n'a pas été suivie par ceux qui l'invoquent.
+
+### 18.80 Le demandeur est lié par la même règle (demandeur, 29 décembre 2026, 10 h 37)
+- **Position :** l'art. 33 n'oblige pas expressément la partie adverse à expliquer le lien ; il ne l'a jamais prétendu. Mais, soumis lui-même à l'article, il ne pouvait accepter une proposition sans ce lien.
+- **Retenu ; remplace la limite de 18.78 et de 18.79.** Elle répondait à une thèse qu'il ne soutenait pas. Consentir est une décision concernant l'enfant : l'obligation qui compte est la sienne.
+- **Effet :** ne pas accepter n'était pas un refus de régler (§ 23 de 2015 ; § 3 de 2019), mais l'exécution de sa propre obligation. Confirme P547 et l'inventaire, D-quater.
+- **Symétrie à préparer :** garder le dimanche était aussi une décision concernant les enfants (voir A1). L'argument ne couvre pas la réduction des visites à partir de septembre 2016.
+- **Mot :** « irrecevable » a un sens procédural ; écrire « ne pouvait accepter ».

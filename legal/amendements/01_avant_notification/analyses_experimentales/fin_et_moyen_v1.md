@@ -67,7 +67,9 @@ La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les 
 10. *De juin 2013 à novembre 2015, la garde à la mère demeure ; les raisons et les accès varient* ({§fm-2013..fm-novembre}). {#fm-constante}
 11. Le demandeur soutient qu'un régime qui demeure lorsque ses raisons changent n'est pas subordonné à ces raisons. Il est traité comme la fin, et l'intérêt des enfants comme le moyen de l'obtenir ({§fm-subordination}, {§fm-constante}). {#fm-inversion}
 12. *La lettre du demandeur du 20 avril 2015 nomme une fin, « un contact optimal entre l'enfant et les deux (2) parents », et rattache à l'âge des enfants le moyen proposé, l'alternance 2-2-3* (`legal/piece_pdf-2.md`). {#fm-contraste}
-13. Le demandeur soutient qu'il ne pouvait consentir à un régime sans savoir en quoi il servait ses enfants ({§fm-subordination}). {#fm-consentement}
+13. *Consentir à un régime de garde est aussi une décision concernant l'enfant. Le demandeur était donc tenu, comme l'autre parent, de la prendre dans l'intérêt de ses enfants* ({§fm-regle}). {#fm-propre-obligation}
+14. Le demandeur soutient qu'il ne pouvait accepter une proposition dont rien ne lui disait en quoi elle servait cet intérêt ({§fm-propre-obligation}, {§fm-avril..fm-septembre}). {#fm-consentement}
+15. *Le paragraphe 23 de la requête et le paragraphe 3 de la déclaration de 2019 présentent cette conduite comme un refus. Ils n'en donnent pas la raison* (`legal/piece_document-1.md`, `legal/piece_document-3.md`). {#fm-refus}
 
 ## 5. Ce que la défense répondra
 
@@ -76,7 +78,8 @@ La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les 
 | **La mère a toujours cru que sa garde servait les enfants ; ses raisons s'additionnent.** | Elles ne s'additionnent pas : la requête n'invoque plus la routine et ne mentionne pas le danger. La dernière, la rare disponibilité, est contestée par la preuve de la participation. | **Forte.** FM9 dépend de l'axe de la participation. |
 | **La progression d'août suit l'âge des enfants.** | Le projet ne le dit pas de chaque étape. L'étape la plus importante arrive au plus jeune âge (cinq ans et dix mois ; deux ans et six mois). Le bloc `ax3-temps-age` reconnaît toutefois que l'âge avance avec les dates. | Moyenne |
 | **Le danger de 2013 tenait à la cohabitation ; la séparation y répondait.** | Le plan restreint aussi les accès du père aux enfants (« sans coucher »). Ne rien inférer de la conduite de la mère (P505) ; s'en tenir aux écrits de Me Ayoub. | Moyenne |
-| **Une lettre de négociation n'a pas à tout expliquer.** | L'argument ne porte pas sur la forme : sans raison, il n'y avait rien à quoi consentir (P547). À valider par l'avocat. | Moyenne |
+| **Une lettre de négociation n'a pas à tout expliquer.** | Le demandeur ne prétend pas le contraire. L'obligation en cause est la sienne : lié par l'art. 33, il ne pouvait accepter sans connaître le lien avec l'intérêt des enfants (P547, P619). | Faible |
+| **Garder le dimanche était aussi une décision ; en quoi servait-elle les enfants ?** | Il s'en est tenu à ce que la partie adverse disait nécessaire, la routine et des accusations non retirées (index, A1). Il avait proposé autre chose le 20 avril et accepté une progression le 2 septembre. | Moyenne |
 | **Le demandeur a aussi fixé une date, le 7 février 2016, sans l'expliquer.** | La fin était nommée depuis le 20 avril. Mais sa lettre du 2 septembre n'explique pas le choix de la date. | À préparer |
 
-**Limite générale.** L'argument constate une absence dans les écrits versés. Il ne prouve pas qu'aucune raison n'existait, ni qu'aucune n'a été donnée de vive voix. L'article 33 impose la fin. Il n'énonce pas une obligation d'expliquer le lien par écrit pendant une négociation : cette conséquence est une déduction, à valider par l'avocat.
+**Limite générale.** L'argument constate une absence dans les écrits versés. Il ne prouve pas qu'aucune raison n'existait, ni qu'aucune n'a été donnée de vive voix. Il ne reproche pas à la partie adverse d'avoir manqué à une obligation d'expliquer. Il établit pourquoi le demandeur, lié par la même règle, ne pouvait accepter.
