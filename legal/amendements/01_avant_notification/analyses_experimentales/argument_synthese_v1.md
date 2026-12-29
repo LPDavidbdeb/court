@@ -1548,6 +1548,26 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 | Sécurité | « sa sécurité » | « a la maison dans sa sécurité c'était au moins rassurant » |
 
 - *Texte proposé :* « Dix-neuf jours séparent ces deux écrits. Le demandeur soutient que les accusations de la défenderesse coïncident avec le courriel de Me Ayoub par leur date et par leur nature. En 2016, elle lui reproche d'avoir tenu compte de ce qu'elle appelle « mes accusations du passé ». »
-- *Calibrage :* (1) en 2016, elle ne dit pas lesquelles ; la date et la nature les rattachent à juin 2013 ; (2) la coïncidence ne dit pas qui a inspiré l'autre : Me Ayoub a pu écrire d'après ce que sa sœur lui racontait ; la thèse n'en dépend pas ; (3) comparaison d'écrits, sans inférence tirée de la conduite d'Élise (P505).
+- *Calibrage :* ~~(1) en 2016, elle ne dit pas lesquelles ; (2) Me Ayoub a pu écrire d'après ce que sa sœur lui racontait~~ *(retirées à 14 h 43 : voir 18.119)* ; (3) comparaison d'écrits, sans inférence tirée de la conduite d'Élise (P505).
 
 **3. La structure de la v6 est gelée** jusqu'à la fin de sa lecture (P661).
+
+### 18.119 Toutes les accusations, et ce que le courriel attribue à chacune (demandeur, 29 décembre 2026, 14 h 43 ; corrige 18.118)
+**1. Le reproche de 2016 couvre toutes ses accusations (P662).**
+- *Le texte :* « mes accusations du passé », au pluriel et sans exclusion, reliées par elle à « 50% du temps ». À 18 h 25 : « je ne t'ai jamais accusé de rien depuis que tu es parti ». Les accusations visées sont donc antérieures au départ.
+- *Le raisonnement :* (a) celles qui ont limité les contacts ont contribué au déséquilibre des soins ; (b) seules des accusations d'une certaine gravité peuvent justifier une telle limite ; (c) assez graves, le père ne pouvait les ignorer ; sinon, elles ne justifiaient pas la limite. Dans les deux cas, le reproche de les avoir considérées ne tient pas.
+- *Texte proposé :* « La défenderesse vise ses accusations du passé sans en exclure aucune et les relie elle-même au partage des soins. Le demandeur soutient que celles qui ont limité ses contacts avec les enfants, dont celles du 30 juin 2013, ont contribué au déséquilibre qu'elle lui reproche. »
+- *Calibrage :* (b) est une proposition de droit, à réserver à la section de droit. Le lien entre chaque accusation et une limite se prouve par les faits de l'axe 1 et par le témoignage.
+
+**2. Le courriel du 11 juin 2013 (P663).**
+
+| Attribué à Élise | Énoncé par Me Ayoub, à sa propre voix | Utilité expliquée |
+|---|---|---|
+| « ce n'est pas ce que tu veux que les enfants voient leur père une fin de semaine sur deux » ; « Tu veux avoir la garde » | « Alexia vie dans la violence conjugale depuis sa naissance » | « tout intervenant de la Dpj pourra arriver à la conclusion que sa sécurité et son développement sont compromis » |
+| | la fille dormait mieux en l'absence du père | « tu pourras mettre en preuve » |
+| | ne pas partir en voyage | « tu vas l'utiliser contre lui dans une future procédure » |
+| | installer une routine | « les juges hésitent à les changer » |
+
+- *Erreur du rédacteur :* l'hypothèse « Me Ayoub a pu écrire d'après ce que sa sœur lui racontait » n'a pas d'appui dans le texte. La fiche de la pièce l'avait déjà établi le 7 octobre.
+- *Texte proposé :* « Le courriel attribue à la défenderesse ses préférences de garde. La violence conjugale, la conclusion qu'un intervenant de la DPJ pourrait en tirer et le plan y sont énoncés par Me Ayoub, à sa propre voix, sans être attribués à sa sœur. »
+- *Calibrage :* (1) le courriel attribue aussi à Élise une peur et une inquiétude financière ; écrire « ses préférences de garde », non « rien d'autre » ; (2) il répond à un message (« Vous 2 ») absent du dossier : dire ce que le courriel attribue, non ce qu'Élise avait ou n'avait pas raconté ; (3) « suggéré » se dit du texte ; que les mots du 30 juin en découlent demeure une inférence, tirée de la date et de la nature.

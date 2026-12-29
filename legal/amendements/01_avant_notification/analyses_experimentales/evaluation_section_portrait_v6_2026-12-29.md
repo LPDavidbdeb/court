@@ -219,3 +219,8 @@ Le ¶ 132 reste pour limiter le constat aux écrits examinés, le ¶ 166 pour A4
 - **M1 :** ce qui revient en août, ce sont deux mots, non deux raisons. Les « circonstances » ne sont toujours pas nommées. L'âge, seul, ne désigne aucun régime. On ne peut donc savoir si ces circonstances tenaient à la situation des enfants ou à la préférence de la défenderesse. « Après chaque réponse » est retiré comme prévu.
 - **M3 :** le reproche de 2016 vise ses accusations (« mes accusations du passé »), non de simples propos. Les accusations qu'elle formule le 30 juin 2013 coïncident avec le courriel du 11 juin par leur date (dix-neuf jours) et par leur nature : une conduite envers la mère, qui atteindrait l'enfant. Les autrices restent distinctes ; le contenu concorde. Appuis : `port-violence-2013`, `port-securite-2013`, `port-instance-2013`, `port-raison-chalet` ; bloc de l'axe 1, `ax1-confrontation-dates`.
 - **Regroupements :** suspendus. Le demandeur lit la v6 en entier avant de se prononcer ; la structure n'est pas modifiée d'ici là.
+
+### Seconde révision, M3 (demandeur, 29 décembre 2026, 14 h 43)
+
+- Le reproche de 2016 vise toutes les accusations antérieures au départ, non la seule du 30 juin 2013, qui en est un exemple daté (A45).
+- Le courriel du 11 juin attribue à Élise ses préférences de garde. La violence conjugale, la conclusion de la DPJ et le plan y sont énoncés par Me Ayoub à sa propre voix, et elle en explique l'utilité (A46). Détail et textes proposés : synthèse 18.119.
