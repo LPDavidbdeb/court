@@ -1185,3 +1185,10 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Voie proposée pour la section de droit :** art. 33, 599 à 605 C.c.Q. ; l'autorité parentale comme pouvoir exercé dans l'intérêt de l'enfant ; la loyauté qui en découle. Les arrêts de la Cour suprême en appui, non en fondement. Rejoint la section 13 (loyauté) et `instance/principes_independants_du_dossier.md`, n° 8 : un parent peut défendre ouvertement sa préférence, non la présenter comme l'intérêt de l'enfant.
 - **À qui l'obligation est due :** à l'enfant. L'action est celle du père ; le lien avec son propre préjudice relève de l'art. 1457 C.c.Q.
 - **Vérification :** arrêts lus en extraits (site de la Cour, CanLII) ; numéros de paragraphe à relever au texte.
+
+### 18.89 À quoi sert l'art. 33 (demandeur, 29 décembre 2026, 11 h 06 ; corrige 18.88)
+- **Position :** l'intérêt de l'enfant n'est pas la base d'une demande de dommages. Il délimite ce qui était acceptable et appuie le constat que les deux parties étaient en mesure de le savoir.
+- **Retenu.** *Frame c. Smith* et le refus de *K.L.B.* portent sur la responsabilité en dommages ; ils ne visent pas cet usage. À garder en réserve, si la défense présente l'action comme une réclamation pour accès perdus.
+- **« En mesure de savoir » vaut mieux que « savait » :** le constat repose sur un texte de loi public et sur la présence de deux avocats, non sur la preuve d'un état d'esprit. Rejoint « savait ou devait savoir ». Le savoir effectif s'ajoute, pour Me Ayoub, par ses propres écrits de 2013 et de 2015.
+- **Reste discutable :** *K.L.B.* juge ce critère trop imprécis pour guider la conduite d'un parent. Réponse : au Québec, l'art. 33 l'impose par son texte ; et l'argument ne demande pas quel régime était le meilleur, seulement si un lien avec l'intérêt des enfants était donné (A7).
+- **Place dans la demande :** contexte et connaissance. La faute se plaide ailleurs, d'abord sur le portrait affirmé sous serment.

@@ -15,6 +15,8 @@
 
 La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les circonstances, non nommées, et l'âge qui commanderaient de la maintenir (P254, P516).
 
+**À quoi sert l'art. 33 ici (P627).** Il n'est pas le fondement d'une réclamation en dommages. Il sert à deux choses : fixer la limite de ce qui était acceptable dans la négociation, et appuyer le constat que les deux parties étaient en mesure de le savoir.
+
 ## 2. Les dix incohérences retenues
 
 ### Forme 1 : le moyen est proposé sans dire à quel besoin il répond
@@ -75,7 +77,7 @@ La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les 
 
 16. *Le 27 avril 2015, les deux parents sont représentés par avocat. Me Ayoub répond en invoquant l'intérêt des enfants* (`legal/piece_pdf-3.md`). {#fm-savoir-regle}
 17. *La même lettre oppose à la garde partagée une routine « établie depuis plus deux mois ». Le 11 juin 2013, Me Ayoub avait écrit à la défenderesse qu'une fois la routine instaurée, « souvent ce qui fonctionne bien les juges hésitent à les changer »* (`legal/piece_pdf-3.md` ; `legal/piece_pdf-1.md`, ¶ 4). {#fm-savoir-temps}
-18. Le demandeur soutient que la partie adverse savait donc deux choses : qu'il était tenu de décider dans l'intérêt des enfants, et que le temps écoulé donnerait du poids à la situation existante ({§fm-propre-obligation}, {§fm-savoir-regle..fm-savoir-temps}). {#fm-savoir-commun}
+18. Le demandeur soutient que les deux parties étaient donc en mesure de savoir deux choses : qu'une proposition de garde n'était acceptable que si elle servait l'intérêt des enfants, et que le temps écoulé donnerait du poids à la situation existante ({§fm-propre-obligation}, {§fm-savoir-regle..fm-savoir-temps}). {#fm-savoir-commun}
 19. *Selon cette lettre, la garde demeurait à la mère dans les deux cas : par l'accord si le demandeur acceptait l'offre, par le maintien de la routine s'il ne l'acceptait pas* ({§fm-avril..fm-avril-offre}). {#fm-deux-issues}
 20. *Le 2 septembre 2015, le demandeur propose une autre issue : accepter la progression, avec la garde partagée pour terme. Elle est écartée le lendemain* (`legal/piece_pdf-6.md`, `legal/piece_pdf-7.md`). {#fm-issue-ecartee}
 21. Le demandeur soutient qu'attendre son accord, sans lui dire en quoi la proposition servait les enfants, supposait qu'il décide sans égard à leur intérêt ({§fm-propre-obligation}, {§fm-savoir-commun}). {#fm-espoir-accord}
