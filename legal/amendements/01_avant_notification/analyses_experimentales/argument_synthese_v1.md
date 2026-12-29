@@ -1469,3 +1469,28 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Trouvaille à retenir :** le § 23 de la requête reprend presque mot pour mot une phrase de la lettre du 27 avril 2015, écrite avant la réponse du 2 septembre et la condition du 9 octobre.
 - **Décisions attendues du demandeur :** la forme de la thèse d'insincérité (L12) ; le transfert des chiffres de la pension au volet financier (L10).
 - **La v5 n'est pas modifiée.** Les changements iront dans une v6.
+
+### 18.114 Réponses du demandeur sur L7, L8 et L12 (29 décembre 2026, 13 h 46)
+**1. Les raisons d'Élise (L7).** La section n'affirme pas qu'elle n'en a jamais donné. L'objection porte sur une citation incomplète. Son explication de 2016 est privée et suit le jugement de huit mois ; elle ne figure pas dans la requête (`port-raisons-absentes`).
+
+**2. Le refus d'avril (L8).** Au nom de la routine, le jour même (P368, P652).
+
+**3. L'évaluation globale (L12).** La suite des raisons :
+
+| Ce que fait le demandeur | La raison qui suit |
+|---|---|
+| 2013 : la séparation est envisagée | sécurité ; une routine créerait un précédent |
+| 20 avril 2015 : il propose la garde partagée | 27 avril : circonstances, jeune âge, routine |
+| Il s'en tient à la routine | 13 août : le projet la modifie ; circonstances et âge |
+| 2 septembre : il accepte la progression, avec un terme | 3 septembre : prématuré |
+| 9 octobre : tout arrangement menant à la garde partagée | 19 novembre : rare disponibilité, refus ; la routine n'est plus mentionnée |
+
+- **Ce que l'ordre ajoute :** une raison tirée de la situation des enfants ne dépend pas de la position du père. Ici, la raison change après chaque réponse, et la garde à la mère demeure.
+- **Défense prévisible :** en négociation, on répond à ce que l'autre propose. Réplique : on peut ajouter une raison ; ici, la routine invoquée en avril est modifiée en août, puis disparaît en novembre, sans être retirée.
+- **Fondement :** présomptions de fait, appréciées ensemble (art. 2849 C.c.Q.) ; à confirmer par l'avocat.
+
+**4. À vérifier avant la v6 (communications avec Me Poirier, privilégiées, contenu non reproduit).**
+  - 3 septembre 2015 : un message du demandeur rapporte une raison donnée par la défenderesse pour attendre, liée à l'âge de Nicolas. `port-attente` et `port-ni-une-ni-autre` doivent rester compatibles avec ce message.
+  - 14 août 2015 : son avocat dit ne pas avoir relancé la partie adverse. La raison du refus d'avril ne semble donc pas lui avoir été écrite (répond à P368, mesure 3).
+  - 18 août 2015 : le montant versé depuis février y est différent des 425 $ de la requête (§ 49). À concilier avant de garder `port-cout-verse` et `port-cout-deja`.
+  - Une renonciation limitée au courriel du 27 avril pourrait s'étendre au fil entier. Décision à prendre avec l'avocat.

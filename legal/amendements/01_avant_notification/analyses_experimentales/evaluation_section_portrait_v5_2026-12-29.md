@@ -288,3 +288,9 @@ Neuf objections K fermées. Restent K5, K7 et K12, reprises dans les L ci-dessus
 
 **Notes :** corrections 6, 7, 13 et 29 acceptées.
 
+### Révision des réponses à L7, L8 et L12 (demandeur, 29 décembre 2026, 13 h 46)
+
+- **L7 : acceptée comme correction de citation, non comme objection bloquante.** Le texte n'affirme pas que la défenderesse n'a jamais donné de raison. Il dit que les lettres de 2015 examinées n'en donnent pas pour les étapes, et il cite déjà ses explications de 2016 (`port-options-2016`, `port-raisons-2016`). La phrase est ajoutée. Elle date de huit mois après le jugement et ne contredit aucune thèse de la section.
+- **L8 : la formulation du rédacteur était inexacte pour avril.** En avril 2015, le demandeur refuse l'offre parce qu'elle modifie la routine qu'on lui oppose, et conserve les accès tels quels (P368). En septembre, il accepte de modifier la routine, avec un terme. En octobre, il pose la condition d'une transition vers la garde partagée. Le corps distinguera ces trois moments.
+- **L12 : l'évaluation est globale.** L'examen dimension par dimension sert à vérifier chaque fait. La conclusion se tire de l'ensemble et de l'ordre des raisons : chacune apparaît en réponse à la position que le demandeur vient de prendre. L'explication de bonne foi doit donc rendre compte de la suite entière, non de chaque ligne prise seule.
+

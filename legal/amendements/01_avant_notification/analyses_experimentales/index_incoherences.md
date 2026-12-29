@@ -95,6 +95,8 @@
 | A35 | **Un dimanche sur deux, à compter de septembre 2016 : la disponibilité de sa mère.** Elle préparait le souper et trouvait la visite hebdomadaire trop exigeante vu son âge. Témoignage du demandeur. Il ne devait pas cette explication à la défenderesse : la garde était réglée et la confiance rompue. | P646, P647 ; A34 ; déclaration de 2019, § 6 b) ; `port-dim-mere` |
 | A36 | **Le § 3 de 2019 résume les allégations a) à h) de 2015 :** les efforts de la partie adverse pour régler, la disposition du demandeur, la fin invoquée. Il se place en ouverture, avec elles. | P648 ; synthèse 18.3, 18.6 et 18.110 ; `port-p3-2019`, `port-p3-resume` |
 | A37 | **Le § 28 (médiation) reste hors du regroupement.** Même thème, autre contestation : les allégations a) à h) sont vraies dans leurs faits matériels et trompeuses par omission ; le § 28 est faux sur le fond, car aucune médiation n'a été offerte. Un renvoi suffit. | P649, remplacé par P650 ; bloc `par28_29_mediation.md` ; `port-p28-renvoi` |
+| A38 | **L'insincérité s'évalue globalement, et l'ordre des raisons compte.** Leur succession n'est ni neutre ni aléatoire : chaque raison répond à la position que le père vient de prendre, et le régime demeure. Ne pas conclure dimension par dimension. | P653 ; A25, A26 ; synthèse 18.114 |
+| A39 | **Refus d'avril 2015 : au nom de la routine.** Il refuse l'offre parce qu'elle modifie la routine qu'on lui oppose. Confirmé par un courriel du jour même à son avocat (privilégié, non cité). Septembre : il accepte la progression, avec un terme. Octobre : la condition. | P368, P652 ; `port-routine-appliquee`, `port-routine-progression`, `port-condition` |
 
 ## D. Tenue
 
