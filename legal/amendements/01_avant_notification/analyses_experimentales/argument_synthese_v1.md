@@ -1420,3 +1420,10 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Appui dans le courriel du 27 octobre 2015.** Il propose un remboursement « de façons graduelles en payant aux enfants ma partie de la pension alimentaire », soit que la défenderesse assume « le montant total (443$) pour les 9 prochains pmt », soit qu'il verse 101,38 $. La pension de référence y demeure 443 $.
 - **Calcul :** 443 $ − 101,38 $ = 341,62 $ ; 341,62 $ × 12 = 4 099 $, le montant réclamé dans le même courriel. Le chiffre de 101,38 $ vient donc de la dette, non d'une nouvelle évaluation de la pension.
 - **Usage :** hors du corps de la section. Le sujet relève du volet financier, et le demandeur a déjà reconnu que ce transfert n'est pas admis en droit (art. 1676 C.c.Q.) et qu'il a payé les arrérages (11.3). La défenderesse contestait devoir ce solde le 27 octobre ; elle l'avait calculé elle-même le 3 février (environ 3 700 $).
+
+### 18.108 Un dimanche sur deux (demandeur, 29 décembre 2026, 12 h 48 et 12 h 49 ; complète 18.99 et 18.105)
+- **Témoignage :** sa mère trouvait la fréquence d'une fois par semaine trop exigeante vu son âge ; elle était responsable du souper.
+- **Retenu.** Répond au point le plus exposé de 18.99. La réduction de 2016 suit la même règle que la routine de 2015 : l'accès dépend de la disponibilité de ses parents (18.105).
+- **Appui venant de la partie adverse :** déclaration de 2019, § 6 b) : « lorsque la grand-mère est disponible pour un souper de famille ».
+- **À prévoir :** le jour même, il écrit « ca avoir avec moi, ce que je veux et mes limites » (email-286) et ne parle pas de sa mère. Les deux se concilient s'il explique qu'il n'exerçait pas l'accès sans ses parents et ne voulait pas mêler sa mère au conflit ; ce second point est une hypothèse du rédacteur, à confirmer par lui.
+- **Preuve possible :** témoignage de sa mère.
