@@ -1155,3 +1155,10 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Retenu pour les nuits et le temps avec le père.** Prolonge `port-stabilite` et `port-rebours`.
 - **Limite :** la durée sans la mère va en sens contraire, puisque les enfants vivaient aussi chaque jour avec elle. Toute séparation éloigne d'au moins un parent. Le dimanche place toute la perte du côté du père ; la garde partagée la répartit.
 - **Formulation :** « avant février 2015 », non « toujours » : logement distinct du père en 2011, absences et voyages. La colonne « avant » décrit la vie courante, non chaque nuit.
+
+### 18.86 Parents indifférenciés (demandeur, 29 décembre 2026, 10 h 56 ; corrige la limite de 18.85)
+- **Position :** sans égard au sexe du parent, trois jours d'absence valent mieux que six.
+- **Retenu.** Plus longue absence d'un parent : dimanche, 6 jours et 20 heures ; offre, 3 jours et 7 heures ; 2-2-3, 3 jours. 18.85 traitait l'absence de la mère comme un coût distinct sans le justifier.
+- **Ce que cela révèle :** préférer la routine suppose que l'absence de la mère pèse plus que celle du père. Il faut une raison. La lettre d'avril n'en donne pas ; la requête en fournit une en novembre, la rare disponibilité du père. **C'est la fonction du portrait : différencier les parents** (`port-criteres-neutres`, `port-contenu-apres-coup`).
+- **Droit, à vérifier au texte :** *V.P. c. C.F.*, 2009 QCCA 1268, par. 56 (aucune règle ne tient la mère pour plus apte auprès de jeunes enfants) et par. 71 (stabilité et relation avec chaque parent) ; lu seulement par des jugements qui le citent.
+- **Limites :** face à l'offre, l'écart n'est que de quelques heures : l'argument vise surtout la routine que la lettre veut maintenir. La défense distinguera non par le sexe, mais par la figure principale de soins ; tout repose alors sur la preuve de la participation.
