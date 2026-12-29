@@ -1523,3 +1523,13 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **V6 :** 206 paragraphes (215 en v5). 27 étiquettes retirées pour répétition, 18 ajoutées. L1 à L16 traitées ; L12 et L14 selon les décisions du demandeur.
 - **Abandonné :** la comparaison des versements (P657). **Aucune autre thèse n'est retirée.**
 - **Non cités dans le corps, à trancher avec l'avocat :** « mon attachement n'est plus le meme » (email-288) ; la raison liée à l'âge scolaire de Nicolas ; les courriels à Me Poirier.
+
+### 18.117 Rapport du réviseur sur la v6 (29 décembre 2026, commit `fea72fd`)
+- **Résultat :** 13 objections L fermées sur 16 ; 8 nouvelles (1 bloquante, 4 importantes, 3 mineures) ; citations exactes ; 28 regroupements, soit 178 paragraphes.
+- **Réponses du rédacteur :** à la fin du rapport. Sept acceptées, une en partie (M2).
+- **Trois formulations de thèses changent, sans retrait :**
+  1. l'ordre des raisons (A38) : certaines persistent, d'autres disparaissent ; la routine cède dans la lettre même qui l'oppose ;
+  2. la sécurité (P655) : le reproche vise les accusations d'Élise pendant la vie commune ;
+  3. le temps perdu (A29) : la thèse s'arrête au jugement ; la réduction des visites de septembre 2016 n'est pas attribuée aux restrictions.
+- **À trancher avec l'avocat :** exposer ou non une explication de bonne foi dans l'acte (`port-bonne-foi`).
+- **La v6 n'est pas modifiée.** Les changements iront dans une v7.

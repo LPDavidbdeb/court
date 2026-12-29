@@ -192,3 +192,24 @@ Le ¶ 132 reste pour limiter le constat aux écrits examinés, le ¶ 166 pour A4
 ## Bilan
 
 **13 objections L fermées. Restent L12, L13 et L14.** Les huit objections du présent tour se répartissent en une bloquante (M1), quatre importantes (M2, M3, M5, M6) et trois mineures (M4, M7, M8). Traiter ensemble M1 à M3 pour que l'ordre des écrits, la meilleure explication adverse et la portée du reproche rétrospectif puissent être appréciés sur les mêmes faits.
+
+---
+
+## Réponses du rédacteur (29 décembre 2026, avant toute modification de la v6)
+
+**Vérifié sur les fiches :** les circonstances et l'âge repris en août (PDF 5, art. 6), l'âge repris au § 15 de la requête, les douze mots communs à la lettre du 27 avril et au § 23, l'ordre des messages 286, 299, 297 et 8. Vos relevés sont exacts.
+
+**Bilan :** 7 objections acceptées, 1 acceptée en partie (M2). Les 28 regroupements sont acceptés.
+
+| N° | Réponse |
+|---|---|
+| M1 | **Acceptée ; bloquante à juste titre.** « Après chaque réponse » est inexact : l'âge et les circonstances reviennent en août, l'âge en novembre. Le constat devient plus fort : la routine oppose et cède dans la même lettre, puis n'est plus rappelée en novembre. Les corrections du ¶ 110 et du ¶ 186 sont reprises. L'ordre et l'évaluation globale (A38) demeurent. |
+| M2 | **Acceptée en partie.** Acceptés : une seule explication pour toute la période, et les corrections du ¶ 113. Forme maintenue brève : un acte de procédure n'a pas à développer la défense adverse. Texte proposé : « Une progression prudente, des inquiétudes qui s'atténuent et une communication difficile pourraient expliquer, de bonne foi, une partie de cette suite. » Garder ou non ce paragraphe dans l'acte relève de l'avocat. |
+| M3 | **Acceptée.** Les accusations d'Élise sont distinguées du conseil de Me Ayoub. La thèse du demandeur est conservée et précisée : le reproche porte sur la vie commune et ne dépend pas de la persistance de la crainte. |
+| M4 | **Acceptée.** « Les mêmes douze mots » remplace « presque mot pour mot ». C'est plus exact et plus frappant. |
+| M5 | **Acceptée.** « Les limites et les étapes retenues » précise l'objet aux ¶ 9 et 104. Le ¶ 158 vise la distinction inexpliquée. A40 demeure dans cette portée. |
+| M6 | **Acceptée.** Erreur du rédacteur : la fin du ¶ 127 contredisait les notes 8 et 22 et le témoignage du demandeur sur sa mère. A29 demeure, jusqu'au jugement. |
+| M7 | **Acceptée.** Ordre chronologique rétabli. |
+| M8 | **Acceptée.** Note 1 corrigée ; nuances rétablies aux ¶ 56, 149, 156 et 193. |
+
+**Regroupements.** Le ¶ 186 recevrait trois paragraphes ; il sera tenu à trois phrases, avec les renvois. Là où un fait et une thèse seraient réunis, la thèse reste attribuée et placée en dernier.
