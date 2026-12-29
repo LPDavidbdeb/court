@@ -84,6 +84,7 @@
 | A25 | **La préférence d'Élise est sincère ; là n'est pas l'enjeu.** L'enjeu est qu'elle n'est pas ancrée dans l'intérêt des enfants, et que les raisons qui le cachent sont instrumentales. Ne plus lui opposer « une préférence constante peut être sincère ». | P633 ; `port-preference` à `port-preference-ouverte` |
 | A26 | **« Rien n'est sincère à l'exception de l'objectif. »** Chaque dimension de l'intérêt des enfants est invoquée là où elle appuie le régime souhaité, et laissée de côté là où elle s'y opposerait. L'insincérité se mesure par la discordance ; elle ne s'affirme pas seule. | Dossier de plaidoirie 01, partie II ; inventaire, D-4 et D-ter ; P634 ; `port-dim-test` à `port-dim-these` |
 | A27 | **On lui reproche d'avoir considéré leurs motifs.** Ce reproche est verbalisé par Élise le 16 septembre 2016 (accusations de la vie commune, puis visites) et repris par Me Ayoub le 20 avril 2020. Ce n'est pas un résumé du demandeur : citer les pièces. | P635 ; `piece_thread-6_email-8.md`, `piece_thread-6_email-299.md`, `piece_thread-4_email-4.md` ; `port-dim-reproche` à `port-dim-principe` |
+| A28 | **C'est la continuation du même exercice : restreindre les accès des enfants à leur père.** Le motif change (accusations, allégations, circonstances et routine, disponibilité), l'effet demeure : moins de temps qu'en garde partagée. Les motifs insincères servent à cet exercice. | P636 ; `port-dim-effet` à `port-dim-service` |
 
 ## D. Tenue
 

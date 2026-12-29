@@ -1,6 +1,6 @@
 # Projet de section — Le portrait du père après la séparation
 
-29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.97 · Index : `index_incoherences.md`
+29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.98 · Index : `index_incoherences.md`
 
 ---
 
@@ -231,7 +231,20 @@
 
 1. *Me Ayoub reprend le même reproche le 20 avril 2020 : elle attribue le temps perdu à l'importance que le demandeur accorde à son courriel* ({§port-2020..port-2020-portee}). {#port-dim-reprise}
 
-1. Le demandeur soutient que le principe est le même pour toutes les périodes : on lui reproche d'avoir pris en considération les motifs qu'on lui donnait ({§port-dim-reproche..port-dim-reprise}). {#port-dim-principe}
+1. Le demandeur soutient que le principe est le même pour toutes les périodes : on lui reproche d'avoir pris en considération les motifs invoqués pour justifier les contraintes exercées sur les accès des enfants à leur père ({§port-dim-reproche..port-dim-reprise}). {#port-dim-principe}
+
+1. *À chaque période, le motif invoqué appuie une limite à ces accès :* {#port-dim-effet}
+   a) pendant la vie commune, la défenderesse rattache elle-même à ses accusations un partage du temps inférieur à la moitié ({§port-accusations}) ;
+   b) en juin 2013, les allégations appuient des accès sans coucher ({§port-chemin-2013}) ;
+   c) en avril 2015, les circonstances, le jeune âge et la routine appuient le refus de la garde partagée ({§port-refus}) ;
+   d) en août 2015, les circonstances et l'âge des enfants appuient une garde confiée à la mère, avec six nuitées par quinzaine au plus chez le père (`legal/piece_pdf-5.md`, article 6 ; {§port-projet}) ;
+   e) en novembre 2015, la rare disponibilité du père appuie la garde demandée pour la mère ({§port-motifs/c}, {§port-portrait-fonction}).
+
+1. *Le motif change d'une période à l'autre. Son effet demeure : les enfants ont moins de temps avec leur père qu'en garde partagée* ({§port-dim-effet}). {#port-dim-continuite}
+
+1. Le demandeur soutient qu'il s'agit de la continuation du même exercice : restreindre les accès des enfants à leur père ({§port-dim-effet..port-dim-continuite}). {#port-dim-exercice}
+
+1. Il soutient que les motifs invoqués par les défenderesses depuis 2013, qui ne l'ont pas été sincèrement, servent à cet exercice ({§port-dim-these}, {§port-dim-exercice}). {#port-dim-service}
 
 1. *Un parent peut défendre ouvertement sa préférence.* Le demandeur soutient qu'il ne peut la présenter comme l'intérêt des enfants sans dire en quoi elle le sert ({§fm-subordination}, {§port-preference}). {#port-preference-ouverte}
 
@@ -449,3 +462,4 @@
 18. **2013 et 2015 (P632).** La comparaison est brève : l'analyse du plan reste à l'axe 1 (`ax1-bornes-regime` à `ax1-bornes-propositions`). Le courriel de 2013 invoque aussi le jeune âge, la disponibilité et le congé de maternité (¶ 4), et il suggère une preuve du danger (¶ 3) ; il n'en suggère aucune pour la levée des restrictions. Différences : la procédure n'a pas été intentée (`port-rebours-limite`) et les dimanches ont été demandés par le demandeur (`port-dimanche`).
 19. **Préférence sincère, raisons non sincères (P633, P634).** La sincérité de la préférence est concédée. `port-dim-these` soutient que les dimensions de l'intérêt des enfants n'ont pas été invoquées sincèrement ; c'est une inférence, tirée de la discordance entre chaque raison et ce qui en a été fait (inventaire, D-4 ; dossier de plaidoirie, « La mesure de l'insincérité »). Pour la sécurité, l'appui vient des seuls écrits de Me Ayoub ; rien n'est tiré de la conduite d'Élise (P505). En sens contraire : « C'était par rapport à leur besoin et le passé que nous avions vécus » (`port-raisons-2016`).
 20. **Autorité parentale.** La clause des décisions prises par la mère n'est pas dans la liste de `port-dim-liste` : la lettre du 3 septembre 2015 l'attribue à une demande du demandeur (`piece_pdf-7.md`).
+21. **Continuité de l'effet (P636).** `port-dim-continuite` constate un effet et ne suppose aucune intention. `port-dim-service` limite l'insincérité aux motifs invoqués depuis 2013, les seuls que mesurent `port-dim-test` à `port-dim-these` ; rien n'est affirmé de la sincérité des accusations de la vie commune (P505). En sens contraire : les offres de 2015 augmentaient le temps du père par rapport au dimanche. L'accès d'une fois par semaine (§ 26) n'est pas compté dans `port-dim-effet`, car la requête en attribue l'origine au demandeur (§§ 20 et 24).

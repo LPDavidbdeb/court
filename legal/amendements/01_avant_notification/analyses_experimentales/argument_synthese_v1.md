@@ -1283,3 +1283,22 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   2. Élise, le même jour, au sujet des visites : « te foutre totalement de moi et notre mésentente » (`piece_thread-6_email-299.md`) : période postérieure au jugement. Le principe sort donc de la vie commune dans ses propres mots.
   3. Me Ayoub, 20 avril 2020 : « tu préfères t'accrocher à un courriel » (`piece_thread-4_email-4.md`).
 - **Calibrage :** les deux premières pièces sont des citations ; l'extension à 2015 (circonstances, routine) est une prétention (`port-dim-principe`). Le lien avec le courriel de 2013 repose sur `port-2020-courriel`.
+
+### 18.98 La continuation du même exercice (demandeur, 29 décembre 2026, 12 h 18)
+- **Position :** les motifs qu'on lui reproche d'avoir considérés servaient à justifier les contraintes exercées sur les accès des enfants à leur père. Objectivement, c'est la continuation du même exercice, auquel servent les motifs insincères des défenderesses.
+- **Retenu.** Ce qui relie les périodes n'est pas le motif, qui change, mais l'effet, qui demeure :
+
+| Période | Motif | Limite appuyée |
+|---|---|---|
+| Vie commune | accusations (Élise, 16 septembre 2016) | pas « 50% du temps » |
+| Juin 2013 | allégations | accès sans coucher |
+| Avril 2015 | circonstances, jeune âge, routine | refus de la garde partagée |
+| Août 2015 | circonstances, âge | garde à la mère, six nuitées par quinzaine au plus |
+| Novembre 2015 | rare disponibilité | garde demandée pour la mère |
+
+- **Force :** « objectivement » dispense de prouver une intention commune. Le constat porte sur l'effet ; seule la thèse finale porte sur la sincérité.
+- **Calibrage :**
+  1. « Qu'on lui donnait » devient « invoqués » : le courriel de juin 2013 était adressé à Élise, non au demandeur.
+  2. L'insincérité n'est affirmée que depuis 2013, période où elle est mesurée. Pour la vie commune, le texte retient l'effet qu'Élise attribue elle-même à ses accusations, sans rien dire de leur sincérité (P505).
+  3. Réponse prévisible : les offres de 2015 augmentaient son temps. Réplique : elles l'augmentaient par rapport au dimanche, et restaient en deçà de la garde partagée (`port-memes-bornes`).
+  4. L'accès d'une fois par semaine n'est pas utilisé : la requête l'offre (§ 26), mais en attribue l'origine au demandeur (§§ 20 et 24).
