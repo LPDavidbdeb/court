@@ -1571,3 +1571,20 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - *Erreur du rédacteur :* l'hypothèse « Me Ayoub a pu écrire d'après ce que sa sœur lui racontait » n'a pas d'appui dans le texte. La fiche de la pièce l'avait déjà établi le 7 octobre.
 - *Texte proposé :* « Le courriel attribue à la défenderesse ses préférences de garde. La violence conjugale, la conclusion qu'un intervenant de la DPJ pourrait en tirer et le plan y sont énoncés par Me Ayoub, à sa propre voix, sans être attribués à sa sœur. »
 - *Calibrage :* (1) le courriel attribue aussi à Élise une peur et une inquiétude financière ; écrire « ses préférences de garde », non « rien d'autre » ; (2) il répond à un message (« Vous 2 ») absent du dossier : dire ce que le courriel attribue, non ce qu'Élise avait ou n'avait pas raconté ; (3) « suggéré » se dit du texte ; que les mots du 30 juin en découlent demeure une inférence, tirée de la date et de la nature.
+
+### 18.120 Inférer la demande à partir de la réponse du 11 juin 2013 (demandeur, 29 décembre 2026, 16 h 07 ; prolonge P498)
+**Réponse : oui pour l'objet, non pour le contenu exact.**
+
+| Degré | Ce que la réponse permet d'inférer | Appui (`legal/piece_pdf-1.md`) |
+|---|---|---|
+| Solide (l'autrice le présente comme déjà connu) | Élise veut la garde, avec des visites plusieurs fois par semaine | ¶ 5, « ce n'est pas ce que tu veux », « Tu veux avoir la garde » |
+| Solide | le père veut une séparation et l'alternance | ¶ 5, « Il veut avoir une coupure avec toi et avoir les enfants une semaine sur deux » |
+| Solide | une inquiétude financière ; une peur, que le contexte rattache à « faire les premiers pas » | ¶ 1, ¶ 5 |
+| Probable | un voyage auquel elle renonce ; des « chicanes » et des « décisions » ; une semaine d'absence du père et le sommeil d'Alexia | ¶ 2, ¶ 3 |
+| Non signalé | un récit de violence conjugale ou d'un danger pour les enfants : aucun « tu me dis », aucun incident ; énoncé à la voix de l'autrice | ¶ 3 |
+
+- **Objet inféré :** que faire, puisque le père veut l'alternance et qu'Élise veut la garde ? Le plan répond à cette question : véhicule, précédent, moment. Il finit sur la garde à la mère avec des visites fréquentes, non sur une mesure de protection durable.
+- **Appui antérieur :** les quatre fondements du demandeur (9 déc., 07 h 53). Ils reposent sur le contenu du plan et demeurent même si le message contenait un récit.
+- **Limites :** (1) l'information peut venir d'autres conversations (« On se reparle demain ») ; (2) la défense dira que le psychologue, la peur, le « mépris » et « ce n'est pas juste pour elle » répondent à un récit de détresse ; (3) l'autrice du message « Vous 2 » n'est pas établie : l'objet « Rép : » prouve un message antérieur, non qu'Élise a ouvert le fil. **Corrige 18.119, qui l'attribuait implicitement à Élise.**
+- **Texte proposé (axe 2, non le portrait) :** « Le demandeur soutient que cette réponse révèle l'objet de l'échange : la défenderesse voulait la garde, lui voulait l'alternance, et le plan expose comment obtenir la première. »
+- **Preuve à obtenir :** le message « Vous 2 », que l'une ou l'autre défenderesse peut avoir conservé. Moyen (demande de communication, interrogatoire) et objection possible de secret professionnel (« comme si tu étais une cliente ») : à voir avec l'avocat.

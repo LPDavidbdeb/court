@@ -535,6 +535,7 @@
 | P661 | 29 déc., 14 h 24 | **Structure gelée.** « je ne me prononce pas sur les regroupement, laisse la structure du document tel quel pour l'intsnat je ne l'ai pas lu en entier » | **Retenu.** Aucun regroupement ni v7 avant sa lecture. |
 | P662 | 29 déc., 14 h 43 | **Toutes les accusations.** « pourquoi en excluerait elle, a partir du moment ou les accusation on privé d'un contact avec leurs pere, elles ont contribué a débalancé le temps de soins. […] seulement des accusations de nature précise justifie de restreindre les accès d'un enfant a son parent, dont toutes celles là, incluant, mais sans s'y limité a celle du 30 juin 2013 » | **Retenu** (A45) ; la réserve (1) de 18.118 est retirée. |
 | P663 | 29 déc., 14 h 43 | **Ce que le courriel attribue à Élise.** « le courriel ne supporte pas cette hypothèse, ce qui est racont. par Élise est en lien avec ses préférences de garde, le reste est suggéré par Me Ayoub et elle explique meme l'utilité de ses suggestions » | **Retenu** (A46) ; la réserve (2) de 18.118 est retirée. |
+| P664 | 29 déc., 16 h 07 | **Inférer la demande à partir de la réponse.** « à partir de la réponse est il possible d'inférer la demande? » | **Question ; réponse en 18.120.** Oui pour l'objet (la garde plutôt que l'alternance), non pour le contenu exact. Prolonge P498. |
 
 ---
 
