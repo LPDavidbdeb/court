@@ -1162,3 +1162,14 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Ce que cela révèle :** préférer la routine suppose que l'absence de la mère pèse plus que celle du père. Il faut une raison. La lettre d'avril n'en donne pas ; la requête en fournit une en novembre, la rare disponibilité du père. **C'est la fonction du portrait : différencier les parents** (`port-criteres-neutres`, `port-contenu-apres-coup`).
 - **Droit, à vérifier au texte :** *V.P. c. C.F.*, 2009 QCCA 1268, par. 56 (aucune règle ne tient la mère pour plus apte auprès de jeunes enfants) et par. 71 (stabilité et relation avec chaque parent) ; lu seulement par des jugements qui le citent.
 - **Limites :** face à l'offre, l'écart n'est que de quelques heures : l'argument vise surtout la routine que la lettre veut maintenir. La défense distinguera non par le sexe, mais par la figure principale de soins ; tout repose alors sur la preuve de la participation.
+
+### 18.87 *V.P. c. C.F.*, par. 56 : état de la vérification (29 décembre 2026, 11 h 00)
+- **Transmis par le demandeur :** confirmation du par. 56 par sa reproduction dans 2017 QCCS 22, par. 33. C'est la source déjà consultée le 28 décembre : elle ne constitue pas une seconde vérification.
+- **Source indépendante trouvée :** J. Clouet, *Revue juridique Thémis* (ssl.editionsthemis.com, 10124_03_Johanne_Clouet.pdf), cite l'arrêt pour la même proposition. Vu en extrait ; numéro de page et de paragraphe à relever.
+- **Texte (2017 QCCS 22, par. 33) :** au par. 56, la Cour ajoute que la juge a erré en refusant d'emblée de considérer la garde partagée et d'en évaluer l'opportunité dans le cas précis. Le par. 57 suit immédiatement : à citer avec le 56, puisque la défense le citera.
+- **Par. 64 (cité dans 2017 QCCS 1167) :** aucune présomption favorable à la garde partagée ; toute ordonnance dépend des faits de l'espèce.
+- **Portée pour le dossier :**
+  1. L'arrêt précède le courriel de 2013 et les lettres de 2015. Me Ayoub, avocate, *devait* le connaître ; sa connaissance effective n'est pas établie.
+  2. La lettre d'avril ne dit pas que la mère est plus apte. Elle présente le jeune âge comme une contre-indication : ce sont les par. 57 et 72 qui y répondent d'abord. Le par. 56 répond à ce que l'âge laisserait supposer (A8, A19).
+  3. L'arrêt s'adresse à un juge qui statue, non à une partie qui négocie. L'usage : la lettre fait ce que la Cour reproche à la juge, écarter la garde partagée sans examiner le cas précis.
+- **Reste à faire :** lire l'arrêt au complet.

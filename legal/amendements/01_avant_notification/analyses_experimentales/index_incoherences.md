@@ -74,7 +74,7 @@
 | A16 | **Les circonstances non nommées commandent le maintien de la routine, non son élargissement.** Elles excluent donc l'offre autant que la garde partagée, et ne distinguent pas l'une de l'autre. | P254, P516, P622 |
 | A17 | **Les enfants vivent un horaire, non un statut légal.** Dans son organisation, l'offre d'avril modifie la routine plus que le 2-2-3 ; elle ne la modifie moins que par la quantité de temps avec le père. | P623 ; inventaire, LP-15 |
 | A18 | **Le point de référence.** L'offre n'est plus proche que des deux mois de dimanches ; la garde partagée est plus proche de la vie des enfants avant la séparation, quant aux nuits et au temps avec leur père. | P624 ; `port-stabilite`, `port-rebours` |
-| A19 | **Parents indifférenciés.** La plus longue absence d'un parent est de 6,8 jours (dimanche), 3,3 (offre) et 3 (2-2-3). Préférer la routine exige une raison de distinguer les parents ; la lettre d'avril n'en donne pas. | P625 ; A8 |
+| A19 | **Parents indifférenciés.** La plus longue absence d'un parent est de 6,8 jours (dimanche), 3,3 (offre) et 3 (2-2-3). Préférer la routine exige une raison de distinguer les parents ; la lettre d'avril n'en donne pas. | P625 ; A8 ; *V.P. c. C.F.*, 2009 QCCA 1268, par. 56, 57 (synthèse 18.87) |
 
 ## D. Tenue
 
