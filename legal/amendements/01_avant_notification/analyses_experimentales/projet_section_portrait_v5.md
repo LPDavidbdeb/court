@@ -200,7 +200,7 @@
 
 1. *Les propositions d'avril et d'août 2015 demeurent dans ce régime : plus qu'une fin de semaine sur deux pour le père, et la garde à la mère* ({§ax1-offre-dans-bornes}, {§ax1-bornes-propositions}). {#port-memes-bornes}
 
-1. *Dans le courriel de 2013, les allégations de violence conjugale et de compromission appuient une procédure d'urgence et des accès sans coucher. La routine qui en résulte forme un précédent. C'est ce précédent, et non les allégations, qui mène au régime souhaité* ({§ax1-mesures-proposees}, {§ax1-etapes-plan}, {§ax1-discordance}). {#port-chemin-2013}
+1. *Dans le courriel de 2013, les allégations de violence conjugale et de compromission appuient une procédure d'urgence et des accès sans coucher. La routine qui en résulterait formerait un précédent. C'est ce précédent, et non les allégations, qui mènerait au régime souhaité* ({§ax1-mesures-proposees}, {§ax1-etapes-plan}, {§ax1-discordance}). {#port-chemin-2013}
 
 1. *En 2015, des circonstances non nommées appuient le maintien d'une routine sans nuitée, qui sert à refuser la garde partagée. Elles n'appuient pas les nuitées offertes* ({§port-circonstances}, {§fm-circonstances-portee}). {#port-chemin-2015}
 
