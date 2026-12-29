@@ -8,12 +8,12 @@ Tu as évalué la version 3 (`analyses_experimentales/evaluation_section_portrai
 
 ## À lire, dans cet ordre
 
-1. `analyses_experimentales/index_incoherences.md`, en entier. Les positions A1 à A32 sont acquises : ne les fais pas redémontrer. Si une pièce en contredit une, dis laquelle.
+1. `analyses_experimentales/index_incoherences.md`, en entier. Les positions A1 à A33 sont acquises : ne les fais pas redémontrer. Si une pièce en contredit une, dis laquelle.
 2. `analyses_experimentales/projet_section_portrait_v5.md`, notes comprises.
 3. `analyses_experimentales/fin_et_moyen_v1.md` : l'argument isolé et les réponses attendues de la défense.
 4. Les réponses du rédacteur, à la fin de ton rapport du 27 décembre.
 5. `legal/dossier_plaidoirie/02_inventaire_contradictions.md` (sections 0, D et D-ter) et `legal/dossier_plaidoirie/01_arc_garde_2013-2016.md` (« La mesure de l'insincérité », partie IV).
-6. `analyses_experimentales/argument_synthese_v1.md`, 18.51 à 18.102, au besoin.
+6. `analyses_experimentales/argument_synthese_v1.md`, 18.51 à 18.104, au besoin.
 
 Pièces au centre de l'argument : `legal/piece_pdf-1.md` à `piece_pdf-7.md`, `legal/piece_document-1.md`, `legal/piece_document-3.md`, `legal/piece_thread-6_email-295.md`.
 
@@ -39,10 +39,10 @@ Pièces au centre de l'argument : `legal/piece_pdf-1.md` à `piece_pdf-7.md`, `l
 7. **`fm-reference-nuits` à `fm-parents-distingues`.** Vérifie les calculs. L'écart de quelques heures entre l'offre et le 2-2-3 est-il présenté honnêtement ?
 8. **`fm-echec`.** Les trois actes sont-ils décrits exactement ? Le texte expose-t-il assez les refus du demandeur ?
 9. **`port-routine-appliquee` et la note 2.** La distinction est-elle tenue partout : la routine comme moyen, les circonstances comme raison invoquée ?
-10. **Longueur.** La section compte 200 paragraphes. Lesquels se répètent ? Propose des coupures par étiquette, et signale toute thèse qu'une coupure ferait disparaître.
+10. **Longueur.** La section compte 205 paragraphes. Lesquels se répètent ? Propose des coupures par étiquette, et signale toute thèse qu'une coupure ferait disparaître.
 11. **`port-chemin-2013` à `port-regime-anterieur`.** La comparaison entre 2013 et 2015 est-elle exacte, malgré les différences de la note 18 ? Répète-t-elle l'axe 1 ? La préférence sincère étant concédée (`port-preference`), `port-raisons-instrumentales` est-il appuyé séparément pour chacune des trois raisons ?
 12. **`port-dim-test` à `port-dim-these`.** Pour chacune des cinq dimensions, la discordance est-elle exacte et complète ? Ensemble, permettent-elles de conclure qu'elles n'ont pas été invoquées sincèrement ? Quelle explication de bonne foi résiste aux cinq à la fois ? Même examen pour `port-dim-effet` à `port-dim-service` : la continuité de l'effet est-elle exacte à chaque période, et que vaut-elle devant des offres qui augmentaient le temps du père par rapport au dimanche ? Et pour `port-dim-mots` à `port-dim-manifestation` : le lien entre le temps nommé par les défenderesses et les restrictions tient-il pour chacun des trois écrits ?
-13. **`port-cause-exposer` à `port-attribution-2019`.** Le mot « exagère » est-il établi par les trois appuis réunis : la comparaison (`port-exageration`), la distanciation (`port-exageration-distance`) et la constance du grief (`port-exageration-constance`) ? La limite à la vie commune suffit-elle devant le doute exprimé sur la capacité ? `port-jamais-dimanches` et `port-jamais-routine` répondent-ils à « tu ne les prends jamais », alors que la partie adverse offrait en octobre de modifier la routine ? La requête est-elle distinguée des écrits de Me Ayoub ? Qu'est-ce qui répète `port-contenu-apres-coup`, `port-grief` ou `port-p23` ?
+13. **`port-cause-exposer` à `port-attribution-2019`.** Le mot « exagère » est-il établi par les trois appuis réunis : la comparaison (`port-exageration`), la distanciation (`port-exageration-distance`) et la constance du grief (`port-exageration-constance`) ? La limite à la vie commune suffit-elle devant le doute exprimé sur la capacité ? `port-jamais-dimanches` et `port-jamais-routine` répondent-ils à « tu ne les prends jamais », alors que la partie adverse offrait en octobre de modifier la routine ? `port-jamais-cout` à `port-cout-partage` : l'argument sur le coût est-il utile, ou détourne-t-il la section vers la pension ? La requête est-elle distinguée des écrits de Me Ayoub ? Qu'est-ce qui répète `port-contenu-apres-coup`, `port-grief` ou `port-p23` ?
 14. **Le paragraphe le plus faible** pour la défense, et pourquoi.
 
 ## Règles

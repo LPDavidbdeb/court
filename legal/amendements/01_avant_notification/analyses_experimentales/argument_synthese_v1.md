@@ -1355,3 +1355,39 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Rattachement :** même mécanisme que T12 (s'y tenir devient un refus) et A27 (lui reprocher d'avoir tenu compte de la raison donnée). La phrase devient un exemple de l'exagération, non une pièce contre elle.
 - **Défense prévisible :** en août et en octobre, la partie adverse proposait elle-même plus de temps ; la routine n'était donc plus sa raison. Réponse : aucune lettre ne dit que la raison d'avril était retirée, ni en quoi le changement servait les enfants. Le 8 octobre, le samedi sur deux est proposé en échange du retrait de la majoration de 20 % de la pension.
 - **Limites :** le 8 octobre, il écrit « Je les prends pas » pour le dimanche suivant, puis offre le lundi ; il s'abstenait aussi en l'absence de ses parents (§ 21). La routine n'a donc pas été suivie sans exception.
+
+### 18.103 Le coût du gardiennage et l'article 33 (demandeur, 29 décembre 2026, 12 h 32 ; complète 18.102)
+- **Questions :** les prendre davantage pour la soulager financièrement ? Est-ce un critère de l'article 33 ? N'est-elle pas dédommagée pour les accès restreints ?
+- **Fait nouveau :** la fiche n'avait que des extraits. Phrase complète du 9 octobre 2015 : « je dois encourir des frais supplémentaires de gardiennage car tu ne les prends jamais ». Elle justifie la majoration de 20 %.
+- **Article 33 :** il vise les besoins de l'enfant, son âge, sa santé, son caractère, son milieu familial et les autres aspects de *sa* situation. Les dépenses d'un parent n'y sont pas nommées. Réponse prévisible : elles touchent le milieu familial. Il fallait alors dire en quoi.
+- **Compensation :**
+
+| Date | Pièce | Majoration |
+|---|---|---|
+| 13 août 2015 | projet, art. 11 | 20 % si le père n'exerce pas régulièrement ses accès |
+| 8 et 9 octobre 2015 | courriels | maintenue, ou retirée contre un samedi sur deux |
+| 19 novembre 2015 | requête, § 51 | 20 %, sans cette condition |
+| 14 janvier 2016 | formulaire retenu par le Tribunal | 764,87 $ à 820 $ par mois (environ 7 %) |
+
+  Le jugement précise que les frais de garde sont déjà inclus dans la pension de base.
+- **Argument le plus fort :** la garde partagée qu'il demandait aurait aussi réduit ces frais. Le coût n'est donc pas une raison de préférer l'offre d'un samedi sur deux.
+- **Calibrage :**
+  1. Ne pas plaider « pour la soulager » : isolée, la phrase se lirait comme une rancune contre la mère. Son motif est qu'on ne lui disait pas en quoi cela servait les enfants, et il demandait plus de temps, non moins.
+  2. La pension est destinée aux enfants ; « dédommagée » convient à la majoration, dont le motif écrit vise « la mère », non à la pension de base.
+  3. En octobre 2015, la majoration était demandée, non encore accordée.
+  4. En sens contraire : 8 octobre, « la pension n'était pas ma priorité mais les enfants » ; requête, § 50, versements réduits en novembre 2015 (contesté).
+
+### 18.104 « Pourquoi ? » (demandeur, 29 décembre 2026, 12 h 33 ; complète 18.102 et 18.103)
+- **Position :** à la réponse « en octobre, nous proposions nous-mêmes plus de temps », la question demeure : pourquoi ?
+- **Retenu.** C'est la forme la plus courte de l'argument de la fin et du moyen : l'offre est un moyen ; la question porte sur la fin.
+- **Vérifié :** messages d'Élise des 8 et 9 octobre 2015, relus dans `email_analysis_2009_2015.txt`. Raisons données : majoration de 20 % (8 octobre, 17 h 31) ; « fatiguée et chargée » (même message, au sujet de l'échange) ; gardiennage (9 octobre, 10 h 57). Seule mention des enfants comme fin : « la pension n'était pas ma priorité mais les enfants » (8 octobre, 14 h 25), sans besoin nommé.
+- **D'une offre à l'autre :**
+
+| Offre | Raison donnée pour plus de temps |
+|---|---|
+| 27 avril 2015 | aucune ; la lettre dit qu'il ne faut pas modifier la routine |
+| 13 août 2015 | un principe (liens « préservés et renforcés »), des dates, pas de besoin rattaché aux étapes |
+| 8 et 9 octobre 2015 | gardiennage et majoration de 20 % |
+| 16 septembre 2016 | « leur âge » et « leur besoin », après coup, sans précision |
+
+- **Le piège à éviter :** la défense répondra « parce que les enfants ont besoin de leur père ». Le demandeur en convient ; c'est la raison de sa demande de garde partagée (`fm-lien-evident`). Si c'est la raison, elle ne s'arrête pas à un samedi sur deux sans explication.

@@ -43,6 +43,7 @@ La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les 
 |---|---|---|---|
 | FM9 | De 2013 à 2016 | La garde à la mère demeure. Les raisons se succèdent : danger ; circonstances et âge ; échéance prématurée ; rare disponibilité ; incapacité à se comprendre | L1 ; test de sincérité, IV.4 |
 | FM10 | Courriel du 11 juin 2013 | La routine est recherchée pour son effet sur le juge (« les juges hésitent à les changer »), non pour un besoin des enfants. Le moyen produit sa propre justification | T3 ; LP-2 |
+| FM11 | Courriels des 8 et 9 octobre 2015 | Plus d'accès sont demandés pour éviter des frais de gardiennage et une majoration de 20 %. La raison est le coût pour un parent, non un besoin nommé des enfants. En sens contraire, même fil : « la pension n'était pas ma priorité mais les enfants » | P641 ; `piece_thread-15_courriels_8-9-octobre-2015.md`, C2 et C4 |
 
 **La plus forte est FM9.** Les formes 1 et 2 montrent un lien manquant. La forme 3 montre l'inversion : quand la raison et le régime ne concordent plus, c'est la raison qui est abandonnée.
 

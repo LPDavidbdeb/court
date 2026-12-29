@@ -12,6 +12,12 @@
 
 Même courriel, défavorable : « tu ne les prends jamais » ; « si tu les prends une fin de semaine sur deux et que tu acceptes de les prendre quelque fois je ne serais pas obligé d'encourir ces coûts mais tu refuses ».
 
+**Phrase complète, ajoutée le 29 décembre 2026** (relevée dans `email_analysis_2009_2015.txt`) :
+
+> « sauf pour le 20% ce que tu ne comprends pas c'est que je dois encourir des frais supplémentaires de gardiennage car tu ne les prends jamais, je peux également te fournir les coûts supplémentaires que cela me coûte de les faire garder, car si tu les prends une fin de semaine sur deux et que tu acceptes de les prendre quelque fois je ne serais pas obligé d'encourir ces coûts mais tu refuses »
+
+*Portée :* « tu ne les prends jamais » justifie la majoration de 20 % par des frais de gardiennage. *En sens contraire,* même fil, 8 octobre, 18:25 UTC : « Je t'ai mentionné à plusieurs reprises que la pension n'était pas ma priorité mais les enfants ».
+
 ## C3 — L'huissier, 8 octobre 2015
 
 - Demandeur, 18:28 : « Fine Élise, laissons quelqu'un d'autre trancher ». La défenderesse avait écrit la première, à 16:40 : « il va falloir que quelqu'un d'autre tranche la dessus ».

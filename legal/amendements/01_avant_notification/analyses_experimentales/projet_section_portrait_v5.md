@@ -1,6 +1,6 @@
 # Projet de section — Le portrait du père après la séparation
 
-29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.102 · Index : `index_incoherences.md`
+29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.104 · Index : `index_incoherences.md`
 
 ---
 
@@ -191,6 +191,16 @@
 1. *Le mot « jamais » ne peut viser les dimanches. La veille, la défenderesse demandait au demandeur d'ajouter un samedi sur deux et « que tu continues les dimanche soir ». La requête les dit réguliers depuis la période estivale 2015 (paragraphe 24)* (`legal/piece_thread-15_courriels_8-9-octobre-2015.md`, C4 ; `legal/piece_document-1.md`). {#port-jamais-dimanches}
 
 1. Le demandeur soutient qu'en s'en tenant aux dimanches, il respectait la routine que la partie adverse lui avait opposée le 27 avril, à défaut d'une transition vers la garde partagée ({§port-refus}, {§port-routine-appliquee}, {§port-condition}). {#port-jamais-routine}
+
+1. La phrase entière porte sur la majoration de 20 % de la pension : « je dois encourir des frais supplémentaires de gardiennage car tu ne les prends jamais » (`legal/piece_thread-15_courriels_8-9-octobre-2015.md`, C2). {#port-jamais-cout}
+
+1. *Dans ses messages des 8 et 9 octobre, la défenderesse écrit aussi que « la pension n'était pas ma priorité mais les enfants ». Elle ne dit pas quel besoin des enfants le temps supplémentaire servirait ; la raison précise qu'elle donne est le coût du gardiennage* (`legal/piece_thread-15_courriels_8-9-octobre-2015.md`, C2 et C4 ; {§port-jamais-cout}). {#port-octobre-pourquoi}
+
+1. *Ce coût a sa réponse dans la pension. La majoration de 20 % figure au projet du 13 août 2015 (article 11) et au paragraphe 51 de la requête. En janvier 2016, la pension passe de 764,87 $ à 820 $ par mois « afin de tenir compte des accès limités exercés par le père et des inconvénients que cela entraîne pour la mère »* (`legal/piece_pdf-5.md` ; `legal/piece_document-1.md` ; `legal/piece_pdf-14.md`). {#port-cout-compense}
+
+1. Le demandeur soutient que les frais de gardiennage d'un parent ne sont pas un besoin des enfants au sens de l'article 33. Ils peuvent justifier un ajustement de la pension ; ils ne disaient pas en quoi plus de temps avec leur père servait les enfants ({§fm-subordination}, {§port-jamais-cout..port-cout-compense}). {#port-cout-besoin}
+
+1. Il soutient que la garde partagée, qu'il demandait, aurait aussi réduit ces frais ({§port-demande}, {§port-condition}). {#port-cout-partage}
 
 1. *Le demandeur conteste le sens général que prennent les mots « refuse toujours » sans cette condition, que la défenderesse connaissait. Quarante et un jours après cet échange, le paragraphe 23 rapporte le refus et omet la condition* ({§port-condition..port-reponse-octobre}, {§port-allegations/e}). {#port-p23}
 
@@ -504,3 +514,4 @@
 23. **Substitution de cause (P325, P638).** `port-cause-exposer` dit ce que la requête aurait dû révéler ; il n'affirme pas le mobile. La requête est rédigée par Me Ferreira et affirmée par la défenderesse : l'exagération du portrait n'est pas attribuée à Me Ayoub, visée seulement pour la déclaration de 2019 et l'écrit de 2020. La maxime sur la turpitude est réservée à la section de droit.
 24. **Constance du « pas 50 % » (P639).** `port-exageration-constance` se limite à la vie commune et aux écrits du 11 janvier et du 16 septembre 2016 examinés à l'axe de la distanciation. En sens contraire : le 9 octobre 2015, « tu ne les prends jamais » (après la séparation ; `port-reponse-octobre`) ; le 16 septembre 2016, « Ce qui te fais croire que tu en serais capable? » (`port-capacite`), suivi à 18 h 25 de « Je ne t'ai jamais traiter d'incapable ».
 25. **« Tu ne les prends jamais » (P640).** Le reproche vise ce qui dépasse la routine. En sens contraire : le 8 octobre 2015, le demandeur écrit « Je les prends pas » pour le dimanche suivant, puis offre le lundi ; il n'exerçait pas l'accès en l'absence de ses parents (`port-p21`) ; en août et en octobre, la partie adverse proposait elle-même de modifier la routine. La réponse est à `port-raisons-ecrites` et `port-evaluation`.
+26. **Le coût du gardiennage (P641).** En sens contraire : le 8 octobre 2015, « la pension n'était pas ma priorité mais les enfants » ; la requête (§ 50, contesté) reproche au demandeur d'avoir réduit ses versements en novembre 2015. La majoration de janvier 2016 figure au formulaire retenu par le Tribunal ; elle est postérieure aux courriels d'octobre. La pension appartient aux enfants : ne pas écrire que la mère était « payée » pour les accès restreints.

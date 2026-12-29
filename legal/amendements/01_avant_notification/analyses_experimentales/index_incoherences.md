@@ -90,6 +90,7 @@
 | A30 | **Substitution de cause.** Le temps réduit vient des restrictions de la partie adverse. Faute de pouvoir invoquer ses propres actes, elle en exagère l'effet et l'attribue au caractère du père. | P325 (20 novembre), P638 ; `port-cause-exposer` à `port-attribution-2019` |
 | A31 | **L'exagération a trois preuves :** la comparaison avec la requête, la distanciation du 11 janvier 2016 (axe 1), et la constance du « pas 50 % ». Dans ses écrits de 2016 sur la vie commune, Élise ne reprend jamais l'implication minimale, la rare disponibilité ni la difficulté à assumer le rôle de père. | P639 ; axe 1 (`ax2-formulation`, `ax2-qualifications`) ; `piece_thread-6_registre_repartition.md`, 3.1 ; `port-exageration` à `port-exageration-constance` |
 | A32 | **« Tu ne les prends jamais » : il respectait la routine.** Le reproche vise ce qui dépasse les dimanches, donc la routine opposée le 27 avril. Même mécanisme que T12 et A27 : on lui reproche d'avoir tenu compte de la raison donnée. | P640 ; L15 ; `port-jamais-dimanches`, `port-jamais-routine` |
+| A33 | **Soulager financièrement un parent n'est pas un critère de l'article 33.** En octobre 2015, la raison donnée pour plus d'accès est le coût du gardiennage. Ce coût a sa réponse dans la pension (majoration demandée trois fois, accordée en partie en janvier 2016). À « nous proposions plus de temps », la réponse est : « pourquoi ? » | P641, P642 ; FM11 ; `port-jamais-cout` à `port-cout-partage` |
 
 ## D. Tenue
 
