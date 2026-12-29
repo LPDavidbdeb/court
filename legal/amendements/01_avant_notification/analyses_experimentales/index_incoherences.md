@@ -99,6 +99,10 @@
 | A39 | **Refus d'avril 2015 : au nom de la routine.** Il refuse l'offre parce qu'elle modifie la routine qu'on lui oppose. Confirmé par un courriel du jour même à son avocat (privilégié, non cité). Septembre : il accepte la progression, avec un terme. Octobre : la condition. | P368, P652 ; `port-routine-appliquee`, `port-routine-progression`, `port-condition` |
 | A40 | **L'incompréhension vient de l'absence de justification.** Élise invoque en 2016 leur incapacité à se comprendre ; on ne peut la séparer de ce qui n'a pas été expliqué. | P654 ; `port-raisons-2016`, `port-incapacite` |
 | A41 | **Attendre l'âge scolaire de Nicolas n'est pas une explication.** C'est un moment, non une raison : rien ne dit ce que l'école change pour les enfants. Alexia y était déjà, et la dernière étape du projet d'août 2018 laisse la garde à la mère. | P656 ; `piece_pdf-5.md`, art. 6 et 7 d) |
+| A42 | **Il n'avait pas à expliquer la présence de ses parents.** Les défenderesses étaient les autrices des accusations auxquelles elle répondait, et la partie adverse avait rattaché cette routine à l'intérêt des enfants. | P658 ; `port-raison-tiers`, `port-tiers-connu` (v6) |
+
+**Étiquettes.** Les renvois A1 à A37 visent la v5. Dans la v6, 27 étiquettes sont retirées ; la note 1 de la v6 l'explique.
+
 
 ## D. Tenue
 

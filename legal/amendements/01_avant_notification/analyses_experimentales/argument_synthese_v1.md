@@ -1517,3 +1517,9 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 **3. L'âge scolaire.** Un moment, non une raison. Trois appuis : rien ne dit ce que l'école changerait ; Alexia, née en octobre 2009, est déjà à l'école à l'automne 2015 ; la dernière étape du projet, à compter du 26 août 2018, laisse la garde à la mère. La défense dira que c'est le « jeune âge » d'avril précisé : le demandeur doit pouvoir dire qu'on le lui avait mentionné.
 
 **4. Les versements.** Comparaison retirée (P657).
+
+### 18.116 Version 6 (29 décembre 2026, 13 h 58)
+- **Position nouvelle (P658) :** le demandeur n'avait pas à expliquer la présence de ses parents. Les défenderesses connaissaient les accusations, dont elles étaient les autrices, et la partie adverse avait elle-même rattaché cette routine à l'intérêt des enfants. Répond à l'objection de réciprocité (18.115, point 2). Limite : la défense peut dire qu'elle ne savait pas que ces accusations étaient la raison ; le reproche du 16 septembre 2016 montre toutefois qu'Élise savait qu'il en tenait compte.
+- **V6 :** 206 paragraphes (215 en v5). 27 étiquettes retirées pour répétition, 18 ajoutées. L1 à L16 traitées ; L12 et L14 selon les décisions du demandeur.
+- **Abandonné :** la comparaison des versements (P657). **Aucune autre thèse n'est retirée.**
+- **Non cités dans le corps, à trancher avec l'avocat :** « mon attachement n'est plus le meme » (email-288) ; la raison liée à l'âge scolaire de Nicolas ; les courriels à Me Poirier.

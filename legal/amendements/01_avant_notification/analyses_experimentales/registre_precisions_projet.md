@@ -529,6 +529,7 @@
 | P655 | 29 déc., 13 h 53 | **Le point de départ est juin 2013.** « tu débute ton analyse avec mon offre et décide d'occulté les courriel du 11 et du 30 juin 2013 et le reproche d'avoir considéré les craintes d'Élise en regard à la sécurité des enfants […] particulierement comme point de départ? » | **Exact ; corrige 18.114,** qui réduisait 2013 à une ligne et omettait le 30 juin et le reproche de 2016. |
 | P656 | 29 déc., 13 h 53 | **L'âge scolaire de Nicolas.** « est ce une explication? » | **Non** (A41). |
 | P657 | 29 déc., 13 h 53 | **La comparaison des versements.** « ne le soulevons pas » | **Retenu.** Retrait de `port-cout-verse`, `port-cout-ecart` et `port-cout-deja` à la v6. L'écart entre les montants reste noté à 18.114 pour l'avocat. |
+| P658 | 29 déc., 13 h 58 | **Pas d'explication à donner sur la présence de ses parents.** « Je n'ai pas eu a le faire, la partie adverse a associé cette routine a l'interet des enfants, elles les conaissaient, elles en etaient les autrices » ; « oui rédige la version 6 avec le prompt » | **Retenu** (A42) ; `port-tiers-connu`. V6 rédigée. |
 
 ---
 
