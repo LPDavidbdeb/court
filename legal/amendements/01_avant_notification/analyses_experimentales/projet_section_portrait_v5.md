@@ -1,6 +1,6 @@
 # Projet de section — Le portrait du père après la séparation
 
-29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.94 · Index : `index_incoherences.md`
+29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.95 · Index : `index_incoherences.md`
 
 ---
 
@@ -208,6 +208,12 @@
 
 1. Le demandeur soutient que cette ressemblance montre un régime arrêté avant les raisons données pour le justifier ({§port-regime-2013..port-meme-omission}, {§ax1-anteriorite}). {#port-regime-anterieur}
 
+1. Le demandeur ne met pas en doute que la défenderesse préférait sincèrement ce régime. Il soutient que les écrits examinés ne rattachent cette préférence à aucun besoin nommé des enfants ({§port-regime-2013..port-regime-2016}, {§port-meme-omission}). {#port-preference}
+
+1. Il soutient que les raisons invoquées ont servi à obtenir ce régime, et non à le déterminer : en 2013, les allégations devaient créer un précédent ; en avril 2015, la routine a servi à refuser la garde partagée ; en novembre, le portrait du père explique ce refus au Tribunal ({§port-chemin-2013..port-chemin-2015}, {§port-portrait-fonction}). {#port-raisons-instrumentales}
+
+1. *Un parent peut défendre ouvertement sa préférence.* Le demandeur soutient qu'il ne peut la présenter comme l'intérêt des enfants sans dire en quoi elle le sert ({§fm-subordination}, {§port-preference}). {#port-preference-ouverte}
+
 #### Pourquoi le demandeur n'a pas accepté ces propositions
 
 1. *La lettre du 27 avril 2015 nomme elle-même le critère : « il n'est pas dans leur intérêt de modifier une routine établie depuis plus deux mois ». Elle est adressée à l'avocat du demandeur, avec copie à la défenderesse* (`legal/piece_pdf-3.md`, C2 et C8). {#fm-savoir-regle}
@@ -402,7 +408,7 @@
 
 ## Notes de rédaction
 
-1. **Structure.** La v5 garde le texte de la v4 et y intègre l'argument de la fin et du moyen (`fin_et_moyen_v1.md`). Étiquettes nouvelles : `fm-…`, `port-these-negociation`, `port-besoin`, `port-options-2016`, `port-options-portee`, `port-regime-2013` à `port-regime-anterieur`. Trois paragraphes sont absorbés : `port-routine-selective` (dans `fm-circonstances-portee`), `port-maintien` (dans `port-rebours`), `port-motif-nouveau` (dans `port-raison-anterieure`). Aucune thèse n'est retirée.
+1. **Structure.** La v5 garde le texte de la v4 et y intègre l'argument de la fin et du moyen (`fin_et_moyen_v1.md`). Étiquettes nouvelles : `fm-…`, `port-these-negociation`, `port-besoin`, `port-options-2016`, `port-options-portee`, `port-regime-2013` à `port-preference-ouverte`. Trois paragraphes sont absorbés : `port-routine-selective` (dans `fm-circonstances-portee`), `port-maintien` (dans `port-rebours`), `port-motif-nouveau` (dans `port-raison-anterieure`). Aucune thèse n'est retirée.
 2. **La routine est un moyen (P254, P516).** Elle est ce que les circonstances commanderaient de maintenir, non la raison du refus. `port-routine-appliquee` rapporte ce que le demandeur a appliqué ; il ne dit pas que la routine justifiait le refus.
 3. **Art. 33 C.c.Q. (P627).** Il sert à délimiter ce qui était acceptable et à appuyer le constat que les deux parties le savaient. Il n'est pas invoqué comme fondement d'une réclamation en dommages. Le texte de l'article et la jurisprudence iront dans la section de droit (synthèse 18.86 à 18.92).
 4. **Intention.** `fm-espoir-accord` dit ce qu'un accord *supposait*, non ce que la partie adverse voulait. La bonne foi se présume.
@@ -420,3 +426,4 @@
 16. **« La requête n'expose pas ».** Le texte s'en tient à la requête. La défenderesse a témoigné le 14 janvier 2016 ; l'enregistrement est à obtenir.
 17. **Paragraphe 59.** P605 l'admet et l'écarte ; décision du demandeur requise. **Paragraphe 28 :** traité au bloc `par28_29_mediation.md`.
 18. **2013 et 2015 (P632).** La comparaison est brève : l'analyse du plan reste à l'axe 1 (`ax1-bornes-regime` à `ax1-bornes-propositions`). Le courriel de 2013 invoque aussi le jeune âge, la disponibilité et le congé de maternité (¶ 4), et il suggère une preuve du danger (¶ 3) ; il n'en suggère aucune pour la levée des restrictions. Différences : la procédure n'a pas été intentée (`port-rebours-limite`) et les dimanches ont été demandés par le demandeur (`port-dimanche`).
+19. **Préférence sincère, raisons instrumentales (P633).** La sincérité de la préférence est concédée. Le mot « instrumentale » n'est pas dans le corps : le texte dit à quoi chaque raison a servi. L'insincérité des allégations de 2013 est traitée à l'axe 1 (`ax1-inference-fonction`, `ax1-pretention-faussete`) ; rien n'est tiré ici de la conduite d'Élise (P505). En sens contraire : « C'était par rapport à leur besoin et le passé que nous avions vécus » (`port-raisons-2016`).

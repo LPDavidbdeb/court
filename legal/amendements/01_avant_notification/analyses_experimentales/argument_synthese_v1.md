@@ -1244,3 +1244,13 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Calibrage :** « la seule chose que le plan ne mentionnait pas » est trop fort. Le plan suggère une preuve du danger (¶ 3), non une preuve pour lever les restrictions.
 - **Différences :** procédure non intentée ; départ volontaire ; dimanches demandés par le demandeur. La ressemblance porte sur la structure, non sur chaque étape.
 - **Objection :** une préférence constante peut être sincère. Réponse : le constat porte sur l'ordre (le régime d'abord, les raisons ensuite), non sur la sincérité.
+
+### 18.95 Préférence sincère, raisons instrumentales (demandeur, 29 décembre 2026, 11 h 30 ; corrige 18.94)
+- **« La seule chose que le plan ne mentionnait pas » : exact, au sens du demandeur.** Le plan donne le but, la procédure, les motifs à plaider, une preuve du danger, le logement, les charges, la pension, l'effet sur le juge et le moment. Il ne dit rien de ce qui justifierait la transition d'un régime à l'autre. La réserve de 18.94 visait un autre sens. Rejoint LP-5.
+- **Position :** la préférence d'Élise est sincère. Elle n'est pas ancrée dans l'intérêt des enfants ; les raisons qui cachent ce fait sont instrumentales.
+- **Retenu.** Concéder la sincérité retire à la défense sa meilleure réponse et déplace le débat au bon endroit : de la croyance vers les raisons données. Rejoint `instance/principes_independants_du_dossier.md`, n° 8 : un parent peut défendre ouvertement sa préférence, non la déguiser en intérêt de l'enfant.
+- **Ce qui s'établit, raison par raison :**
+  1. allégations de 2013 : fonction écrite par Me Ayoub elle-même (« cela créé un précédant ») ;
+  2. routine d'avril : opposée à la garde partagée, non aux nuitées de la même lettre ;
+  3. portrait de novembre : inexact selon l'axe de la participation, et désavoué par Élise le 11 janvier 2016. **C'est l'appui le plus solide pour l'insincérité.**
+- **Calibrage :** « instrumentale » se lit dans les textes ; « pas sincère » porte sur un état d'esprit et reste une inférence. « Pas ancrée » : écrire qu'aucun écrit examiné ne la rattache à un besoin *nommé*. Élise invoque « leur besoin » en 2016, sans dire lequel.

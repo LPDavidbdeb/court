@@ -100,7 +100,7 @@ La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les 
 
 | Réponse prévisible | Réplique | Force de l'objection |
 |---|---|---|
-| **La mère a toujours cru que sa garde servait les enfants ; ses raisons s'additionnent.** | Elles ne s'additionnent pas : la requête n'invoque plus la routine et ne mentionne pas le danger. La dernière, la rare disponibilité, est contestée par la preuve de la participation. | **Forte.** FM9 dépend de l'axe de la participation. |
+| **La mère a toujours cru que sa garde servait les enfants ; ses raisons s'additionnent.** | La sincérité de sa préférence est concédée (P633) ; la question est de savoir si elle est rattachée à un besoin des enfants. Les raisons ne s'additionnent pas : la requête n'invoque plus la routine et ne mentionne pas le danger. La dernière, la rare disponibilité, est contestée par la preuve de la participation. | **Forte** sur l'addition des raisons ; FM9 dépend de l'axe de la participation. |
 | **La progression d'août suit l'âge des enfants.** | Le projet ne le dit pas de chaque étape. L'étape la plus importante arrive au plus jeune âge (cinq ans et dix mois ; deux ans et six mois). Le bloc `ax3-temps-age` reconnaît toutefois que l'âge avance avec les dates. | Moyenne |
 | **Le danger de 2013 tenait à la cohabitation ; la séparation y répondait.** | Le plan restreint aussi les accès du père aux enfants (« sans coucher »). Ne rien inférer de la conduite de la mère (P505) ; s'en tenir aux écrits de Me Ayoub. | Moyenne |
 | **Une lettre de négociation n'a pas à tout expliquer.** | Le demandeur ne prétend pas le contraire. L'obligation en cause est la sienne : lié par l'art. 33, il ne pouvait accepter sans connaître le lien avec l'intérêt des enfants (P547, P619). | Faible |

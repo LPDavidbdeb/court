@@ -8,11 +8,11 @@ Tu as évalué la version 3 (`analyses_experimentales/evaluation_section_portrai
 
 ## À lire, dans cet ordre
 
-1. `analyses_experimentales/index_incoherences.md`, en entier. Les positions A1 à A24 sont acquises : ne les fais pas redémontrer. Si une pièce en contredit une, dis laquelle.
+1. `analyses_experimentales/index_incoherences.md`, en entier. Les positions A1 à A25 sont acquises : ne les fais pas redémontrer. Si une pièce en contredit une, dis laquelle.
 2. `analyses_experimentales/projet_section_portrait_v5.md`, notes comprises.
 3. `analyses_experimentales/fin_et_moyen_v1.md` : l'argument isolé et les réponses attendues de la défense.
 4. Les réponses du rédacteur, à la fin de ton rapport du 27 décembre.
-5. `analyses_experimentales/argument_synthese_v1.md`, 18.51 à 18.94, au besoin.
+5. `analyses_experimentales/argument_synthese_v1.md`, 18.51 à 18.95, au besoin.
 
 Pièces au centre de l'argument : `legal/piece_pdf-1.md` à `piece_pdf-7.md`, `legal/piece_document-1.md`, `legal/piece_document-3.md`, `legal/piece_thread-6_email-295.md`.
 
@@ -20,7 +20,7 @@ Pièces au centre de l'argument : `legal/piece_pdf-1.md` à `piece_pdf-7.md`, `l
 
 - **La fin et le moyen :** la garde et les accès sont des moyens, l'intérêt des enfants est la fin. Les écrits de 2015 ne disent pas le lien entre les deux (`fm-regle` à `fm-circonstances-portee` ; `port-sans-critere` à `fm-aout-routine`).
 - **La mesure de la stabilité :** le point de référence et les parents indifférenciés (`fm-reference-nuits` à `fm-parents-distingues`).
-- **Le régime souhaité en 2013 et les propositions de 2015** (`port-regime-2013` à `port-regime-anterieur`) : même régime, et même silence sur la preuve qui justifierait le passage des accès restreints à ce régime.
+- **Le régime souhaité en 2013 et les propositions de 2015** (`port-regime-2013` à `port-preference-ouverte`) : même régime, et même silence sur la preuve qui justifierait le passage des accès restreints à ce régime.
 - **Pourquoi le demandeur n'a pas accepté :** ce que chacun savait, et sa propre obligation (`fm-savoir-regle` à `fm-issue-ecartee`).
 - **La raison donnée après coup au Tribunal** (`port-raison-anterieure` à `port-eclaircir`).
 - **L'échec des négociations et l'inversion** (`fm-echec`, `fm-inversion`).
@@ -38,8 +38,8 @@ Pièces au centre de l'argument : `legal/piece_pdf-1.md` à `piece_pdf-7.md`, `l
 7. **`fm-reference-nuits` à `fm-parents-distingues`.** Vérifie les calculs. L'écart de quelques heures entre l'offre et le 2-2-3 est-il présenté honnêtement ?
 8. **`fm-echec`.** Les trois actes sont-ils décrits exactement ? Le texte expose-t-il assez les refus du demandeur ?
 9. **`port-routine-appliquee` et la note 2.** La distinction est-elle tenue partout : la routine comme moyen, les circonstances comme raison invoquée ?
-10. **Longueur.** La section compte 172 paragraphes. Lesquels se répètent ? Propose des coupures par étiquette, et signale toute thèse qu'une coupure ferait disparaître.
-11. **`port-chemin-2013` à `port-regime-anterieur`.** La comparaison entre 2013 et 2015 est-elle exacte, malgré les différences de la note 18 ? Répète-t-elle l'axe 1 ?
+10. **Longueur.** La section compte 175 paragraphes. Lesquels se répètent ? Propose des coupures par étiquette, et signale toute thèse qu'une coupure ferait disparaître.
+11. **`port-chemin-2013` à `port-regime-anterieur`.** La comparaison entre 2013 et 2015 est-elle exacte, malgré les différences de la note 18 ? Répète-t-elle l'axe 1 ? La préférence sincère étant concédée (`port-preference`), `port-raisons-instrumentales` est-il appuyé séparément pour chacune des trois raisons ?
 12. **Le paragraphe le plus faible** pour la défense, et pourquoi.
 
 ## Règles
