@@ -236,11 +236,13 @@
 
 1. Le 11 janvier 2016, le demandeur lui écrit : « Dans ta requête, tu dis que j'ai été un père qui n'était pas impliqué avec Alexia quand j'étais à la maison […] ». La défenderesse répond : « J'ai dit à l'avocat d'enlever cette partie car je ne voulais pas que cela soit écrit comme ça elle m'a seulement demandé si tu t'en occupais 50% du temps et si tu es honnête tu saurais que non. » (`legal/piece_thread-12_email-16.md`). {#port-retrait}
 
-1. Dans la même réponse, elle ne soutient pas que le portrait est exact et ne dit pas quand elle a demandé ce retrait. Elle maintient son reproche sur les accès (`legal/piece_thread-12_email-16.md`). {#port-retrait-portee}
+1. Dans la même réponse, elle ne soutient pas que le portrait est exact. Elle maintient son reproche sur les accès (`legal/piece_thread-12_email-16.md`). {#port-retrait-portee}
 
 1. Le 14 janvier 2016, trois jours après cette réponse, la requête est présentée au Tribunal en présence de la défenderesse. Dans la version examinée, le portrait demeure. Le procès-verbal ne rapporte pas le contenu de son témoignage ({§ax2-audience-14-janvier..ax2-presence}, {§ax2-temoignage-contenu..ax2-version-examinee}). {#port-audience}
 
 1. Le demandeur soutient qu'au 19 novembre 2015, la défenderesse savait, pour avoir organisé et exercé avec lui les responsabilités décrites à l'axe de la participation, que les paragraphes 6 et 15 à 17 donnaient de son rôle un portrait inexact. Il invoque aussi la distinction qu'elle fait le 11 janvier 2016 entre ce portrait et son grief sur le temps de soins ({§port-serment}, {§port-vie-commune}, {§port-retrait..port-retrait-portee}). {#port-connaissance}
+
+1. *Cette connaissance vient de la vie commune et précède le serment. La date à laquelle la défenderesse a demandé le retrait, que sa réponse ne précise pas, n'y change rien* ({§port-connaissance}). {#port-connaissance-anterieure}
 
 1. *Le grief que la défenderesse exprime elle-même, avant et après l'audience, est autre : le demandeur ne s'occupait pas des enfants « 50% du temps ». La requête ne présente pas ce grief au Tribunal* ({§ax2-grief-reel}, {§ax2-stable}, {§ax2-requete-presentee}). {#port-grief}
 
