@@ -64,7 +64,7 @@
 | A6 | Ne pas contester n'est pas admettre. | P613 |
 | A7 | Le débat porte sur les raisons données, non sur le meilleur régime de garde. | Synthèse 18.68 |
 | A8 | L'âge et la routine ne sont pas des contre-indications ; ils ne désignent aucun parent. | Synthèse 18.65, 18.67 |
-| A9 | La routine est un moyen ; l'intérêt des enfants est la fin. | `note_fin_moyens_stabilite.md` ; `fin_et_moyen_v1.md` ; synthèse 18.59 |
+| A9 | La routine est un moyen ; l'intérêt des enfants est la fin. **La règle vient de l'art. 33 C.c.Q., non du demandeur ; la partie adverse l'invoque aussi.** | `note_fin_moyens_stabilite.md` ; `fin_et_moyen_v1.md` ; synthèse 18.59 |
 | A10 | La requête donne après coup un contenu aux « circonstances » d'avril. | Synthèse 18.72 |
 | A11 | La disposition de chaque parent envers l'autre compte dans la viabilité d'une garde partagée. | Synthèse 18.61, 18.71, 18.76 |
 | A12 | « Temps perdu » est le mot de la partie adverse, non le sien. | Synthèse 18.75 |

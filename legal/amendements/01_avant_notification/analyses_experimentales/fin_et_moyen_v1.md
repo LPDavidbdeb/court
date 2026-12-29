@@ -6,6 +6,8 @@
 
 ## 1. La règle
 
+**Elle n'est pas celle du demandeur** (29 décembre, 10 h 34). Elle vient de la loi : « Les décisions concernant l'enfant doivent être prises dans son intérêt et dans le respect de ses droits » (art. 33 C.c.Q.). Elle lie les deux parents et le Tribunal. La partie adverse l'invoque elle-même : lettre du 27 avril (« il n'est pas dans leur intérêt »), projet d'août (article 5, « le meilleur intérêt des enfants »), requête (§ 14, « contraire à l'intérêt des enfants »). Ce qui appartient au demandeur, c'est l'application de cette règle aux actes de la partie adverse.
+
 - **La fin :** l'intérêt des enfants (art. 33 C.c.Q.). Dans un cas précis, elle prend la forme d'un besoin : sécurité, stabilité, lien avec chaque parent.
 - **Le moyen :** la garde, les accès, la routine, le calendrier.
 - **La subordination :** un moyen se justifie par le besoin auquel il répond. Il change quand ce besoin, ou la situation des enfants, change.
@@ -52,8 +54,9 @@ La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les 
 
 ## 4. Texte proposé
 
-1. *Une modalité de garde ou d'accès est un moyen. Sa fin est l'intérêt des enfants.* {#fm-regle}
-2. Le demandeur soutient que le moyen est toujours subordonné à la fin : il se justifie par le besoin des enfants auquel il répond, et il change lorsque ce besoin ou leur situation change. {#fm-subordination}
+1. Les décisions concernant l'enfant doivent être prises dans son intérêt et dans le respect de ses droits (art. 33 C.c.Q.). *À placer dans la section de droit.* {#fm-regle}
+2. *La garde et les accès sont donc des moyens, subordonnés à cette fin. Ils se justifient par le besoin des enfants auquel ils répondent.* {#fm-subordination}
+2 bis. *La partie adverse invoque la même règle : le 27 avril 2015, « il n'est pas dans leur intérêt de modifier une routine établie » ; le 19 novembre 2015, la garde partagée est « contraire à l'intérêt des enfants » (paragraphe 14)* (`legal/piece_pdf-3.md`, `legal/piece_document-1.md`). {#fm-regle-invoquee}
 3. *Le courriel du 11 juin 2013 affirme que la sécurité et le développement d'Alexia sont compromis. Il ne dit pas en quoi le régime souhaité, où le père verrait les enfants « plusieurs fois par semaine », y répond* (`legal/piece_pdf-1.md`, ¶¶ 3 et 5). {#fm-2013}
 4. *La lettre du 27 avril 2015 veut maintenir la routine en raison de circonstances qu'elle ne nomme pas et de l'âge des enfants. Elle ne dit pas quel besoin cette routine protège* (`legal/piece_pdf-3.md`). {#fm-avril}
 5. *La même lettre offre des nuitées qui modifient cette routine, sans dire pourquoi elles le peuvent* (`legal/piece_pdf-3.md`). {#fm-avril-offre}
@@ -76,4 +79,4 @@ La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les 
 | **Une lettre de négociation n'a pas à tout expliquer.** | L'argument ne porte pas sur la forme : sans raison, il n'y avait rien à quoi consentir (P547). À valider par l'avocat. | Moyenne |
 | **Le demandeur a aussi fixé une date, le 7 février 2016, sans l'expliquer.** | La fin était nommée depuis le 20 avril. Mais sa lettre du 2 septembre n'explique pas le choix de la date. | À préparer |
 
-**Limite générale.** L'argument constate une absence dans les écrits versés. Il ne prouve pas qu'aucune raison n'existait, ni qu'aucune n'a été donnée de vive voix. La subordination est une déduction de l'article 33, qui commande que les décisions soient prises dans l'intérêt de l'enfant ; son usage en droit revient à l'avocat.
+**Limite générale.** L'argument constate une absence dans les écrits versés. Il ne prouve pas qu'aucune raison n'existait, ni qu'aucune n'a été donnée de vive voix. L'article 33 impose la fin. Il n'énonce pas une obligation d'expliquer le lien par écrit pendant une négociation : cette conséquence est une déduction, à valider par l'avocat.

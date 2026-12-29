@@ -1088,3 +1088,7 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - Série isolée dans `fin_et_moyen_v1.md` : lien manquant (FM1 à FM3), changement sans explication (FM4 à FM8), régime constant et raisons changeantes (FM9, FM10).
 - **À concilier :** P516 (la routine n'est pas le motif du refus ; elle est ce que les circonstances commanderaient) et `port-raisons-ecrites`, `port-routine-appliquee`, qui la présentent comme une raison donnée. Le demandeur l'a décrite le 28 décembre comme la seule raison accessible (18.69) : elle est ce qu'on lui a dit de respecter, non ce qui justifiait le refus.
 - Correction de 18.77 : T7 et L9 ont des contre-pièces (lettre du 3 septembre, messages d'août) ; ne pas les intégrer sans elles.
+
+### 18.79 À qui est la règle ? (demandeur, 29 décembre 2026, 10 h 34)
+- « la regle est elle la mienne? » **Non.** Erreur du rédacteur : l'avoir appelée « la vôtre », et avoir écrit « Le demandeur soutient que le moyen est toujours subordonné à la fin ». La note du 11 décembre disait déjà : « Ce n'est pas une préférence du demandeur. »
+- La règle vient de l'art. 33 C.c.Q. et lie les deux parents. La partie adverse l'invoque en avril, en août et en novembre 2015. Le demandeur n'a donc pas à la faire accepter ; il montre qu'elle n'a pas été suivie par ceux qui l'invoquent.
