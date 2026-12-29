@@ -4,7 +4,10 @@ Avant tout travail portant sur la demande, le bordereau, les pièces ou le
 répertoire `legal/`, lire :
 
 1. `PROJECT_CONTEXT.md`;
-2. `legal/METHODOLOGIE_POST_DEPOT.md`.
+2. `legal/METHODOLOGIE_POST_DEPOT.md`;
+3. `legal/amendements/01_avant_notification/analyses_experimentales/index_incoherences.md`
+   (incohérences de la partie adverse et positions déjà établies par le demandeur :
+   y renvoyer, ne pas les lui faire répéter).
 
 La demande et le bordereau ont été **déposés le 24 juillet 2026 à 15 h 19** au
 Palais de justice de Longueuil, dossier **505-17-016235-261**. Une copie

@@ -1,5 +1,7 @@
 # Débat — Synthèse d'ensemble de la requête de 2015 (nouvelle partie IV)
 
+> **À lire d'abord :** `index_incoherences.md` (incohérences de la partie adverse et positions acquises du demandeur).
+
 Ouvert le 19 décembre 2026, 20 h 25 · Branche `fiches/email-16-portee-retrait` · Registre P612
 
 Fichier de débat : arguments et contre-arguments avant rédaction. Aucun bloc n'est modifié à ce stade.
@@ -1077,3 +1079,7 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   5. Art. 33 : il commande que les décisions soient prises dans l'intérêt de l'enfant ; la subordination du moyen à la fin en est une déduction. À placer dans la section de droit.
   6. **Portée dans le temps :** l'argument vaut jusqu'au jugement de janvier 2016. Il n'explique pas la réduction des visites par le demandeur à partir de septembre 2016, qu'aucune routine ne commandait.
 - **Section v4 :** `port-viabilite` ; sous-titre « Le résultat souhaité et le résultat obtenu » ; `port-resultat-souhaite`, `port-raisons-resultat`, `port-p26`, `port-ecart`, `port-deux-exigences`, `port-reproche-mots`.
+
+### 18.77 Index des incohérences (demandeur, 29 décembre 2026, 10 h 27)
+- L'inventaire existait depuis l'été ; il n'a pas été consulté pendant la rédaction de la section v4. L'argument de 18.76 y figurait déjà (D-quater : les raisons non retirées proscrivaient les offres).
+- **Index :** 13 incohérences dans un même acte, 14 entre les actes, 12 positions acquises, avec renvois. Absentes de la section v4 : T2, T6, T7, L9 (T4 en partie).

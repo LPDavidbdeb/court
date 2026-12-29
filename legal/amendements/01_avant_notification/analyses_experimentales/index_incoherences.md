@@ -1,0 +1,70 @@
+# Index des incohérences de la partie adverse et des positions acquises
+
+> **À lire avant de répondre au demandeur sur la garde, les motifs ou les accès.** Cet index existe pour qu'il n'ait plus à répéter ce qu'il a déjà établi (29 décembre 2026).
+>
+> **Sources détaillées :**
+> - `legal/dossier_plaidoirie/02_inventaire_contradictions.md` : inventaire complet, juillet et août 2026 (LP-1 à LP-22, relevées par le demandeur ; CC-1 à CC-29, relevées en séance). « INT » : dans un même acte ; « EXT » : entre les actes.
+> - `legal/these_test_sincerite_2013.md`, parties III, IV et VII : discordances internes et longitudinales, 2013 à 2020.
+> - `legal/synthese_paragraphes_contestes_3documents.md` : requête de 2015, déclaration de 2019, dénonciation de 2023.
+>
+> **Prudence.** Ces fichiers précèdent plusieurs règles des blocs : aucune inférence tirée de la conduite d'une personne qui exprime des craintes (P505) ; qualifications réservées à la section de droit ; courriels aux avocats non cités. Reprendre les faits, reformuler les conclusions.
+
+## A. Incohérences transversales (dans un même acte)
+
+| N° | Acte | Ce qui est affirmé | Ce qui s'y oppose dans le même acte | Inventaire | Section v4 |
+|---|---|---|---|---|---|
+| T1 | Courriel du 11 juin 2013 | La sécurité et le développement d'Alexia sont compromis | Régime souhaité : le père voit les enfants « plusieurs fois par semaine », sans condition | LP-1, CC-1, CC-2 | `port-resultat-souhaite`, `port-raisons-resultat` |
+| T2 | Courriel du 11 juin 2013 | Un danger exige une protection | Chaque but a son moyen, sauf la protection | LP-5 | absent |
+| T3 | Courriel du 11 juin 2013 | La violence fonde la demande | Le résultat repose sur la routine que « les juges hésitent à […] changer » | LP-2 | `port-precedent` |
+| T4 | Courriel du 11 juin 2013 | Une procédure d'urgence | La date est choisie selon les vacances du père ; une entente demeure possible « même la veille du procès » | LP-3, LP-4 | `port-dispo-2013` (en partie) |
+| T5 | Lettre du 27 avril 2015 | Modifier la routine est contraire à l'intérêt des enfants | La lettre offre des nuitées qui la modifient | LP-11, CC-4 | `port-routine-selective`, `port-prevu-proscrit` |
+| T6 | Lettre du 27 avril 2015 | Le père a tort de vouloir modifier une entente | La lettre propose elle-même de la modifier | LP-10, CC-5 | absent |
+| T7 | Projet du 13 août 2015 | L'autorité parentale est exercée conjointement | La mère décide seule des questions importantes | CC-7 | absent |
+| T8 | Projet du 13 août 2015 | Les liens doivent être « préservés et renforcés » | La progression suit des dates, sans critère lié aux enfants, et s'arrête avant le partage égal | LP-19 à LP-21 | `port-sans-critere` |
+| T9 | Lettre du 3 septembre 2015 | La progression est bien accueillie | Son échéance est « prématurée », sans dire ce qui la rendrait opportune | CC-9 | `port-premature` |
+| T10 | Requête du 19 novembre 2015 | § 14 : la garde partagée est demandée dès la rupture et refusée | § 18 : les parties ont « donc convenu » de la garde à la mère | CC-10 | bloc `par18` |
+| T11 | Requête du 19 novembre 2015 | § 19 : une augmentation graduelle des accès était prévue | § 26 : une fois par semaine | CC-11 | `port-p26` |
+| T12 | Requête du 19 novembre 2015 | § 20 : les dimanches chez les grands-parents, à la demande du père | §§ 21 et 23 : s'y tenir devient un refus | CC-14, CC-29 | `port-p21`, `port-meme-reproche`, `port-refus-application` |
+| T13 | Messages du 16 septembre 2016 | « Je ne t'ai jamais traiter d'incapable » | « qu'est Ce qui te fais croire que tu en serais capable? » | test de sincérité, IV.4 | `port-capacite` |
+
+## B. Incohérences longitudinales (entre les actes)
+
+| N° | Objet | Premier état | État suivant | Inventaire | Section v4 |
+|---|---|---|---|---|---|
+| L1 | Raison du refus | Avril 2015 : circonstances non nommées, âge, routine. Septembre : échéance prématurée | Novembre 2015 : rare disponibilité du père. Septembre 2016 : incapacité à se comprendre, lien d'attachement | CC-17, CC-18 ; test de sincérité, IV.4 | `port-raison-anterieure`, `port-contenu-apres-coup`, `port-constance` |
+| L2 | Routine | 2013 : elle « s'instaure » par la procédure. Avril 2015 : elle a deux mois | Novembre 2015 : la requête ne la mentionne plus et décrit une répartition ancienne des soins | CC-17, CC-18 | `port-cause-omise` |
+| L3 | Portrait du père | 2013 : un père violent | 2015 : un père peu impliqué ; la violence n'est pas mentionnée, ni retirée | LP-7, CC-16 | `port-deux-portraits`, `port-portrait-choisi`, `port-alternative` |
+| L4 | Nuitées | 2013 : accès « sans coucher » | Avril et août 2015 : nuitées offertes, sans explication du changement. **P505 : constater, ne rien en inférer** | LP-8, LP-9, CC-15 | `port-non-raisonnee` |
+| L5 | Étendue des accès | Août 2015 : de trois à six nuitées par quatorze jours | Novembre 2015 : une fois par semaine (§ 26) | CC-19, CC-20 | `port-p26` |
+| L6 | Stabilité | Avril 2015 : une routine de deux mois ne doit pas être modifiée | Août 2015 : elle est plus ancienne et modifiée d'emblée | LP-12, LP-18 | `port-prevu-proscrit` |
+| L7 | Entente sur la garde | 27 avril 2015 : consentement donné vers le 13 février | Requête : garde partagée demandée dès la rupture (§ 14) ; preuve tirée de textos du 7 avril | LP-13, LP-14, CC-21, CC-26 | bloc `par18` |
+| L8 | Position du père | Septembre 2015 : il accepte la progression, seule l'échéance est refusée | Novembre 2015 : il refuse et « refuse toujours » (§ 23) | CC-23 | `port-routine-progression`, `port-p23` |
+| L9 | Autorité parentale | 19 juillet 2015 : baptême de Nicolas sans que le père soit prévenu. Août : la mère déciderait seule | 3 septembre 2015 : l'intérêt des enfants est de « décider ensemble ». Novembre : reproche au père (§ 30) | LP-17, CC-28 ; P393 | absent |
+| L10 | Implication du père | 19 novembre 2015 : portrait déclaré vrai sous serment | 11 janvier 2016 : « J'ai dit à l'avocat d'enlever cette partie » | CC-27 | `port-retrait`, `port-connaissance-anterieure` |
+| L11 | Accusations | 2013 : formulées, jamais retirées | 2016 et 2020 : on lui reproche d'en avoir tenu compte | test de sincérité, IV.6 | `port-2020-portee`, `port-reproche-mots` |
+| L12 | Intérêt des enfants | 2015 : la garde partagée lui est contraire | 2020 : « Tes enfants ont besoin que tu sois dans leur vie », « temps perdu » | test de sincérité, IV.6 | `port-ecart` |
+| L13 | Cause de la saisine | 2015 : garde partagée proposée par le père et refusée | 2019, § 3 : le père « refusait de régler le litige à l'amiable » | inventaire, D-quater ; synthèse des trois documents | `port-p3-2019`, `port-p3-refus` |
+| L14 | Emploi (hors garde) | 2019, § 17 : le père a trouvé un emploi | 2023, § 8 : il a choisi de ne pas travailler | synthèse des trois documents | hors section |
+
+## C. Positions acquises du demandeur
+
+À tenir pour établies dans la discussion. Ne pas les lui faire redémontrer ; y renvoyer.
+
+| N° | Position | Où elle est établie |
+|---|---|---|
+| A1 | **Les raisons invoquées par la partie adverse excluaient ses propres offres.** Les accès du dimanche étaient les seuls compatibles avec toutes ces raisons, jamais retirées. | Inventaire, D-quater (1er août) ; P402 ; P616 |
+| A2 | Il prend la partie adverse au mot tant qu'elle ne se rétracte pas. | P392, P602 |
+| A3 | Une règle qui ne lie qu'un parent est arbitraire. | P393, P395 |
+| A4 | Il ne répond pas des actes de la partie adverse ni de leurs effets. | P529, P615 |
+| A5 | Élise connaissait son implication pour l'avoir vécue ; la date du retrait n'y change rien. | P614 |
+| A6 | Ne pas contester n'est pas admettre. | P613 |
+| A7 | Le débat porte sur les raisons données, non sur le meilleur régime de garde. | Synthèse 18.68 |
+| A8 | L'âge et la routine ne sont pas des contre-indications ; ils ne désignent aucun parent. | Synthèse 18.65, 18.67 |
+| A9 | La routine est un moyen ; l'intérêt des enfants est la fin. | `note_fin_moyens_stabilite.md` (projet) ; synthèse 18.59 |
+| A10 | La requête donne après coup un contenu aux « circonstances » d'avril. | Synthèse 18.72 |
+| A11 | La disposition de chaque parent envers l'autre compte dans la viabilité d'une garde partagée. | Synthèse 18.61, 18.71, 18.76 |
+| A12 | « Temps perdu » est le mot de la partie adverse, non le sien. | Synthèse 18.75 |
+
+## D. Tenue
+
+Toute nouvelle incohérence ou position reçoit une ligne ici le jour même, avec son renvoi. Un numéro ne change jamais.
