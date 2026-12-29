@@ -198,7 +198,7 @@
 
 1. Le demandeur soutient qu'un dimanche sans accès, lorsque ses parents n'étaient pas disponibles, faisait partie de cette routine et n'était pas un refus de voir ses enfants ({§port-routine-supervision..port-routine-requete}, {§port-allegations/d}). {#port-routine-absence}
 
-1. La phrase entière porte sur la majoration de 20 % de la pension : « je dois encourir des frais supplémentaires de gardiennage car tu ne les prends jamais » (`legal/piece_thread-15_courriels_8-9-octobre-2015.md`, C2). {#port-jamais-cout}
+1. Dans le message du 9 octobre, les mots « tu ne les prends jamais » justifient la majoration de 20 % de la pension : « je dois encourir des frais supplémentaires de gardiennage car tu ne les prends jamais » (`legal/piece_thread-15_courriels_8-9-octobre-2015.md`, C2). {#port-jamais-cout}
 
 1. *Dans ses messages des 8 et 9 octobre, la défenderesse écrit aussi que « la pension n'était pas ma priorité mais les enfants ». Elle ne dit pas quel besoin des enfants le temps supplémentaire servirait ; la raison précise qu'elle donne est le coût du gardiennage* (`legal/piece_thread-15_courriels_8-9-octobre-2015.md`, C2 et C4 ; {§port-jamais-cout}). {#port-octobre-pourquoi}
 
