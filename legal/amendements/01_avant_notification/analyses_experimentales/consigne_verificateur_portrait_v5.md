@@ -1,0 +1,58 @@
+# Consigne au réviseur — Section du portrait, version 5
+
+29 décembre 2026 · Branche `fiches/email-16-portee-retrait` · Dossier `legal/amendements/01_avant_notification/`
+
+## Ton rôle
+
+Tu as évalué la version 3 (`analyses_experimentales/evaluation_section_portrait_v3_2026-12-27.md`, K1 à K12). La v4 y répondait et n'a pas été relue. La v5 la remplace. Vérifie si tes objections sont réglées et si l'argument nouveau tient. Ne modifie que ton rapport.
+
+## À lire, dans cet ordre
+
+1. `analyses_experimentales/index_incoherences.md`, en entier. Les positions A1 à A23 sont acquises : ne les fais pas redémontrer. Si une pièce en contredit une, dis laquelle.
+2. `analyses_experimentales/projet_section_portrait_v5.md`, notes comprises.
+3. `analyses_experimentales/fin_et_moyen_v1.md` : l'argument isolé et les réponses attendues de la défense.
+4. Les réponses du rédacteur, à la fin de ton rapport du 27 décembre.
+5. `analyses_experimentales/argument_synthese_v1.md`, 18.51 à 18.93, au besoin.
+
+Pièces au centre de l'argument : `legal/piece_pdf-1.md` à `piece_pdf-7.md`, `legal/piece_document-1.md`, `legal/piece_document-3.md`, `legal/piece_thread-6_email-295.md`.
+
+## Ce qui est nouveau depuis la v3
+
+- **La fin et le moyen :** la garde et les accès sont des moyens, l'intérêt des enfants est la fin. Les écrits de 2015 ne disent pas le lien entre les deux (`fm-regle` à `fm-circonstances-portee` ; `port-sans-critere` à `fm-aout-routine`).
+- **La mesure de la stabilité :** le point de référence et les parents indifférenciés (`fm-reference-nuits` à `fm-parents-distingues`).
+- **Pourquoi le demandeur n'a pas accepté :** ce que chacun savait, et sa propre obligation (`fm-savoir-regle` à `fm-issue-ecartee`).
+- **La raison donnée après coup au Tribunal** (`port-raison-anterieure` à `port-eclaircir`).
+- **L'échec des négociations et l'inversion** (`fm-echec`, `fm-inversion`).
+- **Le résultat souhaité et le résultat obtenu** (`port-resultat-souhaite` à `port-reproche-mots`).
+- **La disposition des parents et ce dont chacun répond** (`port-disposition` à `port-propres-decisions`).
+
+## Questions précises
+
+1. **K1 à K12.** Pour chacune : fermée, ou ouverte avec le motif. K5, K7 et K11 étaient provisoires.
+2. **K5 et `port-alternative`.** L'alternative (accusations ou disponibilité) dispense-t-elle de prouver ce que visaient les « circonstances » ? La lecture générale de la formule laisse-t-elle une troisième branche ?
+3. **`fm-circonstances-portee`.** La lettre du 27 avril exclut-elle les nuitées autant que la garde partagée ? L'argument du degré peut-il se tirer de son texte ?
+4. **`port-evaluation`, `fm-espoir-accord` et `fm-lien-evident`.** La défense dira que le lien était évident : plus de temps avec le père. La réplique suffit-elle ?
+5. **`port-options-2016`.** Les offres auraient été « réfléchis et pensés en fonction de leur âge et de leur besoin ». Cette phrase affaiblit-elle l'argument, ou confirme-t-elle que le besoin n'était pas nommé en 2015 ?
+6. **`fm-inversion`.** Des raisons qui s'additionnent expliqueraient-elles aussi bien la constance du régime ? Que faut-il pour que la prétention tienne ?
+7. **`fm-reference-nuits` à `fm-parents-distingues`.** Vérifie les calculs. L'écart de quelques heures entre l'offre et le 2-2-3 est-il présenté honnêtement ?
+8. **`fm-echec`.** Les trois actes sont-ils décrits exactement ? Le texte expose-t-il assez les refus du demandeur ?
+9. **`port-routine-appliquee` et la note 2.** La distinction est-elle tenue partout : la routine comme moyen, les circonstances comme raison invoquée ?
+10. **Longueur.** La section compte 165 paragraphes. Lesquels se répètent ? Propose des coupures par étiquette, et signale toute thèse qu'une coupure ferait disparaître.
+11. **Le paragraphe le plus faible** pour la défense, et pourquoi.
+
+## Règles
+
+- Citations comparées aux fiches. Signale toute coupure qui retire une phrase défavorable.
+- **Aucune inférence tirée de la conduite d'une personne qui exprime des craintes** (P505).
+- Aucune qualification juridique ou morale dans les faits. Inférences : « Le demandeur soutient que… ». Témoignage : « Selon le demandeur ».
+- « Ne pas contester » n'est pas « admettre » (P613). Bonne foi présumée.
+- Le débat porte sur les raisons données, non sur le meilleur régime de garde (A7).
+- L'art. 33 C.c.Q. sert de limite et de repère de connaissance, non de cause de dommages (A21).
+- Ne rouvre pas : la recevabilité des lettres de négociation ; le logement distinct de 2011 ; « la violence conjugale suppose un couple » (réfutée) ; le rôle d'Élise dans les lettres de son avocate (A23).
+- Communications du demandeur avec ses avocats : non citées sans renonciation.
+
+Pour chaque constat, dis s'il s'agit (a) d'une incompréhension possible de ta part, (b) d'un point mal étayé, ou (c) d'un point mal exprimé.
+
+## Livrable
+
+`analyses_experimentales/evaluation_section_portrait_v5_2026-12-29.md` : un avis d'ensemble en dix lignes au plus ; le tableau K1 à K12 ; les nouvelles objections, numérotées L1, L2, etc., avec leur poids (P596) et une formulation de remplacement ; la liste des coupures proposées. Commit et push sur `fiches/email-16-portee-retrait`, jamais sur `main`.

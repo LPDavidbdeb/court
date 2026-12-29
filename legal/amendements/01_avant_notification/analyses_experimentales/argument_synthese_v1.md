@@ -1222,3 +1222,9 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   4. Elle fournit elle-même l'information : messages transmis le 21 avril ; « l'information que nous détenons de notre cliente » (3 septembre).
 - **Droit, pour l'avocat :** l'avocat agit comme mandataire ; ses actes, dans les limites du mandat, lient le client (art. 2130 et 2160 C.c.Q., à vérifier). C'est à qui prétend le contraire de le montrer.
 - **Limites exactes :** la copie ne prouve pas qu'Élise a choisi chaque mot. Pour la lettre du 3 septembre, deux fiches disent qu'elle en a reçu copie, mais la transcription (`piece_pdf-7.md`) ne montre pas la mention : à vérifier sur le PDF.
+
+### 18.93 Version 5 de la section (demandeur, 29 décembre 2026, 11 h 13)
+- `projet_section_portrait_v5.md` : v4 et argument de la fin et du moyen réunis ; sections réordonnées. Thèse ajoutée en tête : `port-these-negociation`.
+- **Absorbés :** `port-routine-selective`, `port-maintien`, `port-motif-nouveau`. Aucune thèse retirée.
+- **Consigne :** `consigne_verificateur_portrait_v5.md`, onze questions ; objections attendues L1 et suivantes.
+- **Écarté par le demandeur :** les deux réserves de 18.92 sur la copie des lettres. Le texte ne mentionne la copie que pour les lettres du 27 avril et du 13 août.
