@@ -73,6 +73,7 @@
 | A15 | **Espérer son accord sans lui donner le lien, c'était espérer qu'il ne respecte pas l'art. 33.** Et si le lien était « plus de temps avec leur père », il appuyait aussi la garde partagée. | P621, P254 ; `fin_et_moyen_v1.md` |
 | A16 | **Les circonstances non nommées commandent le maintien de la routine, non son élargissement.** Elles excluent donc l'offre autant que la garde partagée, et ne distinguent pas l'une de l'autre. | P254, P516, P622 |
 | A17 | **Les enfants vivent un horaire, non un statut légal.** Dans son organisation, l'offre d'avril modifie la routine plus que le 2-2-3 ; elle ne la modifie moins que par la quantité de temps avec le père. | P623 ; inventaire, LP-15 |
+| A18 | **Le point de référence.** L'offre n'est plus proche que des deux mois de dimanches ; la garde partagée est plus proche de la vie des enfants avant la séparation, quant aux nuits et au temps avec leur père. | P624 ; `port-stabilite`, `port-rebours` |
 
 ## D. Tenue
 

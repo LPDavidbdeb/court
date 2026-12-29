@@ -1141,3 +1141,17 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Retenu.** L'offre modifie davantage l'organisation. Elle ne modifie moins que la quantité ; les trois dernières lignes mesurent la même chose, la part du père.
 - **Effet :** « moins modifier » veut alors dire « moins de temps avec le père ». C'est la conclusion à justifier. La raison manquante demeure la contre-indication.
 - **Limite :** la durée sans la mère est un critère possible pour un enfant de deux ans (Nicolas) ; *V.P. c. C.F.*, par. 57, sur le très jeune âge. La lettre ne l'énonce pas ; le 2-2-3 était proposé « Compte tenu du jeune âge des enfants ».
+
+### 18.85 Le point de référence (demandeur, 29 décembre 2026, 10 h 54 ; complète 18.84)
+
+| | Avant la séparation | Dimanche | Offre du 27 avril | 2-2-3 |
+|---|---|---|---|---|
+| Nuits sous le même toit que le père, par quinzaine | 14 | 0 | 3 | 7 |
+| Nuits sous le même toit que la mère, par quinzaine | 14 | 14 | 11 | 7 |
+| Plus longue durée sans le père | un jour ou moins | près de 7 jours | environ 3,3 jours | 3 jours |
+| Plus longue durée sans la mère | un jour ou moins | 4 h | 26 h | 3 jours |
+
+- **Position :** l'offre n'est plus proche que des deux mois de dimanches ; la garde partagée est plus proche de ce que les enfants avaient toujours vécu.
+- **Retenu pour les nuits et le temps avec le père.** Prolonge `port-stabilite` et `port-rebours`.
+- **Limite :** la durée sans la mère va en sens contraire, puisque les enfants vivaient aussi chaque jour avec elle. Toute séparation éloigne d'au moins un parent. Le dimanche place toute la perte du côté du père ; la garde partagée la répartit.
+- **Formulation :** « avant février 2015 », non « toujours » : logement distinct du père en 2011, absences et voyages. La colonne « avant » décrit la vie courante, non chaque nuit.
