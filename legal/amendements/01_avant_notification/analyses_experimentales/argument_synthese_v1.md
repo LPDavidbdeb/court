@@ -1197,7 +1197,7 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Position :** la lettre de refus nomme l'intérêt des enfants ; les deux parties étaient en mesure de le savoir ; la loi est publique et chacune avait un avocat.
 - **Retenu ; ordre de la preuve :** (1) la lettre du 27 avril ; (2) le texte de loi ; (3) les avocats. Pour le critère, « savait » est établi par l'écrit. « En mesure de savoir » demeure pour l'effet du temps, sauf pour Me Ayoub (courriel de 2013).
 - **Portée :** la lettre prouve la connaissance du *critère*. Que l'offre n'y répondait pas se lit dans la même lettre : elle modifie la routine que le critère protège (A16).
-- **Élise :** la lettre est écrite pour elle par son avocate ; rien au dossier ne montre qu'elle l'a lue. Autre appui : le § 14 de la requête, affirmée sous serment, invoque le même critère.
+- **Élise :** ~~la lettre est écrite pour elle par son avocate ; rien au dossier ne montre qu'elle l'a lue.~~ **Faux, retiré : la lettre lui est adressée en copie (18.92).** Autre appui : le § 14 de la requête, affirmée sous serment, invoque le même critère.
 
 ### 18.91 La faute en avril, en août et en septembre (demandeur, 29 décembre 2026, 11 h 10 ; corrige 18.89)
 - **Position :** l'échec des négociations et la saisine lui sont attribués. La faute se plaide donc aussi sur les actes d'avril, d'août et de septembre 2015.
@@ -1212,3 +1212,13 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   2. Privilège des pourparlers : l'attribution de l'échec est ce qui permet d'examiner les lettres (§ 237).
   3. Refuser une offre, ou ne pas s'expliquer, n'est pas fautif en soi ; il faut le rattacher à la bonne foi (art. 6 et 7 C.c.Q.), aux devoirs de l'avocate et à l'attribution qui a suivi.
 - **Section v4 :** retiré de `port-non-soutenu` : « ni qu'elle porte seule l'échec des négociations ».
+
+### 18.92 Élise et les lettres de son avocate (demandeur, 29 décembre 2026, 11 h 11 ; corrige 18.90)
+- **Question :** le rédacteur affirme-t-il que Me Ayoub aurait agi à l'insu d'Élise ? **Non, et la limite était fausse.**
+- **Pièces :**
+  1. La lettre du 27 avril 2015 porte « c.c. : Madame Élise Ayoub » (`piece_pdf-3.md`, C8). La lettre de transmission du projet d'août aussi (`piece_pdf-4.md`).
+  2. Les lettres parlent en son nom : « notre cliente réitère son offre » (27 avril) ; « notre cliente considère qu'il est prématuré » (3 septembre).
+  3. Le 16 septembre 2016, Élise s'attribue les options envoyées en 2015 (`piece_thread-6_email-295.md` ; bloc `ax3-declaration-personnelle`).
+  4. Elle fournit elle-même l'information : messages transmis le 21 avril ; « l'information que nous détenons de notre cliente » (3 septembre).
+- **Droit, pour l'avocat :** l'avocat agit comme mandataire ; ses actes, dans les limites du mandat, lient le client (art. 2130 et 2160 C.c.Q., à vérifier). C'est à qui prétend le contraire de le montrer.
+- **Limites exactes :** la copie ne prouve pas qu'Élise a choisi chaque mot. Pour la lettre du 3 septembre, deux fiches disent qu'elle en a reçu copie, mais la transcription (`piece_pdf-7.md`) ne montre pas la mention : à vérifier sur le PDF.

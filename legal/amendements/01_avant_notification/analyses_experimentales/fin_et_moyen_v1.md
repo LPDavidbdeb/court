@@ -79,7 +79,8 @@ La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les 
 
 ### Ce que chacun savait (P620)
 
-16. *La lettre du 27 avril 2015 nomme elle-même le critère : « il n'est pas dans leur intérêt de modifier une routine établie depuis plus deux mois ». Elle est adressée à l'avocat du demandeur* (`legal/piece_pdf-3.md`). {#fm-savoir-regle}
+16. *La lettre du 27 avril 2015 nomme elle-même le critère : « il n'est pas dans leur intérêt de modifier une routine établie depuis plus deux mois ». Elle est adressée à l'avocat du demandeur, avec copie à la défenderesse Élise Ayoub* (`legal/piece_pdf-3.md`, C2 et C8). {#fm-savoir-regle}
+16 a. *Me Ayoub y écrit au nom de sa cliente : « notre cliente réitère son offre à l'élargissement des droits d'accès du père »* (`legal/piece_pdf-3.md`, C7). {#fm-au-nom}
 16 bis. *Le texte de loi est public, et chacune des parties était représentée par avocat* ({§fm-regle}). {#fm-savoir-avocats}
 17. *La même lettre oppose à la garde partagée une routine « établie depuis plus deux mois ». Le 11 juin 2013, Me Ayoub avait écrit à la défenderesse qu'une fois la routine instaurée, « souvent ce qui fonctionne bien les juges hésitent à les changer »* (`legal/piece_pdf-3.md` ; `legal/piece_pdf-1.md`, ¶ 4). {#fm-savoir-temps}
 18. Le demandeur soutient que les deux parties savaient donc, à compter de cette lettre, qu'une proposition de garde n'était acceptable que si elle servait l'intérêt des enfants ({§fm-savoir-regle..fm-savoir-avocats}). {#fm-savoir-commun}

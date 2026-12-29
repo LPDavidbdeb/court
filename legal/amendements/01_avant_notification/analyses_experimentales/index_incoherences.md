@@ -78,6 +78,7 @@
 | A20 | **Le parent et le juge sont soumis au même art. 33.** Le parent exerce un pouvoir dans l'intérêt de l'enfant et lui doit loyauté. *Fiduciaire* est le terme de common law (*M.(K.) c. M.(H.)* ; *K.L.B.*) ; attention à *Frame c. Smith*. | Synthèse 18.88 |
 | A21 | **Usage de l'art. 33 : une limite et une connaissance, non une cause de dommages.** Il borne ce qui était acceptable, et les deux parties étaient en mesure de le savoir : **la lettre du 27 avril nomme elle-même l'intérêt des enfants** (P628). Ne pas lui opposer *K.L.B.* ni *Frame c. Smith* comme s'il réclamait sur cette base. | P627 ; synthèse 18.89 |
 | A22 | **La faute n'est pas seulement dans le portrait sous serment.** Elle est aussi dans les actes du 27 avril, du 13 août et du 3 septembre 2015 (Me Ayoub), et dans l'attribution au demandeur de l'échec et de la saisine (requête, §§ 23 et 28 ; 2019, § 3). | P629 ; demande déposée, §§ 192, 194 et 199 |
+| A23 | **Me Ayoub n'a pas agi à l'insu d'Élise.** Copie de la lettre du 27 avril et de l'envoi du 13 août ; « notre cliente » ; Élise s'attribue ces options en 2016. | P630 ; `piece_pdf-3.md`, C8 ; `ax3-copie`, `ax3-declaration-personnelle` |
 
 ## D. Tenue
 
