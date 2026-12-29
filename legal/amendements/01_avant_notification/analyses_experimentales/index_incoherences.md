@@ -69,6 +69,7 @@
 | A11 | La disposition de chaque parent envers l'autre compte dans la viabilité d'une garde partagée. | Synthèse 18.61, 18.71, 18.76 |
 | A12 | « Temps perdu » est le mot de la partie adverse, non le sien. | Synthèse 18.75 |
 | A13 | **Lié lui-même par l'art. 33, il ne pouvait accepter une proposition sans lien énoncé avec l'intérêt des enfants.** Il ne prétend pas que la partie adverse avait l'obligation expresse d'expliquer. | P547, P619 ; `fin_et_moyen_v1.md` |
+| A14 | **Savoir commun.** La partie adverse savait qu'il était lié par l'art. 33 et que le temps donnerait du poids à la situation existante. Accord ou non, la garde demeurait à la mère. | P525, P620 ; note fin et moyens, 5.3 à 5.5 ; `fin_et_moyen_v1.md` |
 
 ## D. Tenue
 

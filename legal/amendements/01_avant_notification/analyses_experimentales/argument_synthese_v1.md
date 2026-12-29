@@ -1099,3 +1099,14 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Effet :** ne pas accepter n'était pas un refus de régler (§ 23 de 2015 ; § 3 de 2019), mais l'exécution de sa propre obligation. Confirme P547 et l'inventaire, D-quater.
 - **Symétrie à préparer :** garder le dimanche était aussi une décision concernant les enfants (voir A1). L'argument ne couvre pas la réduction des visites à partir de septembre 2016.
 - **Mot :** « irrecevable » a un sens procédural ; écrire « ne pouvait accepter ».
+
+### 18.81 Savoir commun (demandeur, 29 décembre 2026, 10 h 40 ; prolonge P525)
+- **Position :** l'art. 33 et l'effet du temps sur la garde sont connus des deux parties. En ne donnant pas le lien, la partie adverse sait que la proposition ne peut être acceptée ; la négociation n'a donc qu'un résultat : l'écoulement du temps.
+- **Retenu. Appuis :** les deux parties ont un avocat ; la lettre du 27 avril raisonne selon l'intérêt des enfants et oppose elle-même au demandeur une routine de deux mois : l'effet du temps lui est donc communiqué. Me Ayoub l'avait écrit à Élise le 11 juin 2013.
+- **Calibrage :**
+  1. « Un seul résultat possible » suppose de prouver que la partie adverse prévoyait son refus. Elle dira avoir cru qu'il accepterait. **Forme plus solide :** accord ou non, la garde demeurait à la mère (note du 11 décembre, 5.3, « le menu »).
+  2. Le savoir est une inférence, forte pour Me Ayoub (avocate, autrice des deux écrits), appuyée pour Élise par le courriel de 2013 dont elle est la destinataire.
+  3. Le dossier n'établit pas que la partie adverse savait, en 2015, que le demandeur avait lu le courriel de 2013. L'argument n'en a pas besoin : la lettre d'avril suffit.
+  4. Le 2 septembre montre qu'une autre issue était possible ; elle est écartée le 3. Cela renforce l'argument, mais contredit « un seul résultat possible » pris à la lettre.
+- **Objection la plus forte :** le lien était évident, plus de temps avec le père ; réponse : la lettre elle-même le nie (P527).
+- **À documenter :** aucun échange entre avocats n'est recensé entre le 27 avril et le 13 août 2015 (`faits_negociation_2015.md`).

@@ -71,6 +71,14 @@ La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les 
 14. Le demandeur soutient qu'il ne pouvait accepter une proposition dont rien ne lui disait en quoi elle servait cet intérêt ({§fm-propre-obligation}, {§fm-avril..fm-septembre}). {#fm-consentement}
 15. *Le paragraphe 23 de la requête et le paragraphe 3 de la déclaration de 2019 présentent cette conduite comme un refus. Ils n'en donnent pas la raison* (`legal/piece_document-1.md`, `legal/piece_document-3.md`). {#fm-refus}
 
+### Ce que chacun savait (P620)
+
+16. *Le 27 avril 2015, les deux parents sont représentés par avocat. Me Ayoub répond en invoquant l'intérêt des enfants* (`legal/piece_pdf-3.md`). {#fm-savoir-regle}
+17. *La même lettre oppose à la garde partagée une routine « établie depuis plus deux mois ». Le 11 juin 2013, Me Ayoub avait écrit à la défenderesse qu'une fois la routine instaurée, « souvent ce qui fonctionne bien les juges hésitent à les changer »* (`legal/piece_pdf-3.md` ; `legal/piece_pdf-1.md`, ¶ 4). {#fm-savoir-temps}
+18. Le demandeur soutient que la partie adverse savait donc deux choses : qu'il était tenu de décider dans l'intérêt des enfants, et que le temps écoulé donnerait du poids à la situation existante ({§fm-propre-obligation}, {§fm-savoir-regle..fm-savoir-temps}). {#fm-savoir-commun}
+19. *Selon cette lettre, la garde demeurait à la mère dans les deux cas : par l'accord si le demandeur acceptait l'offre, par le maintien de la routine s'il ne l'acceptait pas* ({§fm-avril..fm-avril-offre}). {#fm-deux-issues}
+20. *Le 2 septembre 2015, le demandeur propose une autre issue : accepter la progression, avec la garde partagée pour terme. Elle est écartée le lendemain* (`legal/piece_pdf-6.md`, `legal/piece_pdf-7.md`). {#fm-issue-ecartee}
+
 ## 5. Ce que la défense répondra
 
 | Réponse prévisible | Réplique | Force de l'objection |
@@ -80,6 +88,8 @@ La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les 
 | **Le danger de 2013 tenait à la cohabitation ; la séparation y répondait.** | Le plan restreint aussi les accès du père aux enfants (« sans coucher »). Ne rien inférer de la conduite de la mère (P505) ; s'en tenir aux écrits de Me Ayoub. | Moyenne |
 | **Une lettre de négociation n'a pas à tout expliquer.** | Le demandeur ne prétend pas le contraire. L'obligation en cause est la sienne : lié par l'art. 33, il ne pouvait accepter sans connaître le lien avec l'intérêt des enfants (P547, P619). | Faible |
 | **Garder le dimanche était aussi une décision ; en quoi servait-elle les enfants ?** | Il s'en est tenu à ce que la partie adverse disait nécessaire, la routine et des accusations non retirées (index, A1). Il avait proposé autre chose le 20 avril et accepté une progression le 2 septembre. | Moyenne |
+| **Le lien était évident : plus de temps avec leur père sert les enfants. Le demandeur l'écrivait lui-même le 20 avril (« contact optimal »).** | La lettre dit le contraire : modifier la routine n'est pas dans leur intérêt, à cause de circonstances non nommées. Accepter l'offre, c'était passer outre à ces circonstances sans les connaître (P527 ; index, A1). | **Forte.** Vise directement FM4 et `fm-consentement`. |
+| **Le délai est aussi le sien ; il pouvait saisir le tribunal.** | Saisir était une faculté (P530). Le 2 septembre, il propose une issue. À documenter : les échanges entre avocats du 27 avril au 13 août. | Moyenne |
 | **Le demandeur a aussi fixé une date, le 7 février 2016, sans l'expliquer.** | La fin était nommée depuis le 20 avril. Mais sa lettre du 2 septembre n'explique pas le choix de la date. | À préparer |
 
 **Limite générale.** L'argument constate une absence dans les écrits versés. Il ne prouve pas qu'aucune raison n'existait, ni qu'aucune n'a été donnée de vive voix. Il ne reproche pas à la partie adverse d'avoir manqué à une obligation d'expliquer. Il établit pourquoi le demandeur, lié par la même règle, ne pouvait accepter.
