@@ -1454,3 +1454,11 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Ajouts :** allégation f) ; résumé (efforts et disposition) ; réponse en trois paragraphes, tirée du bloc des §§ 28 et 29 ; troisième exemple d'exagération. Les anciennes lettres f) à h) deviennent g) à i) (le tableau de 18.110 suit les anciennes).
 - **Réponse :** consultation individuelle, non médiation ; offerte par la psychologue ; acceptée le 16 septembre, annulée le 7 octobre ; la défenderesse en est informée le jour même (P-4).
 - **Contre-appui :** le 8 octobre, « tu refuses tout ce qui ta ete suggere, mediateur, acocat, entente a l'amiable ». L'annulation elle-même est concédée.
+
+### 18.112 Le § 28 hors du regroupement (demandeur, 29 décembre 2026, 13 h 03 ; remplace 18.111)
+- **Position :** les autres allégations sont vraies sur le fond ; c'est le contexte omis qui en empêche l'interprétation. Le § 28 est faux sur le fond : aucune médiation n'a été offerte. Le contre-argument n'est pas le même.
+- **Retenu.** Le regroupement tient à la réponse commune (17 : « Faits reconnus vrais, rendus trompeurs par l'omission du contexte »), non au thème. Le rédacteur avait suivi le thème à 18.111.
+- **Risque écarté :** placé dans la liste, le § 28 se lirait comme les autres, c'est-à-dire comme un fait vrai mal présenté. Le lecteur en déduirait qu'une médiation a été offerte.
+- **Ce qui demeure :** un renvoi, car la phrase de 2019 (« refusait de régler le litige à l'amiable ») couvre aussi ce refus allégué. Sans renvoi, la défense dirait que la section l'évite.
+- **Nuance :** « vrais sur le fond » vaut pour les faits matériels des §§ 13, 19 à 21, 23 et 31. Les mots « refuse toujours » (§ 23) et « toujours essayé d'accommoder » (§ 59) sont des appréciations que le contexte contredit ; le § 66 est une conclusion.
+- **Formulation :** « aucune médiation ne lui a été offerte » est écrit « Selon le demandeur ». L'annulation de la consultation avec la psychologue demeure concédée au bloc.
