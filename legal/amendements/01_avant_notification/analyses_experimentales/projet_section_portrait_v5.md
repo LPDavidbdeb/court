@@ -390,7 +390,7 @@
 
 1. Selon le demandeur, il n'avait pas aménagé les chambres parce qu'il attendait une entente prévoyant des couchers chez lui ({§par19-p13-amenagement}). {#port-p13-attente}
 
-1. *Paragraphe 28 : dans les pièces de 2015 examinées, la seule démarche de ce genre est une consultation individuelle offerte par la psychologue Claudia Écrement, qui écrit : « Je ne suis ni avocate, ni médiatrice ». Le demandeur l'accepte le 16 septembre 2015, puis l'annule le 7 octobre* (`legal/piece_thread-16_ecrement_2015.md` ; {§port-allegations/f}, {§par28-nature}, {§par28-acceptation..par28-annulation}). {#port-p28}
+1. *Paragraphe 28 : dans les pièces de 2015 examinées, la seule démarche de ce genre est une consultation individuelle offerte par la psychologue Claudia Écrement, qui écrit : « Je ne suis ni avocate, ni médiatrice ». Le demandeur l'accepte le 16 septembre 2015, puis l'annule le 7 octobre* (`legal/piece_thread-16_ecrement_2015.md` ; {§port-allegations/f}, {§par28-nature..par28-annulation}). {#port-p28}
 
 1. *Le même jour, la psychologue écrit à la défenderesse qu'elle ne rencontrera pas le père « concernant la garde des enfants ». Ce courriel, que la requête produit sous la pièce P-4, ne parle pas de médiation* (`legal/piece_photodoc-9.md` ; {§par28-p4..par28-p4-contenu}). {#port-p28-p4}
 
