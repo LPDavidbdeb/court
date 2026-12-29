@@ -1254,3 +1254,24 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   2. routine d'avril : opposée à la garde partagée, non aux nuitées de la même lettre ;
   3. portrait de novembre : inexact selon l'axe de la participation, et désavoué par Élise le 11 janvier 2016. **C'est l'appui le plus solide pour l'insincérité.**
 - **Calibrage :** « instrumentale » se lit dans les textes ; « pas sincère » porte sur un état d'esprit et reste une inférence. « Pas ancrée » : écrire qu'aucun écrit examiné ne la rattache à un besoin *nommé*. Élise invoque « leur besoin » en 2016, sans dire lequel.
+
+### 18.96 L'insincérité, dimension par dimension (demandeur, 29 décembre 2026, 11 h 35 ; corrige 18.95)
+- **Position :** l'insincérité est une inférence tirée de la discordance entre la fin et les moyens. Les incohérences montrent que les dimensions de l'intérêt des enfants n'ont pas été invoquées sincèrement.
+- **Retenu.** Lu en entier ce jour : sections 0, C, D, D-bis et D-ter de l'inventaire ; parties II et IV du dossier de plaidoirie 01. La thèse y est depuis l'été : « Rien n'est sincère à l'exception de l'objectif. »
+- **Test (inventaire, D-4) :** la raison est-elle appliquée là où elle procure un avantage, et abandonnée là où elle coûterait ?
+
+| Dimension | Invoquée | Laissée de côté |
+|---|---|---|
+| Sécurité | 2013 : accès sans coucher | même courriel : « plusieurs fois par semaine » ; 2015 : nuitées proposées par Me Ayoub |
+| Stabilité | avril : contre la garde partagée | même lettre : nuitées ; août : changement immédiat |
+| Jeune âge | avril : contre le 2-2-3 | offre d'avril : huit changements de foyer contre six ; août |
+| Lien avec chaque parent | août, article 5 | limite de six nuitées ; novembre : une fois par semaine |
+| Disponibilité du père | novembre, §§ 15 à 17 | août : nuitées et retours à l'école ou à la garderie, sans condition |
+
+- **Pourquoi l'ensemble est plus fort que chaque ligne (D-ter) :** des erreurs de bonne foi iraient dans les deux sens. Ici, toutes vont vers le même régime, tour après tour.
+- **« C'est ma faute si j'ai considéré leurs motifs » :** résumé du demandeur, non une citation de pièce. Appuis : 16 septembre 2016 et 20 avril 2020.
+- **Calibrage :**
+  1. Présomption de fait (art. 2849 C.c.Q.) : indices graves, précis et concordants ; l'appréciation revient au Tribunal.
+  2. Sécurité : seulement les écrits de Me Ayoub (P505).
+  3. Explication de bonne foi à tester : pousser l'objectif de la cliente sans vérifier la cohérence. Elle concède que l'intérêt des enfants n'était pas le critère (D-ter, « Le résidu »).
+  4. Avis du dossier à conserver : ne pas plaider l'absence de toute intention protectrice (test de sincérité, XI-6).

@@ -1,6 +1,6 @@
 # Projet de section — Le portrait du père après la séparation
 
-29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.95 · Index : `index_incoherences.md`
+29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.96 · Index : `index_incoherences.md`
 
 ---
 
@@ -211,6 +211,23 @@
 1. Le demandeur ne met pas en doute que la défenderesse préférait sincèrement ce régime. Il soutient que les écrits examinés ne rattachent cette préférence à aucun besoin nommé des enfants ({§port-regime-2013..port-regime-2016}, {§port-meme-omission}). {#port-preference}
 
 1. Il soutient que les raisons invoquées ont servi à obtenir ce régime, et non à le déterminer : en 2013, les allégations devaient créer un précédent ; en avril 2015, la routine a servi à refuser la garde partagée ; en novembre, le portrait du père explique ce refus au Tribunal ({§port-chemin-2013..port-chemin-2015}, {§port-portrait-fonction}). {#port-raisons-instrumentales}
+
+1. *Chaque raison invoquée touche une dimension de l'intérêt des enfants. Si elle déterminait le régime, elle vaudrait pour toutes les propositions, y compris celles de la partie adverse* ({§fm-subordination}). {#port-dim-test}
+
+1. *Or, dans les écrits examinés :* {#port-dim-liste}
+   a) la sécurité est invoquée le 11 juin 2013 pour des accès sans coucher ; elle n'est rattachée ni au régime souhaité dans le même courriel, ni aux nuitées que Me Ayoub propose en 2015 ({§port-chemin-2013}, {§port-non-retirees}) ;
+   b) la stabilité est opposée à la garde partagée le 27 avril 2015 ; elle ne l'est ni aux nuitées de la même lettre, ni au projet d'août ({§fm-circonstances-portee}, {§fm-aout-routine}) ;
+   c) le jeune âge est opposé au 2-2-3 ; il ne l'est ni à une offre qui comporte plus de changements de foyer, ni au changement immédiat du mois d'août ({§ax1-offre-avril..ax1-horaire-pere}, {§fm-aout-premier}) ;
+   d) le lien avec chaque parent est affirmé à l'article 5 du projet d'août ; la limite des nuitées, puis la demande d'une fois par semaine, n'y sont pas rattachées ({§fm-regle}, {§port-projet}, {§port-p26}) ;
+   e) la rare disponibilité du père est invoquée en novembre ; en août, le projet lui confiait des nuitées et les retours à l'école ou à la garderie ({§port-motifs/c}, {§ax1-premiere-phase}).
+
+1. *Chacune est invoquée là où elle appuie le régime souhaité, et laissée de côté là où elle s'y opposerait* ({§port-dim-liste}, {§port-regime-2013..port-memes-bornes}). {#port-dim-constat}
+
+1. Le demandeur soutient que ces dimensions de l'intérêt des enfants n'ont pas été invoquées sincèrement : elles n'ont pas déterminé le régime, elles ont servi à le soutenir ({§port-dim-test..port-dim-constat}, {§port-raisons-instrumentales}). {#port-dim-these}
+
+1. *En 2016, la défenderesse lui reproche d'avoir tenu compte de ce qu'elle lui disait. En 2020, Me Ayoub lui reproche de s'accrocher à ce qu'elle avait écrit* ({§port-accusations}, {§port-2020..port-2020-portee}). {#port-dim-reproche}
+
+1. Selon le demandeur, ces reproches se résument ainsi : ce serait sa faute s'il a considéré leurs motifs. {#port-dim-resume}
 
 1. *Un parent peut défendre ouvertement sa préférence.* Le demandeur soutient qu'il ne peut la présenter comme l'intérêt des enfants sans dire en quoi elle le sert ({§fm-subordination}, {§port-preference}). {#port-preference-ouverte}
 
@@ -426,4 +443,5 @@
 16. **« La requête n'expose pas ».** Le texte s'en tient à la requête. La défenderesse a témoigné le 14 janvier 2016 ; l'enregistrement est à obtenir.
 17. **Paragraphe 59.** P605 l'admet et l'écarte ; décision du demandeur requise. **Paragraphe 28 :** traité au bloc `par28_29_mediation.md`.
 18. **2013 et 2015 (P632).** La comparaison est brève : l'analyse du plan reste à l'axe 1 (`ax1-bornes-regime` à `ax1-bornes-propositions`). Le courriel de 2013 invoque aussi le jeune âge, la disponibilité et le congé de maternité (¶ 4), et il suggère une preuve du danger (¶ 3) ; il n'en suggère aucune pour la levée des restrictions. Différences : la procédure n'a pas été intentée (`port-rebours-limite`) et les dimanches ont été demandés par le demandeur (`port-dimanche`).
-19. **Préférence sincère, raisons instrumentales (P633).** La sincérité de la préférence est concédée. Le mot « instrumentale » n'est pas dans le corps : le texte dit à quoi chaque raison a servi. L'insincérité des allégations de 2013 est traitée à l'axe 1 (`ax1-inference-fonction`, `ax1-pretention-faussete`) ; rien n'est tiré ici de la conduite d'Élise (P505). En sens contraire : « C'était par rapport à leur besoin et le passé que nous avions vécus » (`port-raisons-2016`).
+19. **Préférence sincère, raisons non sincères (P633, P634).** La sincérité de la préférence est concédée. `port-dim-these` soutient que les dimensions de l'intérêt des enfants n'ont pas été invoquées sincèrement ; c'est une inférence, tirée de la discordance entre chaque raison et ce qui en a été fait (inventaire, D-4 ; dossier de plaidoirie, « La mesure de l'insincérité »). Pour la sécurité, l'appui vient des seuls écrits de Me Ayoub ; rien n'est tiré de la conduite d'Élise (P505). En sens contraire : « C'était par rapport à leur besoin et le passé que nous avions vécus » (`port-raisons-2016`).
+20. **Autorité parentale.** La clause des décisions prises par la mère n'est pas dans la liste de `port-dim-liste` : la lettre du 3 septembre 2015 l'attribue à une demande du demandeur (`piece_pdf-7.md`).

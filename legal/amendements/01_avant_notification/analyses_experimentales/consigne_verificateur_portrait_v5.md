@@ -8,11 +8,12 @@ Tu as évalué la version 3 (`analyses_experimentales/evaluation_section_portrai
 
 ## À lire, dans cet ordre
 
-1. `analyses_experimentales/index_incoherences.md`, en entier. Les positions A1 à A25 sont acquises : ne les fais pas redémontrer. Si une pièce en contredit une, dis laquelle.
+1. `analyses_experimentales/index_incoherences.md`, en entier. Les positions A1 à A26 sont acquises : ne les fais pas redémontrer. Si une pièce en contredit une, dis laquelle.
 2. `analyses_experimentales/projet_section_portrait_v5.md`, notes comprises.
 3. `analyses_experimentales/fin_et_moyen_v1.md` : l'argument isolé et les réponses attendues de la défense.
 4. Les réponses du rédacteur, à la fin de ton rapport du 27 décembre.
-5. `analyses_experimentales/argument_synthese_v1.md`, 18.51 à 18.95, au besoin.
+5. `legal/dossier_plaidoirie/02_inventaire_contradictions.md` (sections 0, D et D-ter) et `legal/dossier_plaidoirie/01_arc_garde_2013-2016.md` (« La mesure de l'insincérité », partie IV).
+6. `analyses_experimentales/argument_synthese_v1.md`, 18.51 à 18.96, au besoin.
 
 Pièces au centre de l'argument : `legal/piece_pdf-1.md` à `piece_pdf-7.md`, `legal/piece_document-1.md`, `legal/piece_document-3.md`, `legal/piece_thread-6_email-295.md`.
 
@@ -38,9 +39,10 @@ Pièces au centre de l'argument : `legal/piece_pdf-1.md` à `piece_pdf-7.md`, `l
 7. **`fm-reference-nuits` à `fm-parents-distingues`.** Vérifie les calculs. L'écart de quelques heures entre l'offre et le 2-2-3 est-il présenté honnêtement ?
 8. **`fm-echec`.** Les trois actes sont-ils décrits exactement ? Le texte expose-t-il assez les refus du demandeur ?
 9. **`port-routine-appliquee` et la note 2.** La distinction est-elle tenue partout : la routine comme moyen, les circonstances comme raison invoquée ?
-10. **Longueur.** La section compte 175 paragraphes. Lesquels se répètent ? Propose des coupures par étiquette, et signale toute thèse qu'une coupure ferait disparaître.
+10. **Longueur.** La section compte 181 paragraphes. Lesquels se répètent ? Propose des coupures par étiquette, et signale toute thèse qu'une coupure ferait disparaître.
 11. **`port-chemin-2013` à `port-regime-anterieur`.** La comparaison entre 2013 et 2015 est-elle exacte, malgré les différences de la note 18 ? Répète-t-elle l'axe 1 ? La préférence sincère étant concédée (`port-preference`), `port-raisons-instrumentales` est-il appuyé séparément pour chacune des trois raisons ?
-12. **Le paragraphe le plus faible** pour la défense, et pourquoi.
+12. **`port-dim-test` à `port-dim-these`.** Pour chacune des cinq dimensions, la discordance est-elle exacte et complète ? Ensemble, permettent-elles de conclure qu'elles n'ont pas été invoquées sincèrement ? Quelle explication de bonne foi résiste aux cinq à la fois ?
+13. **Le paragraphe le plus faible** pour la défense, et pourquoi.
 
 ## Règles
 

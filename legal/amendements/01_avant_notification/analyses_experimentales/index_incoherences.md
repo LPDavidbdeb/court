@@ -4,6 +4,7 @@
 >
 > **Sources détaillées :**
 > - `legal/dossier_plaidoirie/02_inventaire_contradictions.md` : inventaire complet, juillet et août 2026 (LP-1 à LP-22, relevées par le demandeur ; CC-1 à CC-29, relevées en séance). « INT » : dans un même acte ; « EXT » : entre les actes.
+> - `legal/dossier_plaidoirie/01_arc_garde_2013-2016.md` : « La mesure de l'insincérité » (partie II) et inventaire réconcilié, 27 contradictions (partie IV).
 > - `legal/these_test_sincerite_2013.md`, parties III, IV et VII : discordances internes et longitudinales, 2013 à 2020.
 > - `legal/synthese_paragraphes_contestes_3documents.md` : requête de 2015, déclaration de 2019, dénonciation de 2023.
 >
@@ -81,6 +82,7 @@
 | A23 | **Me Ayoub n'a pas agi à l'insu d'Élise.** Copie de la lettre du 27 avril et de l'envoi du 13 août ; « notre cliente » ; Élise s'attribue ces options en 2016. | P630 ; `piece_pdf-3.md`, C8 ; `ax3-copie`, `ax3-declaration-personnelle` |
 | A24 | **Même régime et même silence en 2013 et en 2015.** Les allégations (2013) et les circonstances (2015) appuient des accès restreints, qui servent de précédent ; ni l'un ni l'autre écrit ne dit sur quelle preuve on passerait au régime souhaité. | P632 ; axe 1, `ax1-discordance` ; `port-regime-2013` à `port-regime-anterieur` |
 | A25 | **La préférence d'Élise est sincère ; là n'est pas l'enjeu.** L'enjeu est qu'elle n'est pas ancrée dans l'intérêt des enfants, et que les raisons qui le cachent sont instrumentales. Ne plus lui opposer « une préférence constante peut être sincère ». | P633 ; `port-preference` à `port-preference-ouverte` |
+| A26 | **« Rien n'est sincère à l'exception de l'objectif. »** Chaque dimension de l'intérêt des enfants est invoquée là où elle appuie le régime souhaité, et laissée de côté là où elle s'y opposerait. L'insincérité se mesure par la discordance ; elle ne s'affirme pas seule. En une phrase du demandeur : « c'est ma faute si j'ai considéré leurs motifs ». | Dossier de plaidoirie 01, partie II ; inventaire, D-4 et D-ter ; P634 ; `port-dim-test` à `port-dim-resume` |
 
 ## D. Tenue
 
