@@ -1,6 +1,6 @@
 # Projet de section — Le portrait du père après la séparation
 
-29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.110 · Index : `index_incoherences.md`
+29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.111 · Index : `index_incoherences.md`
 
 ---
 
@@ -14,18 +14,19 @@
    c) « À la demande du défendeur, des droits d'accès du dimanche entre 16h00 et 20h00 ont été établis coïncidant ainsi avec ses visites hebdomadaires chez ses parents. » (paragraphe 20)
    d) « Lorsque les parents du défendeur s'absentent pour la fin de semaine, ce dernier refuse d'exercer son droit d'accès auprès des enfants. » (paragraphe 21)
    e) « Bien que la demanderesse ait à plusieurs reprises offert au défendeur de prendre les enfants sur une base plus régulière et lui a proposé plus d'un scénario de garde, il a refusé et refuse toujours de les recevoir à son nouvel appartement. » (paragraphe 23)
-   f) « Le défendeur a demandé à la demanderesse de faire le nécessaire afin qu'il soit déchu de certains attributs de l'autorité parentale, le tout tel qu'il appert du courriel daté du 10 août 2015, produit en liasse au soutien des présentes sous la pièce P-5. » (paragraphe 31)
-   g) « La demanderesse a toujours essayé d'accommoder le défendeur dans ses demandes. » (paragraphe 59)
-   h) « La présente requête est formulée dans le meilleur intérêt des enfants et est bien fondée en faits et en droit. » (paragraphe 66)
+   f) « Afin de remédier au litige entre les parties, la demanderesse a également proposé au défendeur de participer à des séances de médiation, ce qu'il a refusé. » (paragraphe 28)
+   g) « Le défendeur a demandé à la demanderesse de faire le nécessaire afin qu'il soit déchu de certains attributs de l'autorité parentale, le tout tel qu'il appert du courriel daté du 10 août 2015, produit en liasse au soutien des présentes sous la pièce P-5. » (paragraphe 31)
+   h) « La demanderesse a toujours essayé d'accommoder le défendeur dans ses demandes. » (paragraphe 59)
+   i) « La présente requête est formulée dans le meilleur intérêt des enfants et est bien fondée en faits et en droit. » (paragraphe 66)
 
 1. Le 21 octobre 2019, dans une déclaration assermentée rédigée par Me Ayoub, la défenderesse affirme : « Puisque le défendeur refusait de régler le litige à l'amiable, j'ai été obligée de saisir le Tribunal afin de faire valoir les droits de nos enfants; » (pièce P-42, paragraphe 3 ; `legal/piece_document-3.md`). {#port-p3-2019}
 
 1. *Cette phrase reprend, en résumé, ce que la requête énonçait en 2015 :* {#port-p3-resume}
-   a) les efforts de la défenderesse pour régler : une augmentation graduelle des accès, plus d'un scénario de garde, des accommodements constants ({§port-allegations/b}, {§port-allegations/e}, {§port-allegations/g}) ;
-   b) la disposition du demandeur : aucun espace aménagé, un horaire calqué sur ses visites chez ses parents, des refus, une demande de renoncer à certains attributs de l'autorité parentale ({§port-allegations/a}, {§port-allegations/c}, {§port-allegations/d}, {§port-allegations/e}, {§port-allegations/f}) ;
-   c) la fin invoquée : le meilleur intérêt des enfants en 2015, leurs « droits » en 2019 ({§port-allegations/h}).
+   a) les efforts de la défenderesse pour régler : une augmentation graduelle des accès, plus d'un scénario de garde, des séances de médiation, des accommodements constants ({§port-allegations/b}, {§port-allegations/e}, {§port-allegations/f}, {§port-allegations/h}) ;
+   b) la disposition du demandeur : aucun espace aménagé, un horaire calqué sur ses visites chez ses parents, des refus, dont celui de la médiation, une demande de renoncer à certains attributs de l'autorité parentale ({§port-allegations/a}, {§port-allegations/c}, {§port-allegations/d}, {§port-allegations/e}, {§port-allegations/f}, {§port-allegations/g}) ;
+   c) la fin invoquée : le meilleur intérêt des enfants en 2015, leurs « droits » en 2019 ({§port-allegations/i}).
 
-1. Le demandeur ne conteste pas que des accès ont eu lieu le dimanche, que des offres ont été faites, ni les faits matériels rapportés aux paragraphes 13, 20, 21 et 31. Il conteste les mots « refuse toujours » du paragraphe 23, le portrait que composent ces paragraphes et l'explication qu'en donne la déclaration de 2019 ({§par19-position-novembre}, {§port-p3-2019}). {#port-non-conteste}
+1. Le demandeur ne conteste pas que des accès ont eu lieu le dimanche, que des offres ont été faites, ni les faits matériels rapportés aux paragraphes 13, 20, 21 et 31. Il conteste les mots « refuse toujours » du paragraphe 23, le refus de médiation du paragraphe 28, le portrait que composent ces paragraphes et l'explication qu'en donne la déclaration de 2019 ({§par19-position-novembre}, {§port-p3-2019}). {#port-non-conteste}
 
 1. *Le demandeur soutient que la requête donne de lui un portrait faux. Pour la vie commune, elle décrit un rôle qui n'était pas le sien, et la défenderesse le savait pour avoir organisé avec lui les soins des enfants. Pour la période qui suit la séparation, les paragraphes 19 à 21 et 23 rapportent des gestes réels, mais omettent ce qu'elle connaissait : ses propres accusations, le motif opposé à la garde partagée et la condition qu'il lui avait écrite le 9 octobre 2015* ({§port-accusations}, {§port-refus}, {§port-condition..port-reponse-octobre}, {§port-vie-commune..port-connaissance}). {#port-these}
 
@@ -366,7 +367,8 @@
 
 1. *Elle va plus loin que ce que la défenderesse écrivait ou savait :* {#port-exageration}
    a) son grief est que le demandeur ne s'occupait pas des enfants « 50% du temps » ; le paragraphe 6 affirme qu'il laissait « toute la responsabilité à la demanderesse » ({§port-grief}) ;
-   b) elle connaissait la condition du 9 octobre 2015 ; le paragraphe 23 affirme un refus sans condition ({§port-p23}).
+   b) elle connaissait la condition du 9 octobre 2015 ; le paragraphe 23 affirme un refus sans condition ({§port-p23}) ;
+   c) elle avait reçu le courriel du 7 octobre sur la rencontre annulée ; le paragraphe 28 fait état de « séances de médiation » refusées ({§port-p28..port-p28-p4}).
 
 1. *Confrontée à ce portrait le 11 janvier 2016, la défenderesse ne le justifie pas ; elle s'en distancie* ({§port-retrait..port-retrait-portee}, {§ax2-formulation}, {§ax2-stable}). {#port-exageration-distance}
 
@@ -382,13 +384,19 @@
 
 1. Le demandeur soutient que les enfants et lui avaient intérêt à ce que cette question soit éclaircie : les accusations étaient-elles retirées ou maintenues ? Ni la lettre du 27 avril ni la requête ne le disent ({§port-non-retirees}, {§port-circonstances}, {§ax1-requete-2015}). {#port-eclaircir}
 
-#### Les paragraphes 13, 31 et 59
+#### Les paragraphes 13, 28, 31 et 59
 
 1. *Paragraphe 13 : les accès pratiqués chez les grands-parents, sans nuitée, ne demandaient aucun aménagement dans le logement du demandeur. La lettre du 13 août rattachait l'offre d'aide à l'aménagement aux couchers proposés* ({§par19-p13-lien-couchers}, {§par19-p13-amenagement-inutile}). {#port-p13}
 
 1. Selon le demandeur, il n'avait pas aménagé les chambres parce qu'il attendait une entente prévoyant des couchers chez lui ({§par19-p13-amenagement}). {#port-p13-attente}
 
-1. *Paragraphe 31 : la demande du 10 août 2015 a été faite. Le 2 septembre, l'avocat du demandeur écrit que « monsieur David ne consent pas à ce que votre cliente prenne toutes les décisions en ce qui concerne les enfants ». La requête rapporte la première position et omet la seconde* (`legal/piece_pdf-6.md`, b ; {§port-allegations/f}, {§par19-messages-joints}, {§par19-position-decisions}). {#port-p31}
+1. *Paragraphe 28 : dans les pièces de 2015 examinées, la seule démarche de ce genre est une consultation individuelle offerte par la psychologue Claudia Écrement, qui écrit : « Je ne suis ni avocate, ni médiatrice ». Le demandeur l'accepte le 16 septembre 2015, puis l'annule le 7 octobre* (`legal/piece_thread-16_ecrement_2015.md` ; {§port-allegations/f}, {§par28-nature}, {§par28-acceptation..par28-annulation}). {#port-p28}
+
+1. *Le même jour, la psychologue écrit à la défenderesse qu'elle ne rencontrera pas le père « concernant la garde des enfants ». Ce courriel, que la requête produit sous la pièce P-4, ne parle pas de médiation* (`legal/piece_photodoc-9.md` ; {§par28-p4..par28-p4-contenu}). {#port-p28-p4}
+
+1. Selon le demandeur, la défenderesse ne lui a jamais proposé de participer à des séances de médiation pour régler ce litige ({§par28-jamais-proposee}). {#port-p28-jamais}
+
+1. *Paragraphe 31 : la demande du 10 août 2015 a été faite. Le 2 septembre, l'avocat du demandeur écrit que « monsieur David ne consent pas à ce que votre cliente prenne toutes les décisions en ce qui concerne les enfants ». La requête rapporte la première position et omet la seconde* (`legal/piece_pdf-6.md`, b ; {§port-allegations/g}, {§par19-messages-joints}, {§par19-position-decisions}). {#port-p31}
 
 1. *Paragraphe 59 : le 3 septembre, la défenderesse consent à ce que le demandeur ait le premier choix des vacances de l'été 2016, et son avocate se dit ouverte aux décisions conjointes. Ces accommodements laissent entier le désaccord sur la garde partagée* (`legal/piece_pdf-7.md` ; {§port-premature}). {#port-p59}
 
@@ -538,4 +546,4 @@
 26. **Le coût du gardiennage (P641).** En sens contraire : le 8 octobre 2015, « la pension n'était pas ma priorité mais les enfants » ; la requête (§ 50) reproche au demandeur de n'avoir versé que 101 $ à compter de novembre 2015. Position du demandeur (P645) : la pension demeurait de 443 $ et la différence était appliquée à la dette de la défenderesse (courriel du 27 octobre 2015). Ce point relève du volet financier et n'est pas repris dans le corps (synthèse, 11 ; art. 1676 C.c.Q.). La pension fixée en janvier 2016 est plus basse que les versements d'octobre 2015 (P644) ; le supplément de 55 $ se mesure au calcul du formulaire, non à ces versements. Les 443 $ peuvent couvrir d'autres frais que la pension de base ; à vérifier. La pension appartient aux enfants : ne pas écrire que la mère était « payée » pour les accès restreints.
 27. **La supervision (P643 ; mot maintenu par le demandeur, P506).** Elle n'est ni ordonnée ni demandée dans les offres de 2015 (`ax3-sans-tiers`), et le demandeur n'en a pas donné la raison à la défenderesse (`port-raison-tiers`). Elle répond aux accusations, ni étayées ni retirées ; elle n'admet pas qu'elle était nécessaire. La déclaration de 2019 (§ 6 b) vise la période qui suit le jugement.
 28. **Un dimanche sur deux (P646).** `port-dim-mere` repose sur le témoignage du demandeur ; sa mère peut le confirmer. En sens contraire : le 16 septembre 2016, il écrit à la défenderesse « ca avoir avec moi, ce que je veux et mes limites », sans mentionner sa mère (`piece_thread-6_reconstruction.md`, email-286). Réponse : `port-dim-mere-silence` (P647) ; ne pas écrire qu'il ne lui devait « aucune honnêteté », car la section s'appuie sur ses propres messages de 2016 (`port-dim-reponse`). La réserve de 18.56 est satisfaite : la raison du demandeur accompagne désormais les phrases de 2016 sur les visites.
-29. **Le paragraphe 3 de 2019 en ouverture (P648).** Il est déplacé de la section sur la saisine à l'ouverture, après les allégations de 2015. `port-p3-resume` est une lecture : la déclaration de 2019 ne renvoie pas à ces paragraphes. Me Ayoub la rédige ; la requête de 2015 est rédigée par Me Ferreira. Le paragraphe 28 (médiation) relève du même thème et est traité au bloc des §§ 28 et 29.
+29. **Le paragraphe 3 de 2019 en ouverture (P648).** Il est déplacé de la section sur la saisine à l'ouverture, après les allégations de 2015. `port-p3-resume` est une lecture : la déclaration de 2019 ne renvoie pas à ces paragraphes. Me Ayoub la rédige ; la requête de 2015 est rédigée par Me Ferreira. Le paragraphe 28 (médiation) est ajouté aux allégations (P649) ; les lettres f) à h) deviennent g) à i). En sens contraire : le 8 octobre 2015, la défenderesse écrit « tu refuses tout ce qui ta ete suggere, mediateur, acocat, entente a l'amiable » (`piece_thread-15_email-220.md`) ; une suggestion orale ne peut être exclue (`par28-mot-mediateur`).

@@ -1447,3 +1447,10 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 
 - **Effet :** la section conteste une seule histoire, écrite deux fois. L'ordre devient : l'histoire (2015), son résumé (2019), puis la réponse.
 - **Calibrage :** c'est une lecture ; le texte de 2019 ne renvoie pas aux paragraphes de 2015.
+
+### 18.111 Le § 28 dans la section (demandeur, 29 décembre 2026, 12 h 59 ; complète 18.110)
+- **Position :** le paragraphe sur la médiation relève du même thème ; il illustre son prétendu manque de volonté de régler à l'amiable.
+- **Exact.** Le § 28 commence par « Afin de remédier au litige entre les parties » : c'est l'allégation de 2015 la plus proche de la phrase de 2019. Son ajout avait été retenu en décembre et n'avait pas été exécuté.
+- **Ajouts :** allégation f) ; résumé (efforts et disposition) ; réponse en trois paragraphes, tirée du bloc des §§ 28 et 29 ; troisième exemple d'exagération. Les anciennes lettres f) à h) deviennent g) à i) (le tableau de 18.110 suit les anciennes).
+- **Réponse :** consultation individuelle, non médiation ; offerte par la psychologue ; acceptée le 16 septembre, annulée le 7 octobre ; la défenderesse en est informée le jour même (P-4).
+- **Contre-appui :** le 8 octobre, « tu refuses tout ce qui ta ete suggere, mediateur, acocat, entente a l'amiable ». L'annulation elle-même est concédée.
