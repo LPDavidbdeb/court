@@ -1,6 +1,6 @@
 # Projet de section — Le portrait du père après la séparation
 
-29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.108 · Index : `index_incoherences.md`
+29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.109 · Index : `index_incoherences.md`
 
 ---
 
@@ -256,6 +256,8 @@
 1. Le même jour, alors qu'il annonce passer à un dimanche sur deux, elle lui demande de « te foutre totalement de moi et notre mésentente » (`legal/piece_thread-6_email-299.md`). Sa réponse est rapportée plus loin ({§port-dim-reponse}). {#port-dim-2016}
 
 1. Selon le demandeur, il est passé à un dimanche sur deux parce que sa mère, qui préparait le souper lors des accès, trouvait la fréquence d'une fois par semaine trop exigeante vu son âge ({§port-routine-supervision}). {#port-dim-mere}
+
+1. Selon le demandeur, il n'a pas donné cette raison à la défenderesse. La garde était réglée depuis le jugement du 14 janvier 2016 et, après la requête, il estimait ne plus lui devoir d'explication ({§port-regime}, {§port-incapacite}). {#port-dim-mere-silence}
 
 1. *Me Ayoub reprend le même reproche le 20 avril 2020 : elle attribue le temps perdu à l'importance que le demandeur accorde à son courriel* ({§port-2020..port-2020-portee}). {#port-dim-reprise}
 
@@ -530,4 +532,4 @@
 25. **« Tu ne les prends jamais » (P640).** Le reproche vise ce qui dépasse la routine. En sens contraire : le 8 octobre 2015, le demandeur écrit « Je les prends pas » pour le dimanche suivant, sans donner de raison, puis accepte le lundi, de 16 h à 20 h (C6) ; en août et en octobre, la partie adverse proposait elle-même de modifier la routine. La réponse est à `port-raisons-ecrites` et `port-evaluation`.
 26. **Le coût du gardiennage (P641).** En sens contraire : le 8 octobre 2015, « la pension n'était pas ma priorité mais les enfants » ; la requête (§ 50) reproche au demandeur de n'avoir versé que 101 $ à compter de novembre 2015. Position du demandeur (P645) : la pension demeurait de 443 $ et la différence était appliquée à la dette de la défenderesse (courriel du 27 octobre 2015). Ce point relève du volet financier et n'est pas repris dans le corps (synthèse, 11 ; art. 1676 C.c.Q.). La pension fixée en janvier 2016 est plus basse que les versements d'octobre 2015 (P644) ; le supplément de 55 $ se mesure au calcul du formulaire, non à ces versements. Les 443 $ peuvent couvrir d'autres frais que la pension de base ; à vérifier. La pension appartient aux enfants : ne pas écrire que la mère était « payée » pour les accès restreints.
 27. **La supervision (P643 ; mot maintenu par le demandeur, P506).** Elle n'est ni ordonnée ni demandée dans les offres de 2015 (`ax3-sans-tiers`), et le demandeur n'en a pas donné la raison à la défenderesse (`port-raison-tiers`). Elle répond aux accusations, ni étayées ni retirées ; elle n'admet pas qu'elle était nécessaire. La déclaration de 2019 (§ 6 b) vise la période qui suit le jugement.
-28. **Un dimanche sur deux (P646).** `port-dim-mere` repose sur le témoignage du demandeur ; sa mère peut le confirmer. En sens contraire : le 16 septembre 2016, il écrit à la défenderesse « ca avoir avec moi, ce que je veux et mes limites », sans mentionner sa mère (`piece_thread-6_reconstruction.md`, email-286). La réserve de 18.56 est satisfaite : la raison du demandeur accompagne désormais les phrases de 2016 sur les visites.
+28. **Un dimanche sur deux (P646).** `port-dim-mere` repose sur le témoignage du demandeur ; sa mère peut le confirmer. En sens contraire : le 16 septembre 2016, il écrit à la défenderesse « ca avoir avec moi, ce que je veux et mes limites », sans mentionner sa mère (`piece_thread-6_reconstruction.md`, email-286). Réponse : `port-dim-mere-silence` (P647) ; ne pas écrire qu'il ne lui devait « aucune honnêteté », car la section s'appuie sur ses propres messages de 2016 (`port-dim-reponse`). La réserve de 18.56 est satisfaite : la raison du demandeur accompagne désormais les phrases de 2016 sur les visites.

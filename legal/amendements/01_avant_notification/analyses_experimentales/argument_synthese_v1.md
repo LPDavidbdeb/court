@@ -1427,3 +1427,9 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Appui venant de la partie adverse :** déclaration de 2019, § 6 b) : « lorsque la grand-mère est disponible pour un souper de famille ».
 - **À prévoir :** le jour même, il écrit « ca avoir avec moi, ce que je veux et mes limites » (email-286) et ne parle pas de sa mère. Les deux se concilient s'il explique qu'il n'exerçait pas l'accès sans ses parents et ne voulait pas mêler sa mère au conflit ; ce second point est une hypothèse du rédacteur, à confirmer par lui.
 - **Preuve possible :** témoignage de sa mère.
+
+### 18.109 Aucune explication due en septembre 2016 (demandeur, 29 décembre 2026, 12 h 52 ; répond à 18.108)
+- **Position :** la garde était réglée depuis le jugement de janvier ; après la requête, il ne restait pas de relation à préserver ; il ne devait à la défenderesse aucune explication.
+- **Retenu.** Son silence sur sa mère ne contredit pas son témoignage : ne pas donner une raison n'est pas la nier. « Mes limites » n'exclut pas celles de sa mère. L'hypothèse du rédacteur (ne pas mêler sa mère au conflit) est retirée.
+- **Non repris :** « aucune honnêteté ». La section s'appuie sur ses messages du même jour (`port-dim-reponse`, 14 h 05) ; dire qu'il ne lui devait pas d'être honnête affaiblirait ces messages et son témoignage.
+- **Précisions :** message du 16 septembre, huit mois après le jugement du 14 janvier. La majoration de 20 % était demandée (§ 51) ; le supplément retenu est de 55 $ par mois, environ 7 % (18.106).
