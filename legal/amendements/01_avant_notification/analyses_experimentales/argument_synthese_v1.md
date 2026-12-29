@@ -1192,3 +1192,9 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **« En mesure de savoir » vaut mieux que « savait » :** le constat repose sur un texte de loi public et sur la présence de deux avocats, non sur la preuve d'un état d'esprit. Rejoint « savait ou devait savoir ». Le savoir effectif s'ajoute, pour Me Ayoub, par ses propres écrits de 2013 et de 2015.
 - **Reste discutable :** *K.L.B.* juge ce critère trop imprécis pour guider la conduite d'un parent. Réponse : au Québec, l'art. 33 l'impose par son texte ; et l'argument ne demande pas quel régime était le meilleur, seulement si un lien avec l'intérêt des enfants était donné (A7).
 - **Place dans la demande :** contexte et connaissance. La faute se plaide ailleurs, d'abord sur le portrait affirmé sous serment.
+
+### 18.90 La lettre nomme le critère (demandeur, 29 décembre 2026, 11 h 08 ; précise 18.89)
+- **Position :** la lettre de refus nomme l'intérêt des enfants ; les deux parties étaient en mesure de le savoir ; la loi est publique et chacune avait un avocat.
+- **Retenu ; ordre de la preuve :** (1) la lettre du 27 avril ; (2) le texte de loi ; (3) les avocats. Pour le critère, « savait » est établi par l'écrit. « En mesure de savoir » demeure pour l'effet du temps, sauf pour Me Ayoub (courriel de 2013).
+- **Portée :** la lettre prouve la connaissance du *critère*. Que l'offre n'y répondait pas se lit dans la même lettre : elle modifie la routine que le critère protège (A16).
+- **Élise :** la lettre est écrite pour elle par son avocate ; rien au dossier ne montre qu'elle l'a lue. Autre appui : le § 14 de la requête, affirmée sous serment, invoque le même critère.
