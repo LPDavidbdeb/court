@@ -1125,3 +1125,19 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Retenu.** 18.82 en faisait ce qui sépare l'offre de la garde partagée. Selon la lettre, elles excluent les deux. **Rien, dans la lettre, ne les distingue.**
 - **Effet sur l'alternative :** « plus de temps avec le père » mène à la garde partagée ; « les circonstances » mènent au dimanche. **Aucune des deux raisons ne mène à l'offre.** Le régime offert n'a pas de raison énoncée (P526).
 - **Objection restante :** le degré. La lettre ne l'énonce pas (`piece_pdf-3.md`, C2) ; huit changements de foyer contre six ; mais trois nuitées contre sept.
+
+### 18.84 Un horaire, non un statut (demandeur, 29 décembre 2026, 10 h 51 ; précise 18.83)
+
+| Par quinzaine | Dimanche | Offre du 27 avril | 2-2-3 |
+|---|---|---|---|
+| Changements de foyer | 4 | 8 | 6 |
+| Durée des séjours chez le père | 4 h, 4 h | environ 15 h, 26 h, 15 h, 5 h | 2, 2 et 3 jours |
+| Deux semaines identiques | oui | non | non, mais cycle régulier |
+| Lieux de nuit | 1 | 2 | 2 |
+| Nuitées chez le père | 0 | 3 | 7 |
+| Temps avec le père | 8 h | environ 61 h | 168 h |
+| Plus longue durée sans la mère | 4 h | 26 h | 3 jours |
+
+- **Retenu.** L'offre modifie davantage l'organisation. Elle ne modifie moins que la quantité ; les trois dernières lignes mesurent la même chose, la part du père.
+- **Effet :** « moins modifier » veut alors dire « moins de temps avec le père ». C'est la conclusion à justifier. La raison manquante demeure la contre-indication.
+- **Limite :** la durée sans la mère est un critère possible pour un enfant de deux ans (Nicolas) ; *V.P. c. C.F.*, par. 57, sur le très jeune âge. La lettre ne l'énonce pas ; le 2-2-3 était proposé « Compte tenu du jeune âge des enfants ».
