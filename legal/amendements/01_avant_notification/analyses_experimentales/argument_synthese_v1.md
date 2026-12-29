@@ -1058,3 +1058,9 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Ce que la défense dira :** le temps perdu vient aussi de ses propres décisions (accès non modifiés, offres refusées, requête non contestée). Réponse : ces décisions sont les siennes et il les assume ; elles s'apprécient selon l'information donnée. Pour l'avocat : art. 1457, 1478 et 1479 C.c.Q. (P529).
 - **À trancher :** `port-non-soutenu` contient « ni qu'elle porte seule l'échec des négociations ». Origine : le rédacteur, puis conservé sur avis du réviseur ; ce n'est pas une phrase du demandeur. Elle peut se lire comme l'acceptation d'une part de responsabilité. Proposition : retirer ce membre de phrase et garder les deux autres.
 - **Section v4 :** sous-titre « De quoi chacun répond » ; `port-actes-autrui`, `port-propres-decisions`.
+
+### 18.75 Qui parle de temps perdu ? (demandeur, 29 décembre 2026, 10 h 10)
+- **Question :** « qui soutient qu'il y a eu du temps perdu ? »
+- **Réponse : la partie adverse.** Me Ayoub, 20 avril 2020 : « Dommage tout ce temps perdu! ». Élise, 16 septembre 2016 (17 h 56 UTC) : « les journées ne se reprennent pas. Le temps passe vite » (`piece_thread-6_email-299.md`) ; idée voisine, autres mots.
+- **Erreur du rédacteur :** 18.74 prenait le temps perdu pour un fait acquis dont il resterait à répartir la cause. `port-moindre-cout` prêtait aussi l'expression « perte de temps » au demandeur ; il avait parlé d'un prix, moindre que celui d'un conflit prolongé (18.58). Corrigé.
+- **Portée :** celle qui dit le temps perdu dit que les enfants auraient dû l'avoir avec leur père (« Tes enfants ont besoin que tu sois dans leur vie »). La requête demandait pourtant de limiter ce temps au nom de leur intérêt. C'est à la partie adverse d'expliquer les deux. Limite : écrits postérieurs au jugement ; elle répondra que les accès étaient plus réduits que ce qu'elle offrait.

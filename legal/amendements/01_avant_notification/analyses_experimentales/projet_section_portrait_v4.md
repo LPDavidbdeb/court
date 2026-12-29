@@ -295,7 +295,7 @@
 
 1. Selon le demandeur, au moment de l'audience du 14 janvier 2016, il estimait que la confiance nécessaire à une garde partagée n'existait plus. Il ne conteste pas le régime fixé alors. {#port-regime}
 
-1. Selon le demandeur, il a accepté ce régime parce qu'il jugeait la perte de temps avec ses enfants moins lourde, pour eux, qu'un affrontement prolongé entre leurs parents. {#port-moindre-cout}
+1. Selon le demandeur, il a accepté ce régime parce qu'il le jugeait moins lourd, pour les enfants, qu'un affrontement prolongé entre leurs parents. {#port-moindre-cout}
 
 1. Le demandeur soutient que ce régime convenait alors pour une autre raison que celles des paragraphes 14 à 17 : la confiance entre les parents était perdue, et la partie adverse n'était pas disposée à partager la garde. La requête n'expose pas cette raison ({§port-regime}, {§port-dispo-these}, {§port-signal..port-motif-nouveau}). {#port-autre-raison}
 
