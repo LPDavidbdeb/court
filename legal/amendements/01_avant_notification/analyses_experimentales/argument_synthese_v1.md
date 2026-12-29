@@ -1588,3 +1588,26 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Limites :** (1) l'information peut venir d'autres conversations (« On se reparle demain ») ; (2) la défense dira que le psychologue, la peur, le « mépris » et « ce n'est pas juste pour elle » répondent à un récit de détresse ; (3) l'autrice du message « Vous 2 » n'est pas établie : l'objet « Rép : » prouve un message antérieur, non qu'Élise a ouvert le fil. **Corrige 18.119, qui l'attribuait implicitement à Élise.**
 - **Texte proposé (axe 2, non le portrait) :** « Le demandeur soutient que cette réponse révèle l'objet de l'échange : la défenderesse voulait la garde, lui voulait l'alternance, et le plan expose comment obtenir la première. »
 - **Preuve à obtenir :** le message « Vous 2 », que l'une ou l'autre défenderesse peut avoir conservé. Moyen (demande de communication, interrogatoire) et objection possible de secret professionnel (« comme si tu étais une cliente ») : à voir avec l'avocat.
+
+### 18.121 L'alternance, les chicanes et le sommeil d'Alexia (demandeur, 29 décembre 2026, 16 h 53 ; corrige 18.120)
+**1. L'alternance (P665).** *Correction de 18.120 :* « le père veut l'alternance » est ce que Me Ayoub lui attribue en 2013, non un objectif établi.
+- *La différence entre les parties :* le demandeur évalue un moyen selon la situation ; la partie adverse maintient un régime que les motifs donnés n'expliquent pas.
+- *Appui :* l'offre du 20 avril 2015, « nous ne voyons aucune contre-indication à l'établissement d'une garde partagée » (`legal/piece_pdf-2.md`).
+- *Ce qu'il pesait, selon lui :* contre, le courriel de 2013, les restrictions d'accès, le désaccord sur la pension ; pour, environ cinq ans de coopération. La lettre du 27 avril ajoute ensuite le précédent et la disposition de la mère.
+- *Calibrages :* (1) ne pas écrire que ces signes militaient « en faveur d'une garde exclusive » : la défense y lirait l'aveu que la garde à la mère était indiquée ; ils pesaient contre la viabilité de la garde partagée, sans désigner un parent ; (2) coopération « fonctionnelle, mais conditionnelle » (P489) ; (3) le désaccord sur la pension est daté entre le 23 février et le 13 août 2015 : l'antériorité à l'offre du 20 avril reste à établir ; (4) il propose de nouveau la garde partagée le 2 septembre 2015, après la lettre d'avril : dire que l'offre graduelle répondait aux raisons données ; (5) les motifs ne sont pas servis par le moyen : il s'ensuit que le moyen sert **autre chose que ces motifs** ; « sa propre satisfaction » est un pas de plus, à présenter comme inférence, appuyée par « ce que tu veux ».
+- *Texte proposé :* « Selon le demandeur, il ne recherchait pas la garde partagée pour elle-même. Au moment de l'offre, il a tenu compte des désaccords entre les parents et de leurs années de coopération, et il ne voyait aucune contre-indication à ce régime. »
+
+**2. Les chicanes (P666).** Cape Cod refusé pour Alexia ; signature refusée pour le voyage des enfants (Cuba). Donne son sens au ¶ 2 : « c'est une bonne chose que tu ne partes pas en voyage car tu vas l'utiliser contre lui ». Le motif d'inquiétude décrit est un désaccord de voyage. Appui : témoignage, corroboré par le ¶ 2. À dire aussi : il a ensuite signé.
+
+**3. Le sommeil d'Alexia (P667 ; P274).**
+
+| Pour un fait à venir | Pour un fait passé |
+|---|---|
+| Départ prévu du 15 au 22 juin 2013 : une semaine (`piece_ete_2013_calendrier.md`) ; la seule absence dont parle le courriel (¶ 7) | « est partie », « dormait », « était » |
+| « tu pourras mettre en preuve », au futur ; « et tout le reste » | L'audience proposée précède le départ (« vendredi avant son départ ») : l'observation n'y aurait pas encore existé |
+| Aucune semaine d'absence consignée entre janvier et le 11 juin 2013 | **Juillet 2012 : le demandeur est à Cape Cod sans Alexia du 21 au 25 au moins ; elle l'a rejoint le 29** (Events 191 à 204) |
+
+- *Conclusion :* le texte ne tranche pas. Dans les deux cas, l'autrice formule elle-même la conclusion et n'en indique ni la source ni la date.
+- *Ne pas écrire « fabriquer des preuves » :* accusation grave, qui suppose établi que l'événement n'avait pas eu lieu.
+- *Texte proposé (axe 2) :* « Le demandeur devait s'absenter une semaine à compter du 15 juin 2013. Le courriel, écrit quatre jours plus tôt, ne précise ni la semaine visée, ni qui aurait observé ces effets. Selon le demandeur, la défenderesse ne lui en a jamais parlé. »
+- *Discordance à corriger :* `piece_emails_cape_cod_2012.md` dit qu'Alexia n'est pas venue à Cape Cod en 2012 ; les Events 198 à 204 l'y situent du 29 juillet au 3 août.
