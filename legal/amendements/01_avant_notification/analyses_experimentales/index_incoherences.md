@@ -100,6 +100,8 @@
 | A40 | **L'incompréhension vient de l'absence de justification.** Élise invoque en 2016 leur incapacité à se comprendre ; on ne peut la séparer de ce qui n'a pas été expliqué. | P654 ; `port-raisons-2016`, `port-incapacite` |
 | A41 | **Attendre l'âge scolaire de Nicolas n'est pas une explication.** C'est un moment, non une raison : rien ne dit ce que l'école change pour les enfants. Alexia y était déjà, et la dernière étape du projet d'août 2018 laisse la garde à la mère. | P656 ; `piece_pdf-5.md`, art. 6 et 7 d) |
 | A42 | **Il n'avait pas à expliquer la présence de ses parents.** Les défenderesses étaient les autrices des accusations auxquelles elle répondait, et la partie adverse avait rattaché cette routine à l'intérêt des enfants. | P658 ; `port-raison-tiers`, `port-tiers-connu` (v6) |
+| A43 | **« Circonstances » et « jeune âge » sont des mots sans contenu.** Les circonstances ne sont jamais nommées. L'âge, seul, ne désigne aucun régime. Impossible de savoir s'il s'agit de la situation des enfants ou de la préférence de la mère. Leur répétition ne fait pas une raison constante. | P659 ; `port-circonstances`, `port-criteres-neutres` ; synthèse, droit sur l'âge (2009 QCCA 1268) |
+| A44 | **Les accusations d'Élise coïncident avec le courriel de Me Ayoub, par la date et par la nature.** 11 juin 2013, puis 30 juin 2013 : une conduite envers la mère, qui atteindrait Alexia ; la sécurité. Écrire « ses accusations », non « ce qu'elle lui disait ». | P660 ; `port-violence-2013`, `port-securite-2013`, `port-instance-2013`, `port-raison-chalet` ; `ax1-confrontation-dates` |
 
 **Étiquettes.** Les renvois A1 à A37 visent la v5. Dans la v6, 27 étiquettes sont retirées ; la note 1 de la v6 l'explique.
 

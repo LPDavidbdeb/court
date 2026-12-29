@@ -1533,3 +1533,21 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
   3. le temps perdu (A29) : la thèse s'arrête au jugement ; la réduction des visites de septembre 2016 n'est pas attribuée aux restrictions.
 - **À trancher avec l'avocat :** exposer ou non une explication de bonne foi dans l'acte (`port-bonne-foi`).
 - **La v6 n'est pas modifiée.** Les changements iront dans une v7.
+
+### 18.118 Des mots sans contenu, et la coïncidence des accusations (demandeur, 29 décembre 2026, 14 h 24 ; précise 18.117)
+**1. L'âge et les circonstances (P659).**
+- *Texte proposé pour `port-suite-constat` :* « En août, deux mots d'avril reviennent, les circonstances et l'âge. Les premières ne sont toujours pas nommées ; le second, seul, ne désigne aucun régime. Le demandeur soutient qu'on ne peut donc savoir si ces circonstances tenaient à la situation des enfants ou à la préférence de la défenderesse. »
+- *Calibrage :* l'arrêt 2009 QCCA 1268 dit que l'âge n'exclut pas la garde partagée et ne suffit pas ; il dit aussi que le très bas âge ne milite pas en sa faveur. Nicolas a deux ans en avril 2015. Écrire « seul, ne désigne aucun régime », non « ne compte pas ».
+
+**2. La coïncidence des accusations (P660).**
+
+| | 11 juin 2013, Me Ayoub à Élise | 30 juin 2013, Élise au demandeur |
+|---|---|---|
+| Conduite envers la mère | « la violence conjugale depuis sa naissance » | « Tu m'as fais sentir des choses en 11 ans par ta façon d'agir » |
+| Effet sur l'enfant | « Alexia vie dans » cette violence ; « son développement » | « je te voir le faire a Alexia » |
+| Sécurité | « sa sécurité » | « a la maison dans sa sécurité c'était au moins rassurant » |
+
+- *Texte proposé :* « Dix-neuf jours séparent ces deux écrits. Le demandeur soutient que les accusations de la défenderesse coïncident avec le courriel de Me Ayoub par leur date et par leur nature. En 2016, elle lui reproche d'avoir tenu compte de ce qu'elle appelle « mes accusations du passé ». »
+- *Calibrage :* (1) en 2016, elle ne dit pas lesquelles ; la date et la nature les rattachent à juin 2013 ; (2) la coïncidence ne dit pas qui a inspiré l'autre : Me Ayoub a pu écrire d'après ce que sa sœur lui racontait ; la thèse n'en dépend pas ; (3) comparaison d'écrits, sans inférence tirée de la conduite d'Élise (P505).
+
+**3. La structure de la v6 est gelée** jusqu'à la fin de sa lecture (P661).

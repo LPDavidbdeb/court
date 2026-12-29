@@ -530,6 +530,9 @@
 | P656 | 29 déc., 13 h 53 | **L'âge scolaire de Nicolas.** « est ce une explication? » | **Non** (A41). |
 | P657 | 29 déc., 13 h 53 | **La comparaison des versements.** « ne le soulevons pas » | **Retenu.** Retrait de `port-cout-verse`, `port-cout-ecart` et `port-cout-deja` à la v6. L'écart entre les montants reste noté à 18.114 pour l'avocat. |
 | P658 | 29 déc., 13 h 58 | **Pas d'explication à donner sur la présence de ses parents.** « Je n'ai pas eu a le faire, la partie adverse a associé cette routine a l'interet des enfants, elles les conaissaient, elles en etaient les autrices » ; « oui rédige la version 6 avec le prompt » | **Retenu** (A42) ; `port-tiers-connu`. V6 rédigée. |
+| P659 | 29 déc., 14 h 24 | **Ni l'âge ni les circonstances ne sont des raisons.** « l'age en soit ne milite en faveur d'aucun régime de garde […] les circonstances elles ne sont jamais nommées […] est ce que ces circonstances sont les préférences de la mere, divorsé de l'interet des enfants, impossible de le savoir » | **Retenu** (A43) ; précise M1. |
+| P660 | 29 déc., 14 h 24 | **De quoi elle l'accusait.** « soyons précis, pas ce qu'elle em disait, mais de quoi elle m'accusait, or les accusation d'Élise conicide avec le courriel de Me Ayoub ET la nature de ses accusation coincide avec celle suggérer par Me Ayoub » | **Retenu** (A44) ; précise M3. |
+| P661 | 29 déc., 14 h 24 | **Structure gelée.** « je ne me prononce pas sur les regroupement, laisse la structure du document tel quel pour l'intsnat je ne l'ai pas lu en entier » | **Retenu.** Aucun regroupement ni v7 avant sa lecture. |
 
 ---
 
