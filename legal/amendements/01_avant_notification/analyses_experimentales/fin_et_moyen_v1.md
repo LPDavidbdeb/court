@@ -30,7 +30,7 @@ La routine est un moyen. Elle n'est pas le motif du refus d'avril : ce sont les 
 | FM4 | Lettre du 27 avril 2015 | La routine ne doit pas être modifiée ; trois nuitées par quinzaine sont offertes | Pourquoi ces nuitées sont compatibles avec ce que la garde partagée menacerait | T5 ; LP-11 |
 | FM5 | D'avril à août 2015 | La routine, plus ancienne, est modifiée d'emblée : de zéro à trois nuitées | Ce qui, depuis avril, permet ce changement | L6 ; LP-12, LP-18, LP-20 |
 | FM6 | Projet du 13 août 2015 | Quatre étapes, déclenchées par des dates | Ce qui est attendu, chez les enfants, à chacune de ces dates | T8 ; LP-19 ; P549 |
-| FM7 | Lettre du 3 septembre 2015 | La garde partagée est « prématurée » pour février 2016 | Ce qui la rendrait opportune | T9 ; CC-9 |
+| FM7 | Lettre du 3 septembre 2015 | La garde partagée est jugée prématurée pour février 2016 | Ce qui la rendrait opportune | T9 ; CC-9 |
 | FM8 | D'août à novembre 2015 | De trois à six nuitées par quinzaine, puis une fois par semaine (§ 26) | Pourquoi les nuitées ne sont plus proposées | L5 ; CC-20 |
 
 ### Forme 3 : le moyen demeure, et c'est sa raison qui change

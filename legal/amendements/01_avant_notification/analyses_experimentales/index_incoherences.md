@@ -21,7 +21,7 @@
 | T6 | Lettre du 27 avril 2015 | Le père a tort de vouloir modifier une entente | La lettre propose elle-même de la modifier | LP-10, CC-5 | absent |
 | T7 | Projet du 13 août 2015 | L'autorité parentale est exercée conjointement | La mère décide seule des questions importantes | CC-7 | absent |
 | T8 | Projet du 13 août 2015 | Les liens doivent être « préservés et renforcés » | La progression suit des dates, sans critère lié aux enfants, et s'arrête avant le partage égal | LP-19 à LP-21 | `port-sans-critere` |
-| T9 | Lettre du 3 septembre 2015 | La progression est bien accueillie | Son échéance est « prématurée », sans dire ce qui la rendrait opportune | CC-9 | `port-premature` |
+| T9 | Lettre du 3 septembre 2015 | La progression est bien accueillie | La garde partagée est jugée prématurée pour février 2016, sans dire ce qui la rendrait opportune | CC-9 | `port-premature` |
 | T10 | Requête du 19 novembre 2015 | § 14 : la garde partagée est demandée dès la rupture et refusée | § 18 : les parties ont « donc convenu » de la garde à la mère | CC-10 | bloc `par18` |
 | T11 | Requête du 19 novembre 2015 | § 19 : une augmentation graduelle des accès était prévue | § 26 : une fois par semaine | CC-11 | `port-p26` |
 | T12 | Requête du 19 novembre 2015 | § 20 : les dimanches chez les grands-parents, à la demande du père | §§ 21 et 23 : s'y tenir devient un refus | CC-14, CC-29 | `port-p21`, `port-meme-reproche`, `port-refus-application` |
