@@ -1,6 +1,6 @@
 # Projet de section — Le portrait du père après la séparation
 
-29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.96 · Index : `index_incoherences.md`
+29 décembre 2026 · Projet v5, soumis au réviseur · Destination proposée : partie IV · Remplace `projet_section_portrait_v4.md`, conservé · Fichier de débat : `argument_synthese_v1.md`, 18.51 à 18.97 · Index : `index_incoherences.md`
 
 ---
 
@@ -225,9 +225,13 @@
 
 1. Le demandeur soutient que ces dimensions de l'intérêt des enfants n'ont pas été invoquées sincèrement : elles n'ont pas déterminé le régime, elles ont servi à le soutenir ({§port-dim-test..port-dim-constat}, {§port-raisons-instrumentales}). {#port-dim-these}
 
-1. *En 2016, la défenderesse lui reproche d'avoir tenu compte de ce qu'elle lui disait. En 2020, Me Ayoub lui reproche de s'accrocher à ce qu'elle avait écrit* ({§port-accusations}, {§port-2020..port-2020-portee}). {#port-dim-reproche}
+1. Le 16 septembre 2016, la défenderesse reproche au demandeur d'avoir tenu compte de ce qu'elle lui disait : « tu aurais pu decide de te foutre de moi et ce que je te disais et le faire tu as decide que non » (`legal/piece_thread-6_email-8.md`). Elle vise ses accusations pendant la vie commune ({§port-accusations}). {#port-dim-reproche}
 
-1. Selon le demandeur, ces reproches se résument ainsi : ce serait sa faute s'il a considéré leurs motifs. {#port-dim-resume}
+1. Le même jour, au sujet des visites, elle lui demande de « te foutre totalement de moi et notre mésentente » (`legal/piece_thread-6_email-299.md`). {#port-dim-2016}
+
+1. *Me Ayoub reprend le même reproche le 20 avril 2020 : elle attribue le temps perdu à l'importance que le demandeur accorde à son courriel* ({§port-2020..port-2020-portee}). {#port-dim-reprise}
+
+1. Le demandeur soutient que le principe est le même pour toutes les périodes : on lui reproche d'avoir pris en considération les motifs qu'on lui donnait ({§port-dim-reproche..port-dim-reprise}). {#port-dim-principe}
 
 1. *Un parent peut défendre ouvertement sa préférence.* Le demandeur soutient qu'il ne peut la présenter comme l'intérêt des enfants sans dire en quoi elle le sert ({§fm-subordination}, {§port-preference}). {#port-preference-ouverte}
 
@@ -381,7 +385,7 @@
 
 1. Le demandeur soutient que, pour combler cet écart, il aurait dû modifier les accès sans savoir en quoi ce changement servait les enfants, et ne pas donner aux mots de la partie adverse le sens qu'ils avaient ({§port-evaluation}, {§port-ecart}). {#port-deux-exigences}
 
-1. *En 2016, la défenderesse lui reproche de ne pas l'avoir fait : « tu aurais pu decide de te foutre de moi et ce que je te disais et le faire »* ({§port-accusations}). {#port-reproche-mots}
+1. *C'est ce que la défenderesse lui reproche, en 2016, de ne pas avoir fait* ({§port-dim-reproche}). {#port-reproche-mots}
 
 #### La disposition de chaque parent envers l'autre
 

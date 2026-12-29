@@ -1269,9 +1269,17 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 | Disponibilité du père | novembre, §§ 15 à 17 | août : nuitées et retours à l'école ou à la garderie, sans condition |
 
 - **Pourquoi l'ensemble est plus fort que chaque ligne (D-ter) :** des erreurs de bonne foi iraient dans les deux sens. Ici, toutes vont vers le même régime, tour après tour.
-- **« C'est ma faute si j'ai considéré leurs motifs » :** résumé du demandeur, non une citation de pièce. Appuis : 16 septembre 2016 et 20 avril 2020.
+- **« C'est ma faute si j'ai considéré leurs motifs » :** reproche verbalisé par Élise le 16 septembre 2016 et repris par Me Ayoub le 20 avril 2020 (corrigé, 18.97).
 - **Calibrage :**
   1. Présomption de fait (art. 2849 C.c.Q.) : indices graves, précis et concordants ; l'appréciation revient au Tribunal.
   2. Sécurité : seulement les écrits de Me Ayoub (P505).
   3. Explication de bonne foi à tester : pousser l'objectif de la cliente sans vérifier la cohérence. Elle concède que l'intérêt des enfants n'était pas le critère (D-ter, « Le résidu »).
   4. Avis du dossier à conserver : ne pas plaider l'absence de toute intention protectrice (test de sincérité, XI-6).
+
+### 18.97 Le reproche d'avoir considéré leurs motifs (demandeur, 29 décembre 2026, 12 h 10 ; corrige 18.96)
+- **Position :** ce reproche n'est pas un résumé du demandeur. Élise le verbalise le 16 septembre 2016, au sujet de ses accusations pendant la cohabitation. Le principe vaut pour toutes les périodes, et Me Ayoub le reprend quand elle attribue le temps perdu à ce qu'il s'accroche à son courriel.
+- **Retenu. Trois pièces :**
+  1. Élise, 16 septembre 2016 : « Peu importe mes accusations du passé […] tu aurais pu decide de te foutre de moi et ce que je te disais et le faire tu as decide que non » (`piece_thread-6_email-8.md`) : vie commune.
+  2. Élise, le même jour, au sujet des visites : « te foutre totalement de moi et notre mésentente » (`piece_thread-6_email-299.md`) : période postérieure au jugement. Le principe sort donc de la vie commune dans ses propres mots.
+  3. Me Ayoub, 20 avril 2020 : « tu préfères t'accrocher à un courriel » (`piece_thread-4_email-4.md`).
+- **Calibrage :** les deux premières pièces sont des citations ; l'extension à 2015 (circonstances, routine) est une prétention (`port-dim-principe`). Le lien avec le courriel de 2013 repose sur `port-2020-courriel`.
