@@ -1051,3 +1051,10 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **Retenu.** La source de la connaissance est le vécu, antérieur au serment. Le message du 11 janvier 2016 la confirme ; il ne la fonde pas. Ne plus présenter la date du retrait comme une limite sur la connaissance, ni la date de contestation du demandeur comme pertinente à l'obligation. O16 (`objections_en_attente.md`) : réponse proposée, à soumettre au réviseur.
 - **Ce qui reste à prouver :** l'implication elle-même (axe de la participation), et non le moment où Élise l'a su.
 - **Section v4 :** `port-retrait-portee` allégé ; `port-connaissance-anterieure` ajouté.
+
+### 18.74 Chacun répond de ses actes (demandeur, 29 décembre 2026, 10 h 08 ; confirme P529)
+- **Position :** « je ne suis pas responsable des actions de la partie adverse et de leurs conséquences ».
+- **Retenu.** Les accusations, les circonstances non nommées et le portrait sous serment sont les actes de la partie adverse. Les écrits de 2016 et de 2020 (« Dommage tout ce temps perdu! ») reprochent au demandeur d'en avoir tenu compte ; ils lui transfèrent la charge de leurs effets (18.53).
+- **Ce que la défense dira :** le temps perdu vient aussi de ses propres décisions (accès non modifiés, offres refusées, requête non contestée). Réponse : ces décisions sont les siennes et il les assume ; elles s'apprécient selon l'information donnée. Pour l'avocat : art. 1457, 1478 et 1479 C.c.Q. (P529).
+- **À trancher :** `port-non-soutenu` contient « ni qu'elle porte seule l'échec des négociations ». Origine : le rédacteur, puis conservé sur avis du réviseur ; ce n'est pas une phrase du demandeur. Elle peut se lire comme l'acceptation d'une part de responsabilité. Proposition : retirer ce membre de phrase et garder les deux autres.
+- **Section v4 :** sous-titre « De quoi chacun répond » ; `port-actes-autrui`, `port-propres-decisions`.

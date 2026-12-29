@@ -301,6 +301,12 @@
 
 1. Le demandeur soutient que des horaires proposés sans explication ont contribué à cette perte de confiance, et que la requête l'a confirmée ({§port-non-raisonnee}, {§port-ni-une-ni-autre..port-motif-nouveau}). {#port-incapacite}
 
+#### De quoi chacun répond
+
+1. Le demandeur soutient qu'il n'est pas responsable des actes de la partie adverse, ni de leurs conséquences : les accusations, le refus fondé sur des circonstances non nommées et le portrait donné dans la requête ({§port-accusations}, {§port-circonstances}, {§port-serment}). {#port-actes-autrui}
+
+1. Le demandeur répond de ses propres décisions. Il soutient qu'elles doivent être appréciées selon l'information qui lui avait alors été donnée ({§port-evaluation}, {§port-routine-appliquee}). {#port-propres-decisions}
+
 #### Ce que le demandeur ne soutient pas
 
 1. Le demandeur ne soutient pas que la défenderesse a exclu la garde partagée à toute échéance, ni qu'elle porte seule l'échec des négociations, ni que le jugement aurait été différent. {#port-non-soutenu}
