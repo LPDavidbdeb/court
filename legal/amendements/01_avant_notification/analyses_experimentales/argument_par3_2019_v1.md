@@ -1,0 +1,51 @@
+# Argument — Déclaration assermentée du 21 octobre 2019, paragraphe 3 : « faire valoir les droits de nos enfants »
+
+30 décembre 2026 · Fichier de débat, version 1 · Pièces : `legal/piece_document-3.md`, `legal/piece_document-1.md`, `legal/piece_pdf-14.md`
+
+## 1. Ce qui est déjà traité
+
+Première moitié du § 3 (« refusait de régler le litige à l'amiable ») : `projet_section_portrait_v7.md` (`port-p3-2019`, `port-p3-refus`, `fm-echec`, `port-attribution-2019`). Ce fichier porte sur la seconde moitié : la fin invoquée. Travaux antérieurs : `lien_2015_2019_objectif_etranger_v1.md` ; `legal/pont/expose_par3_2019.md`, seconde proposition ; synthèse 18.7, 18.57, 18.63.
+
+## 2. Position du demandeur (30 décembre 2026, 14 h 49)
+
+« comment prétendre que ce sont les interet des enfants qui furent défendu quand le portrait de leur situation fut sciemment modifié »
+
+Définition proposée : « La substitution d'intérêt constitue une manifestation particulière du problème d'agence. Elle survient lorsqu'un parent exploite l'asymétrie d'information dont il bénéficie relativement à la situation de son enfant pour faire reconnaître comme nécessaire à la protection de celui-ci une mesure qu'il sait dépourvue de la justification invoquée, dont l'enfant supporte le coût et dont le parent retire un avantage personnel. »
+
+## 3. La définition, élément par élément
+
+| Élément | Appui | Force |
+|---|---|---|
+| Asymétrie d'information | Le portrait porte sur la vie familiale ; le jugement est rendu sur le témoignage de la défenderesse et les pièces, le demandeur étant en défaut | Forte |
+| Mesure présentée comme servant l'enfant | Requête, § 66 (« meilleur intérêt des enfants ») ; déclaration de 2019, § 3 (« droits ») | Forte ; « protection » ne convient qu'au courriel de 2013 |
+| Justification invoquée que le parent sait absente | `port-vie-commune`, `port-connaissance` ; écrits du 11 janvier et du 16 septembre 2016 | Forte pour les §§ 6 et 15 à 17 ; inférence à présenter comme telle |
+| Coût pour l'enfant | Moins de temps avec le père ; `port-garde-cout` | Appréciable ; à concilier avec A48 |
+| Avantage personnel du parent | Préférence exprimée dès 2013 | Faible : email-295 (« Ma vie aurait été bien plus simple en garde partagée ») et email-267 (« je n'ai pas ce que je t'ai demandé non plus ») |
+
+## 4. Ce que 2019 ajoute
+
+La déclaration est signée après les deux écrits de 2016. En 2015, la connaissance se déduit de la vie commune. En 2019, la défenderesse a déjà écrit avoir demandé le retrait du passage et avoir donné d'autres raisons à son refus. Elle affirme pourtant, sans réserve, que la saisine visait les droits des enfants.
+
+## 5. Décisions proposées
+
+1. **« Dépourvue de la justification invoquée » : à garder tel quel.** Compatible avec A48 : la garde a pu convenir pour une autre raison.
+2. **Deux démonstrations, dans l'ordre (P334).** D'abord le portrait affirmé et su inexact ; il suffit à répondre au § 3. Ensuite la substitution d'intérêt, qui demande en plus une finalité.
+3. **Avantage personnel :** dans la demande, « sa préférence » ; dans la doctrine, au choix du demandeur. Décision antérieure (18.57, 18.63) : la définition n'en dépend pas.
+4. **« Problème d'agence », « asymétrie d'information » :** doctrine seulement (décision du 11 décembre). Dans la demande : le parent parle pour l'enfant, et le Tribunal dépend de ce qu'il lui dit.
+5. **« Sciemment modifié » :** dans la demande, « un portrait qu'elle savait inexact », comme thèse.
+
+## 6. Objections
+
+- **« Il pouvait contester. »** Son défaut explique que personne n'ait corrigé le portrait ; il ne le rend pas exact (synthèse 13.3).
+- **« La pension est un droit des enfants. »** Fondée en partie : la requête demandait aussi une pension, et le versement était réduit depuis novembre 2015. La thèse vise donc la garde et le portrait qui la soutient, non toute la requête.
+- **« Elle croyait agir pour eux. »** La croyance peut porter sur le régime, non sur les faits vécus qu'elle décrit.
+- **Me Ayoub :** autrice de la déclaration de 2019, non de la requête. On n'établit pas qu'elle savait le portrait inexact. Elle connaissait les négociations de 2015, qu'elle avait menées.
+
+## 7. Texte proposé (non accepté)
+
+1. « La déclaration de 2019 ne dit pas quels droits des enfants la saisine visait. »
+2. « Le jugement du 14 janvier 2016 est rendu sur le témoignage de la défenderesse et les pièces versées au dossier, en l'absence du demandeur. »
+3. « Le demandeur soutient que le Tribunal ne pouvait apprécier l'intérêt des enfants qu'à partir de la situation qui lui était décrite. »
+4. « Avant de signer la déclaration de 2019, la défenderesse avait écrit au demandeur, le 11 janvier 2016, avoir demandé le retrait d'une partie du portrait et, le 16 septembre 2016, avoir refusé la garde partagée pour d'autres raisons ({§port-retrait}, {§port-raisons-2016}). »
+5. « La déclaration n'en fait pas mention. »
+6. « Le demandeur soutient qu'on ne fait pas valoir les droits d'un enfant en présentant au Tribunal un portrait de sa situation que l'on sait inexact. L'intérêt des enfants sert alors à faire reconnaître un régime que la justification donnée ne soutient pas ({§port-connaissance}, {§port-portrait-fidele}). »

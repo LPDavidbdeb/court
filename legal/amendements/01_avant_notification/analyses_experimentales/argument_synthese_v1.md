@@ -1628,3 +1628,6 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - **P670 :** la réserve de 18.122 (« si sa sœur le lui rappelait ») supposait une observation dont rien n'atteste l'existence. Retirée.
 - **V7, dernière version avant l'assemblage :** 223 paragraphes. M1 à M8 appliquées (M2 en partie) ; aucune étiquette retirée. Six paragraphes ajoutés à la section : toutes les accusations, leur concordance avec le courriel de 2013, l'évaluation faite à l'offre, les deux mots d'août, la garde devenue indiquée et son coût. Onze paragraphes forment un volet distinct sur le courriel du 11 juin 2013, à transférer à l'axe du plan.
 - **À l'assemblage :** 28 regroupements (rapport v6, section 5) ; fusion du volet avec l'axe du plan ; `port-bonne-foi` à garder ou non.
+
+### 18.124 Le § 3 de 2019, seconde moitié : « faire valoir les droits de nos enfants » (demandeur, 30 décembre 2026, 14 h 49)
+Débat ouvert dans `argument_par3_2019_v1.md` : définition de la substitution d'intérêt, éprouvée élément par élément ; ce que 2019 ajoute ; objections ; texte proposé, non accepté.

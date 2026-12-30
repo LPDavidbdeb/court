@@ -543,6 +543,7 @@
 | P669 | 29 déc., 17 h 02 | **La semaine de juillet 2012.** Exacte. « ce qui est me semble improbable c est que Me Ayoub se souviennent de cette semaine […] non rien n'a jamais ete dis sur l'interaction entre ma présence et les comportement d,Alexia » | **Retenu** : témoignage et argument de vraisemblance ; synthèse 18.122. |
 | P670 | 30 déc., 9 h 34 | **« Rappeler quoi ? »** « l'idée vient de Me Ayoub, pas d'Élise » | **Retenu** (A49). La réserve « sa sœur le lui avait rappelé » est retirée : rien n'indique qu'Élise ait jamais fait cette observation. |
 | P671 | 30 déc., 9 h 34 | **Dernière version, puis la suite.** « produisons une derniere version de l'argument, nous y reviendrons a l,assemblage finale pour l'élaguer et passons au suivant » | **Fait :** `projet_section_portrait_v7.md`. Les 28 regroupements attendent l'assemblage. |
+| P672 | 30 déc., 14 h 49 | **§ 3 de 2019 : les droits des enfants et la substitution d'intérêt.** « comment prétendre que ce sont les interet des enfants qui furent défendu quand le portrait de leur situation fut sciemment modifié » ; définition de la substitution d'intérêt (problème d'agence, asymétrie d'information, justification sue absente, coût pour l'enfant, avantage du parent). | **Retenu** (A50) ; `argument_par3_2019_v1.md`. L'avantage personnel demeure l'élément le plus faible (18.57, 18.63). |
 
 ---
 
