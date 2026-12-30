@@ -28,7 +28,7 @@ Les numéros C renvoient au [registre des débats](02_registre.md). Les [sources
 
 ## III. Sincérité · sections 6 à 11
 
-**§ 8 · C-006 · Question ouverte.** Au sein du seul courriel de 2013, des visites fréquentes peuvent se tenir sans coucher. L’objection du père oblige cependant à considérer aussi le point de comparaison choisi par Me Ayoub, la fin de semaine sur deux, puis les horaires offerts en 2015. Les écrits décrivent précisément comment la routine s’établirait. On n’y trouve pas de condition expresse de sécurité pour autoriser des nuitées. Reste à déterminer si deux régimes successifs étaient déjà anticipés et si les nuitées étaient exclues pour protéger l’enfant.
+**§ 8 · C-006 · Examen initial clos.** Au sein du seul courriel de 2013, des visites fréquentes peuvent se tenir sans coucher. L’objection du père oblige cependant à considérer aussi le point de comparaison choisi par Me Ayoub, la fin de semaine sur deux, puis les horaires offerts en 2015. Les écrits décrivent précisément comment la routine s’établirait. On n’y trouve pas de condition expresse de sécurité pour autoriser des nuitées. Reste à déterminer si deux régimes successifs étaient déjà anticipés et si les nuitées étaient exclues pour protéger l’enfant.
 
 **§ 9 · C-007 · P-4 et P-5.** Pendant la cohabitation, le père situe les restrictions au chalet et dans sa famille. L’échange du 30 juin porte à la fois sur les soins nocturnes, la destination et des activités communes possibles. L’index photographique distingue un séjour à Cape Cod sans Alexia en juin et un séjour avec les enfants en août. Il faudra établir les conditions d’accompagnement avant d’en déduire une variation de la confiance accordée au père.
 
@@ -40,11 +40,23 @@ Les numéros C renvoient au [registre des débats](02_registre.md). Les [sources
 
 **§ 13 · C-010 et C-011 · P-38 et P-116.** Le 20 avril 2020, Me Ayoub déplore le « temps perdu » et reproche au père de s’attacher à un courriel ancien. La ressemblance avec le reproche de 2016 mérite examen. Le texte laisse ouverts le courriel visé et la période considérée. Compter les deux reproches comme deux confirmations indépendantes de la même cause serait prématuré.
 
-**§ 14 · Arbitrage réservé.** Pour chaque sœur et chaque date, confronter danger réel sincèrement perçu, erreur sincère, réévaluation, exagération consciente et invention consciente. Identifier séparément ce que chacune pouvait observer, ce qu’elle a communiqué et les mesures qu’elle contrôlait. Une discordance en 2015 ne date pas à elle seule une connaissance en 2013.
+**§ 14 · C-016 à C-018 · Arbitrage du 30 décembre 2026.** Le corpus rend peu convaincante la persistance, de 2013 à 2015, d’une même appréciation générale excluant toute nuitée. Ce jugement porte sur la continuité d’une position imputée. Il n’établit pas ce que chacune savait faux en juin 2013. La bonne foi demeure le point de départ. Les faits, la qualification de violence et la prédiction d’une intervention de la DPJ doivent être distingués.
+
+**§ 14 a · Élise.** Le 30 juin, elle distingue les nuits à la maison du séjour au chalet. Elle conjecture un retard dans la réponse du père. Cela étaye davantage une préoccupation circonscrite, éventuellement erronée, qu’une invention intégrale. L’opposition à une nuit au chalet existait déjà en mars 2012 pour un motif de santé rapporté. Les offres de 2015 et le reproche de 2016 mettent en difficulté une interdiction durable fondée sur un risque inchangé. Ils ne permettent pas de lui attribuer la qualification exacte employée par sa sœur.
+
+**§ 14 b · Me Ayoub.** Le ¶ 4 prévoit un avantage de continuité et le ¶ 7 une conséquence hostile. Le projet de procédure est explicite. Son dépôt en 2013 n’est pas établi. Le ¶ 4 énumère concrètement l’âge et la disponibilité parmi les motifs à plaider. La mobilisation en justice de la violence demeure inférée. L’exagération consciente mérite examen mais aucun renseignement précis tenu pour faux par l’autrice n’a été isolé.
+
+**§ 14 c · Résultat commun.** Ni la cessation déclarée des accusations ni l’apparition de la routine ne constituent deux expériences indépendantes du départ. Celui-ci modifie à la fois le milieu de vie et l’utilité d’une procédure de relocalisation. La preuve soutient l’existence d’une stratégie de garde. Elle ne rend pas plus probable que son contraire la fabrication consciente par l’une ou l’autre sœur. Elle ne démontre pas davantage que la violence a eu lieu.
 
 ## IV. Justification du régime · sections 12 à 14
 
 **§ 15 · P-9, P-16 à P-20.** Trois questions demandent des réponses distinctes. Le danger était-il sincèrement tenu pour réel ? Les autres considérations justifiaient-elles les limites proposées ? Ces limites protégeaient-elles les enfants contre le danger invoqué ? La comparaison de l’âge, de la routine, de la prématurité et de la disponibilité historique reste à faire. Une pluralité de motifs peut être cumulative.
+
+**§ 15 a · C-015.** Les §§ 4–6 de P-19 expliquent les frictions en partie par une implication qualifiée de minimale. Les §§ 14–17 invoquent notamment une disponibilité rare pour expliquer le refus du partage. Le § 14 situe ce refus dès la rupture. La routine de deux mois décrite en avril est nécessairement postérieure. Le refus a pu contribuer à la produire. Les décisions du père en avril ne prouvent pas son consentement initial et peuvent avoir contribué à son maintien.
+
+**§ 15 b · Contrôle suivant.** Distinguer trois assertions vérifiables, soit la rareté de la disponibilité, l’intensité des soins et le caractère seulement subsidiaire de l’aide. Une participation inférieure à 50 % n’établit aucune des trois à elle seule. Examiner séparément les années avant juin 2013 et la période allant de juin 2013 au 23 février 2015.
+
+**§ 15 c · C-019.** Le père rapporte une restriction durable des nuitées à son initiative pendant environ cinq ans, avec deux nuits distinctes à domicile pendant une hospitalisation. La discussion de mars 2012 confirme qu’un désaccord sur le chalet précède le courriel de juin 2013. Elle ne prouve pas une interdiction générale. Examiner si la justification de restrictions antérieures a changé en 2013, puis ce qui distingue ces séjours des nuitées proposées en 2015. Pour mesurer l’implication, distinguer les soins dispensés au domicile des occasions de partir seul avec les enfants.
 
 ## V. Hypothèse de substitution d’intérêt · sections 15 à 17
 
