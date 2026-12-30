@@ -1623,3 +1623,8 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 - *Limites :* Me Ayoub n'avait pas à s'en souvenir si sa sœur le lui rappelait ; les temps du verbe sont au passé ; l'audience proposée précède le départ.
 - *Texte proposé (axe 2), à la place de celui de 18.121 :* « Le demandeur devait s'absenter une semaine à compter du 15 juin 2013. Le courriel, écrit quatre jours plus tôt, ne précise pas la semaine visée. Le demandeur soutient qu'il s'agit vraisemblablement de celle qui venait, et que les effets sur Alexia y sont donc décrits avant d'avoir pu être observés. Selon lui, la défenderesse ne lui a jamais parlé de tels effets. »
 - « Fabriquer » demeure exclu : le texte énonce le fait qui permettrait au tribunal de conclure. La semaine de 2012 doit être connue de l'avocat.
+
+### 18.123 Version 7 (30 décembre 2026, 9 h 34)
+- **P670 :** la réserve de 18.122 (« si sa sœur le lui rappelait ») supposait une observation dont rien n'atteste l'existence. Retirée.
+- **V7, dernière version avant l'assemblage :** 223 paragraphes. M1 à M8 appliquées (M2 en partie) ; aucune étiquette retirée. Six paragraphes ajoutés à la section : toutes les accusations, leur concordance avec le courriel de 2013, l'évaluation faite à l'offre, les deux mots d'août, la garde devenue indiquée et son coût. Onze paragraphes forment un volet distinct sur le courriel du 11 juin 2013, à transférer à l'axe du plan.
+- **À l'assemblage :** 28 regroupements (rapport v6, section 5) ; fusion du volet avec l'axe du plan ; `port-bonne-foi` à garder ou non.

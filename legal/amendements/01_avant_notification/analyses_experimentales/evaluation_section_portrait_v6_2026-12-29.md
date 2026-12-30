@@ -224,3 +224,7 @@ Le ¶ 132 reste pour limiter le constat aux écrits examinés, le ¶ 166 pour A4
 
 - Le reproche de 2016 vise toutes les accusations antérieures au départ, non la seule du 30 juin 2013, qui en est un exemple daté (A45).
 - Le courriel du 11 juin attribue à Élise ses préférences de garde. La violence conjugale, la conclusion de la DPJ et le plan y sont énoncés par Me Ayoub à sa propre voix, et elle en explique l'utilité (A46). Détail et textes proposés : synthèse 18.119.
+
+### État au 30 décembre 2026
+
+La v7 (`projet_section_portrait_v7.md`) applique M1 à M8, M2 en partie, et les précisions du demandeur (P659 à P671). Les 28 regroupements sont reportés à l'assemblage final, à la demande du demandeur.
