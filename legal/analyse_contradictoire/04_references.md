@@ -1,0 +1,44 @@
+# 04 — Références juridiques et probatoires
+
+[00 · Tableau de bord](README.md)  ·  [01 · Inventaire](01_inventaire.md)  ·  [02 · Registre](02_registre.md)  ·  [03 · Démonstration](03_demonstration.md)  ·  **04 · Références**
+
+**30 décembre 2026 · État des sources.** Le contrôle porte sur les transcriptions du [dépôt au 30 décembre](https://github.com/LPDavidbdeb/court/tree/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal). Les annotations des fiches expriment une analyse. Elles ne valent ni témoignage indépendant ni constat du tribunal. Les identifiants des courriels permettent de retrouver les passages malgré les changements de cote.
+
+## Pièces du premier débat
+
+| Date et source | Extrait ou donnée contrôlée | Vérification restante |
+|---|---|---|
+| 11 juin 2013 · [P-2](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/piece_pdf-1.md) ¶ 3–5 | « Alexia vie dans la violence conjugale depuis sa naissance. » Puis « tout intervenant de la Dpj pourra arriver à la conclusion que sa sécurité et son développement sont compromis. » | Comparer au PDF. « pourra » exprime une possibilité. Aucune conclusion de la DPJ n’est produite par cet extrait. |
+| 11 juin · [P-2](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/piece_pdf-1.md) ¶ 4–7 | « on accorde des droits d'accès sans coucher au père » et « une routine s'instaure entre toi et les enfants ». | Distinguer demande envisagée, résultat prédit et mesure obtenue. Numéros de paragraphes ajoutés par la fiche. |
+| 30 juin · [P-4](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/piece_thread-109.md), 443–448 | Élise, 444 — « Tu m'as fais sentir des choses en 11 ans par ta façon d'agir que jamais je ne m'étais faire faire par personne et je te voir le faire a Alexia... » | Récupérer le début de la discussion. L’appel nocturne supposé est une conjecture. Le lieu et les sorties en famille sont aussi discutés. |
+| 16–17 juin et 11–16 août 2013 · [P-5, bordereau](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/bordereau_pieces.md) | Cape Cod sans Alexia en juin puis avec les deux enfants en août selon l’index. | Vérifier P-5.1 à P-5.6, les adultes présents, les motifs et la durée. Les photos seules n’établissent ni refus ni responsabilité exclusive des soins. |
+| 23 février et 27 avril 2015 · [P-9](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/piece_pdf-3.md) C2–C4 | Départ situé « le ou vers le 23 février 2015 ». Proposition de deux périodes par semaine, trois nuitées par quinzaine. | Le père qualifie son départ de volontaire. Distinguer offre et exercice. Comparer la lettre du père P-7 et sa réponse P-10. |
+| 13 août · [P-16](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/piece_pdf-5.md) art. 6–7 | Projet non signé. « Dimanche 16h00 à Mardi matin directement à l'école et/ou la garderie ». | Vérifier les pages originales, l’horaire ordinaire et ses exceptions. Ne pas assimiler décompte des nuits et pourcentage juridique de garde. |
+| 2–3 septembre · [P-17](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/piece_pdf-6.md) d) et [P-18](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/piece_pdf-7.md) | Progression acceptée en principe. Me Ayoub juge « prématuré à ce stade-ci d'entrevoir l'aménagement d'une garde partagée dès février 2016 ». | Vérifier la réponse complète et les annexes. La quantité lue par reconnaissance optique dans la phrase suivante est incertaine. |
+| 19 novembre · [P-19](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/piece_document-1.md) §§ 3, 6, 14–18, 20–26 | La requête invoque la disponibilité historique du père. Le § 3 porte sur des procédures et ententes déterminées. | Vérifier la date 19/27 novembre. Le § 3 ne règle pas l’existence d’un signalement. |
+| 11 janvier 2016 · [P-20](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/piece_thread-12_email-16.md) | Élise rapporte une question sur le partage à 50 % et une demande de retrait. | Rattacher d’abord au § 6 relatif à Alexia. Vérifier à quel moment la correction aurait été demandée. |
+| 16 septembre · [P-22](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/piece_thread-6_reconstruction.md), 8, 306 et 6 | « Peu importe mes accusations du passé » et « je ne t'ai jamais accusé de rien depuis que tu es parti ». | Identifier les accusations visées. Confronter la réponse du père, courriel 7, et les échanges antérieurs. |
+| 16 septembre · [P-112](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/piece_thread-6_reconstruction.md), 267 et 304 | « une garde avec visites multiples par semaine ». Le second message questionne l’assimilation des pères à des nounous. | La reconstruction contient 47 messages. Le bordereau répartit les messages entre plusieurs liasses. Ne pas attribuer toute la reconstruction à P-22. |
+| 17–20 avril 2020 · [P-38](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/piece_thread-4_email-330.md) et [P-116](https://github.com/LPDavidbdeb/court/blob/d27ef4ce106284cc55f81d54af67b8860ab7a170/legal/piece_thread-4_email-4.md), courriel 4 | « Dommage tout ce temps perdu! Tes enfants ont besoin que tu sois dans leur vie et toi tu préfères t'accrocher à un courriel qui date d'environ 5 ans… » | Vérifier le fil non abrégé. Le 17 avril porte sur les revenus. P-2 précède la réponse de presque sept ans. L’identité du courriel reste ouverte. |
+
+## Droit québécois · textes et questions d’application
+
+| Disposition | Usage dans le raisonnement | Limite |
+|---|---|---|
+| [C.c.Q.](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991), art. 7, 33 et 2805 | Bonne foi présumée, exercice des droits et intérêt de l’enfant. | Vérifier chaque version historique. La bonne foi ne démontre ni le caractère minimal des mesures ni le rôle causal du danger. |
+| Même code, art. 2803–2804 et 2846–2849 | Distinguer fait prouvé, fait inféré, prépondérance et indices graves, précis et concordants. | Un même courriel cité dans plusieurs notes reste une source unique. |
+| Même code, art. 1457 et 587.1 | Distinguer faute, préjudice et causalité. Pour les aliments, considérer besoins de l’enfant et facultés des parents. | Un changement de temps parental n’identifie pas automatiquement un avantage financier net. |
+| [Ancien C.p.c.](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-25), art. 4.2 et 46 | En 2013, distinguer proportionnalité procédurale et pouvoir de sauvegarde. | Vérifier la version à la date et les dispositions familiales applicables. L’art. 4.2 ne fixe pas un test de restriction minimale des nuitées. |
+| [C.p.c. actuel](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-25.01), art. 51–54 | Identifier l’acte de procédure, l’usage contesté et le remède demandé. Un bénéfice personnel réalisé ne figure pas parmi les conditions expresses de l’art. 51. | Examiner le droit transitoire. Un conseil privé ne suffit pas à établir un abus de procédure. |
+| [Ancien Code de déontologie des avocats](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1,%20r.%203), art. 2.01.01, 3.02.01 c), 3.02.04 et 4.02.01 a) | Administration de la justice, intégrité, conseil objectif et conduite procédurale. | Établir le rôle exact de l’avocate en juin 2013. Distinguer le conseil donné à sa sœur de la représentation ultérieure. |
+
+## Jurisprudence à valider avant citation
+
+| Référence | État et contrôle requis |
+|---|---|
+| Droit de la famille — 112708, 2011 QCCS 4597, §§ 27–29 | [Source secondaire](https://www.verreaudufresneavocats.com/publications/droit-de-la-famille/ordonnance-sauvegarde-droit-de-la-famille/). Retrouver la décision intégrale et comparer changement de garde et première mesure à la séparation. |
+| Droit de la famille — 091541, 2009 QCCA 1268 | [Piste doctrinale](https://archipel.uqam.ca/5610/1/M12886.pdf#page=13). Vérifier le § 56 et l’intitulé V.P. c. C.F. avant utilisation. |
+| Association de médiation familiale du Québec c. Bouvier, 2021 CSC 54 | [Texte de la Cour suprême](https://decisions.scc-csc.ca/scc-csc/scc-csc/en/19119/1/document.do). Vérifier la portée de l’exception au privilège selon la finalité de chaque production. |
+| 2018 QCCA 1045 | Référence non établie. Ne lui attribuer aucune proposition. |
+
+Avant toute production, contrôler séparément confidentialité, privilège, provenance et admissibilité, notamment pour P-2 et les négociations. Pour chaque décision validée, consigner la date, la formation, le paragraphe, le lien primaire, la proposition, les faits distinctifs et le traitement ultérieur.
