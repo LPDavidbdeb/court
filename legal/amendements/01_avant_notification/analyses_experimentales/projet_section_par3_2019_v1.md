@@ -12,7 +12,7 @@
 
 1. Au paragraphe 23, elle affirme : « Tous les faits allégués dans la présente sont vrais. » (`legal/piece_document-3.md`). {#da19-vrais}
 
-1. *Le paragraphe 3 contient deux affirmations : la cause de la saisine et sa fin.* La cause, le refus attribué au demandeur, est examinée à la section du portrait ({§port-p3-refus..fm-echec}). La fin est examinée ici. {#da19-deux}
+1. *Le paragraphe 3 contient deux affirmations : la cause de la saisine et sa fin.* La cause, le refus attribué au demandeur, est examinée ailleurs ({§port-p3-refus..fm-echec}). La fin est examinée ici. {#da19-deux}
 
 1. *Le demandeur soutient qu'on ne fait pas valoir les droits d'un enfant en présentant au Tribunal un portrait de sa situation que l'on sait inexact* ({§da19-tribunal}, {§da19-savait}, {§da19-these}). {#da19-annonce}
 
@@ -54,7 +54,7 @@
 
 #### La préférence présentée comme l'intérêt des enfants
 
-1. *La garde demandée correspond à une préférence de la défenderesse, écrite dès juin 2013 par Me Ayoub et confirmée par elle en septembre 2016* ({§port-regime-2013..port-regime-2016}). {#da19-preference}
+1. *La garde demandée correspond à une préférence de la défenderesse, écrite dès juin 2013 par Me Ayoub, puis par la défenderesse elle-même en septembre 2016* ({§port-regime-2013..port-regime-2016}). {#da19-preference}
 
 1. Le demandeur soutient que l'intérêt des enfants a ainsi servi à faire reconnaître cette préférence, au moyen d'une justification que la défenderesse savait inexacte ({§da19-savait..da19-silence}, {§da19-preference}, {§port-portrait-fidele}). {#da19-these}
 
