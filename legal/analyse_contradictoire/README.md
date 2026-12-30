@@ -1,12 +1,12 @@
 # 00 — Tableau de bord
 
-**Reprendre à la section 6 · D-006 · démonstration § 8**
+**Reprendre à la section 13 · D-015 et D-019 · démonstration §§ 15 a à 15 c**
 
-Quelle fonction Me Ayoub attribue-t-elle aux accès sans coucher dans le courriel du 11 juin 2013 ? Vérifier d’abord si le texte décrit une précaution de sécurité, une modalité liée à l’âge ou une prévision judiciaire. Examiner ensuite si le régime souhaité supposait déjà des nuitées.
+Les soins pendant la cohabitation étaient-ils minimaux ou seulement subsidiaires ? Examiner séparément les soins ordinaires, les soirées et les nuitées hors domicile. Commencer par les mercredis de 2010 et les soirs de danse de 2011 et 2014.
 
 **00 · Tableau de bord**  ·  [01 · Inventaire](01_inventaire.md)  ·  [02 · Registre](02_registre.md)  ·  [03 · Démonstration](03_demonstration.md)  ·  [04 · Références](04_references.md)
 
-**Bilan du 30 décembre 2026.** Sur 20 sections, 4 sont retenues pour le travail, 7 restent provisoires, 1 est en discussion et 8 restent à entreprendre. Le registre conserve 14 débats. Aucune conclusion finale sur la sincérité des deux sœurs.
+**Bilan du 30 décembre 2026 · v2.** Sur 20 sections, 4 sont retenues, 2 ont fait l’objet d’un premier arbitrage, 9 sont provisoires, 1 est en discussion et 4 restent à entreprendre. Les 19 débats sont indexés. La stratégie de garde est documentée. La fabrication consciente en 2013 demeure non établie pour chacune des deux sœurs.
 
 ## Progression
 
@@ -19,15 +19,15 @@ Le statut indique où en est la discussion. La colonne « Appui » distingue l�
 | 3 · Situation alléguée | Retenue | C-003 · inférence limitée | Séparer les connaissances des deux sœurs. |
 | 4 · Préférence de garde | Retenue | C-004 · écrits | Distinguer fréquence, durée et nuitées. |
 | 5 · Urgence et routine | Provisoire | C-005 · inférence | Isoler le motif de l’urgence des modalités. |
-| 6 · Deux régimes dans P-2 | En discussion | C-006 · tension | Lire ¶ 3 à 7 ensemble. Éprouver les explications de l’absence de coucher. |
-| 7 · Conduites contemporaines | Provisoire | C-007 · indices mixtes | Documenter chalet, vacances, accompagnateurs et soins. |
+| 6 · Deux régimes dans P-2 | Examen clos | C-006 | Réouvrir sur une justification précise des couchers. |
+| 7 · Conduites contemporaines | Provisoire | C-007 et C-019 | Comparer les nuitées demandées, refusées, réalisées et imposées par nécessité. |
 | 8 · Cessation des accusations | Provisoire | C-008 · chronologie | Identifier les accusations visées en septembre 2016. |
 | 9 · Nuitées proposées | Provisoire | C-009 · horaires | Distinguer offres, accords et nuits réalisées. |
 | 10 · Reproches rétrospectifs | Provisoire | C-010 et C-011 | Identifier le courriel ancien et les soins pendant la cohabitation. |
-| 11 · Sincérité de chacune | À entreprendre | §§ 4–14 | Comparer H1 à H5 séparément pour chacune. |
-| 12 · Motifs successifs | À entreprendre | P-2, P-9, P-16 à P-19 | Dater chaque justification. |
-| 13 · Validité de chaque motif | À entreprendre | P-19 et P-20 | Vérifier exactitude, portée et suffisance. |
-| 14 · Stabilité du résultat | À entreprendre | C-004 | Tester cumul des motifs et substitution. |
+| 11 · Sincérité de chacune | Examen clos | C-016 à C-019 | Fausseté consciente non établie pour chacune. Réouvrir sur pièce nouvelle. |
+| 12 · Motifs successifs | Provisoire | C-015 | Distinguer motif contemporain et justification rétrospective. |
+| 13 · Validité de chaque motif | En discussion | C-015 et C-019 | Tester P-19 §§ 4–6, 14–17 par période et par tâche. |
+| 14 · Stabilité du résultat | Provisoire | C-004 et C-018 | Distinguer préférence stable et exécution intentionnelle du plan. |
 | 15 · Production de la routine | Provisoire | C-012 · causalité | Reconstituer les occasions de soins. |
 | 16 · Problème d’agence | Provisoire | C-013 et C-014 · modèle | Distinguer intérêt, coût, préférence et gain. |
 | 17 · Rôle de chacune | À entreprendre | Auteurs et destinataires | Séparer information, conseil, décision et exécution. |
@@ -49,7 +49,7 @@ H3 peut suivre H1 ou H2. Traiter séparément les comportements, la qualificatio
 
 ## Comment poursuivre
 
-- **Reprenons** — Relire D-006, le § 8 et P-2. Formuler la meilleure objection étayée.
+- **Reprenons** — Examiner D-015 et D-019 avec les §§ 15 a à 15 c. Reconstituer les occasions de soins et ce qui en déterminait la répartition.
 
 - **Consolide** — Ajouter l’arbitrage au registre, mettre à jour les paragraphes concernés, les sources et la ligne de progression. Reporter la version en Markdown dans le [dossier GitHub](https://github.com/LPDavidbdeb/court/tree/main/legal/analyse_contradictoire).
 
@@ -58,3 +58,5 @@ H3 peut suivre H1 ou H2. Traiter séparément les comportements, la qualificatio
 ## Journal des versions
 
 **30 décembre 2026 · v1.** Première consolidation rétrospective. Inventaire initial conservé et relié. Les sections 1 à 5 figurent aux §§ 1 à 7 de la démonstration. La suite reste ouverte. Les Pages sont le lieu de discussion. Chaque sauvegarde GitHub est une copie datée, sans synchronisation automatique.
+
+**30 décembre 2026 · v2.** Première lecture des sections 6 et 11 close. D-015 à D-019 couvrent le récit de rupture, H1 à H5, la portée cumulative et les restrictions rapportées pendant la cohabitation. Le débat sur la sincérité pourra être rouvert si le contrôle factuel modifie une prémisse.
