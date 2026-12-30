@@ -34,6 +34,10 @@ La déclaration est signée après les deux écrits de 2016. En 2015, la connais
 4. **« Problème d'agence », « asymétrie d'information » :** doctrine seulement (décision du 11 décembre). Dans la demande : le parent parle pour l'enfant, et le Tribunal dépend de ce qu'il lui dit.
 5. **« Sciemment modifié » :** dans la demande, « un portrait qu'elle savait inexact », comme thèse.
 
+6. **Décision du demandeur (30 décembre 2026, 14 h 54 ; P673) :** « avantage personnel » devient « sa préférence » dans la demande.
+
+**Définition ajustée, pour la section de droit :** « Un parent substitue sa préférence à l'intérêt de l'enfant lorsqu'il se sert de ce que le Tribunal dépend de lui pour connaître la situation de cet enfant, afin de faire reconnaître, au nom de son intérêt, une mesure qu'il sait dépourvue de la justification invoquée, et dont l'enfant supporte le coût. » (proposée, non acceptée)
+
 ## 6. Objections
 
 - **« Il pouvait contester. »** Son défaut explique que personne n'ait corrigé le portrait ; il ne le rend pas exact (synthèse 13.3).
@@ -41,7 +45,7 @@ La déclaration est signée après les deux écrits de 2016. En 2015, la connais
 - **« Elle croyait agir pour eux. »** La croyance peut porter sur le régime, non sur les faits vécus qu'elle décrit.
 - **Me Ayoub :** autrice de la déclaration de 2019, non de la requête. On n'établit pas qu'elle savait le portrait inexact. Elle connaissait les négociations de 2015, qu'elle avait menées.
 
-## 7. Texte proposé (non accepté)
+## 7. Texte proposé (repris et développé dans `projet_section_par3_2019_v1.md`)
 
 1. « La déclaration de 2019 ne dit pas quels droits des enfants la saisine visait. »
 2. « Le jugement du 14 janvier 2016 est rendu sur le témoignage de la défenderesse et les pièces versées au dossier, en l'absence du demandeur. »

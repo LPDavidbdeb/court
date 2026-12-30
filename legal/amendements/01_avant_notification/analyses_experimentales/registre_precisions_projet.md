@@ -544,6 +544,7 @@
 | P670 | 30 déc., 9 h 34 | **« Rappeler quoi ? »** « l'idée vient de Me Ayoub, pas d'Élise » | **Retenu** (A49). La réserve « sa sœur le lui avait rappelé » est retirée : rien n'indique qu'Élise ait jamais fait cette observation. |
 | P671 | 30 déc., 9 h 34 | **Dernière version, puis la suite.** « produisons une derniere version de l'argument, nous y reviendrons a l,assemblage finale pour l'élaguer et passons au suivant » | **Fait :** `projet_section_portrait_v7.md`. Les 28 regroupements attendent l'assemblage. |
 | P672 | 30 déc., 14 h 49 | **§ 3 de 2019 : les droits des enfants et la substitution d'intérêt.** « comment prétendre que ce sont les interet des enfants qui furent défendu quand le portrait de leur situation fut sciemment modifié » ; définition de la substitution d'intérêt (problème d'agence, asymétrie d'information, justification sue absente, coût pour l'enfant, avantage du parent). | **Retenu** (A50) ; `argument_par3_2019_v1.md`. L'avantage personnel demeure l'élément le plus faible (18.57, 18.63). |
+| P673 | 30 déc., 14 h 54 | **« Avantage personnel » devient « sa préférence » dans la demande.** « oui » | **Retenu.** Appliqué dans `projet_section_par3_2019_v1.md` (23 paragraphes). |
 
 ---
 

@@ -1631,3 +1631,4 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 
 ### 18.124 Le § 3 de 2019, seconde moitié : « faire valoir les droits de nos enfants » (demandeur, 30 décembre 2026, 14 h 49)
 Débat ouvert dans `argument_par3_2019_v1.md` : définition de la substitution d'intérêt, éprouvée élément par élément ; ce que 2019 ajoute ; objections ; texte proposé, non accepté.
+- **P673 (14 h 54) :** « sa préférence » remplace « avantage personnel ». Section rédigée : `projet_section_par3_2019_v1.md`, 23 paragraphes, à lire par le demandeur.
