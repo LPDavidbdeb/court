@@ -2,9 +2,9 @@
 
 [00 · Tableau de bord](README.md)  ·  [01 · Inventaire](01_inventaire.md)  ·  **02 · Registre**  ·  [03 · Démonstration](03_demonstration.md)  ·  [04 · Références](04_references.md)
 
-**Version 1 · 30 décembre 2026.** Chaque débat D conserve la proposition, la meilleure objection identifiée et son appui. La conclusion C de même numéro indique sa portée et ce qui permettrait de la rouvrir. Les identifiants restent stables. Voir [les extraits et leurs limites](04_references.md).
+**Version 2 · 30 décembre 2026.** Chaque débat D conserve la proposition, la meilleure objection identifiée et son appui. La conclusion C de même numéro indique sa portée et ce qui permettrait de la rouvrir. Les identifiants restent stables. Voir [les extraits et leurs limites](04_references.md).
 
-**Point de reprise · D-006.** La question ouverte est de savoir quelle fonction les couchers remplissent dans P-2. Les entrées postérieures éclairent ce débat sans le trancher.
+**Reprise · Section 13, C-015 et C-019.** Vérifier les soins avant d’en inférer la cause. D-016 et D-017 comparent H1 à H5. D-018 clôt la première lecture de la section 11. D-019 précise la chronologie.
 
 ## D-001 · Bonne foi et mesure minimale
 
@@ -74,9 +74,9 @@
 
 **Objection et appui.** Prise isolément, la fréquence des visites ne commande aucune nuitée. Une offre de 2015 ne détermine pas à elle seule le contenu exact d’une préférence de 2013.
 
-**C-006 · En cours · tension.** P-2 explique le passage à une routine et ne définit aucune condition d’assouplissement liée au risque. La contradiction stricte dépend de la fonction des couchers et du contenu de la destination.
+**C-006 · Examen initial clos.** Le ¶ 4 décrit un résultat anticipé. Le ¶ 5 attribue une préférence à Élise. Des visites multiples sans coucher sont possibles. La lacune concerne la justification d’une évolution vers les nuitées offertes en 2015. Le ¶ 6 autorise l’idée d’un accord à tout moment, sans en préciser les garanties. Le ¶ 7 explicite un avantage hostile lié au calendrier. Ni l’un ni l’autre n’établit la fabrication.
 
-**Contrôle ou réouverture.** Reprise prioritaire. Comparer ce qui est prédit, demandé ou souhaité, puis examiner séparément les ¶ 6 et 7.
+**Réouverture.** Rechercher une pièce contemporaine rattachant expressément l’absence de coucher au risque et les conditions de sa levée. Voir C-017.
 
 ## D-007 · Chalet, vacances et cohabitation
 
@@ -174,8 +174,76 @@
 
 **Contrôle ou réouverture.** Distinguer ce modèle de la preuve du préjudice et de la causalité pour chaque réparation demandée.
 
+## D-015 · Les deux usages de la participation alléguée
+
+**Sections 12 à 15 · P-2, P-4, P-7 à P-10, P-19 §§ 4–8 et 14–18, P-20 et P-22**
+
+**Proposition du père.** Les restrictions auraient contribué à limiter sa prise en charge. En novembre, les mots « En effet » rattachent l’implication dite minimale aux frictions (§§ 4–6) et l’indisponibilité historique au refus du partage (§§ 14–17). La même caractérisation remplirait ainsi deux fonctions. Le message 8 de septembre 2016 écarte la pertinence des accusations pour expliquer les soins durant la vie commune.
+
+**Objection.** P-19 évoque d’autres difficultés aux §§ 7–8. Le jeune âge demeure invoqué. L’omission de la violence n’équivaut pas à une négation. Une restriction documentée en 2013 ne peut expliquer à elle seule la période 2009–2012. Une part inférieure à la moitié ne démontre ni une implication minimale ni une disponibilité rare.
+
+**C-015 · Retenue pour la structure du récit, causalité ouverte.** Le texte attribue deux rôles à l’implication paternelle alléguée. Sa réalité et ses causes demandent deux contrôles distincts. La routine de deux mois invoquée le 27 avril ne pouvait expliquer le refus dès la rupture rapporté au § 14. Le refus contribue à la routine. Le départ volontaire, les positions du père des 7 et 27 avril et les conditions matérielles empêchent d’en attribuer tous les effets à une seule personne. Le départ volontaire est la version du père.
+
+**Réouverture et suite.** Section 13. Évaluer d’abord les soins durant la vie commune, par période et par tâche. Si un déficit subsiste, rechercher les occasions empêchées, les refus et les autres causes. Ne pas assimiler soins antérieurs et horaire de garde ultérieur.
+
+## D-016 · Arbitrage sur la sincérité d’Élise
+
+**Section 11 · P-4, P-5, P-9, P-16, P-19, P-22, P-112 et comparaison du 3 mars 2012**
+
+**Thèse examinée.** Élise aurait employé le registre de la sécurité pour limiter les contacts, puis reproché au père d’avoir tenu compte de ses propos. Le changement de justification coïnciderait avec le départ et le maintien de la garde maternelle.
+
+| Hypothèse | Appréciation pour Élise |
+|---|---|
+| H1 · Danger réel et sincérité | P-4 décrit une inquiétude et une observation revendiquée. L’épisode nocturne est formulé comme une supposition. Ces propos ne vérifient pas la réalité du danger. |
+| H2 · Erreur sincère | Le raisonnement sur l’appel nocturne offre un exemple concret d’interprétation incertaine. La distinction entre maison et chalet est explicite. Rien ne démontre toutefois que tous les faits évoqués soient faux. |
+| H3 · Réévaluation | Le départ et l’âge évoluent. Le message 295 mentionne la capacité croissante des enfants à s’exprimer et les difficultés de communication. Cela éclaire la progression, sans documenter une disparition du risque lié au père. |
+| H4 · Exagération consciente | Le reproche du message 8 et les offres de nuitées pèsent contre une dangerosité générale tenue pour inchangée. Il manque un énoncé précis qu’Élise savait amplifié. La formulation de P-2 est celle de sa sœur. |
+| H5 · Invention consciente | Le résultat désiré et la chronologie donnent une utilité possible à l’accusation. La preuve examinée ne montre pas qu’Élise ait inventé un événement ni transmis sciemment une version fausse avant le 11 juin. |
+
+**C-016 · Arbitrage de travail.** Une inquiétude circonstanciée, éventuellement erronée, explique mieux les détails de P-4 que l’hypothèse d’une fabrication intégrale. La réalité du danger demeure indéterminée entre H1 et H2. H3 peut compléter ces scénarios. H4 et H5 ne sont pas retenues au vu du dossier examiné. Les offres de 2015 fragilisent surtout l’idée d’une interdiction générale et durable de nuitées pour raison de sécurité.
+
+**Élément susceptible de modifier l’arbitrage.** Un échange contemporain précisant ce qu’Élise savait de l’épisode, les motifs des restrictions ou ses instructions sur les nuitées. Les onze ans décrivent son expérience alléguée. Ils ne prouvent pas une observation d’Alexia pendant onze ans.
+
+## D-017 · Arbitrage sur la sincérité de Me Ayoub
+
+**Section 11 · P-2 ¶ 3–7, P-9, P-16 à P-19 et P-116**
+
+**Thèse examinée.** Me Ayoub aurait conçu une allégation pour donner au plan sa justification d’urgence. Le départ rendait ensuite inutile le recours à cette justification pour obtenir la relocalisation. La routine prévue est effectivement invoquée en avril.
+
+| Hypothèse | Appréciation pour Me Ayoub |
+|---|---|
+| H1 · Danger réel et sincérité | P-2 relie l’environnement familial à l’état d’Alexia et décrit une possible conclusion de la DPJ. Il ne donne ni constat indépendant ni inventaire d’incidents. |
+| H2 · Erreur sincère | Les observations sur le sommeil et l’opposition peuvent avoir reçu une interprétation excessive. Le courriel ne révèle pas la totalité des renseignements reçus. |
+| H3 · Réévaluation | L’urgence de faire partir le père perd son objet au départ. Les lettres ultérieures décrivent une progression. Elles n’explicitent pas une réévaluation de la violence. |
+| H4 · Exagération consciente | C’est l’hypothèse adverse la plus sérieuse. Le ton catégorique sur la violence, le précédent recherché et l’intérêt de gâcher les vacances signalent une visée stratégique. Ils ne montrent pas ce qu’elle savait inexact. |
+| H5 · Invention consciente | La cohérence du plan avec la suite lui donne une plausibilité instrumentale. P-2 conseille de présenter des observations et évoque la DPJ. Aucune instruction de fabriquer un fait n’y est identifiée. |
+
+**C-017 · Arbitrage de travail.** La recherche d’un avantage procédural est explicite. L’existence de cette stratégie est mieux étayée que la fabrication ou l’amplification consciente de l’allégation. Une conviction sincère et une recherche d’avantage peuvent coexister. Impossible de départager H1 et H2 sur ce que savait Me Ayoub. H3 reste partielle. H4 et H5 ne franchissent pas le seuil retenu pour conclure à une fausseté consciente.
+
+**Ce qui changerait l’issue.** Un renseignement porté à sa connaissance avant P-2 et incompatible avec les faits avancés, des instructions de fabrication ou une pièce reliant explicitement la suppression du motif à sa seule perte d’utilité. Le message de 2020 n’identifie pas avec certitude P-2.
+
+## D-018 · C-018 · Appréciation cumulative et règle de clôture
+
+**Retenu.** Le départ satisfait un préalable du plan. La routine est invoquée après avoir été anticipée. Les nuits proposées évoluent sans condition de sécurité explicite dans les clauses examinées. L’implication alléguée du père joue deux rôles dans P-19. Ces rapprochements justifient de vérifier les motifs et leur exactitude.
+
+**Limite déterminante.** Le même départ peut réduire l’exposition conjugale et supprimer l’utilité d’une demande de relocalisation. Le même projet de garde explique plusieurs offres. Ces éléments se recoupent. Les reproches de 2016 et de 2020 ont des objets inégalement identifiés. Les additionner comme confirmations indépendantes surestimerait la preuve.
+
+**Clôture de la première lecture.** L’hypothèse persistante d’un risque général incompatible avec toute nuitée est fragilisée. La fausseté consciente en 2013 n’est établie pour aucune sœur. Il n’en découle aucune constatation de violence réelle. Réouvrir seulement sur une preuve nouvelle ou une erreur d’analyse identifiée.
+
+## D-019 · Antériorité des restrictions rapportées par le père
+
+**Section 7 et sections 13 à 15 · Témoignage précisé le 30 décembre 2026.** Le père rapporte que, pendant environ cinq ans de vie familiale, il n’a jamais pu organiser une nuit seul avec les enfants, au chalet ou en vacances. Il attribue cette situation à un contrôle exercé par la mère. La portée de ce récit est distincte de celle des deux nuits au domicile familial pendant une hospitalisation, discutées en P-4.
+
+**Contrôle documentaire.** Les discussions de mars 2012 et de juin 2013 attestent des objections à deux projets. Santé invoquée en 2012, puis contexte familial, lieu et sécurité en 2013. Elles ne suffisent pas à prouver cinq années de refus systématiques. Une absence de nuitée peut aussi correspondre à une absence de demande. Distinguer les demandes découragées d’avance, les refus explicites et les autres obstacles.
+
+**C-019 · Antériorité partiellement corroborée.** Le désaccord sur une nuit au chalet précède P-2. Si la restriction générale est corroborée, les accusations de 2013 auraient pu la maintenir, la renforcer ou modifier sa justification. Elles ne peuvent en expliquer seules l’origine. L’offre ultérieure de nuits hors domicile requiert alors une comparaison avec une pratique plus ancienne. Cette précision renforce l’examen de la continuité sans établir une invention consciente.
+
+**Contrôle suivant.** Pour chaque occasion, relever date, lieu, initiative, accompagnateurs, réponse, raison donnée et résultat. Comparer avec les soins du soir au domicile. L’absence de séjour nocturne ne mesure pas la contribution totale aux soins.
+
 ## Historique des arbitrages
 
 **30 décembre 2026 · v1.** Les corrections de vocabulaire et de période ont été intégrées en C-003 et C-010. La lecture exclusivement indirecte a perdu du poids. La réserve sur la compatibilité logique des visites et de l’absence de couchers demeure en C-006. L’exigence d’un avantage réalisé a été retirée de la définition en C-014.
+
+**30 décembre 2026 · v2.** C-006 est clos pour la première lecture. D-015 à D-018 conservent les nouveaux débats et les décisions séparées. Le passage à la section 13 est une priorité de travail, sans constat judiciaire.
 
 Pour rouvrir une conclusion, ajouter à son entrée une note datée indiquant l’élément nouveau, l’ancienne lecture, le nouvel arbitrage et les paragraphes concernés de la démonstration. Conserver les deux versions.
