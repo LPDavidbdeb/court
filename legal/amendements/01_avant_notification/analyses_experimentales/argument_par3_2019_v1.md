@@ -73,6 +73,6 @@ La déclaration est signée après les deux écrits de 2016. En 2015, la connais
 3. la garde à la mère était devenue indiquée pour une autre raison (A48) : le traitement a pu convenir, sans rendre le diagnostic vrai ;
 4. la gravité : une chimiothérapie donnée à un enfant sain est sans commune mesure avec des accès réduits. La comparaison évoque la maltraitance médicale, écartée en 18.57.
 
-**Usage :** doctrine et réflexion ; hors de la demande.
+**Déjà acquis :** P532 (11 décembre, « la chimiothérapie sans cancer ») et synthèse 18.55 (27 décembre, le médecin et les faux symptômes). **Usage, selon 18.55 :** le médecin à qui l'on rapporte des symptômes inexacts, pour la plaidoirie ou la section de droit ; ni cancer, ni syndrome nommé.
 
 **Texte proposé (non accepté), après `da19-these` :** « Le demandeur soutient que la personne qui donne au Tribunal une description qu'elle sait inexacte ne peut invoquer la mesure obtenue pour établir qu'elle défendait l'intérêt de l'enfant. » Appui : le paragraphe 4 de la déclaration de 2019 invoque le jugement aussitôt après le paragraphe 3. Ne vise pas la validité du jugement, que le demandeur ne conteste pas.
