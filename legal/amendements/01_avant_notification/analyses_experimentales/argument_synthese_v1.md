@@ -1644,3 +1644,4 @@ Débat ouvert dans `argument_par3_2019_v1.md` : définition de la substitution d
 Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des restrictions (§§ 20, 21) et en tait la cause ; le jugement en reprend l'horaire. À trancher : le lien indirect entre la présence des parents et la réduction de septembre 2016 (corrigerait M6).
 - **P679 et P680 (15 h 07) :** réserve sur le témoignage levée (email-6) ; réponse à l'objection du silence favorable ; réduction de 2016 tranchée, v7 corrigée (224 paragraphes). Pièce relevée : la pension de 820 $ compense déjà « des accès limités ».
 - **P681 (15 h 12) :** assurances collectives, §§ 6 g) et 7 de 2019 : couverture par le père jusqu'en juin 2018, double régime dès 2016 au plus tard ; dossier `argument_par7_2019_v1.md`.
+- **P682 à P684 (15 h 21) :** transmission de 2016 incomplète ; critère de la couverture disponible ; retrait des enfants possible en principe dès le régime privé de la mère (RAMQ, 7.3).

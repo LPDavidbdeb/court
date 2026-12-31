@@ -27,7 +27,8 @@ Dossier de débat ouvert le 31 décembre 2026. Rien n'est appliqué aux blocs.
 2. **« Les frais de santé qui ne sont pas couverts par les assurances » (§ 7) :** avec deux régimes, ce qui n'est pas couvert est ce qui reste après les deux. Exemple : séance de psychologue de 110 $, 55 $ payés par la Croix Bleue ; en juillet 2015, le régime du père remboursait 88 $ sur 110 $. Le solde de 55 $ pouvait donc être couvert, sous réserve des règles de coordination et des plafonds du contrat.
 3. **La défenderesse connaissait ce mécanisme.** Le 3 août 2016, elle propose elle-même qu'il « puisse[] réclamer la différence » à ses assurances. Le 7 octobre, elle lui donne l'adresse de l'assureur.
 4. **La déclaration n'en dit rien.** Elle ne mentionne ni la couverture par le père jusqu'en juin 2018, ni les deux régimes.
-5. **Période du § 7 :** « deux dernières années », soit d'octobre 2017 à octobre 2019. Selon lui, le régime du père couvrait encore les enfants pendant les huit premiers mois environ.
+5. **Le critère est la couverture disponible, non l'usage (demandeur, 15 h 21 ; P683).** « ce que Élise a décidé est sans importance, c'est ce qu'elle pouvait faire qui compte. » « Pas couverts par les assurances » décrit ce que les contrats couvrent. Un frais couvert mais non réclamé reste un frais couvert. L'absence de paiement en 2017 ne contredit donc pas la thèse. Reste à prouver que la couverture était en vigueur : attestation de l'assureur.
+6. **Période du § 7 :** « deux dernières années », soit d'octobre 2017 à octobre 2019. Selon lui, le régime du père couvrait encore les enfants pendant les huit premiers mois environ.
 
 ## 4. Correction à nos propres documents
 
@@ -35,8 +36,8 @@ Dossier de débat ouvert le 31 décembre 2026. Rien n'est appliqué aux blocs.
 
 ## 5. Limites
 
-1. **Il a reçu les relevés le 7 octobre 2016.** Soldes : 512,84 $. La défense dira qu'il n'a rien réclamé. Réponse : il avait demandé les deux documents (« les 2 ») ; les « coupons » annoncés n'ont pas été trouvés. Aucun écrit trouvé où il relance.
-2. **2017 : aucune prestation payée pour les enfants au régime du père.** Cela concorde avec l'absence de reçus transmis, mais empêche d'écrire qu'elle s'est servie de ses assurances jusqu'en 2018. L'usage est documenté jusqu'au 16 mai 2016, la tentative jusqu'au 5 août 2016.
+1. **Relevés du 7 octobre 2016 : transmission incomplète (demandeur, 15 h 21 ; P682).** Elle avait demandé quoi fournir ; il avait répondu « les 2 ». Elle envoie les relevés seuls et écrit, pour les reçus, « en général tu n'en as pas besoin ». Vérifié : les deux relevés ne donnent ni le nom ni le numéro de permis du professionnel. La demande n'a donc pas été complétée. Reste : soldes de 512,84 $ ; aucun écrit trouvé où il lui signale le numéro manquant après le 7 octobre ; l'exigence du numéro par l'assureur est à documenter (formulaire de réclamation).
+2. **2017 : aucune prestation payée pour les enfants au régime du père.** Cela concorde avec l'absence de reçus transmis, mais empêche d'écrire qu'elle s'est servie de ses assurances jusqu'en 2018 (sans effet sur la thèse : voir section 3, point 5). Seul fait qui touche la disponibilité : le 5 août 2016, l'assurance « ne passe pas à la pharmacie ». L'usage est documenté jusqu'au 16 mai 2016, la tentative jusqu'au 5 août 2016.
 3. **23 février 2016 :** le demandeur écrit « Fuck tes factures, t'as un budget » (Gmail 1530ff2eff7fef96). La défense s'en servira pour dire que demander était inutile. Contexte : camps de jour, vacances et activités. Le même jour, il écrit : « Les frais particuliers ce sont les frais médicaux » : il reconnaît que ceux-ci relèvent du jugement. À lui soumettre.
 4. **11 avril 2019 :** la liste indique « Frais de psychologie » 1 907 $, « Remboursement 50% », 953 $, et « Frais Orthèses Nicolas » 700 $. La défense peut y voir une demande dans la période. Réponse : liste fournie à sa demande, approximative, sans reçus ; le jugement exige des « pièces justificatives ».
 5. **Primes :** ne pas chiffrer ni réclamer la part de la mère. Le fait répond à « seule », rien de plus. Le sens de « quote-part […] de l'assurance médicale collective » au jugement est à faire valider par l'avocat.
@@ -49,7 +50,7 @@ Dossier de débat ouvert le 31 décembre 2026. Rien n'est appliqué aux blocs.
 4. Du 25 février 2015 au 16 mai 2016, l'assureur du demandeur paie seize demandes au nom des enfants (`legal/piece_pdf-63.md`, `legal/piece_pdf-64.md`).
 5. Au plus tard le 22 mars 2016, les enfants sont aussi couverts par le régime de la défenderesse (`legal/piece_assurances_2016_2018.md`).
 6. Le 3 août 2016, la défenderesse demande au demandeur s'il lui faut les reçus ou son relevé « pour que tu puisses réclamer la différence à tes assurances ». Il répond : « les 2 ».
-7. Le 7 octobre 2016, elle transmet deux relevés et écrit : « je vais te scanner les coupons ». Selon le demandeur, il n'a pas reçu ces reçus. *(à confirmer)*
+7. Le 7 octobre 2016, elle transmet deux relevés et écrit : « je vais te scanner les coupons mais en général tu n'en as pas besoin ». Les relevés n'indiquent ni le nom ni le numéro de permis du professionnel. Selon le demandeur, ce numéro lui était nécessaire pour réclamer.
 8. La déclaration du 21 octobre 2019 ne mentionne ni la couverture par le régime du demandeur, ni l'existence des deux régimes.
 9. *Le demandeur soutient que la défenderesse n'a pas assumé seule les frais de santé des enfants.*
 
@@ -57,3 +58,19 @@ Dossier de débat ouvert le 31 décembre 2026. Rien n'est appliqué aux blocs.
 
 - Assureur : attestation des dates de couverture de chaque enfant, de la naissance à 2018 ; relevé de 2018 ; règles de coordination.
 - Banque Nationale : talons de paie montrant les primes ; date de fin des avantages.
+
+## 8. Pouvait-il retirer les enfants de son assurance ? (question du demandeur, 15 h 21 ; P684)
+
+Source : RAMQ, *Info assurance médicaments*, janvier 2015, section 7 et 7.3 (art. 18.1 de la Loi sur l'assurance médicaments), https://www.ramq.gouv.qc.ca/sites/default/files/documents/info-ass-med-janvier-2015.pdf. Le texte de la loi en vigueur en 2015 n'a pas pu être relu (LégisQuébec inaccessible) : validation par l'avocat.
+
+| Période | Règle | Hypothèse du demandeur |
+|---|---|---|
+| Vie commune | L'adhérent à un régime privé couvre ses enfants, sauf s'ils sont déjà couverts par un autre régime | Confirmée |
+| Après le départ, tant que la mère n'a pas de régime privé | Les enfants sont domiciliés chez elle ; si elle relève du régime public, c'est l'autre parent, tenu à un régime privé, qui couvre les enfants | Confirmée |
+| Dès que la mère a un régime privé (au plus tard le 22 mars 2016) | L'obligation revient d'abord au parent chez qui l'enfant est domicilié | Infirmée : la loi ne l'obligeait plus nécessairement à les garder |
+
+- **Coordination :** aucune source lue n'exige le consentement de l'autre parent. Il faut que l'enfant soit couvert ailleurs, ce qui suppose en pratique une vérification auprès de l'autre parent. Preuve exigée : contrat de l'employeur.
+- **Portée :** médicaments seulement. Psychologue et dentiste relèvent du contrat.
+- **Effet favorable :** après mars 2016, il n'a pas retiré les enfants, alors que la loi ne l'y obligeait plus nécessairement. Ne pas dire « volontairement » sans son témoignage.
+- **Conséquence probatoire :** la règle ne prouve pas la couverture jusqu'en juin 2018. L'attestation reste nécessaire.
+- **À corriger au moment de la section de droit :** les notes 8 et 16 de `blocs/par56_58_assurances.md` disent qu'il ne pouvait pas retirer les enfants, sans distinguer les périodes. Pour la requête de 2015, la règle dépend de la date où la mère a eu accès à un régime privé.
