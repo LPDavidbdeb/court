@@ -1633,3 +1633,4 @@ Le réviseur, invité à prendre connaissance de l'argument, retient l'inversion
 Débat ouvert dans `argument_par3_2019_v1.md` : définition de la substitution d'intérêt, éprouvée élément par élément ; ce que 2019 ajoute ; objections ; texte proposé, non accepté.
 - **P673 (14 h 54) :** « sa préférence » remplace « avantage personnel ». Section rédigée : `projet_section_par3_2019_v1.md`, 23 paragraphes, à lire par le demandeur.
 - **P674 (20 h 34) :** « leur besoin », invoqué après coup et auprès du père seulement ; deux paragraphes ajoutés à la section (25).
+- **P675 et P676 (20 h 37 à 20 h 40) :** le faux diagnostic ; elle ne croit pas à ce qu'elle présente. Trois paragraphes ajoutés à la section (28).

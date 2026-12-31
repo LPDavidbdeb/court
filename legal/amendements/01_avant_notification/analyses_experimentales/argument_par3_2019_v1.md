@@ -68,11 +68,17 @@ La déclaration est signée après les deux écrits de 2016. En 2015, la connais
 **Ce que l'analogie ajoute :** le coût. Une mesure coûteuse pour l'enfant n'est dans son intérêt que si la situation qui la justifie existe.
 
 **Où elle cède :**
-1. elle suppose que la mère *sait* ; si elle y croit, c'est une erreur de bonne foi : tout repose sur `port-connaissance` ;
+1. elle suppose que la mère *sait*. Réponse du demandeur (P676) : la discordance entre les moyens et la fin, tout au long des actes, montre qu'elle n'y croit pas ; elle s'ajoute à `port-connaissance` ;
 2. le père pouvait parler au Tribunal (réponse : synthèse 13.3) ;
 3. la garde à la mère était devenue indiquée pour une autre raison (A48) : le traitement a pu convenir, sans rendre le diagnostic vrai ;
 4. la gravité : une chimiothérapie donnée à un enfant sain est sans commune mesure avec des accès réduits. La comparaison évoque la maltraitance médicale, écartée en 18.57.
 
 **Déjà acquis :** P532 (11 décembre, « la chimiothérapie sans cancer ») et synthèse 18.55 (27 décembre, le médecin et les faux symptômes). **Usage, selon 18.55 :** le médecin à qui l'on rapporte des symptômes inexacts, pour la plaidoirie ou la section de droit ; ni cancer, ni syndrome nommé.
 
-**Texte proposé (non accepté), après `da19-these` :** « Le demandeur soutient que la personne qui donne au Tribunal une description qu'elle sait inexacte ne peut invoquer la mesure obtenue pour établir qu'elle défendait l'intérêt de l'enfant. » Appui : le paragraphe 4 de la déclaration de 2019 invoque le jugement aussitôt après le paragraphe 3. Ne vise pas la validité du jugement, que le demandeur ne conteste pas.
+**Texte ajouté au projet (`da19-mesure`) :** « Le demandeur soutient que la personne qui donne au Tribunal une description qu'elle sait inexacte ne peut invoquer la mesure obtenue pour établir qu'elle défendait l'intérêt de l'enfant. » Appui : le paragraphe 4 de la déclaration de 2019 invoque le jugement aussitôt après le paragraphe 3. Ne vise pas la validité du jugement, que le demandeur ne conteste pas.
+
+## 9. Elle ne croit pas à ce qu'elle présente (demandeur, 30 décembre 2026, 20 h 40 ; P676)
+
+- **Ce que la discordance établit directement :** les raisons données ne déterminaient pas les mesures proposées (`port-dim-liste`, `port-dim-these`).
+- **Le pas suivant, vers le portrait de novembre 2015 :** la rare disponibilité ne figure dans aucune lettre de 2015, et le projet d'août confiait au père des nuitées et les retours à l'école ou à la garderie. L'acte contredit la raison.
+- **Limites :** (1) les lettres et le projet sont de Me Ayoub, au nom de sa sœur : les rattacher à la défenderesse par le mandat ; elle dit elle-même « Les options que je t'ai envoyé » (email-295) ; (2) la défense lira le projet comme une ouverture vers un père jusque-là peu disponible ; (3) la discordance, seule, montre une raison qui ne commande pas la mesure ; jointe à la vie commune, elle porte sur la croyance ; (4) P505 : rien n'est tiré de sa conduite au sujet de ses craintes.

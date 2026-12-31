@@ -547,6 +547,7 @@
 | P673 | 30 déc., 14 h 54 | **« Avantage personnel » devient « sa préférence » dans la demande.** « oui » | **Retenu.** Appliqué dans `projet_section_par3_2019_v1.md` (23 paragraphes). |
 | P674 | 30 déc., 20 h 34 | **« Leur besoin », invoqué après coup.** « elle invoque leur besoins apres avoir présenté une déformation de leur réalité au tribunal, donc a quelle point est elle préocupé par leur besoin? est du « posturing » » | **Retenu** (A51) : l'ordre et l'auditoire. « Posture » hors du texte. Ajouté : `da19-besoin`, `da19-besoin-these`. |
 | P675 | 30 déc., 20 h 37 | **Le faux diagnostic.** « si une mere pretend devant le médecin que l enfant est atteint d'un cancer et en supposant […] que le médecin n'ait que le témoignage de la mere comme source d'information, la mere peut elle ensuite opposé le trauitement de chimoitherapie a l'intert de » [message interrompu] | **Retenu comme raisonnement** ; prolonge P547. Principe tiré, sans la comparaison : voir `argument_par3_2019_v1.md`, section 8. Texte proposé, non accepté. |
+| P676 | 30 déc., 20 h 40 | **Elle ne croit pas à ce qu'elle présente.** « la mere ne croit pas a ce qu'elle présente, c'est ce qui est éatblit par la doscordance entre les moyens et la fin présente tout au long des actes posé » | **Retenu** (A53) ; prolonge A26 et A38. Répond à la limite 1 de P675. Ajouté : `da19-discordance`, `da19-discordance-these`, `da19-mesure`. |
 
 ---
 
