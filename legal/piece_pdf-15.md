@@ -42,6 +42,9 @@ Le tribunal retient que **« Monsieur n'a aucun revenu »** ; suspension de la p
 Le dossier est **reporté au 21 octobre 2019** — date à laquelle la **déclaration assermentée (§6.3, etc.) est signée** ([faits_par6-3_2019.md](faits_par6-3_2019.md)) et où le défendeur envoie son courriel de contestation B-12 ([piece_thread-121_email-486.md](piece_thread-121_email-486.md)).
 
 ### C4 — Rétablissement des communications demandé par le juge (⚠️ hors PV)
+
+> ⚠️ **À corriger (31 décembre 2026, P677).** Gmail montre que la communication directe reprend le 19 octobre 2018, puis en janvier, février et mai 2019. La question de la juge sur la reprise des communications se situe plus vraisemblablement à l'audience du 26 octobre 2018 (plumitif, entrée 35) ; à confirmer par l'enregistrement. Voir `chronologie_communications_2016_2019_v1.md`.
+
 Selon le déroulement de l'audition, le juge a **demandé le rétablissement de la communication** entre les parties (rompue depuis le 26 sept. 2016 — [piece_thread-5_email-5.md](piece_thread-5_email-5.md)), ce qui a été fait. **Cette demande n'est pas transcrite au PV** ; elle figurerait à l'**enregistrement de l'audition** (disponible au besoin). → **À confirmer par l'enregistrement** avant d'en faire un fait plaidable ; sert d'**endpoint** à la période de cessation (26 sept. 2016 → 27 sept. 2019).
 
 ---

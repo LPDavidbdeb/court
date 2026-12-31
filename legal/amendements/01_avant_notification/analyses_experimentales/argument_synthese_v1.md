@@ -1634,3 +1634,8 @@ Débat ouvert dans `argument_par3_2019_v1.md` : définition de la substitution d
 - **P673 (14 h 54) :** « sa préférence » remplace « avantage personnel ». Section rédigée : `projet_section_par3_2019_v1.md`, 23 paragraphes, à lire par le demandeur.
 - **P674 (20 h 34) :** « leur besoin », invoqué après coup et auprès du père seulement ; deux paragraphes ajoutés à la section (25).
 - **P675 et P676 (20 h 37 à 20 h 40) :** le faux diagnostic ; elle ne croit pas à ce qu'elle présente. Trois paragraphes ajoutés à la section (28).
+
+### 18.125 « En l'absence de communication, il n'y a pas de demande » (demandeur, 31 décembre 2026, 14 h 52)
+- **Vérifié dans Gmail :** deux ans sans courriel direct, du 15 octobre 2016 au 19 octobre 2018. Le souvenir est exact en substance ; la reprise est d'octobre 2018, non de septembre 2019.
+- **Portée :** §§ 6 c) et 7 de la déclaration de 2019. Décisif pour la première année visée au § 7 ; pour la seconde, l'argument devient : aucune demande accompagnée de reçus.
+- **Pièce défavorable à exposer :** la liste de frais du 11 avril 2019. **À corriger :** § 132 de la demande déposée. Détail : `chronologie_communications_2016_2019_v1.md`.
