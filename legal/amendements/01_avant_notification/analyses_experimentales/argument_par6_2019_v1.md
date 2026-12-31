@@ -21,24 +21,41 @@ La requête décrit donc **l'effet** des restrictions et en tait **la cause**. L
 
 1. **Les accusations, non la violence, font partie de la réalité des enfants.** Le demandeur conteste la violence ; il invoque l'existence des accusations et leur effet sur les accès.
 2. **« Violence conjugale » : mots de Me Ayoub (11 juin 2013).** Pour la défenderesse, écrire « ses accusations » (A46).
-3. **« Cachées au juge » :** la requête n'en parle pas (`ax1-requete-2015`). Le contenu du témoignage du 14 janvier 2016 est inconnu. Écrire « la requête ne les mentionne pas » ; enregistrement à obtenir.
+3. **Les accusations n'ont pas été abordées devant le Tribunal (demandeur, 15 h 07 ; P679).** ~~Écrire seulement « la requête ne les mentionne pas »~~ : réserve levée. Quatre appuis concordants :
+   - la requête n'en parle pas (`ax1-requete-2015`) ;
+   - la défenderesse écrit elle-même, le 16 septembre 2016 : « je ne t'ai jamais accusé de rien depuis que tu es parti » (`piece_thread-6_email-6.md`), ce qui couvre l'audience du 14 janvier 2016 ;
+   - le jugement n'en fait pas mention et accorde des accès sans condition ni surveillance ;
+   - il « [d]onne acte du consentement de madame à ce que monsieur ait des droits d'accès réguliers ».
+   Forme : « Le demandeur soutient que ces accusations n'ont pas été portées à la connaissance du Tribunal. » L'enregistrement le confirmerait.
 4. **« Non conforme à l'art. 33 » :** se lirait comme une attaque du jugement, que le demandeur ne conteste pas. Écrire que le Tribunal n'a pas pu en tenir compte. Conséquence juridique : avocat.
 5. **Un accès est accordé au père :** le jugement lui « accorde […] des droits d'accès ». Ne pas exercer un droit n'est pas nécessairement désobéir au jugement. Point de droit à vérifier.
 
-## 3. L'objection la plus sérieuse
+## 3. L'objection : « son silence vous a servi » (réponse du demandeur, 15 h 07 ; P679)
 
-« Si elle avait parlé de ces accusations, le Tribunal aurait pu être plus sévère : son silence vous a servi. » **Réponse :** exposées, elles auraient été examinées, puis retenues ou écartées. Tues, elles ont gardé leur effet sans être vérifiées : le père en tenait compte, et le Tribunal l'ignorait.
+- **Ce n'était pas l'objet du processus.** Il n'a pas demandé à être servi ; la défenderesse disait agir pour les droits des enfants. Le silence se mesure à leur intérêt, non à l'avantage d'un parent.
+- **Il appliquait déjà plus de réserve que le jugement n'en demande.** Accès du dimanche en présence de ses parents ; le jugement les accorde sans cette condition.
+- **Si l'intérêt des enfants avait commandé plus de sévérité, il l'aurait accueillie** (témoignage).
+- **Cohérence avec sa demande de garde partagée :** il la proposait parce qu'aucune contre-indication ne lui avait été exposée (A47). Une contre-indication établie aurait changé la réponse. C'est la même règle : le moyen suit l'intérêt des enfants.
+- **S'ajoute :** exposées, les accusations auraient été examinées, puis retenues ou écartées. Tues, elles ont gardé leur effet sans être vérifiées.
 
-Autre objection : il pouvait le dire lui-même au Tribunal. Réponse acquise : synthèse 13.3.
+## 4. La réduction de septembre 2016 (tranché, 15 h 07 ; P680)
 
-## 4. Point à trancher : la réduction de septembre 2016
+1. La réduction est due au travail qu'une rencontre par semaine imposait à sa mère.
+2. Les accès supervisés avaient été mis en place pour maintenir les restrictions d'avant la séparation.
 
-La v7 (`port-dim-manifestation`, M6) dit que le demandeur n'attribue pas cette réduction aux restrictions. Or elle vient de la fatigue de sa mère (A35), et la présence de sa mère vient de la précaution (A34, A42). **Le lien existe, mais il est indirect.** *Texte proposé (non accepté) :* « La réduction de septembre 2016 tient, selon lui, à la disponibilité de sa mère. Cette disponibilité ne comptait que parce que les accès se déroulaient, depuis la séparation, en présence de ses parents. »
+Deux faits distincts. Le second explique pourquoi la disponibilité de sa mère comptait. Appliqué à la v7 : `port-dim-mere-origine`, `port-dim-manifestation`.
+
+## 4 bis. Pièce à retenir : la pension tient déjà compte des accès limités
+
+Formulaire retenu par le Tribunal le 14 janvier 2016, partie 7 : « 820 $ afin de tenir compte des accès limités exercés par le père et des inconvénients que cela entraîne pour la mère » (`legal/piece_pdf-14.md`). Le calcul donnait 764,87 $.
+- **Portée sur le § 6 :** les accès limités ne sont pas un « fait nouveau » en 2019 ; ils étaient connus en janvier 2016 et compensés.
+- **Limite :** en 2016, la fréquence était d'une fois par semaine ; le § 6 a) allègue une fois aux trois semaines. La nouveauté possible est la baisse de fréquence, non l'existence d'accès limités. À vérifier : la fréquence réelle de 2016 à 2019 (témoignage de sa mère, courriels).
 
 ## 5. Texte proposé (non accepté)
 
 1. « Le 26 septembre 2016, la défenderesse écrit au demandeur : « Quand tu seras prêt à respecter le jugement et les prendre chaque dimanche tu m'écriras pour le moment merci de ne plus m'écrire. » »
 2. « Le jugement fixe les accès du dimanche, de 16 h à 20 h. La requête présentait cet horaire comme établi à la demande du demandeur, et l'absence d'accès sans ses parents comme un refus. Elle ne mentionnait ni les accusations de la défenderesse, ni leur effet sur ces accès. »
+   Suite : « Le 16 septembre 2016, la défenderesse écrit : « je ne t'ai jamais accusé de rien depuis que tu es parti ». Le jugement accorde les accès sans condition et n'évoque aucune accusation. »
 3. « Le demandeur soutient que le Tribunal n'a donc pas pu tenir compte de cet élément de la situation des enfants, et que la défenderesse, qui le connaissait, lui reproche l'exercice d'accès dont elle n'avait pas exposé l'origine. »
 
 ## 6. Le refus pendant les congés (§ 6 c))

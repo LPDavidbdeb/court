@@ -1642,3 +1642,4 @@ Débat ouvert dans `argument_par3_2019_v1.md` : définition de la substitution d
 
 ### 18.126 Le reproche de ne pas respecter le jugement (demandeur, 31 décembre 2026, 15 h)
 Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des restrictions (§§ 20, 21) et en tait la cause ; le jugement en reprend l'horaire. À trancher : le lien indirect entre la présence des parents et la réduction de septembre 2016 (corrigerait M6).
+- **P679 et P680 (15 h 07) :** réserve sur le témoignage levée (email-6) ; réponse à l'objection du silence favorable ; réduction de 2016 tranchée, v7 corrigée (224 paragraphes). Pièce relevée : la pension de 820 $ compense déjà « des accès limités ».

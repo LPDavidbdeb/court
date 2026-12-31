@@ -294,6 +294,8 @@
 
 1. Selon le demandeur, il est passé à un dimanche sur deux parce que sa mère, qui préparait le souper lors des accès, trouvait la fréquence d'une fois par semaine trop exigeante vu son âge ({§port-routine-supervision}). {#port-dim-mere}
 
+1. Selon le demandeur, les accès en présence de ses parents avaient été mis en place pour maintenir les restrictions d'avant la séparation. C'est pourquoi leur fréquence dépendait de la disponibilité de sa mère ({§port-restrictions}, {§port-dimanche}, {§port-routine-supervision}). {#port-dim-mere-origine}
+
 1. Selon le demandeur, il n'a pas donné cette raison à la défenderesse. La garde était réglée depuis le jugement du 14 janvier 2016 et, après la requête, il estimait ne plus lui devoir d'explication ({§port-regime}, {§port-incapacite}). {#port-dim-mere-silence}
 
 1. Le même jour, à 16 h 07, la défenderesse lui reproche d'avoir tenu compte de ses accusations pendant la vie commune. Le demandeur en rapproche l'écrit de Me Ayoub, qui rattache en 2020 le temps perdu à l'importance qu'il accorde à un courriel. Il soutient que le principe est le même : on lui reproche d'avoir pris en considération les motifs invoqués pour justifier les contraintes exercées sur les accès des enfants à leur père ({§port-accusations}, {§port-dim-2016}, {§port-2020..port-2020-courriel}). {#port-dim-principe}
@@ -320,7 +322,7 @@
    b) au sujet des visites, le même jour : « les journées ne se reprennent pas », « je ne vois pas ce qui t'empêche de vouloir que ce soit différent » (`legal/piece_thread-6_email-299.md`) ;
    c) en 2020, Me Ayoub : « tout ce temps perdu », « tu préfères t'accrocher à un courriel » ({§port-2020}).
 
-1. Le demandeur soutient que, jusqu'au jugement du 14 janvier 2016, le temps réduit est la manifestation des restrictions qu'il vient de décrire. Il rapproche de cette période les reproches formulés en 2016 et en 2020, sans attribuer à ces restrictions la réduction des visites de septembre 2016 ({§port-dim-effet..port-dim-exercice}, {§port-dim-mots}, {§port-dim-reponse}). {#port-dim-manifestation}
+1. Le demandeur soutient que, jusqu'au jugement du 14 janvier 2016, le temps réduit est la manifestation des restrictions qu'il vient de décrire. Il rapproche de cette période les reproches formulés en 2016 et en 2020. La réduction de septembre 2016 a une cause immédiate différente, le travail que ces rencontres demandaient à sa mère ({§port-dim-mere..port-dim-mere-origine}, {§port-dim-effet..port-dim-exercice}, {§port-dim-mots}, {§port-dim-reponse}). {#port-dim-manifestation}
 
 1. *Un parent peut défendre ouvertement sa préférence.* Le demandeur soutient qu'il ne peut la présenter comme l'intérêt des enfants sans dire en quoi elle le sert ({§fm-subordination}, {§port-preference}). {#port-preference-ouverte}
 
@@ -543,7 +545,7 @@
 
 ## Notes de rédaction
 
-1. **Structure.** La v7 applique les réponses au rapport sur la v6 (M1 à M8 ; M2 en partie) et les positions P659 à P671. Aucune étiquette n'est retirée. Étiquettes nouvelles : `port-accusations-toutes`, `port-concordance`, `port-evaluation-offre`, `port-suite-mots`, `port-garde-indiquee`, `port-garde-cout` et les étiquettes `plan-`. **Les 28 regroupements proposés par le réviseur sont reportés à l'assemblage final** (P671) : tableau à la section 5 de `evaluation_section_portrait_v6_2026-12-29.md`. Retirés dès la v6 : la comparaison des versements de pension (P657) et, avec elle, le rapprochement de l'article 11 du projet et du paragraphe 51.
+1. **Structure.** La v7 applique les réponses au rapport sur la v6 (M1 à M8 ; M2 en partie) et les positions P659 à P671, et P680 (31 décembre). Aucune étiquette n'est retirée. Étiquettes nouvelles : `port-accusations-toutes`, `port-concordance`, `port-evaluation-offre`, `port-suite-mots`, `port-garde-indiquee`, `port-garde-cout` et les étiquettes `plan-`. **Les 28 regroupements proposés par le réviseur sont reportés à l'assemblage final** (P671) : tableau à la section 5 de `evaluation_section_portrait_v6_2026-12-29.md`. Retirés dès la v6 : la comparaison des versements de pension (P657) et, avec elle, le rapprochement de l'article 11 du projet et du paragraphe 51.
 2. **La routine est un moyen (P254, P516).** Elle est ce que les circonstances commanderaient de maintenir, non la raison du refus. `port-routine-appliquee` rapporte ce que le demandeur a appliqué ; il ne dit pas que la routine justifiait le refus.
 3. **Art. 33 C.c.Q. (P627).** Il sert à délimiter ce qui était acceptable et à appuyer le constat que les deux parties le savaient. Il n'est pas invoqué comme fondement d'une réclamation en dommages. Le texte de l'article et la jurisprudence iront dans la section de droit (synthèse 18.86 à 18.92).
 4. **Intention.** `fm-espoir-accord` dit ce qu'un accord *supposait*, non ce que la partie adverse voulait. La bonne foi se présume.
