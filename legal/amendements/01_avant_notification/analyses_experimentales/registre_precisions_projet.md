@@ -546,6 +546,7 @@
 | P672 | 30 déc., 14 h 49 | **§ 3 de 2019 : les droits des enfants et la substitution d'intérêt.** « comment prétendre que ce sont les interet des enfants qui furent défendu quand le portrait de leur situation fut sciemment modifié » ; définition de la substitution d'intérêt (problème d'agence, asymétrie d'information, justification sue absente, coût pour l'enfant, avantage du parent). | **Retenu** (A50) ; `argument_par3_2019_v1.md`. L'avantage personnel demeure l'élément le plus faible (18.57, 18.63). |
 | P673 | 30 déc., 14 h 54 | **« Avantage personnel » devient « sa préférence » dans la demande.** « oui » | **Retenu.** Appliqué dans `projet_section_par3_2019_v1.md` (23 paragraphes). |
 | P674 | 30 déc., 20 h 34 | **« Leur besoin », invoqué après coup.** « elle invoque leur besoins apres avoir présenté une déformation de leur réalité au tribunal, donc a quelle point est elle préocupé par leur besoin? est du « posturing » » | **Retenu** (A51) : l'ordre et l'auditoire. « Posture » hors du texte. Ajouté : `da19-besoin`, `da19-besoin-these`. |
+| P675 | 30 déc., 20 h 37 | **Le faux diagnostic.** « si une mere pretend devant le médecin que l enfant est atteint d'un cancer et en supposant […] que le médecin n'ait que le témoignage de la mere comme source d'information, la mere peut elle ensuite opposé le trauitement de chimoitherapie a l'intert de » [message interrompu] | **Retenu comme raisonnement** ; prolonge P547. Principe tiré, sans la comparaison : voir `argument_par3_2019_v1.md`, section 8. Texte proposé, non accepté. |
 
 ---
 

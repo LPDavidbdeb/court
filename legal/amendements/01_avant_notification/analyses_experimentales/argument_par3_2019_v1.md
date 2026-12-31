@@ -54,3 +54,25 @@ La déclaration est signée après les deux écrits de 2016. En 2015, la connais
 4. « Avant de signer la déclaration de 2019, la défenderesse avait écrit au demandeur, le 11 janvier 2016, avoir demandé le retrait d'une partie du portrait et, le 16 septembre 2016, avoir refusé la garde partagée pour d'autres raisons ({§port-retrait}, {§port-raisons-2016}). »
 5. « La déclaration n'en fait pas mention. »
 6. « Le demandeur soutient qu'on ne fait pas valoir les droits d'un enfant en présentant au Tribunal un portrait de sa situation que l'on sait inexact. L'intérêt des enfants sert alors à faire reconnaître un régime que la justification donnée ne soutient pas ({§port-connaissance}, {§port-portrait-fidele}). »
+
+## 8. Le faux diagnostic (demandeur, 30 décembre 2026, 20 h 37 ; P675)
+
+**Question :** la mère qui déclare au médecin un cancer qu'elle sait inexistant peut-elle ensuite invoquer l'intérêt de l'enfant pour le traitement ? **Réponse :** non.
+
+| Médecin | Tribunal |
+|---|---|
+| Le diagnostic repose sur ce que dit la mère | Le jugement repose sur le témoignage de la défenderesse et ses pièces |
+| Le traitement a un coût, accepté seulement à cause de la maladie | La limite du temps avec le père a un coût, accepté seulement à cause de la situation décrite |
+| La prescription ne prouve pas la maladie | Le jugement ne prouve pas l'exactitude du portrait |
+
+**Ce que l'analogie ajoute :** le coût. Une mesure coûteuse pour l'enfant n'est dans son intérêt que si la situation qui la justifie existe.
+
+**Où elle cède :**
+1. elle suppose que la mère *sait* ; si elle y croit, c'est une erreur de bonne foi : tout repose sur `port-connaissance` ;
+2. le père pouvait parler au Tribunal (réponse : synthèse 13.3) ;
+3. la garde à la mère était devenue indiquée pour une autre raison (A48) : le traitement a pu convenir, sans rendre le diagnostic vrai ;
+4. la gravité : une chimiothérapie donnée à un enfant sain est sans commune mesure avec des accès réduits. La comparaison évoque la maltraitance médicale, écartée en 18.57.
+
+**Usage :** doctrine et réflexion ; hors de la demande.
+
+**Texte proposé (non accepté), après `da19-these` :** « Le demandeur soutient que la personne qui donne au Tribunal une description qu'elle sait inexacte ne peut invoquer la mesure obtenue pour établir qu'elle défendait l'intérêt de l'enfant. » Appui : le paragraphe 4 de la déclaration de 2019 invoque le jugement aussitôt après le paragraphe 3. Ne vise pas la validité du jugement, que le demandeur ne conteste pas.
