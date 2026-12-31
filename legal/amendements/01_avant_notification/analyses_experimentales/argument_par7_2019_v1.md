@@ -71,6 +71,22 @@ Source : RAMQ, *Info assurance médicaments*, janvier 2015, section 7 et 7.3 (ar
 
 - **Coordination :** aucune source lue n'exige le consentement de l'autre parent. Il faut que l'enfant soit couvert ailleurs, ce qui suppose en pratique une vérification auprès de l'autre parent. Preuve exigée : contrat de l'employeur.
 - **Portée :** médicaments seulement. Psychologue et dentiste relèvent du contrat.
-- **Effet favorable :** après mars 2016, il n'a pas retiré les enfants, alors que la loi ne l'y obligeait plus nécessairement. Ne pas dire « volontairement » sans son témoignage.
+- ~~Effet favorable : maintien volontaire après mars 2016~~ **Retiré (demandeur, 15 h 26 ; P685) :** il ne savait pas que la mère avait assuré les enfants. Écrire seulement : il n'a pas annulé leur assurance et n'en a pas empêché l'usage.
 - **Conséquence probatoire :** la règle ne prouve pas la couverture jusqu'en juin 2018. L'attestation reste nécessaire.
 - **À corriger au moment de la section de droit :** les notes 8 et 16 de `blocs/par56_58_assurances.md` disent qu'il ne pouvait pas retirer les enfants, sans distinguer les périodes. Pour la requête de 2015, la règle dépend de la date où la mère a eu accès à un régime privé.
+
+## 9. Le 5 août 2016 et après (demandeur, 15 h 26 ; P685)
+
+| Date | Régime du père | Régime de la mère |
+|---|---|---|
+| 16 mai 2016 | Dernier paiement pour un enfant (Alexia, 79,99 $) | |
+| 5 août 2016, 17 h 26 | Elle écrit que ça « ne passe pas à la pharmacie » | Le même jour : médicaments de Nicolas, 38,47 $ payés sur 48,09 $ |
+| 4 oct. 2016 | Aucun paiement | Médicaments de Nicolas, 32,87 $ payés sur 41,09 $ |
+| Jusqu'au 31 déc. 2017 | Aucun paiement pour les enfants | Inconnu après le 7 octobre 2016 |
+| 2018 | Relevé jamais demandé | Inconnu |
+
+- **Témoignage :** il n'a pas annulé l'assurance des enfants, n'en a pas empêché l'usage et ne savait pas que la mère les avait assurés.
+- **Borne à la connaissance :** les 3 août et 7 octobre 2016, elle lui parle de son relevé d'assurances et le lui transmet. Écrire « il ne le savait pas avant août 2016 », à lui confirmer.
+- **Cause du refus en pharmacie :** inconnue. Elle propose elle-même qu'il « les appelle pour mettre à jour ». Ne pas présumer la cause.
+- **Limite des relevés :** ils portent le statut « Payé » ; une demande refusée n'y paraît pas. À demander : dates de couverture, demandes refusées (dont le 5 août 2016), relevé de 2018.
+- **Texte :** « Le 5 août 2016, la défenderesse demande au demandeur s'il a annulé l'assurance des enfants. Il répond : « Pas que je sache non ». Selon le demandeur, il ne l'a jamais annulée et n'en a jamais empêché l'usage. »

@@ -556,6 +556,7 @@
 | P682 | 31 déc., 15 h 21 | **Relevés de 2016 incomplets.** « Elise m'a poser une question lors de sa transmission et je lui ai répondu que j'avais besoins des deux, dans les fichiers transmis le numéro de pratqieu du professionel n'est pas inscrit » | **Retenu ; vérifié sur les deux relevés** (déjà P312, P313). |
 | P683 | 31 déc., 15 h 21 | **Disponibilité, non usage.** « ce que Élise a décidé est sans importance, c'est ce qu'elle pouvait faire qui compte. » | **Retenu** ; A57 ajusté ; la couverture en vigueur jusqu'en juin 2018 reste à attester. |
 | P684 | 31 déc., 15 h 21 | **Pouvait-il retirer les enfants de son assurance ?** | **Confirmé jusqu'à ce que la mère ait un régime privé ; infirmé ensuite** (RAMQ, janvier 2015, section 7.3) ; aucun consentement exigé dans les sources lues ; section de droit. `argument_par7_2019_v1.md`, section 8. |
+| P685 | 31 déc., 15 h 26 | **Assurance non annulée, double couverture ignorée.** « non je ne savais pas qu'Élise avait assurer les enfants […] Je n'ai pas annulé l'assurance des enfants, comme je ne l'ai pas empeché de les utilisé » | **Retenu** ; thèse du maintien volontaire retirée ; ignorance bornée par les courriels des 3 août et 7 octobre 2016. `argument_par7_2019_v1.md`, section 9. |
 
 ---
 

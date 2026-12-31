@@ -1645,3 +1645,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P679 et P680 (15 h 07) :** réserve sur le témoignage levée (email-6) ; réponse à l'objection du silence favorable ; réduction de 2016 tranchée, v7 corrigée (224 paragraphes). Pièce relevée : la pension de 820 $ compense déjà « des accès limités ».
 - **P681 (15 h 12) :** assurances collectives, §§ 6 g) et 7 de 2019 : couverture par le père jusqu'en juin 2018, double régime dès 2016 au plus tard ; dossier `argument_par7_2019_v1.md`.
 - **P682 à P684 (15 h 21) :** transmission de 2016 incomplète ; critère de la couverture disponible ; retrait des enfants possible en principe dès le régime privé de la mère (RAMQ, 7.3).
+- **P685 (15 h 26) :** assurance jamais annulée ni bloquée ; maintien volontaire retiré ; aucun paiement au régime du père après le 16 mai 2016.
