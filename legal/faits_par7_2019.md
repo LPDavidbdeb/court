@@ -18,6 +18,8 @@
 
 4. Le 21 octobre 2019 (14 h 46), le défendeur écrit à Me Ayoub : « As-tu des preuves qu'Élise m'a fait des demandes répétées à l'effet qu'il y ait des frais médicaux à rembourser ? » et rappelle l'absence de communication depuis le 26 septembre 2016 (source : [piece_thread-120_email-485.md](piece_thread-120_email-485.md)).
 
+> **À corriger (31 décembre 2026, P681) :** le fait 5 est trop large. La défenderesse a transmis deux relevés d'assurance le 7 octobre 2016 ([piece_assurances_2016_2018.md](piece_assurances_2016_2018.md)). Voir `argument_par7_2019_v1.md`, section 4.
+
 5. Aucune demande de remboursement de frais médicaux formulée par la demanderesse, ni aucune transmission de pièces justificatives, n'est documentée au dossier, par quelque canal que ce soit (source : absence au dossier ; [piece_thread-120_email-485.md](piece_thread-120_email-485.md) C1).
 
 6. Aucune réponse de Me Ayoub au courriel B-11 (ni aucune preuve des « demandes répétées ») n'a été reçue par le défendeur ni produite au dossier (source : témoignage du défendeur ; absence de toute pièce au dossier).
