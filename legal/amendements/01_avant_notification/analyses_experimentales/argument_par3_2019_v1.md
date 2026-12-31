@@ -43,6 +43,7 @@ La déclaration est signée après les deux écrits de 2016. En 2015, la connais
 - **« Il pouvait contester. »** Son défaut explique que personne n'ait corrigé le portrait ; il ne le rend pas exact (synthèse 13.3).
 - **« La pension est un droit des enfants. »** Fondée en partie : la requête demandait aussi une pension, et le versement était réduit depuis novembre 2015. La thèse vise donc la garde et le portrait qui la soutient, non toute la requête.
 - **« Elle croyait agir pour eux. »** La croyance peut porter sur le régime, non sur les faits vécus qu'elle décrit.
+- **« Elle invoque leur besoin en 2016. »** Réponse du demandeur (P674) : elle l'invoque après avoir présenté au Tribunal une déformation de leur réalité. Retenu : l'ordre (huit mois après le jugement) et l'auditoire (le père, non le juge). Limite : une préoccupation sincère peut coexister avec un portrait inexact ; l'argument porte sur ce qui a été soumis au Tribunal, non sur son for intérieur.
 - **Me Ayoub :** autrice de la déclaration de 2019, non de la requête. On n'établit pas qu'elle savait le portrait inexact. Elle connaissait les négociations de 2015, qu'elle avait menées.
 
 ## 7. Texte proposé (repris et développé dans `projet_section_par3_2019_v1.md`)

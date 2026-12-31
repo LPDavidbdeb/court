@@ -44,6 +44,10 @@
 
 1. *Elle n'y reprend ni l'implication minimale, ni la rare disponibilité invoquées dans la requête* ({§port-raisons-absentes}, {§port-grief}). {#da19-autres}
 
+1. *Si « leur besoin » était la raison du refus, c'est au Tribunal qu'il fallait l'exposer. La requête invoque plutôt le jeune âge des enfants et la rare disponibilité du demandeur. La défenderesse parle de « leur besoin » au demandeur huit mois après le jugement* ({§port-raison-anterieure}, {§port-raisons-absentes}, {§da19-septembre}). {#da19-besoin}
+
+1. Le demandeur soutient que la préoccupation de la défenderesse pour les besoins des enfants s'apprécie d'abord par la situation qu'elle a décrite à celui qui devait en décider, et non par ce qu'elle lui écrit ensuite ({§da19-savait}, {§da19-besoin}). {#da19-besoin-these}
+
 1. *Ces deux écrits précèdent de plus de trois ans la déclaration de 2019, qui n'en fait pas mention. Elle présente la saisine, sans réserve, comme la défense des droits des enfants* ({§da19-p3}, {§da19-janvier..da19-septembre}). {#da19-silence}
 
 #### Ce que Me Ayoub savait
@@ -67,7 +71,7 @@
 ## Notes de rédaction
 
 1. **« Sa préférence » (P673).** Remplace « avantage personnel » dans la demande. En sens contraire de tout avantage : email-295, « Ma vie aurait été bien plus simple en garde partagée » ; email-267, « je n'ai pas ce que je t'ai demandé non plus ».
-2. **« leur besoin » (`da19-septembre`).** La défenderesse invoque aussi, en 2016, le besoin des enfants. La citation le montre ; elle ne nomme pas ce besoin.
+2. **« leur besoin » (`da19-septembre`).** La défenderesse invoque aussi, en 2016, le besoin des enfants. Le même message le rattache à l'incompréhension entre les parents (« c'est eux qui en paieraient le prix »). Ce motif ne figure ni dans la lettre d'avril, ni dans la requête. Le mot « posture » reste hors du texte (P674) : il qualifie une intention. L'argument ne dit pas qu'elle était indifférente ; il porte sur ce qu'elle a dit, à qui et quand.
 3. **Le 11 janvier 2016.** Elle n'écrit pas que le passage est faux. La connaissance se déduit d'abord de la vie commune (`port-connaissance`).
 4. **Contenu du témoignage du 14 janvier 2016 :** inconnu. Enregistrement à obtenir.
 5. **Me Ayoub.** Rien n'établit qu'elle savait le portrait de la requête inexact. Son volet se limite aux négociations qu'elle a menées.
