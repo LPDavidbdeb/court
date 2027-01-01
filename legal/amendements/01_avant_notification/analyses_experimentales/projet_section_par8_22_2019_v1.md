@@ -48,11 +48,11 @@
 
 1. Le 2 octobre 2019, il écrit à Me Ayoub qu'il a extrait de sa messagerie les accusés de réception de ses demandes d'emploi et offre de lui transmettre « la centaine de courriel » (`legal/piece_thread-156_email-615.md`). {#da8-offre-envoi}
 
-1. Le 15 octobre 2019, il lui transmet son annexe 1 et ses « courriels de recherche d'emplois ». Une heure et demie plus tard, elle écrit être « toujours en attente de vos preuves de demande d'emplois ». Il lui renvoie aussitôt l'image de son envoi (`legal/piece_thread-156_email-615.md`). {#da8-envoi}
-
 1. Le 9 octobre 2019, douze jours avant la déclaration, il se dit encore intéressé par un poste d'analyste chez Unity, à Montréal (`legal/piece_recherche_emploi_2018_2019.md`). {#da8-octobre}
 
-1. *Le demandeur soutient que ses démarches au Québec contredisent le paragraphe 19, et que la déclaration le présente sans mentionner l'envoi du 15 octobre. Une offre affichée sur un site n'est pas une offre faite au demandeur* ({§da8-p14..da8-octobre}). {#da8-emploi-these}
+1. Le 15 octobre 2019, il lui transmet son annexe 1 et ses « courriels de recherche d'emplois ». Une heure et demie plus tard, elle écrit être « toujours en attente de vos preuves de demande d'emplois ». Il lui renvoie aussitôt l'image de son envoi (`legal/piece_thread-156_email-615.md`). {#da8-envoi}
+
+1. *Le demandeur soutient que ses démarches au Québec contredisent le paragraphe 19, et que la déclaration le présente sans mentionner l'envoi du 15 octobre. Une offre affichée sur un site n'est pas une offre faite au demandeur* ({§da8-p14..da8-envoi}). {#da8-emploi-these}
 
 #### L'emploi à Bucarest (paragraphes 16 à 18, 21 et 22)
 
