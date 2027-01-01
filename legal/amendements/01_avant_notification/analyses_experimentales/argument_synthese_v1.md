@@ -1651,3 +1651,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P688 :** les écrits des deux sœurs supposaient qu'il écarte certaines contraintes (A59) : application sélective de la routine et de la sécurité.
 - **P689 :** échange du 27 août 2020 : éclaire la conception d'Élise, en réserve (A60).
 - **P690 et P691 :** quatre affirmations de 2020 contestées ; pourquoi se battre contre ce qui est présenté comme l'intérêt des enfants (A61).
+- **P692 :** administration de la justice : critique systémique hors de la demande ; dans la demande, processus privé des faits déterminants (A62).
