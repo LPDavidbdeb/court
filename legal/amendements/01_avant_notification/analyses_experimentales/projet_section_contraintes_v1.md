@@ -54,6 +54,8 @@
 
 1. Le demandeur soutient que le changement de raison ne vient donc pas de la situation des enfants ({§ctr-juxtaposition..ctr-memes-enfants}). {#ctr-memes-enfants-these}
 
+1. Le demandeur soutient que l'âge, seul, ne désigne aucun régime de garde. La routine n'étant plus invoquée, c'est l'indisponibilité qui lui est attribuée aux paragraphes 15 à 17 qui porte le refus de la garde partagée ({§port-criteres-neutres}, {§ctr-juxtaposition..ctr-memes-enfants}). {#ctr-porte-refus}
+
 1. *La rare disponibilité du demandeur ne figure dans aucune des lettres de la partie adverse de 2015 versées au dossier. Celle du 27 avril lui offrait même des nuitées en semaine* ({§par14-absence-explication..par14-lettre-septembre}, {§ctr-offre-avril}). {#ctr-disponible}
 
 1. *Le paragraphe 14 reconnaît pourtant que, « dès la rupture, le défendeur voulait instaurer une garde partagée » et que la défenderesse l'a refusée* (`legal/piece_document-1.md`). {#ctr-par14}
@@ -106,4 +108,5 @@
 8. **Le refus de l'autre parent (P695).** Ne pas l'énoncer comme règle générale : il deviendrait un droit de veto (P383). **Juin 2013 et avril 2015 (P696) :** le signal portait sur la disposition de l'autre parent, la phrase « aucune contre-indication » sur la situation des enfants ; explication déjà donnée par le demandeur le 20 novembre 2026 (P361 : « signal ou bruit », offre faite pour permettre à la défenderesse de signaler sa volonté de coopérer). Courriel à Me Pringle : renonciation limitée à ce courriel (P511). L'indice est un refus constant et inexpliqué, non tout désaccord. Théorie des jeux : mémoire et doctrine seulement.
 9. **Douter et tenir compte (P696).** Il doutait dès juin 2013 ; ne pas écrire qu'il « s'est fié » aux défenderesses. Il a tenu compte de ce qu'elles invoquaient et pouvait s'attendre au respect de leur obligation.
 10. **L'âge (A43).** Seul, il ne désigne aucun régime : *V.P. c. C.F.*, 2009 QCCA 1268, par. 56, 57, 71 et 72, lu par citations seulement ; l'arrêt est à relire en entier avant de le citer. Écrire « ne suffit pas », non « ne compte pas » : le par. 57 dit aussi que le très bas âge ne milite pas en faveur de la garde partagée.
-11. **Section de droit (avocat) :** art. 33 C.c.Q. ; ancien art. 54.1 C.p.c. pour la requête, art. 20 et 51 C.p.c. pour l'audience.
+11. **`ctr-porte-refus` (P708).** Porte sur le raisonnement des §§ 14 à 17, non sur ce qui a convaincu le Tribunal : le jugement ne le dit pas. Le § 18 invoque en plus une entente, traitée au bloc `par18_entente.md`.
+12. **Section de droit (avocat) :** art. 33 C.c.Q. ; ancien art. 54.1 C.p.c. pour la requête, art. 20 et 51 C.p.c. pour l'audience.

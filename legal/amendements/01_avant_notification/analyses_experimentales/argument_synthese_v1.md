@@ -1664,3 +1664,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P704 et P705 :** offre de vacances de 2016 contestée ; accès restreints invoqués deux fois (A67).
 - **P706 :** juxtaposition des §§ 14 à 17 et de la lettre du 27 avril ajoutée à la section des contraintes.
 - **P707 :** mêmes enfants, même régime : le changement de raison ne vient pas de leur situation.
+- **P708 :** l'indisponibilité alléguée porte le refus de la garde partagée ; ajouté à la section des contraintes.
