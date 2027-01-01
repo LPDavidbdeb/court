@@ -54,3 +54,12 @@ Les relevés ne donnent ni le nom ni le numéro de permis du professionnel. Aucu
 | 1er janv. 2020 | Élise → Johanne, LP et Me Ayoub | 16f62550d051571d | « Vous me direz si il y a un souper samedi. » (postérieur à la déclaration) |
 
 Aucun de ces messages ne demande un remboursement de frais médicaux ni de prendre les enfants pendant un congé. Aucun message trouvé entre octobre 2016 et juillet 2018 ; textos et appels non vérifiés.
+
+## F. Autres messages cités (ajout du 1er janvier 2027)
+
+| Date | De → à | ID Gmail | Texte |
+|---|---|---|---|
+| 2 août 2016 | Élise → LP et Johanne Bazinet, « Vacances » | 1564cd9ae7267e77 | « Bonjour nous quittons dimanche matin tôt pour les vacances si vous voulez prendre les enfants vendredi ou samedi pour souper avec eux merci de me prévenir. » |
+| 4 août 2016, 21 h 45 | LP → Élise | 15658603c645424c | « Ok samedi 16h a 20h » |
+| 21 mars 2019 | LP → Me Ayoub, « Frais enfants » | 169a05286707dc16 | « es tu en mesure de me donner les différents frais afférents aux enfants et les surcharges que vous me demandez. » |
+| 11 avril 2019 | Me Ayoub → LP, copie à Élise | 16a0df6a3ad50752 | Liste d'Élise : psychologie 1 907 $ (« Remboursement 50% »), orthèses 700 $, total 10 118 $. Aucune pièce jointe. |

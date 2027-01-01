@@ -16,7 +16,9 @@
 
 1. Le 30 juin 2013, le demandeur demande à passer seul une fin de semaine au chalet avec Alexia. La défenderesse s'y oppose en invoquant sa conduite envers elle et ce qu'elle dit en voir chez Alexia ({§ax1-demande-chalet..ax1-opposition-chalet}). {#ctr-chalet}
 
-1. Le demandeur soutient que ces actes ne sont pas ceux d'un parent qui attend que l'autre prenne sa place, mais ceux d'un parent qui limite cette place. Quand il veut emmener Alexia dormir au chalet, la défenderesse s'y oppose, en 2012 comme en 2013 ({§ctr-nuits..ctr-mars-2012}, {§ctr-chalet}). {#ctr-limite}
+1. Le 21 octobre 2019, le demandeur écrit à Me Ayoub que « malgrés des demandes répétées », la défenderesse « n'a jamais accepté que je prenne les enfants ne serais-ce que pour passer une nuit au chalet même avec mes parents » (`legal/piece_thread-121_email-486.md`). {#ctr-refus-2019}
+
+1. Le demandeur soutient que ces actes ne sont pas ceux d'un parent qui attend que l'autre prenne sa place, mais ceux d'un parent qui limite cette place. Quand il veut emmener Alexia dormir au chalet, la défenderesse s'y oppose, en 2012 comme en 2013 ({§ctr-nuits..ctr-mars-2012}, {§ctr-chalet..ctr-refus-2019}). {#ctr-limite}
 
 #### Les contraintes de 2015
 
@@ -81,7 +83,7 @@
 ## Notes de rédaction
 
 1. **Thèse du demandeur (1er janvier 2027, 8 h 50 ; P693).** « ses actions ne sont pas celle d'un parent qui attend que l,autre se battte pour prendre sa place, mais celles d'un parent qui se bat pour limiter la place e l,autre ». Rendue par `ctr-limite` et `ctr-attribution`. « Se bat » reste hors du texte : il qualifie une intention ; les actes suffisent.
-2. **Appui documentaire pour la vie commune : deux épisodes écrits (3 mars 2012 et 30 juin 2013).** Les nuits relèvent du témoignage. Mars 2012 est cité avec la raison donnée, la santé d'Alexia : l'omettre exposerait à un reproche d'omission. À ajouter au témoignage si le demandeur le souhaite : autres dates, témoins.
+2. **Appui documentaire pour la vie commune : deux épisodes écrits (3 mars 2012 et 30 juin 2013).** S'ajoute le courriel du demandeur du 21 octobre 2019 (`ctr-refus-2019`) : antérieur au litige actuel, mais c'est sa propre parole ; aucune réponse trouvée. Les nuits relèvent du témoignage. Mars 2012 est cité avec la raison donnée, la santé d'Alexia : l'omettre exposerait à un reproche d'omission. À ajouter au témoignage si le demandeur le souhaite : autres dates, témoins.
 3. **« Chicane » (30 juin 2013) : non cité.** Quand elle écrit « tu prends encore le chemin de la chicane », le demandeur vient d'écrire « Je vais te laisser tranquille » : ce n'est pas la réponse à une demande maintenue. Ne pas s'en servir pour dire qu'insister était chercher la chicane.
 4. **Objections à prévoir.** (a) Les offres de 2015 élargissaient les accès : réponse, `ctr-selective`, et la garde demeurait à la mère. (b) Il était seul avec les enfants à d'autres moments : la restriction visait surtout les nuits et les séjours ; ne pas écrire qu'elle limitait tout contact. (c) Il n'a pas expliqué à la défenderesse pourquoi il tenait à la présence de ses parents (`port-raison-tiers`). (d) Il n'a pas demandé par écrit quelles étaient les circonstances (`port-attente`) : réponse, la précision revient à qui invoque la contre-indication ; il a proposé, accepté une progression et demandé un terme.
 5. **P505.** Rien n'est tiré de la conduite de la défenderesse au sujet de ses craintes ; l'argument compare les contraintes opposées, les offres et la requête.

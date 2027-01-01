@@ -1,0 +1,100 @@
+# Projet de section — La déclaration du 21 octobre 2019, paragraphes 6 et 7
+
+1er janvier 2027 · Projet v1 · Fichiers de débat : `argument_par6_2019_v1.md` et `argument_par7_2019_v1.md` · Les renvois `port-` mènent à `projet_section_portrait_v7.md`
+
+---
+
+#### Ce que la déclaration affirme
+
+1. Au paragraphe 6 de sa déclaration du 21 octobre 2019, la défenderesse Élise Ayoub affirme que « des faits nouveaux sont survenus » depuis le jugement du 14 janvier 2016 (`legal/piece_document-3.md`). Elle affirme notamment que :
+   a) les accès du père « se limitent à un accès au trois (3) semaines pour une durée maximale de 3.5 heures » (alinéa a) ;
+   b) il « refuse de prendre les enfants lors de la période estivale, jours pédagogiques, congés fériés, période des fêtes, du congé Pascale et de la semaine de relâche » (alinéa c) ;
+   c) elle a « dû assumer seule au fil du temps » des dépenses, dont les services de garde et les frais de santé (alinéa g). {#da67-p6}
+
+1. Au paragraphe 7, elle affirme que des frais de santé devaient être acquittés par le demandeur, et qu'aucun n'a été remboursé « au cours des deux dernières années et ce, malgré les demandes répétées de le faire » (`legal/piece_document-3.md`). {#da67-p7}
+
+1. *Plusieurs de ces affirmations omettent ce que le jugement de 2016 prévoit* ({§da67-j-sante..da67-j-pension}). {#da67-these}
+
+#### Ce que le jugement prévoit
+
+1. Le jugement ordonne au demandeur de payer sa quote-part, soit 48 %, des frais de santé des enfants « dans les 10 jours de la demande qui lui sera faite par madame avec pièces justificatives » (`legal/piece_pdf-14.md`). {#da67-j-sante}
+
+1. Il précise que « les frais de garde sont déjà inclus dans la pension alimentaire de base » (`legal/piece_pdf-14.md`). {#da67-j-garde}
+
+1. Il accorde au demandeur des accès le dimanche de 16 h à 20 h, « ainsi qu'à tout autre moment à être convenu entre les parties » (`legal/piece_pdf-14.md`). {#da67-j-acces}
+
+1. Le formulaire retenu par le Tribunal porte la pension à 820 $ par mois « afin de tenir compte des accès limités exercés par le père et des inconvénients que cela entraîne pour la mère » (`legal/piece_pdf-14.md`). Le calcul donnait 764,87 $. {#da67-j-pension}
+
+#### Les accès limités
+
+1. *Des accès limités étaient donc connus en janvier 2016, et la pension en tenait compte* ({§da67-j-pension}). {#da67-acces-connus}
+
+1. Selon le demandeur, la fréquence a diminué à compter de septembre 2016, parce qu'une rencontre chaque semaine demandait trop de travail à sa mère ({§port-dim-mere}). {#da67-frequence}
+
+1. Selon le demandeur, les accès se déroulaient en présence de ses parents pour maintenir les restrictions d'avant la séparation ({§port-dim-mere-origine}). La déclaration rapporte que ces accès dépendent de la disponibilité de la grand-mère, sans en donner la raison (`legal/piece_document-3.md`). {#da67-origine}
+
+#### Les congés
+
+1. *Le jugement ne fixe aucun accès pendant les vacances et les congés. Ces moments devaient être convenus* ({§da67-j-acces}). {#da67-conges-jugement}
+
+1. Selon le demandeur, la défenderesse ne lui a jamais offert, depuis le jugement, de prendre les enfants pendant l'été ou les congés. {#da67-conges-offre}
+
+1. Parmi les courriels examinés depuis le jugement, le seul qui propose un accès pendant l'été est celui du 2 août 2016. Avant un départ en vacances, la défenderesse offre un souper avec les enfants le vendredi ou le samedi. Le demandeur accepte le samedi, de 16 h à 20 h (`legal/piece_assurances_2016_2018.md`). {#da67-conges-souper}
+
+1. Selon le demandeur, à compter de l'automne 2016, ses accès étaient organisés entre sa mère et la défenderesse. Aucun des messages examinés entre elles ne propose de lui confier les enfants pendant un congé (`legal/piece_assurances_2016_2018.md`). {#da67-conges-canal}
+
+1. Le 21 octobre 2019, jour de la déclaration, le demandeur écrit à Me Marie-Josée Ayoub : « Je ne penses pas qu'Élise m'ait une seule fois offert de prendre les enfants pour quelques congé que ce soit », puis « À mon souvenir, je n'ai rien refusé » (`legal/piece_thread-121_email-486.md`). Selon lui, il n'a reçu aucune réponse. {#da67-conges-2019}
+
+1. *Le demandeur soutient qu'on ne peut lui attribuer le refus d'une proposition qui ne lui a pas été faite* ({§da67-conges-jugement..da67-conges-2019}). {#da67-conges-these}
+
+#### Les services de garde
+
+1. *La déclaration présente les services de garde comme une dépense assumée par la mère seule. Le jugement les incluait dans la pension que le demandeur devait payer* ({§da67-p6/c}, {§da67-j-garde}). {#da67-garde-these}
+
+#### Les frais de santé
+
+1. Au paragraphe 5, la déclaration rapporte que le demandeur devait payer sa quote-part « à ma demande » (`legal/piece_document-3.md`). *Elle ne mentionne ni les pièces justificatives, ni le délai de dix jours* ({§da67-j-sante}). {#da67-omission}
+
+1. Le jugement permet à la mère de signer seule les autorisations liées aux soins de santé des enfants (`legal/piece_pdf-14.md`). *Le demandeur ne pouvait donc connaître une dépense que si elle l'en informait.* {#da67-information}
+
+1. La déclaration n'identifie aucune des « demandes répétées » : ni date, ni montant, ni pièce (`legal/piece_document-3.md`). {#da67-demandes}
+
+1. Selon le demandeur, la défenderesse ne lui a adressé aucune demande de remboursement pendant la période visée. {#da67-aucune}
+
+1. Le 3 août 2016, avant cette période, la défenderesse lui demande s'il lui faut les reçus ou son relevé d'assurance « pour que tu puisses réclamer la différence à tes assurances ». Il répond : « les 2 » (`legal/piece_assurances_2016_2018.md`). {#da67-aout-2016}
+
+1. Le 7 octobre 2016, elle transmet deux relevés et écrit au sujet des reçus : « en général tu n'en as pas besoin ». Les relevés n'indiquent ni le nom ni le numéro de permis du professionnel (`legal/piece_assurances_2016_2018.md`). {#da67-octobre-2016}
+
+1. Le 21 mars 2019, le demandeur demande à Me Ayoub « les différents frais afférents aux enfants et les surcharges que vous me demandez ». Le 11 avril, elle lui transmet une liste de la défenderesse, sans pièce justificative. La liste comprend des frais de psychologie et d'orthèses (`legal/piece_assurances_2016_2018.md`). {#da67-avril-2019}
+
+1. Le 21 octobre 2019, il écrit à Me Ayoub : « As-tu des preuves qu'Élise m'a fait des demandes répétées » (`legal/piece_thread-120_email-485.md`). Selon lui, il n'a reçu aucune réponse. {#da67-preuves}
+
+1. *Le demandeur soutient que le délai de dix jours n'a pas commencé à courir, faute d'une demande accompagnée de pièces justificatives* ({§da67-j-sante}, {§da67-demandes..da67-aucune}, {§da67-avril-2019}). {#da67-delai}
+
+#### Les assurances
+
+1. Le 19 novembre 2015, la défenderesse affirmait : « Les enfants ont toujours été couverts par les assurances médicales et médicaments du défendeur » (`legal/piece_document-1.md`, paragraphe 56). {#da67-p56}
+
+1. Selon le demandeur, son assurance collective a couvert les enfants de leur naissance jusqu'en 2016 au moins. Il en payait les primes en entier et n'a jamais demandé à la défenderesse d'y contribuer. {#da67-couverture}
+
+1. Après le jugement, du 10 février au 16 mai 2016, l'assureur du demandeur paie quatre prestations au nom des enfants (`legal/piece_pdf-64.md`). {#da67-usage}
+
+1. Au plus tard le 22 mars 2016, les enfants sont aussi couverts par le régime de la défenderesse (`legal/piece_assurances_2016_2018.md`). {#da67-double}
+
+1. *La déclaration ne mentionne ni la couverture par le régime du demandeur, ni l'existence des deux régimes* ({§da67-couverture..da67-double}). {#da67-silence}
+
+1. *Le demandeur soutient que la défenderesse n'a pas assumé seule les frais de santé des enfants* ({§da67-couverture..da67-usage}). {#da67-seule}
+
+---
+
+## Notes de rédaction
+
+1. **Congés : borner « jamais » à la période qui suit le jugement (P700).** Avant le jugement : la lettre du 3 septembre 2015 lui laissait le premier choix de vacances pour l'été 2016 (`legal/piece_pdf-7.md`), dans un projet non signé. Le 23 février 2016, la défenderesse écrit : « Je te l'ai demandé vas tu les prendre en vacances […] mais non tu ne veux pas » (Gmail 1530fafd50b34ec2) ; il répond : « je n'ai jamais pu aller en vacances avec les enfants de par tes décisions » (`legal/piece_thread-133_email-535.md`). À soumettre au demandeur : la défense citera ce message.
+2. **Cinéma (février 2019) et spectacle (mai 2019), refusés :** invitations à accompagner, non offres de garder les enfants pendant un congé.
+3. **Canal de la grand-mère :** messages examinés, 2018 à 2020 seulement ; textos et appels non vérifiés. Témoignage de la mère du demandeur nécessaire.
+4. **Liste du 11 avril 2019 :** la défense y verra une demande. Réponses : fournie à sa demande, approximative, sans pièces. Le 21 mars 2019, il parle des « surcharges que vous me demandez » : à expliquer.
+5. **« Fuck tes factures » (23 février 2016) :** hors de la période du § 7 ; échange surtout sur les camps et la garde. La défense s'en servira.
+6. **Services de garde :** la défense distinguera les camps de jour et les frais postérieurs.
+7. **Fréquence réelle de 2016 à 2019 :** à préciser par le demandeur et sa mère ; le § 6 a) allègue trois semaines.
+8. **Assurances :** attestation de l'assureur et relevé de 2018 à obtenir. Responsabilité d'assurer les enfants (RAMQ) : section de droit.
+9. **Non traités :** § 6 b), d), e) et f). L'alinéa f) concorde avec le formulaire de 2016 (frais particuliers à 0 $).
