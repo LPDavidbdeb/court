@@ -129,6 +129,10 @@
 | A69 | **§ 2 de 2019 : elle présente comme subie une garde qu'elle a refusé de partager, puis demandée au nom de l'intérêt des enfants.** Les inconvénients ont été invoqués en 2015 (§ 51) et la pension en tient compte (820 $). Ne pas écrire « dédommagement ». Ne pas contester les soins quotidiens de la mère. | P710 ; `projet_section_par2_2019_v1.md` |
 | A70 | **Élise l'a retiré du dossier scolaire ; il conteste l'avoir demandé.** L'école ne pouvait laisser les enfants partir avec lui, alors que la déclaration lui reproche de ne pas les prendre les jours pédagogiques. Distinguer la demande au CPE du 27 mai 2015 (liste d'envoi d'une garderie). | P711 ; `piece_courriel_2019-10-24_dossier_scolaire.md` |
 | A71 | **Pension payée en entier jusqu'à la perte d'emploi (29 juin 2018), sauf pendant le remboursement du prêt.** Arrérages : pension maintenue au-delà de ce que Revenu Québec pouvait percevoir sur l'assurance-emploi. Témoignage, à appuyer par les relevés. Ne pas écrire que la baisse n'a jamais été prise en compte. | P712 ; A33 |
+| A72 | **§§ 8 à 13 : la cause des arrérages était connue de Me Ayoub par écrit depuis le 23 janvier 2019 ; les moyens décrits sont des économies qui diminuent ; le constat « aucun revenu » du 27 septembre est omis.** Ne pas attribuer le maintien de la pension aux seules défenderesses (décision du Tribunal ; reconduction consentie le 26 mai 2019). | `piece_courriels_me_ayoub_2019_pension_emploi.md` |
+| A73 | **§§ 14 et 19 : recherche d'emploi au Québec documentée, même après l'offre d'Allianz** (PSP, 21 septembre ; Unity, 9 octobre 2019). | `piece_recherche_emploi_2018_2019.md` ; P715 |
+| A74 | **§ 20 : la réplique vaut pour juin 2019 seulement.** Ne jamais écrire qu'il n'a « jamais » été en désaccord avec une aide de ses parents. | P714 |
+| A75 | **§ 21 : l'abandon est une prévision tirée d'un emploi rémunéré ; le départ n'a pas eu lieu.** | `projet_section_par8_22_2019_v1.md` |
 
 **Étiquettes.** Les renvois A1 à A37 visent la v5. Dans la v6, 27 étiquettes sont retirées ; la note 1 de la v6 l'explique.
 

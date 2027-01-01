@@ -4,6 +4,8 @@
 >
 > Faits bruts : [faits/faits_par20_2019.md](../faits/faits_par20_2019.md). Autorat : **Me Ayoub rédige** la DA-2019 ; **Élise jure**.
 
+> ⚠️ **À corriger (1er janvier 2027, P714).** Un désaccord avec une aide financière de ses parents est documenté en octobre 2018 (`piece_courriels_johanne_octobre_2018.md`). La contradiction vaut pour la contribution de juin 2019 seulement ; ne pas plaider l'absence de tout désaccord.
+
 ## 1. Allégation visée
 
 > **§20** — « Le ou vers le mois de 2019, lorsque le défendeur a appris que la Grand-mère paternelle des enfants voulait contribuer financièrement, monsieur s'est démontré en désaccord avec une telle décision; »

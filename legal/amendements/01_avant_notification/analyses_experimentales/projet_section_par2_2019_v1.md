@@ -42,7 +42,7 @@
 
 1. Selon le demandeur, il a payé la pension en entier jusqu'à la perte de son emploi, sauf pendant la période où une partie servait à rembourser un prêt consenti à la défenderesse. {#da2-complet}
 
-1. Selon le demandeur, son emploi prend fin le 29 juin 2018, date que rapporte aussi la déclaration (`legal/piece_document-3.md`, paragraphe 9). Selon lui, les arrérages viennent ensuite de la pension maintenue malgré la baisse de ses revenus : Revenu Québec retenait sur ses prestations d'assurance-emploi le maximum permis, et la différence s'accumulait. {#da2-arrerages}
+1. Selon le demandeur, son emploi prend fin le 29 juin 2018, date que rapporte aussi la déclaration (`legal/piece_document-3.md`, paragraphe 9). Selon lui, les arrérages viennent ensuite de la pension maintenue malgré la baisse de ses revenus : Revenu Québec retenait sur ses prestations d'assurance-emploi le maximum permis, et la différence s'accumulait. Il l'écrivait déjà à Me Ayoub le 23 janvier 2019 (`legal/piece_courriels_me_ayoub_2019_pension_emploi.md`). {#da2-arrerages}
 
 1. Le 27 septembre 2019, le Tribunal constate que « Monsieur n'a aucun revenu » et suspend le versement de la pension et la perception des arrérages (`legal/piece_pdf-15.md`). {#da2-aucun-revenu}
 

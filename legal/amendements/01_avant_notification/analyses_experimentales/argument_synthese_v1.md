@@ -1668,3 +1668,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P709 :** Me Ayoub avisée le 21 octobre 2019, sans réponse ; aucune pièce au procès-verbal du 4 novembre (A68).
 - **P710 :** § 2 de la déclaration de 2019 : garde demandée, non subie ; section `projet_section_par2_2019_v1.md` (A69).
 - **P711 et P712 :** retrait du dossier scolaire contesté (A70) ; pension payée en entier jusqu'à la perte d'emploi, cause des arrérages (A71).
+- **P713 à P715 :** section des §§ 8 à 22 de 2019 (A72 à A75) ; réplique au § 20 limitée à juin 2019 ; courriels d'octobre 2018 réservés à l'avocat.
