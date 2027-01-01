@@ -67,7 +67,7 @@
 
 1. De janvier à mai 2019, la défenderesse et le demandeur échangent quelques courriels : un ventilateur, un cadeau, une sortie au cinéma, un spectacle. Aucun ne lui propose de prendre les enfants pendant un congé, ni ne lui demande un remboursement (`legal/piece_assurances_2016_2018.md`). {#da67-directs-2019}
 
-1. Le 21 octobre 2019, jour de la déclaration, le demandeur écrit à Me Marie-Josée Ayoub : « Je ne penses pas qu'Élise m'ait une seule fois offert de prendre les enfants pour quelques congé que ce soit », puis « À mon souvenir, je n'ai rien refusé » (`legal/piece_thread-121_email-486.md`). Selon lui, il n'a reçu aucune réponse. {#da67-conges-2019}
+1. Le 21 octobre 2019, jour de la déclaration, le demandeur écrit à Me Marie-Josée Ayoub : « Je ne penses pas qu'Élise m'ait une seule fois offert de prendre les enfants pour quelques congé que ce soit », puis « À mon souvenir, je n'ai rien refusé » (`legal/piece_thread-121_email-486.md`). {#da67-conges-2019}
 
 1. *Le demandeur soutient qu'on ne peut lui attribuer le refus d'une proposition qui ne lui a pas été faite* ({§da67-conges-jugement..da67-conges-2019}). {#da67-conges-these}
 
@@ -91,7 +91,11 @@
 
 1. Le 21 mars 2019, le demandeur demande à Me Ayoub « les différents frais afférents aux enfants et les surcharges que vous me demandez ». Le 11 avril, elle lui transmet une liste de la défenderesse, sans pièce justificative. La liste comprend des frais de psychologie et d'orthèses (`legal/piece_assurances_2016_2018.md`). {#da67-avril-2019}
 
-1. Le 21 octobre 2019, il écrit à Me Ayoub : « As-tu des preuves qu'Élise m'a fait des demandes répétées » (`legal/piece_thread-120_email-485.md`). Selon lui, il n'a reçu aucune réponse. {#da67-preuves}
+1. Le 21 octobre 2019, il écrit à Me Ayoub : « As-tu des preuves qu'Élise m'a fait des demandes répétées » (`legal/piece_thread-120_email-485.md`). {#da67-preuves}
+
+1. Selon le demandeur, Me Ayoub n'a répondu ni à ce courriel, ni à celui qui portait sur les congés ({§da67-conges-2019}, {§da67-preuves}). {#da67-sans-reponse}
+
+1. L'audience finale a lieu le 4 novembre 2019, deux semaines plus tard. Pour la preuve de la défenderesse, le procès-verbal mentionne le dépôt de recherches d'emploi. Il ne mentionne aucune pièce sur des demandes de remboursement ou des offres de congé (`legal/piece_pdf-13.md`). {#da67-audience-finale}
 
 1. *Le demandeur soutient que le délai de dix jours n'a pas commencé à courir, faute d'une demande accompagnée de pièces justificatives* ({§da67-j-sante}, {§da67-demandes..da67-aucune}, {§da67-avril-2019}). {#da67-delai}
 
@@ -118,6 +122,7 @@
    **Remboursements :** s'en tenir aux deux années du § 7 ; les relevés du 7 octobre 2016 contrediraient « aucune demande » pour une période plus longue.
    **Temps sans témoin (P703).** Le demandeur refusait ce temps après son départ. À concilier : (a) il a passé des journées seul avec les enfants pendant la vie commune (17 janvier 2014) : borner à l'après-départ ; (b) en septembre et octobre 2015, il acceptait une progression avec nuitées : l'engagement vers la garde partagée était le signe de confiance attendu (synthèse, 18.21) ; (c) le 24 octobre 2019, il va chercher Alexia à l'école. Un seul exemple écrit de temps retenu contre lui : les deux nuits de février 2013.
    **Courriel du 16 septembre 2016, 10 h 53 :** n'en citer que « J'ai des témoins, tout le temps, avec moi ». La même phrase contient une dénégation que personne n'avait demandée ; la défenderesse répond : « Aucune accusation ». Le message entier sera produit : en parler à l'avocat avant de le citer.
+   **Silence de Me Ayoub (P709).** Il n'est pas un aveu : l'argument est qu'elle a été avisée avant l'audience finale et qu'aucune pièce n'a suivi. À prévoir : le 4 novembre 2019, la défenderesse témoigne et le demandeur, sans avocat, « n'a pas de question » (`legal/piece_pdf-13.md`). Le contenu de son témoignage est à vérifier sur l'enregistrement. La fiche du jugement ne fait état d'aucune ordonnance de rembourser des frais de santé passés.
 2. **Cinéma (février 2019) et spectacle (mai 2019), refusés :** invitations à accompagner, non offres de garder les enfants pendant un congé.
 3. **Canal de la grand-mère :** messages examinés, 2018 à 2020 seulement ; textos et appels non vérifiés. Témoignage de la mère du demandeur nécessaire.
 4. **Liste du 11 avril 2019 :** la défense y verra une demande. Réponses : fournie à sa demande, approximative, sans pièces. Le 21 mars 2019, il parle des « surcharges que vous me demandez » : à expliquer.
