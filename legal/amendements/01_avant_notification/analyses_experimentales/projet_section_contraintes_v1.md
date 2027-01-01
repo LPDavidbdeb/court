@@ -56,7 +56,7 @@
 
 1. Le demandeur soutient que l'âge, seul, ne désigne aucun régime de garde. La routine n'étant plus invoquée, c'est l'indisponibilité qui lui est attribuée aux paragraphes 15 à 17 qui porte le refus de la garde partagée ({§port-criteres-neutres}, {§ctr-juxtaposition..ctr-memes-enfants}). {#ctr-porte-refus}
 
-1. *La rare disponibilité du demandeur ne figure dans aucune des lettres de la partie adverse de 2015 versées au dossier. Celle du 27 avril lui offrait même des nuitées en semaine* ({§par14-absence-explication..par14-lettre-septembre}, {§ctr-offre-avril}). {#ctr-disponible}
+1. *La rare disponibilité alléguée ne figure dans aucune des lettres de la partie adverse de 2015 versées au dossier. Celle du 27 avril offrait même au demandeur des nuitées en semaine* ({§par14-absence-explication..par14-lettre-septembre}, {§ctr-offre-avril}). {#ctr-disponible}
 
 1. *Le paragraphe 14 reconnaît pourtant que, « dès la rupture, le défendeur voulait instaurer une garde partagée » et que la défenderesse l'a refusée* (`legal/piece_document-1.md`). {#ctr-par14}
 
