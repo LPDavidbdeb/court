@@ -1658,3 +1658,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P696 :** premier signal en juin 2013 ; l'offre d'avril 2015 comme occasion de le démentir ; les refus de 2015 le confirment.
 - **P697 à P699 (1er janvier 2027) :** déclaration de 2019 confrontée au jugement de 2016 (A65) ; délai de dix jours ; canal de la grand-mère ; couverture jusqu'en 2016 au moins.
 - **P700 :** ni offre pour les congés, ni demande de remboursement ; section `projet_section_par6_7_2019_v1.md` rédigée.
+- **P701 :** période visée : 26 septembre 2016 au 27 septembre 2019 ; § 7 de 2019 presque entièrement compris.

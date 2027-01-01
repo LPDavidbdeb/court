@@ -37,11 +37,15 @@
 
 1. *Le jugement ne fixe aucun accès pendant les vacances et les congés. Ces moments devaient être convenus* ({§da67-j-acces}). {#da67-conges-jugement}
 
-1. Selon le demandeur, la défenderesse ne lui a jamais offert, depuis le jugement, de prendre les enfants pendant l'été ou les congés. {#da67-conges-offre}
+1. Le 26 septembre 2016, la défenderesse écrit au demandeur : « pour le moment merci de ne plus m'écrire ». Vingt-deux minutes plus tard, il lui écrit : « Elise svp ne m'ecrit plus » (`legal/piece_thread-5_email-5.md`). {#da67-periode}
+
+1. Selon le demandeur, entre ce jour et l'audience du 27 septembre 2019, la défenderesse ne lui a jamais offert de prendre les enfants pendant l'été ou les congés. {#da67-conges-offre}
 
 1. Parmi les courriels examinés depuis le jugement, le seul qui propose un accès pendant l'été est celui du 2 août 2016. Avant un départ en vacances, la défenderesse offre un souper avec les enfants le vendredi ou le samedi. Le demandeur accepte le samedi, de 16 h à 20 h (`legal/piece_assurances_2016_2018.md`). {#da67-conges-souper}
 
-1. Selon le demandeur, à compter de l'automne 2016, ses accès étaient organisés entre sa mère et la défenderesse. Aucun des messages examinés entre elles ne propose de lui confier les enfants pendant un congé (`legal/piece_assurances_2016_2018.md`). {#da67-conges-canal}
+1. Selon le demandeur, pendant cette période, ses accès étaient organisés entre sa mère et la défenderesse. Aucun des messages examinés entre elles ne propose de lui confier les enfants pendant un congé (`legal/piece_assurances_2016_2018.md`). {#da67-conges-canal}
+
+1. De janvier à mai 2019, la défenderesse et le demandeur échangent quelques courriels : un ventilateur, un cadeau, une sortie au cinéma, un spectacle. Aucun ne lui propose de prendre les enfants pendant un congé, ni ne lui demande un remboursement (`legal/piece_assurances_2016_2018.md`). {#da67-directs-2019}
 
 1. Le 21 octobre 2019, jour de la déclaration, le demandeur écrit à Me Marie-Josée Ayoub : « Je ne penses pas qu'Élise m'ait une seule fois offert de prendre les enfants pour quelques congé que ce soit », puis « À mon souvenir, je n'ai rien refusé » (`legal/piece_thread-121_email-486.md`). Selon lui, il n'a reçu aucune réponse. {#da67-conges-2019}
 
@@ -59,7 +63,7 @@
 
 1. La déclaration n'identifie aucune des « demandes répétées » : ni date, ni montant, ni pièce (`legal/piece_document-3.md`). {#da67-demandes}
 
-1. Selon le demandeur, la défenderesse ne lui a adressé aucune demande de remboursement pendant la période visée. {#da67-aucune}
+1. Selon le demandeur, la défenderesse ne lui a adressé aucune demande de remboursement entre le 26 septembre 2016 et le 27 septembre 2019. *Les deux années visées au paragraphe 7 sont presque entièrement comprises dans cette période.* {#da67-aucune}
 
 1. Le 3 août 2016, avant cette période, la défenderesse lui demande s'il lui faut les reçus ou son relevé d'assurance « pour que tu puisses réclamer la différence à tes assurances ». Il répond : « les 2 » (`legal/piece_assurances_2016_2018.md`). {#da67-aout-2016}
 
@@ -89,7 +93,7 @@
 
 ## Notes de rédaction
 
-1. **Congés : borner « jamais » à la période qui suit le jugement (P700).** Avant le jugement : la lettre du 3 septembre 2015 lui laissait le premier choix de vacances pour l'été 2016 (`legal/piece_pdf-7.md`), dans un projet non signé. Le 23 février 2016, la défenderesse écrit : « Je te l'ai demandé vas tu les prendre en vacances […] mais non tu ne veux pas » (Gmail 1530fafd50b34ec2) ; il répond : « je n'ai jamais pu aller en vacances avec les enfants de par tes décisions » (`legal/piece_thread-133_email-535.md`). À soumettre au demandeur : la défense citera ce message.
+1. **Période visée par le témoignage (P701) : du 26 septembre 2016 à l'audience du 27 septembre 2019.** Le § 7 (« deux dernières années », depuis le 21 octobre 2017) y est compris, sauf les 24 derniers jours. Le § 6 part du jugement : restent huit mois, du 14 janvier au 26 septembre 2016, non couverts par ce témoignage. Dans ces huit mois : le 23 février, la défenderesse écrit « Je te l'ai demandé vas tu les prendre en vacances […] mais non tu ne veux pas » (Gmail 1530fafd50b34ec2) ; le 2 août, elle offre un souper, accepté. Ne pas dire que rien n'a été offert depuis le jugement.
 2. **Cinéma (février 2019) et spectacle (mai 2019), refusés :** invitations à accompagner, non offres de garder les enfants pendant un congé.
 3. **Canal de la grand-mère :** messages examinés, 2018 à 2020 seulement ; textos et appels non vérifiés. Témoignage de la mère du demandeur nécessaire.
 4. **Liste du 11 avril 2019 :** la défense y verra une demande. Réponses : fournie à sa demande, approximative, sans pièces. Le 21 mars 2019, il parle des « surcharges que vous me demandez » : à expliquer.

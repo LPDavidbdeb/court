@@ -63,3 +63,14 @@ Aucun de ces messages ne demande un remboursement de frais médicaux ni de prend
 | 4 août 2016, 21 h 45 | LP → Élise | 15658603c645424c | « Ok samedi 16h a 20h » |
 | 21 mars 2019 | LP → Me Ayoub, « Frais enfants » | 169a05286707dc16 | « es tu en mesure de me donner les différents frais afférents aux enfants et les surcharges que vous me demandez. » |
 | 11 avril 2019 | Me Ayoub → LP, copie à Élise | 16a0df6a3ad50752 | Liste d'Élise : psychologie 1 907 $ (« Remboursement 50% »), orthèses 700 $, total 10 118 $. Aucune pièce jointe. |
+
+## G. Courriels directs entre les parents, janvier à mai 2019 (ajout du 1er janvier 2027)
+
+| Date | Objet | ID Gmail |
+|---|---|---|
+| 9 janv. 2019 | Ventilateur | 168333f4226d8d5a |
+| 22 janv. 2019 | Cadeau de Nicolas | 16875cd2c5e41764 |
+| 11 et 12 févr. 2019 | Cinéma : invitation à accompagner la mère et les enfants ; « Non merci » | 168ddd40f0618398 |
+| 6 mai 2019 | Spectacle de danse ; « Non merci » | 16a8dc153580b137 |
+
+Aucun ne demande un remboursement ni de prendre les enfants pendant un congé.
