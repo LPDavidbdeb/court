@@ -50,7 +50,7 @@
 
 1. *En avril 2015, la raison du refus tenait à la situation des enfants : leur âge et une routine de deux mois. En novembre, la requête garde l'âge, ne parle plus de la routine et ajoute une raison qui tient au demandeur : il « était rarement disponible pour prendre soins d'eux »* (`legal/piece_document-1.md`, paragraphe 15 ; {§ctr-avril}, {§par14-substitution}). {#ctr-juxtaposition}
 
-1. *Cette rare disponibilité ne figure dans aucune des lettres de 2015. Celle du 27 avril offrait même au demandeur des nuitées en semaine* ({§par14-absence-explication..par14-lettre-septembre}, {§ctr-offre-avril}). {#ctr-disponible}
+1. *Cette rare disponibilité ne figure dans aucune des lettres de la partie adverse de 2015 versées au dossier. Celle du 27 avril offrait même au demandeur des nuitées en semaine* ({§par14-absence-explication..par14-lettre-septembre}, {§ctr-offre-avril}). {#ctr-disponible}
 
 1. *Le paragraphe 14 reconnaît pourtant que, « dès la rupture, le défendeur voulait instaurer une garde partagée » et que la défenderesse l'a refusée* (`legal/piece_document-1.md`). {#ctr-par14}
 
