@@ -1677,3 +1677,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P722 :** exactitude de la déclaration et cause de la situation financière : deux questions séparées (A81) ; le constat sur le système va au mémoire.
 - **P723 :** garde partagée hypothétique : pension de base nulle à 50 %, aucun arrérage (A82).
 - **P724 :** trois fautes alléguées (A83) : refus sans raison rattachée aux enfants, raison tue au Tribunal, portrait inexact.
+- **P725 :** la connaissance de l'inexactitude par Élise Ayoub repose sur les quatre axes (A84) ; elle n'est pas à reprendre à neuf.
