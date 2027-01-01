@@ -48,13 +48,19 @@
 
 1. Le 19 novembre 2015, la requête affirme que le demandeur ne s'impliquait que « minimalement » dans les soins d'Alexia et qu'il avait « de la difficulté à assumer son rôle de père et s'investir » (`legal/piece_document-1.md`). {#ctr-requete}
 
+1. *En avril 2015, la raison du refus tenait à la situation des enfants : leur âge et une routine de deux mois. En novembre, la requête garde l'âge, ne parle plus de la routine et ajoute une raison qui tient au demandeur : il « était rarement disponible pour prendre soins d'eux »* (`legal/piece_document-1.md`, paragraphe 15 ; {§ctr-avril}, {§par14-substitution}). {#ctr-juxtaposition}
+
+1. *Cette rare disponibilité ne figure dans aucune des lettres de 2015. Celle du 27 avril offrait même au demandeur des nuitées en semaine* ({§par14-absence-explication..par14-lettre-septembre}, {§ctr-offre-avril}). {#ctr-disponible}
+
+1. *Le paragraphe 14 reconnaît pourtant que, « dès la rupture, le défendeur voulait instaurer une garde partagée » et que la défenderesse l'a refusée* (`legal/piece_document-1.md`). {#ctr-par14}
+
 1. La requête ne mentionne pas les accusations de 2013 ({§ax1-requete-2015}). Elle ne mentionne pas non plus la routine opposée à la garde partagée en avril ({§port-cause-omise}). {#ctr-omission}
 
 1. La requête se sert aussi des accès du dimanche. Elle reproche au demandeur de ne pas les exercer en l'absence de ses parents (paragraphe 21), des « mésententes » avec Alexia (paragraphe 33) et une « présence irrégulière » auprès de Nicolas (paragraphe 35) (`legal/piece_document-1.md`). {#ctr-acces-requete}
 
 1. Le demandeur soutient que les accès restreints sont ainsi invoqués deux fois. Ils viennent des accusations et des restrictions ; la requête s'en sert ensuite pour le décrire ({§ctr-dimanche}, {§ctr-omission..ctr-acces-requete}). {#ctr-acces-deux-fois}
 
-1. Le demandeur soutient que la défenderesse a limité son temps avec les enfants, puis attribué à sa façon d'être père l'écart qui en résultait ({§ctr-limite}, {§ctr-requete..ctr-omission}). {#ctr-attribution}
+1. Le demandeur soutient que la défenderesse a limité son temps avec les enfants, puis attribué à sa façon d'être père l'écart qui en résultait ({§ctr-limite}, {§ctr-requete..ctr-omission}, {§ctr-avril}). {#ctr-attribution}
 
 1. Le 16 septembre 2016, la défenderesse lui écrit : « Peu importe mes accusations du passé tu as decide de ne pas t'en occupe 50% du temps, tu aurais pu decide de te foutre de moi et ce que je te disais » (`legal/piece_thread-6_email-8.md`). {#ctr-reproche-elise}
 
