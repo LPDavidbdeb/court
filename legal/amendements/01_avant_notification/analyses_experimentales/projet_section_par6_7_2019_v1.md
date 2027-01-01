@@ -41,7 +41,7 @@
 
 1. Parmi ces courriels, aucun ne propose de prendre les enfants pendant des vacances, une journée pédagogique ou un congé (`legal/piece_assurances_2016_2018.md`). {#da67-offres-conges}
 
-1. Le même jour, au sujet de Noël, le demandeur écrit à la défenderesse : « tu devras t'oragniser avec ma mere pour noel, je ne veux pas etre mêler a ca » (`legal/piece_thread-6_reconstruction.md`). {#da67-noel}
+1. Toujours le 16 septembre 2016, au sujet de Noël, le demandeur écrit à la défenderesse : « tu devras t'oragniser avec ma mere pour noel, je ne veux pas etre mêler a ca » (`legal/piece_thread-6_reconstruction.md`). {#da67-noel}
 
 1. Le 26 septembre 2016, la défenderesse écrit au demandeur : « Quand tu seras prêt à respecter le jugement et les prendre chaque dimanche tu m'écriras pour le moment merci de ne plus m'écrire ». Vingt-deux minutes plus tard, il lui écrit : « Elise svp ne m'ecrit plus » (`legal/piece_thread-5_email-5.md`). {#da67-periode}
 
