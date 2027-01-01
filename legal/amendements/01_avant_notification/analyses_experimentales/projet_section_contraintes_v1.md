@@ -62,6 +62,10 @@
 
 1. Il soutient qu'il ne pouvait répondre à une contre-indication que la partie adverse ne lui nommait pas ({§ctr-avril}, {§port-circonstances}). {#ctr-innommee}
 
+1. Il soutient qu'une garde partagée dépend de la disposition des deux parents, et que le refus constant de la défenderesse lui indiquait qu'elle ne fonctionnerait pas ({§ctr-avril}, {§ctr-septembre}, {§ctr-demarches}, {§port-viabilite}). {#ctr-deux-parents}
+
+1. *La requête ne présente pas ce refus comme l'obstacle à la garde partagée. Elle invoque le jeune âge des enfants et la rare disponibilité du demandeur* ({§port-raison-anterieure}, {§port-autre-raison}). {#ctr-refus-tu}
+
 1. Il soutient qu'il n'avait pas à combattre ce qui lui était présenté comme l'intérêt de ses enfants. Chaque parent était tenu de décider selon cet intérêt, et il s'est fié au respect de cette obligation. {#ctr-combattre}
 
 1. Il soutient que le processus judiciaire ne peut servir l'intérêt des enfants que si les faits déterminants lui sont présentés. La requête taisait les accusations, leur effet sur les accès et ses propositions de septembre et d'octobre 2015. Le Tribunal n'a pas pu en tenir compte ({§ctr-omission}, {§port-reponse}, {§port-condition}). {#ctr-tribunal}
@@ -79,4 +83,5 @@
 5. **P505.** Rien n'est tiré de la conduite de la défenderesse au sujet de ses craintes ; l'argument compare les contraintes opposées, les offres et la requête.
 6. **Échange du 27 août 2020 :** en réserve (A60), non cité.
 7. **Recoupements avec la section du portrait v7** (`port-cause-exposer` à `port-attribution-2019`, `port-dim-reproche` à `port-dim-principe`) : à fusionner à l'assemblage final.
-8. **Section de droit (avocat) :** art. 33 C.c.Q. ; ancien art. 54.1 C.p.c. pour la requête, art. 20 et 51 C.p.c. pour l'audience.
+8. **Le refus de l'autre parent (P695).** Ne pas l'énoncer comme règle générale : il deviendrait un droit de veto (P383). L'indice est un refus constant et inexpliqué, non tout désaccord. Théorie des jeux : mémoire et doctrine seulement.
+9. **Section de droit (avocat) :** art. 33 C.c.Q. ; ancien art. 54.1 C.p.c. pour la requête, art. 20 et 51 C.p.c. pour l'audience.

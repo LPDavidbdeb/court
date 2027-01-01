@@ -1654,3 +1654,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P692 :** administration de la justice : critique systémique hors de la demande ; dans la demande, processus privé des faits déterminants (A62).
 - **P693 :** section `projet_section_contraintes_v1.md` rédigée (contraintes, application sélective, attribution, reproches, Tribunal) ; A63.
 - **P694 :** quelle bataille : aucune ; démarches de 2015 et contre-indication jamais nommée, ajoutées à la section des contraintes.
+- **P695 :** le refus constant comme contre-indication réelle (A64) ; interdépendance des parents, théorie des jeux hors de la demande.
