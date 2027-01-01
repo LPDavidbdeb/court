@@ -29,7 +29,7 @@
 
 1. *Dans plusieurs de ces cas, la déclaration rapporte l'effet d'une mesure sans dire d'où vient la mesure, puis l'attribue au demandeur* ({§dsy-garde-effet..dsy-acces-effet}). {#dsy-procede}
 
-1. La garde obtenue à sa demande devient une charge qu'elle a « dû assumer seule » (`legal/piece_document-3.md` ; {§da2-p2}, {§da2-garde-these}). {#dsy-garde-effet}
+1. La garde obtenue à sa demande devient une charge qu'elle a « dû assumer seule » (`legal/piece_document-3.md` ; {§da2-garde-these}). {#dsy-garde-effet}
 
 1. Les accès restreints deviennent des accès qu'il limite ou n'exerce pas ({§da67-acces-contre..da67-acces-these}). {#dsy-acces-effet}
 
