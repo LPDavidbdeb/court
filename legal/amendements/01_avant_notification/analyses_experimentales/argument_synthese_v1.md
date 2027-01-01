@@ -1672,3 +1672,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P717 :** le message du 18 octobre 2018 porte sur des arrérages, non sur une contribution (A74) ; courriels des 4, 6 et 24 juin 2019 ajoutés aux §§ 20 et 21.
 - **P718 :** dette née de la pension maintenue au-delà de son revenu (A76) ; art. 8 et 9 du Règlement à examiner en droit.
 - **P719 :** la pension comme moyen (A77) ; limite de causalité sur le passeport (A78).
+- **P720 :** chaîne causale des arrérages (A79), maillon décisif entre le 21 octobre et le 4 novembre 2019.

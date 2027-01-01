@@ -136,6 +136,7 @@
 | A76 | **La dette vient de l'écart entre la pension maintenue et son revenu, non d'un refus de payer ; ce n'était pas à ses parents de combler cet écart.** Il n'est pas opposé à une contribution pour les enfants (A74). Ne pas écrire « pas d'actif ». Conformité au Règlement : section de droit. | P718 ; A62 |
 | A77 | **La pension est un moyen au service des enfants. Un montant qui empêche le parent de se loger ou de travailler peut nuire à cette fin.** Il demandait un ajustement, non un arrêt. Question de droit et de mémoire ; ne pas contester la compétence du juge. | P719 ; A62 ; `fin_et_moyen_v1.md` |
 | A78 | **Passeport et compte : mesures de Revenu Québec, non du juge. Les défenderesses ont offert d'aider en février et juin 2020, puis en décembre 2021.** Ne pas écrire qu'elles ont refusé. Revoir les §§ 170 et 206 de la demande déposée avec l'avocat. | P719 ; `piece_offres_levee_passeport_2020_2021.md` |
+| A79 | **Le 27 septembre 2019, le Tribunal arrête tout ; le formulaire du 21 octobre fonde le jugement qui fait repartir les arrérages.** C'est le maillon imputable aux défenderesses. À prouver : qu'avec les bons chiffres, la saisie n'aurait pas eu lieu. | P720 ; `chaine_causale_arrerages_v1.md` |
 
 **Étiquettes.** Les renvois A1 à A37 visent la v5. Dans la v6, 27 étiquettes sont retirées ; la note 1 de la v6 l'explique.
 
