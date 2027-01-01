@@ -588,6 +588,7 @@
 | P714 | 1er janv. 2027 | *Constat du rédacteur, à valider par le demandeur.* § 20 : un désaccord avec une aide de ses parents (2 000 $) est écrit le 18 octobre 2018. | La réplique se limite à la contribution de juin 2019 (A74). Corrige `pont_par20_2019.md`. |
 | P715 | 1er janv. 2027 | *Constat du rédacteur, à valider.* Courriels privés des 29 et 30 octobre 2018 et message à Unity du 2 mai 2019 (« j'ai quitté mon emplois »). | À remettre à l'avocat ; non cités ; ne rien écrire qui les contredise. |
 | P716 | 1er janv. 2027, 9 h 59 | **Retrait du dossier scolaire : un jugement était-il nécessaire ?** « est il possible qu'un ordre de la cour soit nécessaire pour faire retirer un parent du dossier scolaire d'un enfant » | **Question de droit, à confirmer par l'avocat.** Retirer les droits d'un parent exige un jugement (art. 605 et 606 C.c.Q. ; guide des commissions scolaires de 2007). Le jugement de 2016 permet à la mère de signer seule pour l'éducation ; il ne retire pas le père. Inconnu : ce qui a été fait à l'école (droits retirés, ou simple fiche de contacts). Dossier scolaire à demander. |
+| P717 | 1er janv. 2027, 10 h 01 | **Contexte du message du 18 octobre 2018.** « quel est le context de ce message » | **Corrige P714 : lecture du rédacteur faite sans le fil précédent.** Les 2 000 $ sont des arrérages réclamés par Revenu Québec après le jugement du 5 octobre 2018, que ses parents offraient de prêter ou de donner ; il dit avoir l'argent. Nouveaux appuis au § 20 : courriels des 4 et 6 juin 2019 ; au § 21 : courriel du 24 juin 2019. |
 
 ---
 

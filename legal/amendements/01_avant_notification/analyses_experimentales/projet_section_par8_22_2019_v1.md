@@ -60,6 +60,8 @@
 
 1. L'offre d'Allianz Technology, à Bucarest, est datée du 19 août 2019 (`legal/piece_pdf-70.md`). Le demandeur l'accepte le 22 août (`legal/piece_recherche_emploi_2018_2019.md`). {#da8-offre}
 
+1. Le 24 juin 2019, avant l'offre, il écrivait à sa mère : « a mtl je n'arrive pas a me trouver de travail, je dois plein d'argent a Elise, aussi bien travailler ici et commencer le remboursement » (`legal/piece_courriels_johanne_juin_2019.md`). {#da8-remboursement}
+
 1. La déclaration attribue elle-même ce départ à une cause extérieure : il « est le résultat de la décision du Gouvernement » de réduire l'immigration, qui a entraîné le rejet de la demande de la conjointe du demandeur (`legal/piece_document-3.md`, paragraphe 18). {#da8-p18}
 
 1. Elle affirme ensuite que le demandeur, « en quittant le pays va abandonner ses enfants et ne va pas subvenir à leurs besoins » (`legal/piece_document-3.md`, paragraphe 21). {#da8-p21}
@@ -68,17 +70,19 @@
 
 1. Le 24 octobre 2019, trois jours après la déclaration, le demandeur écrit à la défenderesse qu'il a proposé à Alexia d'aller la chercher à l'école, et lui confirme qu'il y sera le lendemain (`legal/piece_courriel_2019-10-24_dossier_scolaire.md`). {#da8-vingt-quatre}
 
-1. *Le demandeur soutient que la déclaration tient pour acquis un abandon qui n'avait pas eu lieu, et qu'elle le déduit d'un emploi rémunéré. Occuper un emploi à l'étranger n'est pas, en soi, abandonner ses enfants ni refuser de subvenir à leurs besoins* ({§da8-p16..da8-vingt-quatre}). {#da8-abandon-these}
+1. *Le demandeur soutient que la déclaration tient pour acquis un abandon qui n'avait pas eu lieu, et qu'elle le déduit d'un emploi que le demandeur voulait, selon son courriel du 24 juin 2019, pour rembourser les arrérages. Occuper un emploi à l'étranger n'est pas, en soi, abandonner ses enfants ni refuser de subvenir à leurs besoins* ({§da8-p16..da8-vingt-quatre}). {#da8-abandon-these}
 
 #### La contribution de la grand-mère (paragraphe 20)
 
 1. La déclaration affirme qu'en 2019, lorsque le demandeur a appris que sa mère voulait contribuer financièrement, il « s'est démontré en désaccord avec une telle décision » (`legal/piece_document-3.md`, paragraphe 20). Elle ne précise pas le mois. {#da8-p20}
 
-1. Le 6 juin 2019, le demandeur avait écrit à Me Ayoub : « ma mere donne au enfants 1000$, Je l'ai envoyé à revenus québec » (`legal/piece_thread-119_email-484.md`). {#da8-juin}
+1. Le 4 juin 2019, sa mère lui demande s'il a « vérifié avec les pensions ». Il lui répond : « tu peux meme faire le transfert toi meme c est comme payer une facture » (`legal/piece_courriels_johanne_juin_2019.md`). {#da8-quatre-juin}
+
+1. Le 6 juin 2019, le demandeur écrit à sa mère : « ok c est payé a Elise » (`legal/piece_courriels_johanne_juin_2019.md`). Vingt minutes plus tard, il écrit à Me Ayoub : « ma mere donne au enfants 1000$, Je l'ai envoyé à revenus québec » (`legal/piece_thread-119_email-484.md`). {#da8-juin}
 
 1. Le relevé de Revenu Québec porte un paiement de 1 000 $ au crédit du dossier, avec effet à la même date (`legal/piece_pdf-81.md`). {#da8-credit}
 
-1. *Le demandeur soutient que le paragraphe 20 omet la contribution de juin 2019, qu'il a lui-même transmise et annoncée à l'avocate qui a rédigé la déclaration* ({§da8-p20..da8-credit}). {#da8-mere-these}
+1. *Le demandeur soutient que les écrits de juin 2019 montrent le contraire d'un désaccord. Il a expliqué à sa mère comment payer, a transmis la contribution et l'a annoncée à l'avocate qui a rédigé la déclaration* ({§da8-p20..da8-credit}). {#da8-mere-these}
 
 #### Portée
 
@@ -88,7 +92,7 @@
 
 ## Notes de rédaction
 
-1. **§ 20, limite à respecter (P714).** Le 18 octobre 2018, le demandeur s'est opposé à ce que ses parents remettent 2 000 $ à la défenderesse (`piece_courriels_johanne_octobre_2018.md`). La section ne conteste donc pas tout désaccord ; elle se limite à la contribution de juin 2019. Ne jamais écrire « jamais en désaccord ». Les §§ 151 à 153 de la demande déposée (« prétendu désaccord ») sont à revoir.
+1. **§ 20 (P717, corrige P714).** Le message du 18 octobre 2018 (« ca pas rapport de lui donner 2000$ ») porte sur des arrérages réclamés par Revenu Québec, que ses parents offraient de payer ; il répond avoir l'argent. Ce n'est pas un refus d'une contribution pour les enfants. Il peut être cité hors contexte : garder les deux fils ensemble. Le demandeur doit confirmer de mémoire qu'il n'a exprimé aucun désaccord en 2019.
 2. **§ 19, limite à respecter (P715).** Courriels du 30 octobre 2018, jour de l'entrevue de l'AMF citée ici : « je n ai aucune motivation a aller a quebec ». Il s'agit de la ville de Québec, où se trouvait le poste, non de la province ; mais il ajoute que, pension et frais payés, travailler ne lui « donne plus grand chose ». Décider avec l'avocat si l'AMF reste dans le texte.
 3. **Unity :** le fil contient « j'ai quitté mon emplois à la Banque Nationale » (2 mai 2019). À expliquer avant de le produire : il contredit en apparence le départ involontaire.
 4. **« Aucun revenu » :** exact comme citation. Le formulaire du demandeur déclare 7 658 $ d'assurance-emploi et 35 000 $ de retrait de REER en 2019 (`piece_pdf-82.md`). La défense dira qu'il avait des moyens. Réponse : des économies, qui s'épuisent.

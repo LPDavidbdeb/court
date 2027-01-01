@@ -4,7 +4,7 @@
 >
 > Faits bruts : [faits/faits_par20_2019.md](../faits/faits_par20_2019.md). Autorat : **Me Ayoub rédige** la DA-2019 ; **Élise jure**.
 
-> ⚠️ **À corriger (1er janvier 2027, P714).** Un désaccord avec une aide financière de ses parents est documenté en octobre 2018 (`piece_courriels_johanne_octobre_2018.md`). La contradiction vaut pour la contribution de juin 2019 seulement ; ne pas plaider l'absence de tout désaccord.
+> **Note (1er janvier 2027, P717).** Le message du 18 octobre 2018 à sa mère (« ca pas rapport de lui donner 2000$ ») porte sur des arrérages réclamés par Revenu Québec, non sur une contribution pour les enfants (`piece_courriels_johanne_octobre_2018.md`). Appuis nouveaux : courriels des 4 et 6 juin 2019 (`piece_courriels_johanne_juin_2019.md`).
 
 ## 1. Allégation visée
 

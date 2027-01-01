@@ -131,7 +131,7 @@
 | A71 | **Pension payée en entier jusqu'à la perte d'emploi (29 juin 2018), sauf pendant le remboursement du prêt.** Arrérages : pension maintenue au-delà de ce que Revenu Québec pouvait percevoir sur l'assurance-emploi. Témoignage, à appuyer par les relevés. Ne pas écrire que la baisse n'a jamais été prise en compte. | P712 ; A33 |
 | A72 | **§§ 8 à 13 : la cause des arrérages était connue de Me Ayoub par écrit depuis le 23 janvier 2019 ; les moyens décrits sont des économies qui diminuent ; le constat « aucun revenu » du 27 septembre est omis.** Ne pas attribuer le maintien de la pension aux seules défenderesses (décision du Tribunal ; reconduction consentie le 26 mai 2019). | `piece_courriels_me_ayoub_2019_pension_emploi.md` |
 | A73 | **§§ 14 et 19 : recherche d'emploi au Québec documentée, même après l'offre d'Allianz** (PSP, 21 septembre ; Unity, 9 octobre 2019). | `piece_recherche_emploi_2018_2019.md` ; P715 |
-| A74 | **§ 20 : la réplique vaut pour juin 2019 seulement.** Ne jamais écrire qu'il n'a « jamais » été en désaccord avec une aide de ses parents. | P714 |
+| A74 | **§ 20 : les écrits de juin 2019 montrent le contraire d'un désaccord** (4 juin : il explique à sa mère comment payer ; 6 juin : payé, puis annoncé à Me Ayoub). Le message du 18 octobre 2018 porte sur des arrérages de 2 000 $, non sur une contribution pour les enfants ; le citer seulement avec son contexte. | P717 (corrige P714) |
 | A75 | **§ 21 : l'abandon est une prévision tirée d'un emploi rémunéré ; le départ n'a pas eu lieu.** | `projet_section_par8_22_2019_v1.md` |
 
 **Étiquettes.** Les renvois A1 à A37 visent la v5. Dans la v6, 27 étiquettes sont retirées ; la note 1 de la v6 l'explique.
