@@ -1678,3 +1678,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P723 :** garde partagée hypothétique : pension de base nulle à 50 %, aucun arrérage (A82).
 - **P724 :** trois fautes alléguées (A83) : refus sans raison rattachée aux enfants, raison tue au Tribunal, portrait inexact.
 - **P725 :** la connaissance de l'inexactitude par Élise Ayoub repose sur les quatre axes (A84) ; elle n'est pas à reprendre à neuf.
+- **P726 :** le portrait faux résulte de l'ensemble des allégations, parties II et III réunies (A85) ; « calomnieux » écarté pour protéger la qualification en faute et en abus.
