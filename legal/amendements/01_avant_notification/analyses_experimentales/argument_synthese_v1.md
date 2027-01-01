@@ -1649,3 +1649,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P686 (1er janvier 2027) :** retour sur les actes qui ont déterminé la forme du régime ; rôle de chacun et trois précisions, en attente de la réponse du demandeur.
 - **P687 :** contraintes fixées par la partie adverse, décision du demandeur d'en tenir compte ; « tous ses actes sont des réponses » non retenu (A58).
 - **P688 :** les écrits des deux sœurs supposaient qu'il écarte certaines contraintes (A59) : application sélective de la routine et de la sécurité.
+- **P689 :** échange du 27 août 2020 : éclaire la conception d'Élise, en réserve (A60).
