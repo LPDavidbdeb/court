@@ -1655,3 +1655,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P693 :** section `projet_section_contraintes_v1.md` rédigée (contraintes, application sélective, attribution, reproches, Tribunal) ; A63.
 - **P694 :** quelle bataille : aucune ; démarches de 2015 et contre-indication jamais nommée, ajoutées à la section des contraintes.
 - **P695 :** le refus constant comme contre-indication réelle (A64) ; interdépendance des parents, théorie des jeux hors de la demande.
+- **P696 :** premier signal en juin 2013 ; l'offre d'avril 2015 comme occasion de le démentir ; les refus de 2015 le confirment.

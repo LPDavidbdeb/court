@@ -62,7 +62,11 @@
 
 1. Il soutient qu'il ne pouvait répondre à une contre-indication que la partie adverse ne lui nommait pas ({§ctr-avril}, {§port-circonstances}). {#ctr-innommee}
 
-1. Il soutient qu'une garde partagée dépend de la disposition des deux parents, et que le refus constant de la défenderesse lui indiquait qu'elle ne fonctionnerait pas ({§ctr-avril}, {§ctr-septembre}, {§ctr-demarches}, {§port-viabilite}). {#ctr-deux-parents}
+1. Dès le 26 juin 2013, le demandeur écrit à une avocate : « la sœur de ma conjointe est avocate et la guide de façon à me piéger. » (`legal/piece_thread-89_email-365.md` ; {§par10-pringle}). {#ctr-signal-2013}
+
+1. Il soutient qu'une garde partagée dépend de la disposition des deux parents. Le plan de juin 2013 et le refus du séjour au chalet lui donnaient déjà une raison de douter de celle de la défenderesse ({§ctr-plan}, {§ctr-chalet}, {§ctr-signal-2013}). {#ctr-deux-parents}
+
+1. Il soutient que sa proposition d'avril 2015 permettait à la défenderesse de montrer une autre disposition, et que les refus de 2015 ont confirmé ce doute ({§ctr-offre-pere..ctr-avril}, {§ctr-septembre}, {§ctr-demarches}). {#ctr-confirme}
 
 1. *La requête ne présente pas ce refus comme l'obstacle à la garde partagée. Elle invoque le jeune âge des enfants et la rare disponibilité du demandeur* ({§port-raison-anterieure}, {§port-autre-raison}). {#ctr-refus-tu}
 
@@ -83,5 +87,5 @@
 5. **P505.** Rien n'est tiré de la conduite de la défenderesse au sujet de ses craintes ; l'argument compare les contraintes opposées, les offres et la requête.
 6. **Échange du 27 août 2020 :** en réserve (A60), non cité.
 7. **Recoupements avec la section du portrait v7** (`port-cause-exposer` à `port-attribution-2019`, `port-dim-reproche` à `port-dim-principe`) : à fusionner à l'assemblage final.
-8. **Le refus de l'autre parent (P695).** Ne pas l'énoncer comme règle générale : il deviendrait un droit de veto (P383). L'indice est un refus constant et inexpliqué, non tout désaccord. Théorie des jeux : mémoire et doctrine seulement.
+8. **Le refus de l'autre parent (P695).** Ne pas l'énoncer comme règle générale : il deviendrait un droit de veto (P383). **Juin 2013 et avril 2015 (P696) :** le signal portait sur la disposition de l'autre parent, la phrase « aucune contre-indication » sur la situation des enfants ; explication déjà donnée par le demandeur le 20 novembre 2026 (P361 : « signal ou bruit », offre faite pour permettre à la défenderesse de signaler sa volonté de coopérer). Courriel à Me Pringle : renonciation limitée à ce courriel (P511). L'indice est un refus constant et inexpliqué, non tout désaccord. Théorie des jeux : mémoire et doctrine seulement.
 9. **Section de droit (avocat) :** art. 33 C.c.Q. ; ancien art. 54.1 C.p.c. pour la requête, art. 20 et 51 C.p.c. pour l'audience.
