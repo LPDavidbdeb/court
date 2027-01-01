@@ -54,7 +54,7 @@
 
 1. Le demandeur soutient que le changement de raison ne vient donc pas de la situation des enfants ({§ctr-juxtaposition..ctr-memes-enfants}). {#ctr-memes-enfants-these}
 
-1. *Cette rare disponibilité ne figure dans aucune des lettres de la partie adverse de 2015 versées au dossier. Celle du 27 avril offrait même au demandeur des nuitées en semaine* ({§par14-absence-explication..par14-lettre-septembre}, {§ctr-offre-avril}). {#ctr-disponible}
+1. *La rare disponibilité du demandeur ne figure dans aucune des lettres de la partie adverse de 2015 versées au dossier. Celle du 27 avril lui offrait même des nuitées en semaine* ({§par14-absence-explication..par14-lettre-septembre}, {§ctr-offre-avril}). {#ctr-disponible}
 
 1. *Le paragraphe 14 reconnaît pourtant que, « dès la rupture, le défendeur voulait instaurer une garde partagée » et que la défenderesse l'a refusée* (`legal/piece_document-1.md`). {#ctr-par14}
 
