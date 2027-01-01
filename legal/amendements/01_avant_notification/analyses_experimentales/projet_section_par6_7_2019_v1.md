@@ -69,6 +69,8 @@
 
 1. Le 21 octobre 2019, jour de la déclaration, le demandeur écrit à Me Marie-Josée Ayoub : « Je ne penses pas qu'Élise m'ait une seule fois offert de prendre les enfants pour quelques congé que ce soit », puis « À mon souvenir, je n'ai rien refusé » (`legal/piece_thread-121_email-486.md`). {#da67-conges-2019}
 
+1. Le 24 octobre 2019, trois jours après la déclaration, la défenderesse écrit au demandeur qu'il ne fait pas partie du dossier d'élève des enfants et que l'école et le service de garde « ne sont pas autorisés à te laisser quitter avec eux ». Elle précise l'avoir retiré du dossier « à ta demande » (`legal/piece_courriel_2019-10-24_dossier_scolaire.md`). Selon le demandeur, il n'a jamais fait cette demande. {#da67-ecole}
+
 1. *Le demandeur soutient qu'on ne peut lui attribuer le refus d'une proposition qui ne lui a pas été faite* ({§da67-conges-jugement..da67-conges-2019}). {#da67-conges-these}
 
 #### Les services de garde
