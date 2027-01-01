@@ -37,7 +37,11 @@
 
 1. *Le jugement ne fixe aucun accès pendant les vacances et les congés. Ces moments devaient être convenus* ({§da67-j-acces}). {#da67-conges-jugement}
 
-1. Parmi les courriels examinés depuis le jugement, le seul qui propose un accès pendant l'été est celui du 2 août 2016. Avant un départ en vacances, la défenderesse offre un souper avec les enfants le vendredi ou le samedi. Le demandeur accepte le samedi, de 16 h à 20 h (`legal/piece_assurances_2016_2018.md`). {#da67-conges-souper}
+1. De janvier à septembre 2016, la défenderesse propose par courriel des soupers ou des accès un autre jour que le dimanche. Le demandeur accepte celui du 6 août. Le 16 septembre, elle lui écrit : « Tu sais que tu peux les prendre plus souvent aussi ». Il répond qu'il fait « une transition vers 1 dimache sur 2 » (`legal/piece_assurances_2016_2018.md` ; `legal/piece_thread-6_reconstruction.md`). {#da67-offres-2016}
+
+1. Parmi ces courriels, aucun ne propose de prendre les enfants pendant des vacances, une journée pédagogique ou un congé (`legal/piece_assurances_2016_2018.md`). {#da67-offres-conges}
+
+1. Le même jour, au sujet de Noël, le demandeur écrit à la défenderesse : « tu devras t'oragniser avec ma mere pour noel, je ne veux pas etre mêler a ca » (`legal/piece_thread-6_reconstruction.md`). {#da67-noel}
 
 1. Le 26 septembre 2016, la défenderesse écrit au demandeur : « Quand tu seras prêt à respecter le jugement et les prendre chaque dimanche tu m'écriras pour le moment merci de ne plus m'écrire ». Vingt-deux minutes plus tard, il lui écrit : « Elise svp ne m'ecrit plus » (`legal/piece_thread-5_email-5.md`). {#da67-periode}
 
@@ -93,7 +97,9 @@
 
 ## Notes de rédaction
 
-1. **Période visée par le témoignage (P701) : du 26 septembre 2016 à l'audience du 27 septembre 2019.** Le § 7 (« deux dernières années », depuis le 21 octobre 2017) y est compris, sauf les 24 derniers jours. Pour les remboursements, s'en tenir à ces deux années : les relevés d'assurance envoyés le 7 octobre 2016 tombent dans la période plus longue et contrediraient « aucune demande ». Le § 6 part du jugement : restent huit mois, du 14 janvier au 26 septembre 2016, non couverts par ce témoignage. Dans ces huit mois : le 23 février, la défenderesse écrit « Je te l'ai demandé vas tu les prendre en vacances […] mais non tu ne veux pas » (Gmail 1530fafd50b34ec2) ; le 2 août, elle offre un souper, accepté. Ne pas dire que rien n'a été offert depuis le jugement.
+1. **Deux périodes (P701, P702).** Les allégations couvrent du jugement du 14 janvier 2016 à la déclaration du 21 octobre 2019. Jusqu'au 26 septembre 2016, la section s'appuie sur les courriels ; ensuite, sur le témoignage du demandeur et de sa mère. **À trancher avec l'avocat :** le 23 février 2016, la défenderesse écrit « Je te l'ai demandé vas tu les prendre en vacances […] mais non tu ne veux pas » (Gmail 1530fafd50b34ec2). Ce courriel est dans la période ; la demande qu'il rapporte n'est pas datée. Il touche directement `da67-conges-these`. Recommandation du rédacteur : le citer, avec la réponse du demandeur, plutôt que de laisser la défense le produire.
+   **Refus d'accès supplémentaires :** les courriels d'août et de septembre 2016 montrent des propositions d'accès sans suite. La section ne doit pas dire qu'il n'a rien refusé. Son courriel du 21 octobre 2019 (« je n'ai rien refusé ») porte sur les congés.
+   **Remboursements :** s'en tenir aux deux années du § 7 ; les relevés du 7 octobre 2016 contrediraient « aucune demande » pour une période plus longue.
 2. **Cinéma (février 2019) et spectacle (mai 2019), refusés :** invitations à accompagner, non offres de garder les enfants pendant un congé.
 3. **Canal de la grand-mère :** messages examinés, 2018 à 2020 seulement ; textos et appels non vérifiés. Témoignage de la mère du demandeur nécessaire.
 4. **Liste du 11 avril 2019 :** la défense y verra une demande. Réponses : fournie à sa demande, approximative, sans pièces. Le 21 mars 2019, il parle des « surcharges que vous me demandez » : à expliquer.

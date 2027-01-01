@@ -74,3 +74,15 @@ Aucun de ces messages ne demande un remboursement de frais médicaux ni de prend
 | 6 mai 2019 | Spectacle de danse ; « Non merci » | 16a8dc153580b137 |
 
 Aucun ne demande un remboursement ni de prendre les enfants pendant un congé.
+
+## H. Propositions d'accès de la défenderesse, janvier à septembre 2016 (ajout du 1er janvier 2027)
+
+| Date (UTC) | Texte de la défenderesse | Réponse | ID Gmail |
+|---|---|---|---|
+| 23 janv. 2016 | « Bonjour avez vous un souper de prévu avec les enfants le 31? » | Il répond séparément (texte non relevé) | 1526c57cfc78a344 |
+| 2 août 2016 | Souper le vendredi ou le samedi, avant un départ en vacances | « Ok samedi 16h a 20h » | 1564cd9ae7267e77 |
+| 29 août 2016 | « tu ne veux pas les prendre jeudi ou lundi? » (il annonçait un dimanche sans accès) | Aucune trouvée | 156d3a7cfb626129 |
+| 12 sept. 2016 | « Si tu peux les prendre vendredi ou lundi, merci de me laisser savoir. » | Aucune trouvée | 1571bc1aae2940a3 |
+| 16 sept. 2016 | Vendredi soir, ou samedi et dimanche en alternance ; « Tu sais que tu peux les prendre plus souvent aussi » | « je fait actuelement une transition vers 1 dimache sur 2 » ; « les décisions ont étés prises en mars 2015 » | `piece_thread-6_reconstruction.md` (308, 307) |
+
+Aucun de ces messages ne propose de prendre les enfants pendant des vacances, une journée pédagogique ou un congé. Le 16 septembre 2016, le demandeur écrit : « tu devras t'oragniser avec ma mere pour noel, je ne veux pas etre mêler a ca » (`piece_thread-6_reconstruction.md`, 274). Relevé fait à partir des aperçus Gmail ; certains fils longs n'ont pas été lus en entier.
