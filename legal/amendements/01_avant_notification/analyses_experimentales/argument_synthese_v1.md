@@ -1656,3 +1656,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P694 :** quelle bataille : aucune ; démarches de 2015 et contre-indication jamais nommée, ajoutées à la section des contraintes.
 - **P695 :** le refus constant comme contre-indication réelle (A64) ; interdépendance des parents, théorie des jeux hors de la demande.
 - **P696 :** premier signal en juin 2013 ; l'offre d'avril 2015 comme occasion de le démentir ; les refus de 2015 le confirment.
+- **P697 à P699 (1er janvier 2027) :** déclaration de 2019 confrontée au jugement de 2016 (A65) ; délai de dix jours ; canal de la grand-mère ; couverture jusqu'en 2016 au moins.

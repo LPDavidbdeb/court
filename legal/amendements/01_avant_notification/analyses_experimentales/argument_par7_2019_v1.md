@@ -45,7 +45,7 @@ Dossier de débat ouvert le 31 décembre 2026. Rien n'est appliqué aux blocs.
 ## 6. Texte proposé
 
 1. Le 19 novembre 2015, la défenderesse affirme solennellement : « Les enfants ont toujours été couverts par les assurances médicales et médicaments du défendeur » (`legal/piece_document-1.md`, § 56).
-2. Selon le demandeur, son assurance collective a couvert les enfants de leur naissance jusqu'à la perte de son emploi, en juin 2018.
+2. Selon le demandeur, son assurance collective a couvert les enfants de leur naissance jusqu'en 2016 au moins. *(« au minimum », demandeur, 1er janvier 2027 ; remplace « juin 2018 » tant que l'attestation n'est pas obtenue)*
 3. Selon le demandeur, il en payait les primes en entier et n'a jamais demandé à la défenderesse d'y contribuer.
 4. Du 25 février 2015 au 16 mai 2016, l'assureur du demandeur paie seize demandes au nom des enfants (`legal/piece_pdf-63.md`, `legal/piece_pdf-64.md`).
 5. Au plus tard le 22 mars 2016, les enfants sont aussi couverts par le régime de la défenderesse (`legal/piece_assurances_2016_2018.md`).
@@ -90,3 +90,46 @@ Source : RAMQ, *Info assurance médicaments*, janvier 2015, section 7 et 7.3 (ar
 - **Cause du refus en pharmacie :** inconnue. Elle propose elle-même qu'il « les appelle pour mettre à jour ». Ne pas présumer la cause.
 - **Limite des relevés :** ils portent le statut « Payé » ; une demande refusée n'y paraît pas. À demander : dates de couverture, demandes refusées (dont le 5 août 2016), relevé de 2018.
 - **Texte :** « Le 5 août 2016, la défenderesse demande au demandeur s'il a annulé l'assurance des enfants. Il répond : « Pas que je sache non ». Selon le demandeur, il ne l'a jamais annulée et n'en a jamais empêché l'usage. »
+
+## 10. Le jugement du 14 janvier 2016 (demandeur, 1er janvier 2027, 9 h 14 ; P697)
+
+Source : `legal/piece_pdf-14.md` (fiche, à la demande du demandeur).
+
+**Le texte :** « dans les 10 jours de la demande qui lui sera faite par madame avec pièces justificatives ».
+
+**Trois conditions, dans l'ordre :** une demande de la mère ; des pièces justificatives ; puis un délai de dix jours. Sans demande, le délai ne commence pas. L'obligation porte sur 48 % des frais.
+
+| Déclaration de 2019 | Jugement de 2016 |
+|---|---|
+| § 5 : il devait payer « à ma demande » | Omet « avec pièces justificatives » et les dix jours |
+| § 7 : ces frais « devaient être acquittés par le défendeur » | Sa part est de 48 %, sur demande et pièces |
+| § 7 : « malgré les demandes répétées » | La déclaration n'identifie aucune demande, ni date, ni pièce |
+| § 6 g) I : elle a assumé « seule » les services de garde | « les frais de garde sont déjà inclus dans la pension alimentaire de base » |
+| § 6 c) : il « refuse de prendre les enfants » l'été et pendant les congés | Accès le dimanche et « à tout autre moment à être convenu entre les parties » : aucun congé n'est prévu, il faut en convenir |
+| § 4 : accès « tous les dimanches » | Omet « à tout autre moment à être convenu » |
+| § 6 a) : accès limités, « fait nouveau » | Pension haussée à 820 $ « afin de tenir compte des accès limités exercés par le père » |
+
+**Aussi :** la mère signe seule pour les soins de santé. Le demandeur ne pouvait connaître une dépense que si elle l'en informait. La demande avec pièces est le mécanisme qui le permet.
+
+**Limites :** l'effet juridique du délai est à valider. « Quote-part […] de l'assurance médicale collective » : sens à préciser (primes de quel régime ?). Services de garde : la défense distinguera les camps de jour et les hausses de frais.
+
+## 11. Les communications (P698)
+
+- **26 septembre 2016 :** elle lui demande de ne plus écrire « pour le moment », sous condition ; vingt-deux minutes plus tard, il le demande aussi. Elle écrit encore jusqu'au 15 octobre, dont l'envoi des relevés le 7.
+- **Accès :** gérés entre la mère du demandeur et la défenderesse (témoignage ; messages de 2018 et 2019 à l'appui, `legal/piece_assurances_2016_2018.md`, E).
+- **Ne pas écrire « aucune coordination possible ».** Un canal existait, et il servait : la grand-mère. S'ajoutent les avocates et le percepteur. L'argument est plus fort ainsi : elle avait des moyens de demander, et aucune demande n'a été trouvée.
+- **À surveiller :** le 21 mars 2019, il parle des « surcharges que vous me demandez ». La liste du 11 avril 2019 répond à sa propre demande, sans pièces.
+
+## 12. À qui revenait-il d'assurer les enfants ? (P699)
+
+Selon la RAMQ (section 8), dès que la mère a un régime privé, l'obligation lui revient d'abord, parce que les enfants habitent chez elle. Écrire « au parent chez qui les enfants sont domiciliés », non « au parent qui a la garde ». Médicaments seulement. Section de droit.
+
+## 13. Texte proposé, suite
+
+10. Le jugement du 14 janvier 2016 ordonne au demandeur de payer 48 % de ces frais « dans les 10 jours de la demande qui lui sera faite par madame avec pièces justificatives » (`legal/piece_pdf-14.md`).
+11. La déclaration de 2019 rapporte cette obligation sans mentionner les pièces justificatives ni le délai (`legal/piece_document-3.md`, § 5).
+12. Elle invoque des « demandes répétées » sans en identifier aucune (§ 7).
+13. Selon le demandeur, il n'a reçu aucune demande accompagnée de pièces justificatives pendant la période visée. *(à confirmer)*
+14. Selon le demandeur, de l'automne 2016 à l'automne 2018, ses accès étaient organisés entre sa mère et la défenderesse.
+15. *Le demandeur soutient que le délai fixé par le jugement n'a pas commencé à courir, faute de demande conforme.*
+

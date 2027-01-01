@@ -43,3 +43,14 @@ Les relevés ne donnent ni le nom ni le numéro de permis du professionnel. Aucu
 - Double couverture établie au plus tard le 22 mars 2016 (premier service au régime de la défenderesse). Sa date d'inscription exacte est inconnue.
 - Le 5 août 2016, la défenderesse décrit elle-même l'usage du régime du demandeur en pharmacie.
 - Les relevés n'établissent ni les primes, ni qui les payait, ni la date de fin de la couverture en 2018.
+
+## E. Messages entre la défenderesse et la mère du demandeur (ajout du 1er janvier 2027)
+
+| Date | De → à | ID Gmail | Objet |
+|---|---|---|---|
+| 16 juill. 2018 | Élise → Johanne Bazinet | 164a50563e7349cf | Courrier de la banque destiné au demandeur |
+| 10 oct. 2018 | Johanne ↔ Élise | 1665f75ed2430a2d | Cadeau d'Alexia ; la grand-mère l'a vue « samedi dernier » |
+| 16 août 2019 | Élise → Johanne, réponse « On se reparle au retour » | 16c9c5bb66667ff3 | Voyage à Cayo Coco, retour le 22 août |
+| 1er janv. 2020 | Élise → Johanne, LP et Me Ayoub | 16f62550d051571d | « Vous me direz si il y a un souper samedi. » (postérieur à la déclaration) |
+
+Aucun de ces messages ne demande un remboursement de frais médicaux ni de prendre les enfants pendant un congé. Aucun message trouvé entre octobre 2016 et juillet 2018 ; textos et appels non vérifiés.
