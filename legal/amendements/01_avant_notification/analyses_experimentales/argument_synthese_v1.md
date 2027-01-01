@@ -1670,3 +1670,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P711 et P712 :** retrait du dossier scolaire contesté (A70) ; pension payée en entier jusqu'à la perte d'emploi, cause des arrérages (A71).
 - **P713 à P715 :** section des §§ 8 à 22 de 2019 (A72 à A75) ; courriels d'octobre 2018 réservés à l'avocat.
 - **P717 :** le message du 18 octobre 2018 porte sur des arrérages, non sur une contribution (A74) ; courriels des 4, 6 et 24 juin 2019 ajoutés aux §§ 20 et 21.
+- **P718 :** dette née de la pension maintenue au-delà de son revenu (A76) ; art. 8 et 9 du Règlement à examiner en droit.

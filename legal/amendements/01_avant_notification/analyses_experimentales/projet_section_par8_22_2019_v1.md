@@ -16,6 +16,8 @@
 
 1. Le 24 juillet 2018, après la perte de son emploi, le demandeur présente une demande en modification de la pension (`legal/piece_denonciation_declinatoire_2023.md`, paragraphe 4). {#da8-demande-modif}
 
+1. Le 27 novembre 2018, il écrit à une ancienne collègue que Revenu Québec « ne peut pas la percevoir au complet », « mais les arrérages s'accumule de toute façon » (`legal/piece_courriels_me_ayoub_2019_pension_emploi.md`). {#da8-novembre}
+
 1. Le 23 janvier 2019, il écrit à Me Marie-Josée Ayoub que Revenu Québec « prélève le montant maximum prévu par la lois, en fonction de mes revenus ». Il ajoute : « je suis conscient que des arrérages s'accumules et je les paierais quand mes revenus me le permettront » (`legal/piece_courriels_me_ayoub_2019_pension_emploi.md`). {#da8-janvier-lp}
 
 1. Elle lui répond le même jour que la pension « ne sera pas modifiée à ce stade-ci », la juge ayant décidé qu'il devait la payer « même si tu n'avais pas d'emploi, vu entre autre tes économies et les besoins des enfants » (`legal/piece_courriels_me_ayoub_2019_pension_emploi.md`). {#da8-janvier-mja}
@@ -23,6 +25,8 @@
 1. Le 29 avril 2019, il l'informe que ses 38 semaines de chômage sont terminées (`legal/piece_courriels_me_ayoub_2019_pension_emploi.md`). {#da8-avril}
 
 1. Le 24 mai 2019, dans un courriel dont la défenderesse reçoit copie, il rappelle avoir demandé « un réajustement de la pension parce que j'avais perdu mon emplois » (`legal/piece_courriels_me_ayoub_2019_pension_emploi.md`). {#da8-mai}
+
+1. *Le demandeur soutient que cette dette vient de l'écart entre la pension maintenue et ce que ses prestations permettaient de percevoir, et non d'un refus de payer* ({§da8-demande-modif..da8-mai}). {#da8-dette-creee}
 
 1. *La cause des arrérages, telle que le demandeur l'expliquait, était donc connue par écrit de Me Ayoub depuis le 23 janvier 2019. La déclaration donne le montant de la dette sans mentionner cette explication* ({§da8-p8..da8-mai}). {#da8-arrerages-these}
 
@@ -97,6 +101,8 @@
 3. **Unity :** le fil contient « j'ai quitté mon emplois à la Banque Nationale » (2 mai 2019). À expliquer avant de le produire : il contredit en apparence le départ involontaire.
 4. **« Aucun revenu » :** exact comme citation. Le formulaire du demandeur déclare 7 658 $ d'assurance-emploi et 35 000 $ de retrait de REER en 2019 (`piece_pdf-82.md`). La défense dira qu'il avait des moyens. Réponse : des économies, qui s'épuisent.
 5. **Maintien de la pension :** le demandeur écrit le 24 mai 2019 que « le juge vous a donné raison » et consent le 26 mai à reconduire le jugement intérimaire. Ne pas attribuer le maintien aux seules défenderesses.
+- **Conformité au Règlement (P718) : section de droit, avocat.** Art. 9 : les revenus sont ceux de l'année courante ou, si cette période est contre-indiquée, ceux qui sont prévisibles pour les 12 mois suivants ; l'assurance-emploi compte comme revenu. Art. 8 : sauf décision contraire du tribunal eu égard, entre autres, aux actifs, la pension ne peut excéder la moitié du revenu disponible. Ordre de grandeur, à vérifier : 20 786 $ d'assurance-emploi en tout (12 034 $ + 8 752 $), moins 11 155 $ de déduction de base, moitié = environ 400 $ par mois, contre 820 $ puis 650 $. En sens contraire : (a) le revenu total de 2018 est de 64 028 $ ; (b) il déclare 26 773,11 $ en argent le 13 septembre 2018, et Me Ayoub rapporte que la juge a tenu compte de ses économies. Ne pas écrire « pas d'actif », ni que le Tribunal a violé le Règlement, sans les jugements des 5 et 26 octobre 2018 et leurs enregistrements. Dans la demande : ce qui a été présenté au Tribunal, non la critique de sa décision (A62).
+- **Date de la demande de modification :** 24 juillet 2018 selon la dénonciation de 2023 ; 13 septembre 2018 selon le plumitif. À concilier.
 6. **Montant du § 8 :** non contesté. À comparer au relevé complet (3 486,45 $ le 6 juin 2019 ; 5 500 $ selon le jugement du 4 novembre).
 7. **§ 16, en réserve :** la déclaration dit avoir « appris » le projet de Bucarest à l'audience du 27 septembre 2019. Le 18 février 2020, Me Ayoub écrit : « cela fait presque 1 an et demi que tu nous affirmes que tu es sur le point de quitter le pays ». Utile, mais la phrase continue : « et que tu ne travailles pas entre temps ».
 8. **Séjour en Roumanie du 9 juin au 2 août 2019 :** à prévoir, pour la recherche d'emploi et pour les accès de l'été.

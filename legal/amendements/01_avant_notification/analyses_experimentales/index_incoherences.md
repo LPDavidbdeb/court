@@ -133,6 +133,7 @@
 | A73 | **§§ 14 et 19 : recherche d'emploi au Québec documentée, même après l'offre d'Allianz** (PSP, 21 septembre ; Unity, 9 octobre 2019). | `piece_recherche_emploi_2018_2019.md` ; P715 |
 | A74 | **§ 20 : les écrits de juin 2019 montrent le contraire d'un désaccord** (4 juin : il explique à sa mère comment payer ; 6 juin : payé, puis annoncé à Me Ayoub). Le message du 18 octobre 2018 porte sur des arrérages de 2 000 $, non sur une contribution pour les enfants ; le citer seulement avec son contexte. | P717 (corrige P714) |
 | A75 | **§ 21 : l'abandon est une prévision tirée d'un emploi rémunéré ; le départ n'a pas eu lieu.** | `projet_section_par8_22_2019_v1.md` |
+| A76 | **La dette vient de l'écart entre la pension maintenue et son revenu, non d'un refus de payer ; ce n'était pas à ses parents de combler cet écart.** Il n'est pas opposé à une contribution pour les enfants (A74). Ne pas écrire « pas d'actif ». Conformité au Règlement : section de droit. | P718 ; A62 |
 
 **Étiquettes.** Les renvois A1 à A37 visent la v5. Dans la v6, 27 étiquettes sont retirées ; la note 1 de la v6 l'explique.
 

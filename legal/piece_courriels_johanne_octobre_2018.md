@@ -20,7 +20,7 @@ LP, 10 h 46 :
 LP, 10 h 54 (premier fil, en réponse à l'offre de prêt) :
 > Je l ai l argent, mais merci
 
-**Lecture.** Les 2 000 $ sont des arrérages que Revenu Québec lui réclame, non une contribution offerte pour les enfants. Il refuse que ses parents paient sa dette ; il dit avoir l'argent. Le sens exact de « question de principes » reste à préciser par son témoignage.
+**Lecture.** Les 2 000 $ sont des arrérages que Revenu Québec lui réclame, non une contribution offerte pour les enfants. Il refuse que ses parents paient sa dette ; il dit avoir l'argent. **Explication du demandeur (1er janvier 2027, P718) :** la pension maintenue malgré la perte de son revenu a créé une dette qui n'existerait pas autrement ; ce n'est pas à ses parents de compenser cette décision. Le courriel du 29 octobre 2018 (B) dit la même chose, onze jours plus tard.
 
 **24 janvier 2019** (fil 1687fcbab1bf9155), jour d'audience : il demande à sa mère « tu as donné de l'argent à Elise pour les cours d'Alexia? » ; elle répond non, qu'elle attendait de voir s'il en avait besoin, et que son père était d'accord pour en donner. Aucun désaccord exprimé.
 
