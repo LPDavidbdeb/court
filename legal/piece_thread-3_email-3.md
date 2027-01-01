@@ -37,6 +37,8 @@ Le défendeur poursuit un emploi précis (actuariat, Allianz, Bucarest ; confér
 
 ## Calibration / portée
 
+> ⚠️ **Fiche incomplète jusqu'au 1er janvier 2027.** Élise a répondu le 23 juin 2020 en offrant d'appeler Revenu Québec et d'écrire une lettre d'accord pour la levée de la suspension. Voir `piece_offres_levee_passeport_2020_2021.md` avant toute utilisation.
+
 - **🔴 Contredit le §8** de la Dénonciation 2023. **Scienter d'Élise** : elle est **destinataire directe** (22 juin 2020) — ≈ 3 ans avant de signer la Dénonciation (21 juill. 2023). Elle a reçu la **réfutation directe** de la qualification « choix ».
 - Cohérent avec le contexte Bucarest des pièces [piece_pdf-15.md](piece_pdf-15.md) (intérimaire 27 sept. 2019) et [piece_pdf-16.md](piece_pdf-16.md) (formulaire 2019).
 - Réutilisable : thème **revenu imputé / perte d'emploi / Bucarest**.

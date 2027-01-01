@@ -134,6 +134,8 @@
 | A74 | **§ 20 : les écrits de juin 2019 montrent le contraire d'un désaccord** (4 juin : il explique à sa mère comment payer ; 6 juin : payé, puis annoncé à Me Ayoub). Le message du 18 octobre 2018 porte sur des arrérages de 2 000 $, non sur une contribution pour les enfants ; le citer seulement avec son contexte. | P717 (corrige P714) |
 | A75 | **§ 21 : l'abandon est une prévision tirée d'un emploi rémunéré ; le départ n'a pas eu lieu.** | `projet_section_par8_22_2019_v1.md` |
 | A76 | **La dette vient de l'écart entre la pension maintenue et son revenu, non d'un refus de payer ; ce n'était pas à ses parents de combler cet écart.** Il n'est pas opposé à une contribution pour les enfants (A74). Ne pas écrire « pas d'actif ». Conformité au Règlement : section de droit. | P718 ; A62 |
+| A77 | **La pension est un moyen au service des enfants. Un montant qui empêche le parent de se loger ou de travailler peut nuire à cette fin.** Il demandait un ajustement, non un arrêt. Question de droit et de mémoire ; ne pas contester la compétence du juge. | P719 ; A62 ; `fin_et_moyen_v1.md` |
+| A78 | **Passeport et compte : mesures de Revenu Québec, non du juge. Les défenderesses ont offert d'aider en février et juin 2020, puis en décembre 2021.** Ne pas écrire qu'elles ont refusé. Revoir les §§ 170 et 206 de la demande déposée avec l'avocat. | P719 ; `piece_offres_levee_passeport_2020_2021.md` |
 
 **Étiquettes.** Les renvois A1 à A37 visent la v5. Dans la v6, 27 étiquettes sont retirées ; la note 1 de la v6 l'explique.
 
