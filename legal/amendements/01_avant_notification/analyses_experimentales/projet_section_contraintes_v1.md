@@ -50,6 +50,10 @@
 
 1. *En avril 2015, la raison du refus tenait à la situation des enfants : leur âge et une routine de deux mois. En novembre, la requête garde l'âge, ne parle plus de la routine et ajoute une raison qui tient au demandeur : il « était rarement disponible pour prendre soins d'eux »* (`legal/piece_document-1.md`, paragraphe 15 ; {§ctr-avril}, {§par14-substitution}). {#ctr-juxtaposition}
 
+1. *Entre ces deux dates, les enfants sont les mêmes et leur régime n'a pas changé : ils vivent chez leur mère et voient leur père le dimanche. La routine opposée en avril dure alors depuis près de neuf mois, et la requête n'en parle plus* ({§port-defaut}, {§par14-raison-requete}). {#ctr-memes-enfants}
+
+1. Le demandeur soutient que le changement de raison ne vient donc pas de la situation des enfants ({§ctr-juxtaposition..ctr-memes-enfants}). {#ctr-memes-enfants-these}
+
 1. *Cette rare disponibilité ne figure dans aucune des lettres de la partie adverse de 2015 versées au dossier. Celle du 27 avril offrait même au demandeur des nuitées en semaine* ({§par14-absence-explication..par14-lettre-septembre}, {§ctr-offre-avril}). {#ctr-disponible}
 
 1. *Le paragraphe 14 reconnaît pourtant que, « dès la rupture, le défendeur voulait instaurer une garde partagée » et que la défenderesse l'a refusée* (`legal/piece_document-1.md`). {#ctr-par14}
@@ -101,4 +105,5 @@
 7. **Recoupements avec la section du portrait v7** (`port-cause-exposer` à `port-attribution-2019`, `port-dim-reproche` à `port-dim-principe`) : à fusionner à l'assemblage final.
 8. **Le refus de l'autre parent (P695).** Ne pas l'énoncer comme règle générale : il deviendrait un droit de veto (P383). **Juin 2013 et avril 2015 (P696) :** le signal portait sur la disposition de l'autre parent, la phrase « aucune contre-indication » sur la situation des enfants ; explication déjà donnée par le demandeur le 20 novembre 2026 (P361 : « signal ou bruit », offre faite pour permettre à la défenderesse de signaler sa volonté de coopérer). Courriel à Me Pringle : renonciation limitée à ce courriel (P511). L'indice est un refus constant et inexpliqué, non tout désaccord. Théorie des jeux : mémoire et doctrine seulement.
 9. **Douter et tenir compte (P696).** Il doutait dès juin 2013 ; ne pas écrire qu'il « s'est fié » aux défenderesses. Il a tenu compte de ce qu'elles invoquaient et pouvait s'attendre au respect de leur obligation.
-10. **Section de droit (avocat) :** art. 33 C.c.Q. ; ancien art. 54.1 C.p.c. pour la requête, art. 20 et 51 C.p.c. pour l'audience.
+10. **L'âge (A43).** Seul, il ne désigne aucun régime : *V.P. c. C.F.*, 2009 QCCA 1268, par. 56, 57, 71 et 72, lu par citations seulement ; l'arrêt est à relire en entier avant de le citer. Écrire « ne suffit pas », non « ne compte pas » : le par. 57 dit aussi que le très bas âge ne milite pas en faveur de la garde partagée.
+11. **Section de droit (avocat) :** art. 33 C.c.Q. ; ancien art. 54.1 C.p.c. pour la requête, art. 20 et 51 C.p.c. pour l'audience.
