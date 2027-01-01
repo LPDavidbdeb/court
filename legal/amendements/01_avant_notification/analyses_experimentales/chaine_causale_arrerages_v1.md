@@ -36,6 +36,31 @@
 
 Demander une rétractation est un droit. Il faut donc savoir ce que le pourvoi alléguait, et si c'était exact. Prescription (actes de 2018) : avocat.
 
+## 2.1 En amont : et si la garde avait été partagée ? (P723)
+**Janvier 2016, chiffres du formulaire** (`piece_pdf-14.md`) : contribution de base 18 290 $ ; père 48 %, mère 52 % ; frais de garde 832,57 $, payés par la mère. Règle : contribution du parent moins le coût de son temps de garde (formulaire, partie 5, section 3, lignes 530 à 534).
+
+| Temps chez le père | Pension de base due par le père | Avec sa part des frais de garde (399,63 $ par an) |
+|---|---|---|
+| 50 % | 0 $ (la mère doit 365,80 $ par an) | environ 3 $ par mois |
+| 40 % (seuil de la garde partagée) | 1 463,20 $ par an | environ 155 $ par mois |
+| Réel, garde exclusive | 8 779 $ par an | 764,87 $ par mois, porté à 820 $ |
+
+**À la perte d'emploi, juin 2018, à 50 %** (table de 2018, deux enfants ; revenu de la mère de 2018) :
+- sur l'assurance-emploi prévisible (20 786 $) : il ne doit rien ; la mère devrait environ 543 $ par mois ;
+- sur son revenu complet de 2018 (64 028,34 $) : il ne doit rien ; la mère devrait environ 230 $ par mois.
+
+**Arrérages :** aucun, même sans ajustement, puisqu'aucune pension de base n'aurait été due par lui. Dans les faits : environ 2 000 $ le 18 octobre 2018, 2 665 $ le 1er janvier 2019, 5 500 $ le 4 novembre 2019.
+
+**Limites.** (a) En garde partagée, il aurait payé directement la moitié des besoins des enfants, soit 9 145 $ par an selon le même formulaire : l'absence de pension n'est pas une absence de charge. (b) Une pension due par la mère suppose une demande et un jugement. (c) Calculs à vérifier par l'avocat.
+
+**Pourquoi la garde n'a pas été partagée.** La requête le dit : il voulait une garde partagée, « que la demanderesse a refusé puisque contraire à l'intérêt des enfants » (§ 14). Raisons données : circonstances non nommées, âge, routine (27 avril 2015) ; « prématuré » (3 septembre) ; âge et rare disponibilité (requête) ; « leur besoin et le passé que nous avions vécus », incapacité à se comprendre (16 septembre 2016). Voir `projet_section_contraintes_v1.md`.
+
+**Où peut se trouver la faute.** Pas dans le refus, qui est une position permise ; dans le portrait présenté au Tribunal pour l'obtenir, s'il était inexact et qu'elle le savait.
+
+**À prouver :** qu'avec un portrait exact, une garde partagée était probable. En sens contraire : son absence le 14 janvier 2016 ; ses messages d'août 2015 ; les accès non exercés de novembre 2015 ; son refus du temps sans témoin.
+
+**Cohérence à régler.** Les sections `ctr-portee` et `da19-portee` disent qu'il ne conteste pas le régime fixé en 2016. Réclamer les suites financières de ce régime oblige à préciser cette phrase : il ne demande pas de modifier le jugement, mais réclame ce que le portrait inexact lui a coûté. Décision de l'avocat (chose jugée, prescription).
+
 ## 3. Le second maillon : 6 vers 7
 Le jugement du 27 septembre avait interrompu la chaîne. Ce qui l'a remise en marche est le jugement du 4 novembre, rendu sur le formulaire du 21 octobre.
 
