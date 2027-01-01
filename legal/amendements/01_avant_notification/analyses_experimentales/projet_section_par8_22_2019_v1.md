@@ -16,7 +16,7 @@
 
 1. Le 24 juillet 2018, après la perte de son emploi, le demandeur présente une demande en modification de la pension (`legal/piece_denonciation_declinatoire_2023.md`, paragraphe 4). {#da8-demande-modif}
 
-1. Le 27 novembre 2018, il écrit à une ancienne collègue que Revenu Québec « ne peut pas la percevoir au complet », « mais les arrérages s'accumule de toute façon » (`legal/piece_courriels_me_ayoub_2019_pension_emploi.md`). {#da8-novembre}
+1. Le 27 novembre 2018, il écrit à une ancienne collègue, au sujet de la pension, que Revenu Québec « ne peut pas la percevoir au complet », « mais les arrérages s'accumule de toute façon » (`legal/piece_courriel_2018-11-27_ancienne_collegue.md`). {#da8-novembre}
 
 1. Le 23 janvier 2019, il écrit à Me Marie-Josée Ayoub que Revenu Québec « prélève le montant maximum prévu par la lois, en fonction de mes revenus ». Il ajoute : « je suis conscient que des arrérages s'accumules et je les paierais quand mes revenus me le permettront » (`legal/piece_courriels_me_ayoub_2019_pension_emploi.md`). {#da8-janvier-lp}
 
