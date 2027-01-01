@@ -1647,3 +1647,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P682 à P684 (15 h 21) :** transmission de 2016 incomplète ; critère de la couverture disponible ; retrait des enfants possible en principe dès le régime privé de la mère (RAMQ, 7.3).
 - **P685 (15 h 26) :** assurance jamais annulée ni bloquée ; maintien volontaire retiré ; aucun paiement au régime du père après le 16 mai 2016.
 - **P686 (1er janvier 2027) :** retour sur les actes qui ont déterminé la forme du régime ; rôle de chacun et trois précisions, en attente de la réponse du demandeur.
+- **P687 :** contraintes fixées par la partie adverse, décision du demandeur d'en tenir compte ; « tous ses actes sont des réponses » non retenu (A58).
