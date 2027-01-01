@@ -31,7 +31,15 @@
 
 1. Selon le demandeur, la fréquence a diminué à compter de septembre 2016, parce qu'une rencontre chaque semaine demandait trop de travail à sa mère ({§port-dim-mere}). {#da67-frequence}
 
-1. Selon le demandeur, les accès se déroulaient en présence de ses parents pour maintenir les restrictions d'avant la séparation ({§port-dim-mere-origine}). La déclaration rapporte que ces accès dépendent de la disponibilité de la grand-mère, sans en donner la raison (`legal/piece_document-3.md`). {#da67-origine}
+1. Selon le demandeur, les accès se déroulaient en présence de ses parents pour maintenir les restrictions d'avant la séparation ({§port-dim-mere-origine}). {#da67-origine}
+
+1. Selon le demandeur, après son départ, il refusait tout temps seul avec les enfants sans témoin, parce que ce temps était ensuite retenu contre lui ({§port-p21}). {#da67-temoins}
+
+1. Le 30 juin 2013, pour s'opposer au séjour au chalet, la défenderesse lui avait ainsi reproché sa conduite pendant les deux nuits passées seul avec Alexia en février ({§port-instance-2013}, {§ax1-opposition-chalet}). {#da67-exemple}
+
+1. Le 16 septembre 2016, il écrit à la défenderesse : « J'ai des témoins, tout le temps, avec moi » (`legal/piece_thread-6_reconstruction.md`). {#da67-connu}
+
+1. *La déclaration rapporte que les accès ont lieu chez les grands-parents, lorsque la grand-mère est disponible. Elle ne mentionne ni les accusations, ni la présence de témoins* (`legal/piece_document-3.md` ; {§da67-temoins..da67-connu}). {#da67-sans-raison}
 
 #### Les congés
 
@@ -100,6 +108,8 @@
 1. **Deux périodes (P701, P702).** Les allégations couvrent du jugement du 14 janvier 2016 à la déclaration du 21 octobre 2019. Jusqu'au 26 septembre 2016, la section s'appuie sur les courriels ; ensuite, sur le témoignage du demandeur et de sa mère. **À trancher avec l'avocat :** le 23 février 2016, la défenderesse écrit « Je te l'ai demandé vas tu les prendre en vacances […] mais non tu ne veux pas » (Gmail 1530fafd50b34ec2). Ce courriel est dans la période ; la demande qu'il rapporte n'est pas datée. Il touche directement `da67-conges-these`. Recommandation du rédacteur : le citer, avec la réponse du demandeur, plutôt que de laisser la défense le produire.
    **Refus d'accès supplémentaires :** les courriels d'août et de septembre 2016 montrent des propositions d'accès sans suite. La section ne doit pas dire qu'il n'a rien refusé. Son courriel du 21 octobre 2019 (« je n'ai rien refusé ») porte sur les congés.
    **Remboursements :** s'en tenir aux deux années du § 7 ; les relevés du 7 octobre 2016 contrediraient « aucune demande » pour une période plus longue.
+   **Temps sans témoin (P703).** Le demandeur refusait ce temps après son départ. À concilier : (a) il a passé des journées seul avec les enfants pendant la vie commune (17 janvier 2014) : borner à l'après-départ ; (b) en septembre et octobre 2015, il acceptait une progression avec nuitées : l'engagement vers la garde partagée était le signe de confiance attendu (synthèse, 18.21) ; (c) le 24 octobre 2019, il va chercher Alexia à l'école. Un seul exemple écrit de temps retenu contre lui : les deux nuits de février 2013.
+   **Courriel du 16 septembre 2016, 10 h 53 :** n'en citer que « J'ai des témoins, tout le temps, avec moi ». La même phrase contient une dénégation que personne n'avait demandée ; la défenderesse répond : « Aucune accusation ». Le message entier sera produit : en parler à l'avocat avant de le citer.
 2. **Cinéma (février 2019) et spectacle (mai 2019), refusés :** invitations à accompagner, non offres de garder les enfants pendant un congé.
 3. **Canal de la grand-mère :** messages examinés, 2018 à 2020 seulement ; textos et appels non vérifiés. Témoignage de la mère du demandeur nécessaire.
 4. **Liste du 11 avril 2019 :** la défense y verra une demande. Réponses : fournie à sa demande, approximative, sans pièces. Le 21 mars 2019, il parle des « surcharges que vous me demandez » : à expliquer.

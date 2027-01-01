@@ -1660,3 +1660,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P700 :** ni offre pour les congés, ni demande de remboursement ; section `projet_section_par6_7_2019_v1.md` rédigée.
 - **P701 :** période visée : 26 septembre 2016 au 27 septembre 2019 ; § 7 de 2019 presque entièrement compris.
 - **P702 :** allégations de 2019 : du 14 janvier 2016 au 21 octobre 2019 ; propositions d'accès de 2016 ajoutées, aucune pour un congé.
+- **P703 :** refus du temps sans témoin après le départ, raison connue d'Élise en 2016 et tue en 2019 (A66).
