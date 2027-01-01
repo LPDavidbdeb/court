@@ -41,6 +41,10 @@
 
 1. *La déclaration rapporte que les accès ont lieu chez les grands-parents, lorsque la grand-mère est disponible. Elle ne mentionne ni les accusations, ni la présence de témoins* (`legal/piece_document-3.md` ; {§da67-temoins..da67-connu}). {#da67-sans-raison}
 
+1. *La déclaration tire pourtant de ces accès plusieurs reproches : leur fréquence, leur durée, leur lieu et le fait qu'ils ne sont pas tous exercés* (`legal/piece_document-3.md`, paragraphe 6 a) à c)). {#da67-acces-contre}
+
+1. Le demandeur soutient que les accès restreints sont ainsi invoqués contre lui, sans que la déclaration dise d'où vient la restriction ({§da67-origine..da67-acces-contre}). {#da67-acces-these}
+
 #### Les congés
 
 1. *Le jugement ne fixe aucun accès pendant les vacances et les congés. Ces moments devaient être convenus* ({§da67-j-acces}). {#da67-conges-jugement}
@@ -49,7 +53,11 @@
 
 1. Parmi ces courriels, aucun ne propose de prendre les enfants pendant des vacances, une journée pédagogique ou un congé (`legal/piece_assurances_2016_2018.md`). {#da67-offres-conges}
 
-1. Toujours le 16 septembre 2016, au sujet de Noël, le demandeur écrit à la défenderesse : « tu devras t'oragniser avec ma mere pour noel, je ne veux pas etre mêler a ca » (`legal/piece_thread-6_reconstruction.md`). {#da67-noel}
+1. Le 23 février 2016, dans un échange sur la pension, elle lui écrit : « Je te l'ai demandé vas tu les prendre en vacances », puis « mais non tu ne veux pas ». Elle ne dit pas quand elle l'aurait demandé (`legal/piece_assurances_2016_2018.md`). Dans le même échange, il écrit : « je n'ai jamais pu aller en vacances avec les enfants de par tes décisions » (`legal/piece_thread-133_email-535.md`). {#da67-fevrier}
+
+1. Le demandeur conteste cette offre. Il ne se souvient d'aucune offre de ce genre et soutient qu'elle aurait été faite par écrit. {#da67-fevrier-conteste}
+
+1. Le 16 septembre 2016, au sujet de Noël, le demandeur écrit à la défenderesse : « tu devras t'oragniser avec ma mere pour noel, je ne veux pas etre mêler a ca » (`legal/piece_thread-6_reconstruction.md`). {#da67-noel}
 
 1. Le 26 septembre 2016, la défenderesse écrit au demandeur : « Quand tu seras prêt à respecter le jugement et les prendre chaque dimanche tu m'écriras pour le moment merci de ne plus m'écrire ». Vingt-deux minutes plus tard, il lui écrit : « Elise svp ne m'ecrit plus » (`legal/piece_thread-5_email-5.md`). {#da67-periode}
 
@@ -105,7 +113,7 @@
 
 ## Notes de rédaction
 
-1. **Deux périodes (P701, P702).** Les allégations couvrent du jugement du 14 janvier 2016 à la déclaration du 21 octobre 2019. Jusqu'au 26 septembre 2016, la section s'appuie sur les courriels ; ensuite, sur le témoignage du demandeur et de sa mère. **À trancher avec l'avocat :** le 23 février 2016, la défenderesse écrit « Je te l'ai demandé vas tu les prendre en vacances […] mais non tu ne veux pas » (Gmail 1530fafd50b34ec2). Ce courriel est dans la période ; la demande qu'il rapporte n'est pas datée. Il touche directement `da67-conges-these`. Recommandation du rédacteur : le citer, avec la réponse du demandeur, plutôt que de laisser la défense le produire.
+1. **Deux périodes (P701, P702).** Les allégations couvrent du jugement du 14 janvier 2016 à la déclaration du 21 octobre 2019. Jusqu'au 26 septembre 2016, la section s'appuie sur les courriels ; ensuite, sur le témoignage du demandeur et de sa mère. **23 février 2016 :** cité avec la contestation du demandeur (P704). Limite : dans l'échange, il ne nie pas expressément avoir reçu la demande ; « je ne me rappelle pas » n'est pas « cela n'a pas eu lieu ».
    **Refus d'accès supplémentaires :** les courriels d'août et de septembre 2016 montrent des propositions d'accès sans suite. La section ne doit pas dire qu'il n'a rien refusé. Son courriel du 21 octobre 2019 (« je n'ai rien refusé ») porte sur les congés.
    **Remboursements :** s'en tenir aux deux années du § 7 ; les relevés du 7 octobre 2016 contrediraient « aucune demande » pour une période plus longue.
    **Temps sans témoin (P703).** Le demandeur refusait ce temps après son départ. À concilier : (a) il a passé des journées seul avec les enfants pendant la vie commune (17 janvier 2014) : borner à l'après-départ ; (b) en septembre et octobre 2015, il acceptait une progression avec nuitées : l'engagement vers la garde partagée était le signe de confiance attendu (synthèse, 18.21) ; (c) le 24 octobre 2019, il va chercher Alexia à l'école. Un seul exemple écrit de temps retenu contre lui : les deux nuits de février 2013.

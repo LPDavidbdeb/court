@@ -86,3 +86,7 @@ Aucun ne demande un remboursement ni de prendre les enfants pendant un congé.
 | 16 sept. 2016 | Vendredi soir, ou samedi et dimanche en alternance ; « Tu sais que tu peux les prendre plus souvent aussi » | « je fait actuelement une transition vers 1 dimache sur 2 » ; « les décisions ont étés prises en mars 2015 » | `piece_thread-6_reconstruction.md` (308, 307) |
 
 Aucun de ces messages ne propose de prendre les enfants pendant des vacances, une journée pédagogique ou un congé. Le 16 septembre 2016, le demandeur écrit : « tu devras t'oragniser avec ma mere pour noel, je ne veux pas etre mêler a ca » (`piece_thread-6_reconstruction.md`, 274). Relevé fait à partir des aperçus Gmail ; certains fils longs n'ont pas été lus en entier.
+
+## I. Courriel du 23 février 2016 sur les vacances (ajout du 1er janvier 2027)
+
+Élise → LP, 23 février 2016, 19 h 51 UTC (Gmail 1530fafd50b34ec2), extrait : « Je te l'ai demandé vas tu les prendre en vacances, ça fait une semaine de camps de jour de moins mais non tu ne veux pas alors je vis avec et je m,arrange. » La demande rapportée n'est pas datée. Plus tard dans le même échange, le demandeur écrit qu'il n'a « jamais pu aller en vacances avec les enfants de par tes décisions » (`piece_thread-133_email-535.md`) ; il ne conteste pas expressément avoir reçu la demande. Le 1er janvier 2027, il dit ne se rappeler aucune offre, et qu'elle aurait été écrite.

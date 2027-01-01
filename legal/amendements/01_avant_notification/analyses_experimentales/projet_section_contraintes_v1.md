@@ -50,6 +50,10 @@
 
 1. La requête ne mentionne pas les accusations de 2013 ({§ax1-requete-2015}). Elle ne mentionne pas non plus la routine opposée à la garde partagée en avril ({§port-cause-omise}). {#ctr-omission}
 
+1. La requête se sert aussi des accès du dimanche. Elle reproche au demandeur de ne pas les exercer en l'absence de ses parents (paragraphe 21), des « mésententes » avec Alexia (paragraphe 33) et une « présence irrégulière » auprès de Nicolas (paragraphe 35) (`legal/piece_document-1.md`). {#ctr-acces-requete}
+
+1. Le demandeur soutient que les accès restreints sont ainsi invoqués deux fois. Ils viennent des accusations et des restrictions ; la requête s'en sert ensuite pour le décrire ({§ctr-dimanche}, {§ctr-omission..ctr-acces-requete}). {#ctr-acces-deux-fois}
+
 1. Le demandeur soutient que la défenderesse a limité son temps avec les enfants, puis attribué à sa façon d'être père l'écart qui en résultait ({§ctr-limite}, {§ctr-requete..ctr-omission}). {#ctr-attribution}
 
 1. Le 16 septembre 2016, la défenderesse lui écrit : « Peu importe mes accusations du passé tu as decide de ne pas t'en occupe 50% du temps, tu aurais pu decide de te foutre de moi et ce que je te disais » (`legal/piece_thread-6_email-8.md`). {#ctr-reproche-elise}
