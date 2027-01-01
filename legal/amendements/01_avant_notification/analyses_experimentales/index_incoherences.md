@@ -137,6 +137,7 @@
 | A77 | **La pension est un moyen au service des enfants. Un montant qui empêche le parent de se loger ou de travailler peut nuire à cette fin.** Il demandait un ajustement, non un arrêt. Question de droit et de mémoire ; ne pas contester la compétence du juge. | P719 ; A62 ; `fin_et_moyen_v1.md` |
 | A78 | **Passeport et compte : mesures de Revenu Québec, non du juge. Les défenderesses ont offert d'aider en février et juin 2020, puis en décembre 2021.** Ne pas écrire qu'elles ont refusé. Revoir les §§ 170 et 206 de la demande déposée avec l'avocat. | P719 ; `piece_offres_levee_passeport_2020_2021.md` |
 | A79 | **Le 27 septembre 2019, le Tribunal arrête tout ; le formulaire du 21 octobre fonde le jugement qui fait repartir les arrérages.** C'est le maillon imputable aux défenderesses. À prouver : qu'avec les bons chiffres, la saisie n'aurait pas eu lieu. | P720 ; `chaine_causale_arrerages_v1.md` |
+| A80 | **Ajustée à la perte d'emploi, la pension n'aurait pas produit d'arrérages : les retenues sur l'assurance-emploi l'auraient couverte.** Premier maillon imputable : le pourvoi en rétractation de Me Ayoub, 22 octobre 2018. Ne pas y voir une faute avant d'avoir lu le pourvoi et les deux jugements. | P721 ; `chaine_causale_arrerages_v1.md` ; `historique_procedural_plumitif.md` |
 
 **Étiquettes.** Les renvois A1 à A37 visent la v5. Dans la v6, 27 étiquettes sont retirées ; la note 1 de la v6 l'explique.
 

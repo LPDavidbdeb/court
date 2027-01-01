@@ -26,7 +26,7 @@ LP, 10 h 54 (premier fil, en réponse à l'offre de prêt) :
 
 ## B. 29 octobre 2018 (fil 166c058a14ac174d)
 LP refuse que ses parents subventionnent son loyer :
-> Il doit y avoir des conséquences et Elise doit les supporter […] c est une question de principes, pas une question d'argent […] si tu veu dépenser de l'argent, pourquoi ne lui donnes tu pas directement
+> Comprends que la Elise et sa soeur en décidant de ne pas s'en tenir a ce qui avait été accordé dans le jugement antérieur, en allant chercher plus ont fait en sorte que je ne peux plus vivre là ou je suis. […] Il doit y avoir des conséquences et Elise doit les supporter […] c est une question de principes, pas une question d'argent […] si tu veu dépenser de l'argent, pourquoi ne lui donnes tu pas directement
 
 ## C. 30 octobre 2018 (fil 166c645f1f67a572), après l'entrevue de l'AMF
 > avec l ajout des frais particuliers ca ne me donne plus grand chose de yravailler […] je n ai aucune motivation a aller a quebec

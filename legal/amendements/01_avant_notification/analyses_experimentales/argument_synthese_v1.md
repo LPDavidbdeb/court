@@ -1673,3 +1673,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P718 :** dette née de la pension maintenue au-delà de son revenu (A76) ; art. 8 et 9 du Règlement à examiner en droit.
 - **P719 :** la pension comme moyen (A77) ; limite de causalité sur le passeport (A78).
 - **P720 :** chaîne causale des arrérages (A79), maillon décisif entre le 21 octobre et le 4 novembre 2019.
+- **P721 :** sans arrérages si la pension est ajustée en 2018 (A80) ; pourvoi en rétractation du 22 octobre 2018 à obtenir.
