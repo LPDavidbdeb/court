@@ -1676,3 +1676,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P721 :** sans arrérages si la pension est ajustée en 2018 (A80) ; pourvoi en rétractation du 22 octobre 2018 à obtenir.
 - **P722 :** exactitude de la déclaration et cause de la situation financière : deux questions séparées (A81) ; le constat sur le système va au mémoire.
 - **P723 :** garde partagée hypothétique : pension de base nulle à 50 %, aucun arrérage (A82).
+- **P724 :** trois fautes alléguées (A83) : refus sans raison rattachée aux enfants, raison tue au Tribunal, portrait inexact.

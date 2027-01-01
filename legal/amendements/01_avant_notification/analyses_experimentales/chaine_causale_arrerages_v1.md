@@ -51,11 +51,18 @@ Demander une rétractation est un droit. Il faut donc savoir ce que le pourvoi a
 
 **Arrérages :** aucun, même sans ajustement, puisqu'aucune pension de base n'aurait été due par lui. Dans les faits : environ 2 000 $ le 18 octobre 2018, 2 665 $ le 1er janvier 2019, 5 500 $ le 4 novembre 2019.
 
-**Limites.** (a) En garde partagée, il aurait payé directement la moitié des besoins des enfants, soit 9 145 $ par an selon le même formulaire : l'absence de pension n'est pas une absence de charge. (b) Une pension due par la mère suppose une demande et un jugement. (c) Calculs à vérifier par l'avocat.
+**Portée (P724).** En garde partagée, il aurait payé directement la moitié des besoins des enfants (9 145 $ par an selon le même formulaire). **Cela ne change rien au raisonnement causal :** une dépense directe ne crée ni créance, ni arrérages, ni saisie, et elle suit le revenu du parent. Cela compte seulement pour chiffrer un dommage. Une pension due par la mère supposerait une demande et un jugement. Calculs à vérifier par l'avocat.
 
 **Pourquoi la garde n'a pas été partagée.** La requête le dit : il voulait une garde partagée, « que la demanderesse a refusé puisque contraire à l'intérêt des enfants » (§ 14). Raisons données : circonstances non nommées, âge, routine (27 avril 2015) ; « prématuré » (3 septembre) ; âge et rare disponibilité (requête) ; « leur besoin et le passé que nous avions vécus », incapacité à se comprendre (16 septembre 2016). Voir `projet_section_contraintes_v1.md`.
 
-**Où peut se trouver la faute.** Pas dans le refus, qui est une position permise ; dans le portrait présenté au Tribunal pour l'obtenir, s'il était inexact et qu'elle le savait.
+**Où se trouve la faute alléguée (P724 ; conforme à P629 et à la demande déposée).**
+1. **Le refus sans raison rattachée aux enfants** (27 avril, 13 août et 3 septembre 2015). Refuser est permis si l'intérêt des enfants le justifie ; l'article 33 fixe cette limite aux deux parents. Un refus dont la raison n'est pas donnée, ou ne tient pas à eux, n'en est pas l'exercice. Le résultat et le moyen étaient écrits dès le 11 juin 2013 (`piece_pdf-1.md`) : « Tu veux avoir la garde […] Il veut avoir une coupure avec toi et avoir les enfants une semaine sur deux » (¶ 5) ; « une routine s'instaure entre toi et les enfants et souvent ce qui fonctionne bien les juges hésitent à les changer » (¶ 4). Le 27 avril 2015, le refus invoque « une routine établie depuis plus deux mois ».
+2. **La raison du refus tue au Tribunal.** La requête omet les accusations de 2013, les « circonstances » et la routine invoquées en avril, et les propositions du 2 septembre et du 9 octobre. Elle donne une raison qu'aucune lettre de 2015 ne contenait : la rare disponibilité du père.
+3. **Le portrait inexact affirmé sous serment** (§§ 6 et 15 à 17), alors que la défenderesse avait vécu la situation décrite.
+
+Le droit de saisir le Tribunal n'est pas en cause ; la manière de l'exercer l'est. Textes à faire confirmer par l'avocat : ancien C.p.c., art. 54.1 (requête de novembre 2015) ; C.p.c., art. 19, 20, 51 et 54 (à compter du 1er janvier 2016) ; C.c.Q., art. 6, 7, 33 et 1457.
+
+**Force respective.** Le troisième est le plus solide. Le deuxième l'est surtout parce que l'omission change le sens de ce qui est affirmé. Le premier sert de limite et de contexte (P627) ; il ne fonde pas seul une réclamation. Admissibilité du courriel de 2013 : avocat (Me Ayoub y écrit à sa sœur « comme si tu étais une cliente »).
 
 **À prouver :** qu'avec un portrait exact, une garde partagée était probable. En sens contraire : son absence le 14 janvier 2016 ; ses messages d'août 2015 ; les accès non exercés de novembre 2015 ; son refus du temps sans témoin.
 
