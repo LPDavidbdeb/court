@@ -1666,3 +1666,4 @@ Débat ouvert dans `argument_par6_2019_v1.md`. La requête décrit l'effet des r
 - **P707 :** mêmes enfants, même régime : le changement de raison ne vient pas de leur situation.
 - **P708 :** l'indisponibilité alléguée porte le refus de la garde partagée ; ajouté à la section des contraintes.
 - **P709 :** Me Ayoub avisée le 21 octobre 2019, sans réponse ; aucune pièce au procès-verbal du 4 novembre (A68).
+- **P710 :** § 2 de la déclaration de 2019 : garde demandée, non subie ; section `projet_section_par2_2019_v1.md` (A69).
