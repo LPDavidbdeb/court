@@ -58,6 +58,10 @@
 
 #### Ce que le Tribunal n'a pas su
 
+1. En 2015, le demandeur propose la garde partagée le 20 avril, accepte une progression le 2 septembre et se dit prêt, le 9 octobre, à tout arrangement qui y mène ({§ctr-offre-pere}, {§port-reponse}, {§port-condition}). {#ctr-demarches}
+
+1. Il soutient qu'il ne pouvait répondre à une contre-indication que la partie adverse ne lui nommait pas ({§ctr-avril}, {§port-circonstances}). {#ctr-innommee}
+
 1. Il soutient qu'il n'avait pas à combattre ce qui lui était présenté comme l'intérêt de ses enfants. Chaque parent était tenu de décider selon cet intérêt, et il s'est fié au respect de cette obligation. {#ctr-combattre}
 
 1. Il soutient que le processus judiciaire ne peut servir l'intérêt des enfants que si les faits déterminants lui sont présentés. La requête taisait les accusations, leur effet sur les accès et ses propositions de septembre et d'octobre 2015. Le Tribunal n'a pas pu en tenir compte ({§ctr-omission}, {§port-reponse}, {§port-condition}). {#ctr-tribunal}
@@ -71,7 +75,7 @@
 1. **Thèse du demandeur (1er janvier 2027, 8 h 50 ; P693).** « ses actions ne sont pas celle d'un parent qui attend que l,autre se battte pour prendre sa place, mais celles d'un parent qui se bat pour limiter la place e l,autre ». Rendue par `ctr-limite` et `ctr-attribution`. « Se bat » reste hors du texte : il qualifie une intention ; les actes suffisent.
 2. **Appui documentaire pour la vie commune : deux épisodes écrits (3 mars 2012 et 30 juin 2013).** Les nuits relèvent du témoignage. Mars 2012 est cité avec la raison donnée, la santé d'Alexia : l'omettre exposerait à un reproche d'omission. À ajouter au témoignage si le demandeur le souhaite : autres dates, témoins.
 3. **« Chicane » (30 juin 2013) : non cité.** Quand elle écrit « tu prends encore le chemin de la chicane », le demandeur vient d'écrire « Je vais te laisser tranquille » : ce n'est pas la réponse à une demande maintenue. Ne pas s'en servir pour dire qu'insister était chercher la chicane.
-4. **Objections à prévoir.** (a) Les offres de 2015 élargissaient les accès : réponse, `ctr-selective`, et la garde demeurait à la mère. (b) Il était seul avec les enfants à d'autres moments : la restriction visait surtout les nuits et les séjours ; ne pas écrire qu'elle limitait tout contact. (c) Il n'a pas expliqué à la défenderesse pourquoi il tenait à la présence de ses parents (`port-raison-tiers`).
+4. **Objections à prévoir.** (a) Les offres de 2015 élargissaient les accès : réponse, `ctr-selective`, et la garde demeurait à la mère. (b) Il était seul avec les enfants à d'autres moments : la restriction visait surtout les nuits et les séjours ; ne pas écrire qu'elle limitait tout contact. (c) Il n'a pas expliqué à la défenderesse pourquoi il tenait à la présence de ses parents (`port-raison-tiers`). (d) Il n'a pas demandé par écrit quelles étaient les circonstances (`port-attente`) : réponse, la précision revient à qui invoque la contre-indication ; il a proposé, accepté une progression et demandé un terme.
 5. **P505.** Rien n'est tiré de la conduite de la défenderesse au sujet de ses craintes ; l'argument compare les contraintes opposées, les offres et la requête.
 6. **Échange du 27 août 2020 :** en réserve (A60), non cité.
 7. **Recoupements avec la section du portrait v7** (`port-cause-exposer` à `port-attribution-2019`, `port-dim-reproche` à `port-dim-principe`) : à fusionner à l'assemblage final.
