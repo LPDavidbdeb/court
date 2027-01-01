@@ -35,7 +35,7 @@
 
 1. Selon le demandeur, après son départ, il refusait tout temps seul avec les enfants sans témoin, parce que ce temps était ensuite retenu contre lui ({§port-p21}). {#da67-temoins}
 
-1. Le 30 juin 2013, pour s'opposer au séjour au chalet, la défenderesse lui avait ainsi reproché sa conduite pendant les deux nuits passées seul avec Alexia en février ({§port-instance-2013}, {§ax1-opposition-chalet}). {#da67-exemple}
+1. Le 30 juin 2013, dans l'échange sur le séjour au chalet, la défenderesse revient ainsi sur les deux nuits de février passées seul avec Alexia. Elle suppose qu'il n'a pas répondu tout de suite à un appel de l'enfant ({§port-instance-2013}). {#da67-exemple}
 
 1. Le 16 septembre 2016, il écrit à la défenderesse : « J'ai des témoins, tout le temps, avec moi » (`legal/piece_thread-6_reconstruction.md`). {#da67-connu}
 
